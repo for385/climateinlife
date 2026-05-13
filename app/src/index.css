@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+/* ── Design Tokens ── */
+:root {
+  --color-page-bg:        #F5F5F5;
+  --color-app-bg:         #FFFFFF;
+  --color-card-default:   #FFFFFF;
+  --color-card-done:      #F7FAFC;
+  --color-border:         #E2E8F0;
+
+  --color-primary:        #4A90E2;
+  --color-primary-hover:  #357ABD;
+  --color-primary-light:  #BEE3F8;
+  --color-primary-ring:   rgba(74, 144, 226, 0.2);
+
+  --color-danger:         #FC8181;
+  --color-danger-light:   #FFF5F5;
+  --color-danger-text:    #E53E3E;
+  --color-danger-ring:    rgba(252, 129, 129, 0.2);
+
+  --color-text-title:     #1A1A2E;
+  --color-text-primary:   #2D3748;
+  --color-text-done:      #A0AEC0;
+  --color-text-hint:      #718096;
+  --color-text-placeholder: #CBD5E0;
+
+  --radius-card:  10px;
+  --radius-input: 10px;
+  --radius-btn:   8px;
+  --radius-check: 5px;
+
+  --shadow-card:       0 1px 3px rgba(0,0,0,0.07), 0 1px 8px rgba(0,0,0,0.04);
+  --shadow-card-hover: 0 4px 14px rgba(0,0,0,0.11);
+  --shadow-app:        0 4px 32px rgba(0,0,0,0.08);
+
+  --transition: 0.15s ease;
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans KR', system-ui, sans-serif;
+  background: var(--color-page-bg);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+  padding: 48px 16px 80px;
+  -webkit-font-smoothing: antialiased;
+}

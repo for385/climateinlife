@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo App — 와이어프레임</title>
+  <style>
+    /* ── 와이어프레임 전용 스타일 (디자인 없음) ── */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: sans-serif;
+      font-size: 14px;
+      background: #e0e0e0;
+      padding: 40px 20px;
+      color: #111;
+    }
+
+    /* 페이지 제목 */
+    .page-title {
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: #333;
+    }
+    .page-subtitle {
+      text-align: center;
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 40px;
+    }
+
+    /* 화면 묶음 */
+    .screens {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+
+    /* 하나의 화면 프레임 */
+    .screen-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .screen-label {
+      font-size: 13px;
+      font-weight: bold;
+      color: #444;
+      background: #ccc;
+      padding: 4px 14px;
+      border-radius: 12px;
+    }
+    .screen-desc {
+      font-size: 11px;
+      color: #666;
+      text-align: center;
+      max-width: 320px;
+    }
+
+    /* 브라우저 크롬 흉내 */
+    .browser {
+      width: 360px;
+      border: 2px solid #555;
+      border-radius: 6px;
+      background: #fff;
+      overflow: hidden;
+    }
+    .browser-bar {
+      background: #ccc;
+      padding: 6px 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid #999;
+    }
+    .browser-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: #999;
+      border: 1px solid #777;
+    }
+    .browser-url {
+      flex: 1;
+      background: #eee;
+      border: 1px solid #aaa;
+      border-radius: 3px;
+      padding: 2px 8px;
+      font-size: 11px;
+      color: #555;
+    }
+
+    /* 앱 영역 */
+    .app {
+      padding: 20px 16px;
+      background: #f5f5f5;
+      min-height: 420px;
+    }
+
+    /* 앱 타이틀 */
+    .app-title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #bbb;
+      color: #222;
+    }
+    .app-title span {
+      font-size: 13px;
+      font-weight: normal;
+      color: #888;
+      margin-left: 6px;
+    }
+
+    /* 입력 영역 */
+    .input-area {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+    .input-box {
+      flex: 1;
+      border: 2px solid #888;
+      padding: 8px 10px;
+      font-size: 13px;
+      background: #fff;
+      color: #aaa;
+      border-radius: 3px;
+    }
+    .input-box.active {
+      border-color: #555;
+      color: #222;
+    }
+    .btn-add {
+      border: 2px solid #555;
+      background: #ccc;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: bold;
+      border-radius: 3px;
+      cursor: default;
+      white-space: nowrap;
+    }
+
+    /* 빈 목록 상태 */
+    .empty-state {
+      border: 2px dashed #bbb;
+      padding: 30px 16px;
+      text-align: center;
+      color: #999;
+      border-radius: 4px;
+      background: #efefef;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    /* 카드 */
+    .card {
+      border: 2px solid #999;
+      background: #fff;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card.done {
+      background: #e8e8e8;
+      border-color: #bbb;
+    }
+    .checkbox {
+      width: 18px; height: 18px;
+      border: 2px solid #888;
+      border-radius: 3px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      background: #fff;
+    }
+    .checkbox.checked {
+      background: #bbb;
+      border-color: #999;
+    }
+    .card-text {
+      flex: 1;
+      font-size: 13px;
+      color: #222;
+    }
+    .card-text.done-text {
+      text-decoration: line-through;
+      color: #aaa;
+    }
+    .btn-delete {
+      width: 22px; height: 22px;
+      border: 2px solid #aaa;
+      border-radius: 3px;
+      background: #eee;
+      font-size: 12px;
+      color: #888;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* 주석 레이어 */
+    .annotation {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      margin: 4px 0 10px 0;
+    }
+    .annotation-line {
+      width: 20px;
+      border-top: 1px dashed #f70;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+    .annotation-text {
+      font-size: 11px;
+      color: #e65c00;
+      line-height: 1.4;
+    }
+
+    /* 인터랙션 상태 강조 박스 */
+    .highlight-border {
+      outline: 2px dashed #f70;
+      outline-offset: 2px;
+    }
+
+    /* 화면 구분선 */
+    hr.divider {
+      border: none;
+      border-top: 2px dashed #bbb;
+      margin: 40px 0;
+    }
+
+    /* 범례 */
+    .legend {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+      padding: 16px;
+      background: #d0d0d0;
+      border-radius: 6px;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: #333;
+    }
+    .legend-box {
+      width: 16px; height: 16px;
+      border: 2px solid #777;
+      background: #fff;
+    }
+    .legend-dashed {
+      width: 16px; height: 16px;
+      border: 2px dashed #bbb;
+      background: #efefef;
+    }
+    .legend-done-box {
+      width: 16px; height: 16px;
+      border: 2px solid #bbb;
+      background: #e8e8e8;
+    }
+    .legend-annotation {
+      width: 16px;
+      border-top: 2px dashed #f70;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-title">Todo App — 와이어프레임</div>
+  <div class="page-subtitle">
+    화면설계 안 B (카드형) 기준 · 디자인 없음 · 구조·기능만 표현<br>
+    근거: 요구사항.md / 사용자스토리.md / 화면설계.md
+  </div>
+
+  <div class="screens">
+
+    <!-- ── 화면 1: 빈 목록 상태 ── -->
+    <div class="screen-wrap">
+      <div class="screen-label">화면 1 — 첫 접속 / 빈 목록</div>
+      <div class="screen-desc">US-001 앱 진입 · US-006 빈 목록 안내</div>
+      <div class="browser">
+        <div class="browser-bar">
+          <div class="browser-dot"></div>
+          <div class="browser-dot"></div>
+          <div class="browser-dot"></div>
+          <div class="browser-url">todo-app/index.html</div>
+        </div>
+        <div class="app">
+          <div class="app-title">📝 Todo App</div>
+
+          <div class="input-area">
+            <div class="input-box highlight-border">오늘 할 일을 입력하세요...</div>
+            <div class="btn-add">추가</div>
+          </div>
+          <div class="annotation">
+            <div class="annotation-line"></div>
+            <div class="annotation-text">
+              페이지 로드 시 커서 자동 위치<br>(US-001 수락조건)
+            </div>
+          </div>
+
+          <div class="empty-state">
+            아직 할 일이 없어요.<br>
+            위에서 오늘 할 일을 추가해보세요 😊
+          </div>
+          <div class="annotation">
+            <div class="annotation-line"></div>
+            <div class="annotation-text">
+              목록이 0개일 때만 표시<br>(US-006 수락조건)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 화면 2: 할 일 목록 (정상 상태) ── -->
+    <div class="screen-wrap">
+      <div class="screen-label">화면 2 — 할 일 목록 (사용 중)</div>
+      <div class="screen-desc">US-002 추가 · US-003 완료 · US-004 삭제</div>
+      <div class="browser">
+        <div class="browser-bar">
+          <div class="browser-dot"></div>
+          <div class="browser-dot"></div>
+          <div class="browser-dot"></div>
+          <div class="browser-url">todo-app/index.html</div>
+        </div>
+        <div class="app">
+          <div class="app-title">📝 Todo App</div>
+
+          <div class="input-area">
+            <div class="input-box">오늘 할 일을 입력하세요...</div>
+            <div class="btn-add">추가</div>
+          </div>
+
+          <!-- 미완료 카드 -->
+          <div class="card">
+            <div class="checkbox"></div>
+            <div class="card-text">주간 보고서 작성</div>
+            <div class="btn-delete">✕</div>
+          </div>
+          <div class="card">
+            <div class="checkbox"></div>
+            <div class="card-text">팀 회의 자료 준비</div>
+            <div class="btn-delete">✕</div>
+          </div>
+          <div class="card">
+            <div class="checkbox"></div>
+            <div class="card-text">거래처 견적서 확인</div>
+            <div class="btn-delete">✕</div>
+          </div>
+
+          <!-- 완료 카드 -->
+          <div class="card done">
+            <div class="checkbox checked">✓</div>
+            <div class="card-text done-text">이메일 답장</div>
+            <div class="btn-delete">✕</div>
+          </div>
+          <div class="card done">
+            <div class="checkbox checked">✓</div>
+            <div class="card-text done-text">아침 스탠드업 참석</div>
+            <div class="btn-delete">✕</div>
+          </div>
+
+          <div class="annotation">
+            <div class="annotation-line"></div>
+            <div class="annotation-text">
+              완료 카드 = 배경 회색 + 취소선<br>
+              미완료·완료 섞여 표시 (US-003)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 화면 3: 입력 중 상태 ── -->
+    <div class="screen-wrap">
+      <div class="screen-label">화면 3 — 할 일 입력 중</div>
+      <div class="screen-desc">US-002 추가 (입력 중 상태)</div>
+      <div class="browser">
+        <div class="browser-bar">
+          <div class="browser-dot"></div>
+          <div class="browser-dot"></div>
+          <div class="browser-dot"></div>
+          <div class="browser-url">todo-app/index.html</div>
+        </div>
+        <div class="app">
+          <div class="app-title">📝 Todo App</div>
+
+          <div class="input-area">
+            <div class="input-box active highlight-border">점심 회의 준비▌</div>
+            <div class="btn-add" style="border-color:#333;background:#aaa;color:#111;">추가</div>
+          </div>
+          <div class="annotation">
+            <div class="annotation-line"></div>
+            <div class="annotation-text">
+              텍스트 입력 시 추가 버튼 활성화<br>
+              Enter 키도 동일하게 동작 (US-002)
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="checkbox"></div>
+            <div class="card-text">주간 보고서 작성</div>
+            <div class="btn-delete">✕</div>
+          </div>
+          <div class="card">
+            <div class="checkbox"></div>
+            <div class="card-text">팀 회의 자료 준비</div>
+            <div class="btn-delete">✕</div>
+          </div>
+          <div class="card done">
+            <div class="checkbox checked">✓</div>
+            <div class="card-text done-text">이메일 답장</div>
+            <div class="btn-delete">✕</div>
+          </div>
+
+          <div style="height:16px;"></div>
+          <div style="border:2px dashed #bbb;padding:10px;background:#efefef;font-size:11px;color:#777;border-radius:3px;line-height:1.6;">
+            ※ 추가 후 → 입력창 자동 초기화<br>
+            ※ 새 항목 → 목록 맨 위에 추가됨<br>
+            ※ 빈 값 입력 시 → 추가 안 됨
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /screens -->
+
+  <!-- ── 범례 ── -->
+  <div class="legend">
+    <div class="legend-item"><div class="legend-box"></div> 미완료 카드 (흰 배경)</div>
+    <div class="legend-item"><div class="legend-done-box"></div> 완료 카드 (회색 배경 + 취소선)</div>
+    <div class="legend-item"><div class="legend-dashed"></div> 빈 상태 안내 영역</div>
+    <div class="legend-item"><div class="legend-annotation"></div> 주석 (기능 설명)</div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo App — 디자인 시스템</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       디자인 시스템 페이지 레이아웃
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Sans KR', system-ui, sans-serif;
+      background: #F0F2F5;
+      color: #1A1A2E;
+      line-height: 1.6;
+    }
+
+    /* 사이드바 */
+    .sidebar {
+      position: fixed;
+      top: 0; left: 0;
+      width: 220px;
+      height: 100vh;
+      background: #1A1A2E;
+      color: #fff;
+      padding: 28px 0;
+      overflow-y: auto;
+      z-index: 100;
+    }
+    .sidebar-brand {
+      padding: 0 20px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #A0AEC0;
+      text-transform: uppercase;
+    }
+    .sidebar-brand span { display: block; font-size: 16px; color: #fff; margin-top: 4px; }
+    .nav-section {
+      padding: 16px 20px 4px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #4A5568;
+      text-transform: uppercase;
+    }
+    .nav-link {
+      display: block;
+      padding: 8px 20px;
+      font-size: 13px;
+      color: #A0AEC0;
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-link:hover { background: rgba(255,255,255,0.07); color: #fff; }
+
+    /* 메인 콘텐츠 */
+    .main {
+      margin-left: 220px;
+      padding: 48px 56px;
+      max-width: 1100px;
+    }
+
+    /* 섹션 */
+    .section { margin-bottom: 72px; }
+    .section-header {
+      padding-bottom: 16px;
+      border-bottom: 2px solid #E2E8F0;
+      margin-bottom: 32px;
+    }
+    .section-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #4A90E2;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .section-title {
+      font-size: 26px;
+      font-weight: 700;
+      color: #1A1A2E;
+    }
+    .section-desc {
+      margin-top: 6px;
+      font-size: 14px;
+      color: #718096;
+    }
+
+    /* 서브 섹션 */
+    .sub-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #2D3748;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sub-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: #E2E8F0;
+    }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       0. 표지
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    .cover {
+      background: linear-gradient(135deg, #1A1A2E 0%, #2D3561 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 48px 48px 40px;
+      margin-bottom: 72px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::after {
+      content: '📝';
+      position: absolute;
+      right: 40px; top: 32px;
+      font-size: 80px;
+      opacity: 0.15;
+    }
+    .cover-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: #7EB3F7; text-transform: uppercase; margin-bottom: 10px; }
+    .cover-title { font-size: 36px; font-weight: 700; margin-bottom: 10px; }
+    .cover-sub { font-size: 15px; color: #A0AEC0; margin-bottom: 24px; }
+    .cover-badges { display: flex; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(255,255,255,0.1);
+      color: #E2E8F0;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       1. 디자인 원칙
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    .principle-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .principle-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      border-left: 4px solid #4A90E2;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .principle-icon { font-size: 24px; margin-bottom: 10px; }
+    .principle-name { font-size: 14px; font-weight: 700; color: #1A1A2E; margin-bottom: 6px; }
+    .principle-desc { font-size: 12px; color: #718096; line-height: 1.5; }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       2. 컬러
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    .color-group { margin-bottom: 24px; }
+    .color-group-label { font-size: 12px; font-weight: 700; color: #4A5568; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; }
+    .color-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .color-chip {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      min-width: 110px;
+    }
+    .color-swatch { height: 64px; }
+    .color-info { background: #fff; padding: 10px 12px; }
+    .color-name { font-size: 12px; font-weight: 700; color: #2D3748; }
+    .color-hex { font-size: 11px; color: #A0AEC0; font-family: monospace; margin-top: 2px; }
+    .color-use { font-size: 10px; color: #CBD5E0; margin-top: 2px; }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       3. 타이포그래피
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    .type-table { width: 100%; border-collapse: collapse; }
+    .type-table th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      color: #A0AEC0;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 8px 12px;
+      background: #F7FAFC;
+      border-bottom: 1px solid #E2E8F0;
+    }
+    .type-table td {
+      padding: 16px 12px;
+      border-bottom: 1px solid #F0F2F5;
+      vertical-align: middle;
+    }
+    .type-role { font-size: 11px; font-weight: 700; color: #4A90E2; }
+    .type-spec { font-size: 11px; color: #A0AEC0; font-family: monospace; margin-top: 2px; }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       4. 간격
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    .spacing-row { display: flex; align-items: center; gap: 20px; margin-bottom: 12px; }
+    .spacing-bar-wrap { display: flex; align-items: center; gap: 10px; }
+    .spacing-bar { height: 20px; background: #4A90E2; border-radius: 3px; opacity: 0.7; }
+    .spacing-label { font-size: 12px; font-weight: 700; color: #2D3748; min-width: 36px; }
+    .spacing-value { font-size: 11px; color: #A0AEC0; font-family: monospace; min-width: 40px; }
+    .spacing-use { font-size: 12px; color: #718096; }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       5. 컴포넌트 공통 캔버스
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    .canvas {
+      background: #F5F5F5;
+      border-radius: 12px;
+      padding: 28px 24px;
+      border: 1px solid #E2E8F0;
+      margin-bottom: 16px;
+    }
+    .canvas-dark {
+      background: #2D3561;
+    }
+    .spec-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .spec-tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-family: monospace;
+      background: #EBF4FF;
+      color: #2B6CB0;
+      border: 1px solid #BEE3F8;
+    }
+    .spec-tag.red { background: #FFF5F5; color: #C53030; border-color: #FEB2B2; }
+    .spec-tag.green { background: #F0FFF4; color: #276749; border-color: #9AE6B4; }
+    .spec-tag.gray { background: #F7FAFC; color: #4A5568; border-color: #E2E8F0; }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       실제 컴포넌트 스타일 (앱과 동일)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+    /* 버튼 */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 20px;
+      background: #4A90E2;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+      box-shadow: 0 2px 6px rgba(74,144,226,0.35);
+      white-space: nowrap;
+    }
+    .btn-primary:hover { background: #357ABD; box-shadow: 0 4px 10px rgba(74,144,226,0.4); transform: translateY(-1px); }
+    .btn-primary:active { background: #2C6FAC; transform: translateY(0); }
+    .btn-primary:disabled { background: #BEE3F8; color: #fff; cursor: not-allowed; box-shadow: none; transform: none; }
+
+    .btn-delete {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px; height: 28px;
+      background: transparent;
+      border: 1px solid #E2E8F0;
+      border-radius: 6px;
+      color: #CBD5E0;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+      flex-shrink: 0;
+    }
+    .btn-delete:hover { background: #FFF5F5; border-color: #FC8181; color: #E53E3E; }
+
+    /* 입력창 */
+    .todo-input-wrap {
+      display: flex;
+      gap: 10px;
+      background: #fff;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 10px;
+      padding: 8px 8px 8px 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+      transition: border-color 0.2s, box-shadow 0.2s;
+      max-width: 480px;
+    }
+    .todo-input-wrap.focused {
+      border-color: #4A90E2;
+      box-shadow: 0 0 0 3px rgba(74,144,226,0.15);
+    }
+    .todo-input-wrap.error {
+      border-color: #FC8181;
+      box-shadow: 0 0 0 3px rgba(252,129,129,0.15);
+    }
+    .todo-input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 14px;
+      color: #2D3748;
+      background: transparent;
+    }
+    .todo-input::placeholder { color: #CBD5E0; }
+
+    /* 체크박스 */
+    .todo-checkbox {
+      width: 20px; height: 20px;
+      border: 2px solid #CBD5E0;
+      border-radius: 5px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.15s, border-color 0.15s;
+      background: #fff;
+    }
+    .todo-checkbox:hover { border-color: #4A90E2; }
+    .todo-checkbox.checked {
+      background: #4A90E2;
+      border-color: #4A90E2;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* 할 일 카드 */
+    .todo-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #fff;
+      border-radius: 10px;
+      padding: 14px 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 8px rgba(0,0,0,0.04);
+      transition: box-shadow 0.2s, transform 0.15s;
+      max-width: 480px;
+      margin-bottom: 8px;
+    }
+    .todo-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); transform: translateY(-1px); }
+    .todo-card.completed {
+      background: #F7FAFC;
+      box-shadow: none;
+      transform: none;
+    }
+    .todo-card.completed:hover { box-shadow: none; transform: none; }
+    .todo-card-text {
+      flex: 1;
+      font-size: 14px;
+      color: #2D3748;
+      font-weight: 500;
+    }
+    .todo-card-text.done {
+      text-decoration: line-through;
+      color: #A0AEC0;
+      font-weight: 400;
+    }
+
+    /* 빈 상태 */
+    .empty-state-comp {
+      text-align: center;
+      padding: 40px 20px;
+      color: #A0AEC0;
+      max-width: 480px;
+    }
+    .empty-icon { font-size: 40px; margin-bottom: 12px; }
+    .empty-title { font-size: 15px; font-weight: 600; color: #718096; margin-bottom: 6px; }
+    .empty-desc { font-size: 13px; color: #CBD5E0; }
+
+    /* 스테이트 레이블 */
+    .state-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #A0AEC0;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+    }
+    .component-row {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+    .component-col { min-width: 140px; }
+
+    /* 레이아웃 다이어그램 */
+    .layout-diagram {
+      background: #fff;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 12px;
+      overflow: hidden;
+      max-width: 400px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    .layout-region {
+      border-bottom: 1px dashed #E2E8F0;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .layout-region:last-child { border-bottom: none; }
+    .layout-region-name { font-size: 12px; font-weight: 700; color: #4A5568; }
+    .layout-region-spec { font-size: 11px; color: #A0AEC0; font-family: monospace; }
+    .layout-region.header-r { background: #EBF4FF; }
+    .layout-region.input-r { background: #F0FFF4; }
+    .layout-region.list-r { background: #FFFAF0; min-height: 80px; align-items: flex-start; flex-direction: column; gap: 4px; }
+
+    /* 인터랙션 표 */
+    .interaction-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .interaction-table th {
+      text-align: left;
+      padding: 10px 14px;
+      background: #F7FAFC;
+      font-size: 11px;
+      font-weight: 700;
+      color: #A0AEC0;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 1px solid #E2E8F0;
+    }
+    .interaction-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #F7FAFC;
+      vertical-align: top;
+    }
+    .interaction-table tr:last-child td { border-bottom: none; }
+    .trigger { font-weight: 600; color: #2D3748; }
+    .result { color: #4A5568; }
+    .story-ref {
+      display: inline-block;
+      padding: 2px 8px;
+      background: #EBF4FF;
+      color: #4A90E2;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="sidebar">
+  <div class="sidebar-brand">
+    Todo App<span>Design System</span>
+  </div>
+  <div class="nav-section">기반</div>
+  <a class="nav-link" href="#principles">디자인 원칙</a>
+  <a class="nav-link" href="#colors">컬러</a>
+  <a class="nav-link" href="#typography">타이포그래피</a>
+  <a class="nav-link" href="#spacing">간격</a>
+  <div class="nav-section">컴포넌트</div>
+  <a class="nav-link" href="#button">버튼</a>
+  <a class="nav-link" href="#input">입력창</a>
+  <a class="nav-link" href="#checkbox">체크박스</a>
+  <a class="nav-link" href="#card">할 일 카드</a>
+  <a class="nav-link" href="#empty">빈 상태</a>
+  <div class="nav-section">화면</div>
+  <a class="nav-link" href="#layout">레이아웃</a>
+  <a class="nav-link" href="#interaction">인터랙션</a>
+</nav>
+
+<main class="main">
+
+  <!-- 표지 -->
+  <div class="cover">
+    <div class="cover-eyebrow">Design System v1.0</div>
+    <div class="cover-title">📝 Todo App</div>
+    <div class="cover-sub">페르소나 박시우를 위한 카드형 Todo 앱 디자인 시스템</div>
+    <div class="cover-badges">
+      <span class="badge">화면설계 안 B — 카드형</span>
+      <span class="badge">Noto Sans KR</span>
+      <span class="badge">작성일 2026-05-13</span>
+    </div>
+  </div>
+
+
+  <!-- ━━━ 1. 디자인 원칙 ━━━ -->
+  <section class="section" id="principles">
+    <div class="section-header">
+      <div class="section-tag">01 · Foundation</div>
+      <div class="section-title">디자인 원칙</div>
+      <div class="section-desc">페르소나 박시우의 목표에서 직접 도출한 5가지 원칙. 모든 컴포넌트 결정의 기준이 됩니다.</div>
+    </div>
+    <div class="principle-grid">
+      <div class="principle-card">
+        <div class="principle-icon">⚡</div>
+        <div class="principle-name">즉시 사용 가능</div>
+        <div class="principle-desc">열자마자 입력 가능. 로그인·설정·튜토리얼 없음. 아침에 빠르게 할 일을 쏟아낼 수 있어야 함.</div>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon">👁</div>
+        <div class="principle-name">완료가 눈에 보임</div>
+        <div class="principle-desc">체크 시 배경색 변화 + 취소선으로 "했다"는 성취감을 시각적으로 명확히 전달.</div>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon">👆</div>
+        <div class="principle-name">클릭 영역 넉넉하게</div>
+        <div class="principle-desc">IT 친숙도가 높지 않은 사용자도 실수 없이 조작. 버튼 최소 높이 40px 이상.</div>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon">🧹</div>
+        <div class="principle-name">불필요한 요소 없음</div>
+        <div class="principle-desc">복잡함에 질려 이탈하지 않도록. 기능·장식 모두 "없어도 되면 넣지 않는다".</div>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon">🌬</div>
+        <div class="principle-name">충분한 여백</div>
+        <div class="principle-desc">답답하지 않고 시원한 느낌. 화면 가운데 정렬, 최대 너비 580px, 여백 넉넉히.</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ━━━ 2. 컬러 ━━━ -->
+  <section class="section" id="colors">
+    <div class="section-header">
+      <div class="section-tag">02 · Foundation</div>
+      <div class="section-title">컬러</div>
+      <div class="section-desc">전체 앱에서 사용하는 색상 팔레트입니다. 역할별로 구분합니다.</div>
+    </div>
+
+    <div class="color-group">
+      <div class="color-group-label">Primary — 주요 액션 (버튼, 포커스)</div>
+      <div class="color-row">
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#4A90E2;"></div>
+          <div class="color-info">
+            <div class="color-name">Primary</div>
+            <div class="color-hex">#4A90E2</div>
+            <div class="color-use">추가 버튼, 포커스 링</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#357ABD;"></div>
+          <div class="color-info">
+            <div class="color-name">Primary Hover</div>
+            <div class="color-hex">#357ABD</div>
+            <div class="color-use">버튼 hover</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#BEE3F8;"></div>
+          <div class="color-info">
+            <div class="color-name">Primary Light</div>
+            <div class="color-hex">#BEE3F8</div>
+            <div class="color-use">버튼 disabled, 포커스 링</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="color-group">
+      <div class="color-group-label">Neutral — 배경, 카드, 텍스트</div>
+      <div class="color-row">
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#F5F5F5; border:1px solid #eee;"></div>
+          <div class="color-info">
+            <div class="color-name">BG Page</div>
+            <div class="color-hex">#F5F5F5</div>
+            <div class="color-use">페이지 배경</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#FFFFFF; border:1px solid #eee;"></div>
+          <div class="color-info">
+            <div class="color-name">Card Default</div>
+            <div class="color-hex">#FFFFFF</div>
+            <div class="color-use">미완료 카드 배경</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#F7FAFC; border:1px solid #eee;"></div>
+          <div class="color-info">
+            <div class="color-name">Card Done</div>
+            <div class="color-hex">#F7FAFC</div>
+            <div class="color-use">완료 카드 배경</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#E2E8F0;"></div>
+          <div class="color-info">
+            <div class="color-name">Border</div>
+            <div class="color-hex">#E2E8F0</div>
+            <div class="color-use">입력창, 구분선</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="color-group">
+      <div class="color-group-label">Text — 텍스트 계층</div>
+      <div class="color-row">
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#1A1A2E;"></div>
+          <div class="color-info">
+            <div class="color-name">Text Title</div>
+            <div class="color-hex">#1A1A2E</div>
+            <div class="color-use">앱 타이틀</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#2D3748;"></div>
+          <div class="color-info">
+            <div class="color-name">Text Primary</div>
+            <div class="color-hex">#2D3748</div>
+            <div class="color-use">할 일 텍스트 (미완료)</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#A0AEC0;"></div>
+          <div class="color-info">
+            <div class="color-name">Text Done</div>
+            <div class="color-hex">#A0AEC0</div>
+            <div class="color-use">할 일 텍스트 (완료)</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#CBD5E0;"></div>
+          <div class="color-info">
+            <div class="color-name">Text Placeholder</div>
+            <div class="color-hex">#CBD5E0</div>
+            <div class="color-use">입력창 placeholder</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="color-group">
+      <div class="color-group-label">Danger — 삭제 액션</div>
+      <div class="color-row">
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#FC8181;"></div>
+          <div class="color-info">
+            <div class="color-name">Danger</div>
+            <div class="color-hex">#FC8181</div>
+            <div class="color-use">삭제 버튼 hover</div>
+          </div>
+        </div>
+        <div class="color-chip">
+          <div class="color-swatch" style="background:#FFF5F5; border:1px solid #eee;"></div>
+          <div class="color-info">
+            <div class="color-name">Danger Light</div>
+            <div class="color-hex">#FFF5F5</div>
+            <div class="color-use">삭제 버튼 hover 배경</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ━━━ 3. 타이포그래피 ━━━ -->
+  <section class="section" id="typography">
+    <div class="section-header">
+      <div class="section-tag">03 · Foundation</div>
+      <div class="section-title">타이포그래피</div>
+      <div class="section-desc">폰트: <strong>Noto Sans KR</strong> — 한글이 깔끔하고 웹에서 무료로 사용 가능.</div>
+    </div>
+    <table class="type-table">
+      <thead>
+        <tr>
+          <th>역할</th>
+          <th>미리보기</th>
+          <th>스펙</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <div class="type-role">App Title</div>
+            <div class="type-spec">앱 타이틀</div>
+          </td>
+          <td><span style="font-size:26px;font-weight:700;color:#1A1A2E;">📝 Todo App</span></td>
+          <td>
+            <div class="type-spec">26px / Bold 700</div>
+            <div class="type-spec">color: #1A1A2E</div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="type-role">Todo Text</div>
+            <div class="type-spec">할 일 내용 (미완료)</div>
+          </td>
+          <td><span style="font-size:15px;font-weight:500;color:#2D3748;">주간 보고서 작성</span></td>
+          <td>
+            <div class="type-spec">15px / Medium 500</div>
+            <div class="type-spec">color: #2D3748</div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="type-role">Todo Done</div>
+            <div class="type-spec">할 일 내용 (완료)</div>
+          </td>
+          <td><span style="font-size:15px;font-weight:400;color:#A0AEC0;text-decoration:line-through;">이메일 답장</span></td>
+          <td>
+            <div class="type-spec">15px / Regular 400</div>
+            <div class="type-spec">color: #A0AEC0 + line-through</div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="type-role">Input</div>
+            <div class="type-spec">입력창 텍스트</div>
+          </td>
+          <td><span style="font-size:14px;color:#2D3748;">팀 회의 자료 준비</span></td>
+          <td>
+            <div class="type-spec">14px / Regular 400</div>
+            <div class="type-spec">color: #2D3748</div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="type-role">Placeholder</div>
+            <div class="type-spec">입력창 안내 텍스트</div>
+          </td>
+          <td><span style="font-size:14px;color:#CBD5E0;">오늘 할 일을 입력하세요...</span></td>
+          <td>
+            <div class="type-spec">14px / Regular 400</div>
+            <div class="type-spec">color: #CBD5E0</div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="type-role">Button</div>
+            <div class="type-spec">버튼 레이블</div>
+          </td>
+          <td><span style="font-size:14px;font-weight:600;color:#4A90E2;">추가</span></td>
+          <td>
+            <div class="type-spec">14px / SemiBold 600</div>
+            <div class="type-spec">color: #FFFFFF (버튼 내부)</div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="type-role">Empty State</div>
+            <div class="type-spec">빈 목록 안내</div>
+          </td>
+          <td><span style="font-size:14px;color:#718096;">아직 할 일이 없어요.</span></td>
+          <td>
+            <div class="type-spec">14px / Regular 400</div>
+            <div class="type-spec">color: #718096</div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+
+  <!-- ━━━ 4. 간격 ━━━ -->
+  <section class="section" id="spacing">
+    <div class="section-header">
+      <div class="section-tag">04 · Foundation</div>
+      <div class="section-title">간격 (Spacing)</div>
+      <div class="section-desc">기본 단위 4px. 모든 간격은 4의 배수를 사용합니다.</div>
+    </div>
+    <div class="spacing-row"><div class="spacing-label">4xs</div><div class="spacing-bar-wrap"><div class="spacing-bar" style="width:4px;"></div><div class="spacing-value">4px</div></div><div class="spacing-use">아이콘과 텍스트 사이</div></div>
+    <div class="spacing-row"><div class="spacing-label">3xs</div><div class="spacing-bar-wrap"><div class="spacing-bar" style="width:8px;"></div><div class="spacing-value">8px</div></div><div class="spacing-use">카드 내부 요소 간격</div></div>
+    <div class="spacing-row"><div class="spacing-label">sm</div><div class="spacing-bar-wrap"><div class="spacing-bar" style="width:12px;"></div><div class="spacing-value">12px</div></div><div class="spacing-use">카드 패딩 (상하), 체크박스↔텍스트</div></div>
+    <div class="spacing-row"><div class="spacing-label">md</div><div class="spacing-bar-wrap"><div class="spacing-bar" style="width:16px;"></div><div class="spacing-value">16px</div></div><div class="spacing-use">카드 패딩 (좌우), 카드 사이 간격</div></div>
+    <div class="spacing-row"><div class="spacing-label">lg</div><div class="spacing-bar-wrap"><div class="spacing-bar" style="width:24px;"></div><div class="spacing-value">24px</div></div><div class="spacing-use">입력창↔목록 사이, 앱 내부 패딩</div></div>
+    <div class="spacing-row"><div class="spacing-label">xl</div><div class="spacing-bar-wrap"><div class="spacing-bar" style="width:32px;"></div><div class="spacing-value">32px</div></div><div class="spacing-use">타이틀↔입력창 사이</div></div>
+    <div class="spacing-row"><div class="spacing-label">2xl</div><div class="spacing-bar-wrap"><div class="spacing-bar" style="width:48px;"></div><div class="spacing-value">48px</div></div><div class="spacing-use">앱 바깥 여백 (페이지 패딩)</div></div>
+  </section>
+
+
+  <!-- ━━━ 5. 버튼 ━━━ -->
+  <section class="section" id="button">
+    <div class="section-header">
+      <div class="section-tag">05 · Component</div>
+      <div class="section-title">버튼</div>
+      <div class="section-desc">2가지 버튼을 사용합니다. Primary(추가)와 Icon(삭제).</div>
+    </div>
+
+    <div class="sub-title">Primary Button — 추가</div>
+    <div class="canvas">
+      <div class="component-row">
+        <div class="component-col">
+          <div class="state-label">Default</div>
+          <button class="btn-primary">+ 추가</button>
+        </div>
+        <div class="component-col">
+          <div class="state-label">Hover (마우스 올림)</div>
+          <button class="btn-primary" style="background:#357ABD;box-shadow:0 4px 10px rgba(74,144,226,0.4);transform:translateY(-1px);">+ 추가</button>
+        </div>
+        <div class="component-col">
+          <div class="state-label">Disabled (빈 입력)</div>
+          <button class="btn-primary" disabled>+ 추가</button>
+        </div>
+      </div>
+    </div>
+    <div class="spec-row">
+      <span class="spec-tag">height: 40px</span>
+      <span class="spec-tag">padding: 10px 20px</span>
+      <span class="spec-tag">border-radius: 8px</span>
+      <span class="spec-tag">font: 14px / SemiBold</span>
+      <span class="spec-tag green">빈 값 입력 시 disabled 처리 (US-002)</span>
+    </div>
+
+    <div class="sub-title">Icon Button — 삭제 (✕)</div>
+    <div class="canvas">
+      <div class="component-row">
+        <div class="component-col">
+          <div class="state-label">Default</div>
+          <button class="btn-delete">✕</button>
+        </div>
+        <div class="component-col">
+          <div class="state-label">Hover (마우스 올림)</div>
+          <button class="btn-delete" style="background:#FFF5F5;border-color:#FC8181;color:#E53E3E;">✕</button>
+        </div>
+      </div>
+    </div>
+    <div class="spec-row">
+      <span class="spec-tag">size: 28×28px</span>
+      <span class="spec-tag">border-radius: 6px</span>
+      <span class="spec-tag gray">평소엔 연하게, hover 시 빨간색 (삭제임을 인지)</span>
+    </div>
+  </section>
+
+
+  <!-- ━━━ 6. 입력창 ━━━ -->
+  <section class="section" id="input">
+    <div class="section-header">
+      <div class="section-tag">06 · Component</div>
+      <div class="section-title">입력창 (Input)</div>
+      <div class="section-desc">할 일을 입력하는 영역. 버튼과 하나의 묶음으로 구성됩니다.</div>
+    </div>
+    <div class="canvas" style="background:#F5F5F5;">
+      <div class="component-col" style="max-width:480px;">
+        <div class="state-label">Default (비어있음)</div>
+        <div class="todo-input-wrap" style="margin-bottom:20px;">
+          <input class="todo-input" placeholder="오늘 할 일을 입력하세요..." readonly />
+          <button class="btn-primary" disabled>+ 추가</button>
+        </div>
+        <div class="state-label">Focused (입력 중)</div>
+        <div class="todo-input-wrap focused" style="margin-bottom:20px;">
+          <input class="todo-input" value="점심 회의 준비" readonly />
+          <button class="btn-primary">+ 추가</button>
+        </div>
+        <div class="state-label">Error (빈 값 시도)</div>
+        <div class="todo-input-wrap error">
+          <input class="todo-input" placeholder="내용을 입력해주세요." readonly style="color:#FC8181;" />
+          <button class="btn-primary" disabled>+ 추가</button>
+        </div>
+      </div>
+    </div>
+    <div class="spec-row">
+      <span class="spec-tag">border-radius: 10px</span>
+      <span class="spec-tag">focus ring: #4A90E2 3px</span>
+      <span class="spec-tag green">Enter 키 = 추가 버튼 클릭과 동일 (US-002)</span>
+      <span class="spec-tag red">공백만 입력 시 추가 불가 (US-002)</span>
+    </div>
+  </section>
+
+
+  <!-- ━━━ 7. 체크박스 ━━━ -->
+  <section class="section" id="checkbox">
+    <div class="section-header">
+      <div class="section-tag">07 · Component</div>
+      <div class="section-title">체크박스 (Checkbox)</div>
+      <div class="section-desc">완료 여부를 토글하는 컴포넌트. 카드 왼쪽에 배치됩니다.</div>
+    </div>
+    <div class="canvas">
+      <div class="component-row">
+        <div class="component-col">
+          <div class="state-label">Unchecked</div>
+          <div class="todo-checkbox"></div>
+        </div>
+        <div class="component-col">
+          <div class="state-label">Hover</div>
+          <div class="todo-checkbox" style="border-color:#4A90E2;"></div>
+        </div>
+        <div class="component-col">
+          <div class="state-label">Checked (완료)</div>
+          <div class="todo-checkbox checked">✓</div>
+        </div>
+      </div>
+    </div>
+    <div class="spec-row">
+      <span class="spec-tag">size: 20×20px</span>
+      <span class="spec-tag">border-radius: 5px</span>
+      <span class="spec-tag green">클릭 시 완료 ↔ 미완료 토글 (US-003)</span>
+    </div>
+  </section>
+
+
+  <!-- ━━━ 8. 할 일 카드 ━━━ -->
+  <section class="section" id="card">
+    <div class="section-header">
+      <div class="section-tag">08 · Component</div>
+      <div class="section-title">할 일 카드 (Todo Card)</div>
+      <div class="section-desc">각 할 일을 담는 카드. 포스트잇에서 디지털로 넘어온 느낌을 줍니다.</div>
+    </div>
+
+    <div class="sub-title">미완료 카드</div>
+    <div class="canvas">
+      <div class="todo-card">
+        <div class="todo-checkbox"></div>
+        <div class="todo-card-text">주간 보고서 작성</div>
+        <button class="btn-delete">✕</button>
+      </div>
+      <div class="todo-card" style="box-shadow:0 4px 12px rgba(0,0,0,0.1);transform:translateY(-1px);">
+        <div class="todo-checkbox" style="border-color:#4A90E2;"></div>
+        <div class="todo-card-text">팀 회의 자료 준비</div>
+        <button class="btn-delete" style="background:#FFF5F5;border-color:#FC8181;color:#E53E3E;">✕</button>
+      </div>
+      <div style="font-size:11px;color:#A0AEC0;margin-top:4px;">↑ 두 번째 카드: hover 상태</div>
+    </div>
+    <div class="spec-row">
+      <span class="spec-tag">padding: 14px 16px</span>
+      <span class="spec-tag">border-radius: 10px</span>
+      <span class="spec-tag">background: #FFFFFF</span>
+      <span class="spec-tag">shadow: 0 1px 3px rgba(0,0,0,0.06)</span>
+    </div>
+
+    <div class="sub-title">완료 카드</div>
+    <div class="canvas">
+      <div class="todo-card completed">
+        <div class="todo-checkbox checked">✓</div>
+        <div class="todo-card-text done">이메일 답장</div>
+        <button class="btn-delete">✕</button>
+      </div>
+      <div class="todo-card completed">
+        <div class="todo-checkbox checked">✓</div>
+        <div class="todo-card-text done">아침 스탠드업 참석</div>
+        <button class="btn-delete">✕</button>
+      </div>
+    </div>
+    <div class="spec-row">
+      <span class="spec-tag gray">background: #F7FAFC</span>
+      <span class="spec-tag gray">shadow: none</span>
+      <span class="spec-tag green">text-decoration: line-through (US-003)</span>
+      <span class="spec-tag green">text color: #A0AEC0 (US-003)</span>
+    </div>
+  </section>
+
+
+  <!-- ━━━ 9. 빈 상태 ━━━ -->
+  <section class="section" id="empty">
+    <div class="section-header">
+      <div class="section-tag">09 · Component</div>
+      <div class="section-title">빈 상태 (Empty State)</div>
+      <div class="section-desc">목록이 0개일 때 표시. 앱이 고장난 게 아님을 알려줍니다.</div>
+    </div>
+    <div class="canvas" style="display:flex;justify-content:center;">
+      <div class="empty-state-comp">
+        <div class="empty-icon">📋</div>
+        <div class="empty-title">아직 할 일이 없어요.</div>
+        <div class="empty-desc">위에서 오늘 할 일을 추가해보세요 😊</div>
+      </div>
+    </div>
+    <div class="spec-row">
+      <span class="spec-tag green">목록 0개일 때만 표시 (US-006)</span>
+      <span class="spec-tag green">첫 항목 추가 즉시 사라짐 (US-006)</span>
+    </div>
+  </section>
+
+
+  <!-- ━━━ 10. 레이아웃 ━━━ -->
+  <section class="section" id="layout">
+    <div class="section-header">
+      <div class="section-tag">10 · Layout</div>
+      <div class="section-title">레이아웃</div>
+      <div class="section-desc">전체 화면 구조와 각 영역의 역할입니다.</div>
+    </div>
+    <div style="display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start;">
+      <div class="layout-diagram">
+        <div class="layout-region header-r">
+          <div>
+            <div class="layout-region-name">📝 Header — 앱 타이틀</div>
+            <div class="layout-region-spec">padding: 24px 24px 0</div>
+          </div>
+        </div>
+        <div class="layout-region input-r">
+          <div>
+            <div class="layout-region-name">입력 영역 — Input + 추가 버튼</div>
+            <div class="layout-region-spec">padding: 16px 24px</div>
+          </div>
+        </div>
+        <div class="layout-region list-r">
+          <div class="layout-region-name">할 일 목록 — 카드 반복</div>
+          <div class="layout-region-spec">padding: 0 24px 24px · 카드 간격 8px</div>
+          <div class="layout-region-spec">목록 없으면 → Empty State 표시</div>
+        </div>
+      </div>
+      <div style="font-size:13px;color:#4A5568;line-height:1.8;max-width:280px;">
+        <strong style="display:block;margin-bottom:8px;color:#2D3748;">페이지 전체</strong>
+        • 배경: #F5F5F5<br>
+        • 앱 컨테이너 최대 너비: <strong>580px</strong><br>
+        • 화면 가운데 정렬<br>
+        • 앱 배경: #FFFFFF<br>
+        • 앱 border-radius: 16px<br>
+        • 앱 shadow: 부드러운 그림자<br>
+        • 상단 여백: 48px<br><br>
+        <strong style="display:block;margin-bottom:8px;color:#2D3748;">스크롤</strong>
+        • 항목이 많아지면 앱 컨테이너 내부 스크롤<br>
+        • 입력창은 항상 상단 고정
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ━━━ 11. 인터랙션 ━━━ -->
+  <section class="section" id="interaction">
+    <div class="section-header">
+      <div class="section-tag">11 · Interaction</div>
+      <div class="section-title">인터랙션 명세</div>
+      <div class="section-desc">사용자 행동 → 화면 반응을 정의합니다. 각 항목은 사용자 스토리와 연결됩니다.</div>
+    </div>
+    <table class="interaction-table">
+      <thead>
+        <tr>
+          <th>사용자 행동 (Trigger)</th>
+          <th>화면 반응 (Result)</th>
+          <th>스토리</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="trigger">페이지 로드</td>
+          <td class="result">입력창에 자동 포커스 · localStorage 불러와 목록 렌더링</td>
+          <td><span class="story-ref">US-001</span> <span class="story-ref">US-005</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">입력창 클릭</td>
+          <td class="result">파란색 포커스 링 표시</td>
+          <td><span class="story-ref">US-002</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">텍스트 입력</td>
+          <td class="result">추가 버튼 활성화 (disabled → enabled)</td>
+          <td><span class="story-ref">US-002</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">[추가] 버튼 클릭 또는 Enter</td>
+          <td class="result">카드가 목록 맨 위에 추가 · 입력창 초기화 · 추가 버튼 비활성화 · localStorage 저장</td>
+          <td><span class="story-ref">US-002</span> <span class="story-ref">US-005</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">빈 값으로 추가 시도</td>
+          <td class="result">입력창 테두리 빨간색 · 카드 추가 안 됨</td>
+          <td><span class="story-ref">US-002</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">체크박스 클릭 (미완료 → 완료)</td>
+          <td class="result">체크박스 파란색 체크 · 카드 배경 회색 · 텍스트 취소선+흐림 · localStorage 저장</td>
+          <td><span class="story-ref">US-003</span> <span class="story-ref">US-005</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">체크박스 클릭 (완료 → 미완료)</td>
+          <td class="result">체크박스 빈 상태 · 카드 흰 배경 · 텍스트 원래대로 · localStorage 저장</td>
+          <td><span class="story-ref">US-003</span> <span class="story-ref">US-005</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">[✕] 버튼 hover</td>
+          <td class="result">버튼 빨간색으로 변함 (삭제 의도 시각화)</td>
+          <td><span class="story-ref">US-004</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">[✕] 버튼 클릭</td>
+          <td class="result">카드 즉시 제거 · 나머지 순서 유지 · localStorage 저장</td>
+          <td><span class="story-ref">US-004</span> <span class="story-ref">US-005</span></td>
+        </tr>
+        <tr>
+          <td class="trigger">마지막 카드 삭제</td>
+          <td class="result">Empty State 표시</td>
+          <td><span class="story-ref">US-006</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+</body>
+</html>
