@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>우리동네 기후위험 지도 — 와이어프레임</title>
+<style>
+  /* 와이어프레임 전용: 회색조만 사용. 실제 색은 설계서 10.0 */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: sans-serif; font-size: 13px; background: #e0e0e0; color: #111; padding: 24px 16px 60px; }
+  a { color: #222; }
+  .page-title { text-align: center; font-size: 18px; font-weight: bold; color: #333; }
+  .page-subtitle { text-align: center; font-size: 12px; color: #666; margin: 6px 0 18px; }
+
+  /* 화면 고르기 탭 */
+  .nav { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; margin-bottom: 22px; }
+  .nav a { text-decoration: none; padding: 6px 14px; border: 2px solid #888; border-radius: 14px; background: #f2f2f2; font-size: 12px; }
+  .nav a.on { background: #555; color: #fff; border-color: #555; }
+
+  .screens { display: flex; gap: 32px; justify-content: center; align-items: flex-start; flex-wrap: wrap; }
+  .wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .label { font-size: 12px; font-weight: bold; color: #444; background: #ccc; padding: 3px 12px; border-radius: 12px; }
+  .desc { font-size: 11px; color: #666; max-width: 860px; line-height: 1.6; text-align: center; }
+
+  /* 브라우저 / 휴대폰 틀 */
+  .browser { width: 900px; border: 2px solid #555; border-radius: 6px; background: #fff; overflow: hidden; }
+  .phone { width: 360px; border: 2px solid #555; border-radius: 22px; background: #fff; overflow: hidden; padding-top: 14px; }
+  .bar { background: #ccc; padding: 6px 10px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid #999; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #999; }
+  .url { flex: 1; background: #eee; border: 1px solid #aaa; border-radius: 3px; padding: 2px 8px; font-size: 11px; color: #555; }
+  .phone .bar { border-radius: 0; }
+  .app { background: #f7f7f7; min-height: 520px; }
+
+  /* 공통 상단 */
+  .top { background: #fff; border-bottom: 2px solid #bbb; padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .brand { font-weight: bold; font-size: 15px; margin-right: auto; }
+  .ctl { border: 1.5px solid #888; border-radius: 3px; padding: 3px 8px; background: #fff; font-size: 12px; white-space: nowrap; }
+  .seg { display: inline-flex; border: 1.5px solid #888; border-radius: 3px; overflow: hidden; font-size: 12px; }
+  .seg span { padding: 3px 8px; background: #fff; }
+  .seg span.on { background: #555; color: #fff; }
+  .seg span.off { color: #bbb; }
+  .toplinks { font-size: 12px; width: 100%; text-align: right; color: #444; }
+  .toplinks a { margin-left: 10px; }
+  .foot { font-size: 10px; color: #777; padding: 10px 14px; border-top: 1px solid #ccc; background: #fff; line-height: 1.6; }
+
+  .body { padding: 12px 14px; }
+  .lead { font-size: 13px; margin-bottom: 10px; color: #333; }
+  .lead b { font-size: 14px; }
+  .row { display: flex; gap: 12px; }
+  .col { flex: 1; min-width: 0; }
+  .box { border: 2px solid #999; background: #fff; border-radius: 4px; padding: 10px; position: relative; }
+  .box h4 { font-size: 12px; margin-bottom: 8px; color: #333; }
+  .hint { font-size: 10px; color: #888; }
+  .search { border: 2px solid #777; border-radius: 3px; padding: 6px 8px; background: #fff; color: #999; font-size: 12px; margin-bottom: 8px; }
+  .note { font-size: 11px; background: #eee; border: 1.5px dashed #aaa; border-radius: 3px; padding: 6px 8px; color: #444; margin: 8px 0; line-height: 1.5; }
+
+  /* 지도(모형) */
+  .map { position: relative; }
+  .map svg { display: block; width: 100%; height: auto; }
+  .map path.rgn { cursor: pointer; stroke: currentColor; stroke-width: 0; }
+  .map path.rgn:hover { stroke: #000; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+  .map path.rgn.sel { stroke: #000; stroke-width: 2.5px; vector-effect: non-scaling-stroke; }
+  .map path.mesh { fill: none; pointer-events: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+  .map path.mesh.sgg { stroke: #fff; stroke-width: 0.5px; }
+  .map path.mesh.sido { stroke: #555; stroke-width: 1px; }
+  .map path.mesh.coast { stroke: #777; stroke-width: 0.6px; }
+  .map path.mesh.inset { stroke: #999; stroke-width: 1px; stroke-dasharray: 4 3; }
+  .pop { position: absolute; background: #fff; border: 2px solid #333; border-radius: 4px; padding: 8px 10px; font-size: 12px; width: 150px; box-shadow: 2px 2px 0 #999; line-height: 1.5; }
+  .pop .x { position: absolute; right: 6px; top: 2px; cursor: pointer; color: #666; }
+  .pop .go { display: block; margin-top: 6px; text-align: center; border: 2px solid #555; background: #ddd; padding: 3px; text-decoration: none; font-weight: bold; }
+  .legend { display: flex; gap: 6px; align-items: center; font-size: 10px; color: #555; margin-top: 6px; flex-wrap: wrap; }
+  .legend i { display: inline-block; width: 14px; height: 10px; border: 1px solid #999; vertical-align: middle; margin-right: 2px; }
+  .mapbtns { position: absolute; right: 8px; bottom: 34px; display: flex; flex-direction: column; gap: 3px; }
+  .mapbtns span { width: 24px; height: 24px; border: 1.5px solid #777; background: #fff; text-align: center; line-height: 21px; font-size: 13px; }
+
+  /* 막대 */
+  .bars a { display: flex; align-items: center; gap: 6px; font-size: 11px; text-decoration: none; padding: 1.5px 0; }
+  .bars a:hover { background: #eee; }
+  .bars .nm { width: 30px; flex: none; }
+  .bars .b { height: 11px; background: #777; }
+  .bars .v { color: #444; }
+  .tabs { display: flex; border-bottom: 2px solid #999; margin-bottom: 8px; }
+  .tabs span { flex: 1; text-align: center; padding: 5px; font-size: 12px; }
+  .tabs span.on { border-bottom: 3px solid #222; font-weight: bold; margin-bottom: -2px; }
+
+  /* 표 */
+  table { width: 100%; border-collapse: collapse; background: #fff; font-size: 12px; }
+  th, td { border-bottom: 1px solid #ccc; padding: 6px; text-align: left; vertical-align: top; }
+  th { background: #e4e4e4; font-size: 11px; }
+  .badge { display: inline-block; border: 1.5px solid #666; border-radius: 3px; padding: 0 5px; font-size: 10px; margin: 1px 2px 1px 0; background: #f4f4f4; cursor: pointer; }
+  .badge.news { border-style: dashed; }
+  .filters { display: flex; gap: 6px; margin: 10px 0 6px; flex-wrap: wrap; }
+  .more { text-align: center; border: 1.5px solid #999; padding: 5px; margin-top: 6px; background: #fff; font-size: 12px; }
+  .raw { background: #f0f0f0; border-left: 3px solid #888; padding: 6px 8px; font-size: 11px; margin-top: 4px; color: #333; }
+
+  /* 카드 목록(모바일) */
+  .card { border: 2px solid #999; background: #fff; border-radius: 4px; padding: 8px 10px; margin-bottom: 6px; font-size: 12px; line-height: 1.5; }
+  .card .h { font-weight: bold; font-size: 11px; color: #555; }
+
+  /* 요약 카드 */
+  .kpis { display: flex; gap: 10px; }
+  .kpi { flex: 1; border: 2px solid #999; background: #fff; border-radius: 4px; padding: 8px 10px; }
+  .kpi.on { border-color: #222; border-width: 3px; }
+  .kpi .k { font-size: 11px; color: #555; }
+  .kpi .n { font-size: 22px; font-weight: bold; }
+  .kpi .d { font-size: 10px; color: #888; }
+  .crumb { font-size: 11px; color: #666; display: flex; justify-content: space-between; margin-bottom: 6px; }
+  .h1 { font-size: 18px; font-weight: bold; margin-bottom: 10px; }
+
+  /* 추이 그래프 */
+  .chart svg { width: 100%; height: auto; display: block; }
+  .sm { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .sm .box { padding: 6px; cursor: pointer; }
+  .sm .box:hover { border-color: #333; }
+  .sm h5 { font-size: 11px; }
+
+  /* 안내 글 */
+  .doc h3 { font-size: 14px; margin: 14px 0 6px; }
+  .doc p, .doc li { font-size: 12px; line-height: 1.7; color: #333; }
+  .doc ol { padding-left: 18px; }
+  .toc { border: 2px solid #999; background: #fff; padding: 8px 12px; border-radius: 4px; }
+
+  .hide { display: none; }
+</style>
+</head>
+<body>
+
+<div class="page-title">우리동네 기후위험 지도 — 와이어프레임</div>
+<div class="page-subtitle">회색 와이어프레임(배치·흐름 확인용). 숫자는 가짜, 지도 경계는 실제(국토교통부 V-World 2025-06-30 기준 229개 시군구)입니다. 실제 색은 설계서 10.0을 따릅니다. 지도 칸·막대·표의 지역명을 눌러 화면을 이동해 보세요.</div>
+
+<div class="nav" id="nav">
+  <a href="#main">① 메인</a>
+  <a href="#region">② 시군구 상세</a>
+  <a href="#province">③ 광역</a>
+  <a href="#hazard">④ 유형</a>
+  <a href="#trend">⑤ 연도별 추이</a>
+  <a href="#about">⑥ 집계 기준 안내</a>
+</div>
+
+<div id="stage"></div>
+
+<script src="korea-sigungu.js"></script>
+<script>
+// ─────────────── 가짜 데이터 ───────────────
+const PROV = [['경기',48],['강원',37],['경북',35],['전남',33],['경남',30],['충남',27],['전북',25],['충북',21],['서울',16],['부산',12],['인천',11],['대구',10],['울산',8],['대전',6],['광주',6],['제주',5],['세종',3]];
+const HAZ = [['호우',31],['폭염',20],['대설',14],['한파',13],['강풍',11],['태풍',9],['풍랑',8],['산불',6],['건조·황사(기타)',4],['낙뢰',3],['가뭄',2],['우박',1]].map(([n,v])=>[n.replace('건조·황사(기타)','기타'),v]);
+const SHADES = ['#f4f4f4','#d6d6d6','#a8a8a8','#6e6e6e','#333'];  // 0건 + 4단계(회색 대용)
+// 실제 시군구 경계(korea-sigungu.js, 229개). 값은 가짜(코드로 만든 고정 난수).
+const LV_V = [0,2,5,9,15];
+function fakeLevel(code){ let h=0; for(const c of code) h=(h*31+c.charCodeAt(0))%9973; const x=Math.sin(h*12.9898)*43758.5453; return Math.min(4, Math.floor((x-Math.floor(x))*5.3)); }
+function mapSVG(id){
+  const K = window.KOREA_SGG;
+  let s = `<svg viewBox="${K.viewBox}" data-map="${id}" role="img" aria-label="전국 기초지자체 지도">`;
+  for(const r of K.regions){ const lv=fakeLevel(r.code+id.length);
+    s += `<path class="rgn" d="${r.d}" fill="${SHADES[lv]}" data-name="${r.name}" data-sido="${r.sido}" data-v="${LV_V[lv]}"><title>${r.sidoShort} ${r.name} ${LV_V[lv]}일</title></path>`; }
+  s += `<path class="mesh sgg" d="${K.sggMesh}"/><path class="mesh sido" d="${K.sidoMesh}"/><path class="mesh coast" d="${K.coast}"/><path class="mesh inset" d="${K.inset}"/><text x="${K.insetLabel[0]}" y="${K.insetLabel[1]}" font-size="12" fill="#777">울릉·독도</text>`;
+  return s+'</svg><div class="hint" style="margin-top:2px">경계: 국토교통부 V-World 시군구 경계(기준일 2025-06-30) 가공. 일반구→시 통합, 울릉·독도는 위치를 옮겨 상자로 표시. 인천 2026-07 개편은 미반영.</div>';
+}
+function legend(){ return `<div class="legend">범례(경보 발령일):`+['0','1–3','4–7','8–12','13+'].map((t,i)=>`<span><i style="background:${SHADES[i]}"></i>${t}</span>`).join('')+`</div>`; }
+function bars(list, href, max){ max=max||list[0][1]; return `<div class="bars">`+list.map(([n,v])=>`<a href="${href}"><span class="nm">${n}</span><span class="b" style="width:${Math.round(v/max*150)}px"></span><span class="v">${v}</span></a>`).join('')+`</div>`; }
+
+// ─────────────── 공통 틀 ───────────────
+function topPC(opts={}){
+  return `<div class="top"><span class="brand">우리동네 기후위험 지도</span>
+    ${opts.noYear?'':'<span class="ctl">2026 (12월 6일까지) ▾</span>'}
+    ${opts.noMetric?'':`<span class="seg"><span class="on">경보 발령일</span><span>피해 보도일</span></span>`}
+    <span class="seg"><span class="on">전체 단계</span><span>긴급 이상</span></span>
+    <div class="toplinks"><a href="#trend">연도별 추이</a><a href="#about">집계 기준 안내</a></div></div>`;
+}
+function topM(opts={}){
+  return `<div class="top"><span class="brand">우리동네 기후위험 지도</span><span class="ctl">☰</span>
+    <div style="width:100%;display:flex;gap:6px">${opts.noYear?'':'<span class="ctl">2026 ▾</span>'}${opts.noMetric?'':'<span class="ctl">경보 발령일 ▾</span>'}<span class="ctl">필터</span></div></div>`;
+}
+const FOOT = `<div class="foot">데이터 출처: 행정안전부 긴급재난문자(공공누리 제1유형) · 네이버 뉴스 검색 · 행정구역 경계 국토교통부 V-World · 마지막 갱신 2026-12-07 05:00 · <a href="#about">집계 기준 안내</a></div>`;
+function pc(url, inner, opts){ return `<div class="browser"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">${url}</span></div><div class="app">${topPC(opts)}<div class="body">${inner}</div>${FOOT}</div></div>`; }
+function mo(url, inner, opts){ return `<div class="phone"><div class="bar"><span class="url">${url}</span></div><div class="app">${topM(opts)}<div class="body">${inner}</div>${FOOT}</div></div>`; }
+function pair(label, pcHTML, moHTML, desc){
+  return `<div class="screens"><div class="wrap"><span class="label">${label} — PC</span>${pcHTML}</div>
+    <div class="wrap"><span class="label">${label} — 모바일</span>${moHTML}</div></div>
+    <div class="wrap" style="margin-top:14px"><div class="desc">${desc}</div></div>`;
+}
+
+// ─────────────── 화면 ───────────────
+const EVENTS = [
+  ['호우','7.16','하천 범람으로 농경지 침수, 주민 대피', 2, 4],
+  ['호우','7.15','남원시 호우경보 관련 재난문자 발송', 3, 0],
+  ['폭염','8.02','남원시 폭염경보 관련 재난문자 발송', 1, 0],
+  ['폭염','8.01','온열질환자 잇따라 발생해 응급실 이송', 1, 2],
+  ['대설','1.10','비닐하우스 붕괴 등 시설 피해', 0, 1],
+];
+function srcCell(m,n){ return (m?`<span class="badge" onclick="toggleRaw(this)">문자 ${m}</span>`:'')+(n?`<span class="badge news">기사</span>${n>1?` <span class="hint">관련 ${n}건</span>`:''}`:''); }
+window.toggleRaw = el => { const td=el.closest('td,div'); let r=td.querySelector('.raw'); if(r){r.remove();return;}
+  td.insertAdjacentHTML('beforeend','<div class="raw">[원문 그대로] 7.16 06:12 [남원시] 호우경보 발효 중. 하천변 산책로 이용 자제… <br><span class="hint">송출: 남원시 · 단계: 안전안내</span></div>'); };
+
+const S = {};
+
+S.main = () => {
+  const pcIn = `<div class="lead"><b>2026년(1월 1일~12월 6일)</b> 경보가 발령된 날을 시군구별로 세었습니다.</div>
+   <div class="row"><div class="col" style="flex:6"><div class="box map" id="mapPC">
+       <div class="search">🔍 시군구 이름으로 찾기 (예: 남원, 중구)</div>${mapSVG('pc')}
+       <div class="mapbtns"><span>+</span><span>−</span><span title="전국으로">⌂</span></div>${legend()}
+       <div class="hint">PC: 마우스를 올리면 시군구명·일수, 누르면 말풍선</div></div></div>
+     <div class="col" style="flex:4;display:flex;flex-direction:column;gap:10px">
+       <div class="box"><h4>광역지자체별 <span class="hint">시군구별 합계 · 누르면 광역 화면</span></h4>${bars(PROV,'#province')}</div>
+       <div class="box"><h4>재해유형별 <span class="hint">누르면 유형 화면</span></h4>${bars(HAZ,'#hazard')}</div></div></div>`;
+  const moIn = `<div class="lead"><b>2026년</b> 경보가 발령된 날을 시군구별로 세었습니다.</div>
+     <div class="search">🔍 시군구 찾기</div>
+     <div class="box map" id="mapM">${mapSVG('m')}${legend()}<div class="hint">한 손가락 = 페이지 스크롤, 두 손가락 = 지도 이동·확대</div></div>
+     <div class="box" style="margin-top:10px"><div class="tabs"><span class="on">광역별</span><span>유형별</span></div>${bars(PROV.slice(0,8),'#province')}<div class="more">17개 모두 보기</div></div>`;
+  return pair('① 메인', pc('/?year=2026&metric=alert&step=all',pcIn), mo('/?year=2026',moIn),
+   '지도 칸을 눌러 보세요: 말풍선(시군구명·두 지표 일수·[자세히 보기])이 뜨고, [자세히 보기]를 눌러야 시군구 상세로 이동합니다(D1). 빈 곳을 누르거나 ×로 닫습니다. 검색창(D4)은 지도를 쓰지 못할 때도 같은 곳에 닿는 길입니다.');
+};
+
+S.region = () => {
+  const kpis = `<div class="kpis"><div class="kpi on"><div class="k">경보 발령일</div><div class="n">9일</div><div class="d">2026.1.1 ~ 12.6</div></div>
+    <div class="kpi"><div class="k">피해 보도일</div><div class="n">3일</div><div class="d">2026.1.1 ~ 12.6</div></div>
+    <a class="kpi" href="#trend" style="text-decoration:none"><div class="k">연도별 경보 발령일 →</div>${miniTrend()}</a></div>`;
+  const tbl = `<table><tr><th style="width:50px">유형</th><th style="width:50px">일자</th><th>요약</th><th style="width:150px">출처</th></tr>`+
+    EVENTS.map(e=>`<tr><td><a href="#hazard">${e[0]}</a></td><td>${e[1]}</td><td>${e[2]}</td><td>${srcCell(e[3],e[4])}</td></tr>`).join('')+`</table>`;
+  const pcIn = `<div class="crumb"><a href="#main">← 지도로</a><span class="ctl">링크 복사</span></div>
+    <div class="h1"><a href="#province">전북특별자치도</a> &gt; 남원시</div>${kpis}
+    <div class="filters"><span class="ctl">유형 전체 ▾</span><span class="ctl">출처 전체 ▾</span><span class="ctl">최신순 ▾</span></div>${tbl}
+    <div class="more">20개 더 보기</div>
+    <div class="note">인천 개편 구역(예: 제물포구)에서만 표시: ⓘ 2026년 7월 이전 '중구' 전체에 발송된 문자는 제물포구·영종구에 각각 1건으로 셉니다. <a href="#about">자세히</a></div>`;
+  const moIn = `<div class="crumb"><a href="#main">← 지도로</a><span>링크 복사</span></div>
+    <div class="h1" style="font-size:16px">전북 &gt; 남원시</div>
+    <div class="kpis"><div class="kpi on"><div class="k">경보 발령일</div><div class="n">9일</div></div><div class="kpi"><div class="k">피해 보도일</div><div class="n">3일</div></div></div>
+    <div class="box" style="margin-top:8px"><h4>연도별</h4>${miniTrend()}</div>
+    <div class="filters"><span class="ctl">유형 ▾</span><span class="ctl">출처 ▾</span></div>`+
+    EVENTS.slice(0,4).map(e=>`<div class="card"><div class="h">${e[0]} · ${e[1]}</div>${e[2]}<div>${srcCell(e[3],e[4])}</div></div>`).join('')+`<div class="more">더 보기</div>`;
+  return pair('② 시군구 상세', pc('/region/52190?year=2026&metric=alert&step=all',pcIn), mo('/region/52190',moIn),
+   "[문자 n] 배지를 누르면 원문(바꾸지 않음)·송출 기관·단계가 펼쳐집니다. [기사]는 원문 링크, '관련 n건'은 묶인 기사 목록입니다. 요약은 기사 연결 사건이면 LLM 요약, 문자만 있으면 정형 문구입니다. 사건이 0이면 '집계된 경보·피해 보도가 없습니다' + 다른 연도 바로가기.");
+};
+
+function miniTrend(){ const v=[6,8,7,9]; let s='<svg viewBox="0 0 160 50">';
+  v.forEach((x,i)=>{ s+=`<rect x="${10+i*38}" y="${42-x*4}" width="22" height="${x*4}" fill="${i==3?'url(#hatch)':'#888'}" stroke="#666"/><text x="${21+i*38}" y="50" font-size="7" text-anchor="middle">${['23','24','25','26'][i]}</text>`; });
+  return s+`<defs><pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="4" fill="#ccc"/><line x1="0" y1="0" x2="0" y2="4" stroke="#666" stroke-width="2"/></pattern></defs><circle cx="135" cy="30" r="3" fill="#222"/></svg>`; }
+
+S.province = () => {
+  const sgg=[['공주',22],['부여',18],['논산',15],['청양',13],['천안',12],['아산',10],['예산',9],['서산',8]];
+  const tbl = `<table><tr><th>기초지자체</th><th>유형</th><th>일자</th><th>요약</th><th>출처</th></tr>
+    <tr><td><a href="#region">공주시</a></td><td>호우</td><td>7.16</td><td>금강 수위 상승으로 저지대 주민 대피</td><td>${srcCell(2,3)}</td></tr>
+    <tr><td><a href="#region">부여군</a></td><td>호우</td><td>7.16</td><td>부여군 호우경보 관련 재난문자 발송</td><td>${srcCell(1,0)}</td></tr>
+    <tr><td><a href="#region">청양군</a></td><td>폭염</td><td>8.03</td><td>청양군 폭염경보 관련 재난문자 발송</td><td>${srcCell(1,0)}</td></tr></table>`;
+  const prov = `<div class="box" style="margin:10px 0"><h4>시도 단위 보도 (3) <span class="hint" style="float:right">접기 ▴</span></h4>
+    <div class="hint" style="margin-bottom:6px">ⓘ 특정 시군구를 지목하지 않은 피해 보도라 지도·시군구 집계에는 넣지 않았습니다. <a href="#about">왜?</a></div>
+    <table><tr><td style="width:50px">7.16</td><td style="width:40px">호우</td><td>충남 곳곳 호우 피해 이어져</td><td style="width:50px"><span class="badge news">기사</span></td></tr></table></div>`;
+  const pcIn = `<div class="crumb"><a href="#main">← 지도로</a><span class="ctl">광역: 충청남도 ▾</span></div>
+    <div class="h1">충청남도 <span class="hint" style="font-size:12px">2026년 경보 발령일 · 시군구 합계 152</span></div>
+    <div class="row"><div class="col box"><h4>시군구별 <span class="hint">누르면 시군구 상세</span></h4>${bars(sgg,'#region')}</div>
+      <div class="col box"><h4>유형별 <span class="hint">누르면 아래 표 필터</span></h4>${bars(HAZ.slice(0,8),'#province')}</div></div>
+    ${prov}<div class="filters"><b style="margin-right:6px">사건 목록</b><span class="ctl">유형 전체 ▾</span><span class="ctl">시군구 전체 ▾</span></div>${tbl}`;
+  const moIn = `<div class="crumb"><a href="#main">← 지도로</a><span class="ctl">충청남도 ▾</span></div><div class="h1" style="font-size:16px">충청남도 <span class="hint">합계 152</span></div>
+    <div class="box"><div class="tabs"><span class="on">시군구별</span><span>유형별</span></div>${bars(sgg.slice(0,5),'#region')}</div>
+    <div class="box" style="margin:8px 0"><h4>시도 단위 보도 (3) ▾</h4></div>
+    <div class="card"><div class="h"><a href="#region">공주시</a> · 호우 · 7.16</div>금강 수위 상승으로 저지대 주민 대피<div>${srcCell(2,3)}</div></div>
+    <div class="card"><div class="h"><a href="#region">부여군</a> · 호우 · 7.16</div>부여군 호우경보 관련 재난문자 발송<div>${srcCell(1,0)}</div></div>`;
+  return pair('③ 광역', pc('/province/44?year=2026&metric=alert',pcIn), mo('/province/44',moIn),
+   "'시도 단위 보도'는 지표가 경보 발령일이면 접힌 상태, 피해 보도일이면 펼친 상태가 기본입니다. 출처 칸(D5)을 넣어 시군구 상세와 칸을 맞췄습니다. 세종은 시군구별 막대를 숨기고 바로 시군구 상세로 보냅니다.");
+};
+
+S.hazard = () => {
+  const months = [0,0,1,0,2,8,14,6,3,0,0,0];
+  const mchart = `<svg viewBox="0 0 260 90">`+months.map((v,i)=>`<rect x="${8+i*20}" y="${75-v*4.5}" width="14" height="${v*4.5}" fill="#888"/><text x="${15+i*20}" y="86" font-size="7" text-anchor="middle">${i+1}월</text>`).join('')+`</svg>`;
+  const tbl = `<table><tr><th>광역</th><th>기초</th><th>일자</th><th>요약</th><th>출처</th></tr>
+    <tr><td>충남</td><td><a href="#region">공주시</a></td><td>7.16</td><td>금강 수위 상승으로 저지대 주민 대피</td><td>${srcCell(2,3)}</td></tr>
+    <tr><td>전북</td><td><a href="#region">남원시</a></td><td>7.16</td><td>하천 범람으로 농경지 침수, 주민 대피</td><td>${srcCell(2,4)}</td></tr>
+    <tr><td>경기</td><td><a href="#region">가평군</a></td><td>7.15</td><td>가평군 호우경보 관련 재난문자 발송</td><td>${srcCell(1,0)}</td></tr></table>`;
+  const pcIn = `<div class="crumb"><a href="#main">← 지도로</a><span class="ctl">유형: 호우 ▾</span></div>
+    <div class="h1">호우 <span class="hint" style="font-size:12px">2026년 경보 발령일 · 시군구 합계 310</span></div>
+    <div class="row"><div class="col box map" id="mapH"><h4>호우만 본 지도 <span class="hint">경계는 호우 기준 분위수</span></h4>${mapSVG('h')}${legend()}</div>
+      <div class="col box"><h4>월별 분포 <span class="hint">(새로 더한 요소)</span></h4>${mchart}</div></div>
+    <div class="filters"><span class="ctl">광역 전체 ▾</span><span class="ctl">최신순 ▾</span></div>${tbl}`;
+  const moIn = `<div class="crumb"><a href="#main">← 지도로</a><span class="ctl">호우 ▾</span></div><div class="h1" style="font-size:16px">호우 <span class="hint">합계 310</span></div>
+    <div class="box"><div class="tabs"><span class="on">지도</span><span>월별</span></div><div class="map" id="mapHM">${mapSVG('hm')}</div></div>
+    <div class="filters"><span class="ctl">광역 전체 ▾</span></div>
+    <div class="card"><div class="h">충남 <a href="#region">공주시</a> · 7.16</div>금강 수위 상승으로 저지대 주민 대피<div>${srcCell(2,3)}</div></div>`;
+  return pair('④ 유형', pc('/hazard/호우?year=2026&metric=alert',pcIn), mo('/hazard/호우',moIn),
+   "미니 지도의 동작은 메인과 같습니다(말풍선 → 상세). 월별 분포는 설계서에 없던 요소로, 빼도 화면은 성립합니다. '기타' 유형은 제목 옆에 '건조·황사'를 붙입니다.");
+};
+
+function trendSVG(w,h,big){
+  const v=[118,131,124,112], mx=160; const bw=big?60:14, gap=big?110:34, x0=big?60:10, base=h-(big?30:14);
+  let s=`<svg viewBox="0 0 ${w} ${h}"><defs><pattern id="h2" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#ccc"/><line x1="0" y1="0" x2="0" y2="5" stroke="#666" stroke-width="2"/></pattern></defs>`;
+  s+=`<line x1="${x0-10}" y1="${base}" x2="${w-10}" y2="${base}" stroke="#999"/>`;
+  v.forEach((x,i)=>{ const hh=x/mx*(base-14); const X=x0+i*gap;
+    s+=`<rect x="${X}" y="${base-hh}" width="${bw}" height="${hh}" fill="${i==3?'url(#h2)':'#888'}" stroke="#666"/>`;
+    if(big) s+=`<text x="${X+bw/2}" y="${base-hh-4}" font-size="11" text-anchor="middle">${x}</text><text x="${X+bw/2}" y="${base+16}" font-size="11" text-anchor="middle">${['2023','2024','2025','2026 (~12.6)'][i]}</text>`; });
+  if(big){ const X=x0+3*gap+bw/2; s+=`<circle cx="${X}" cy="${base-52/mx*(base-14)}" r="5" fill="#222"/><text x="${X+10}" y="${base-52/mx*(base-14)+4}" font-size="11">피해 보도 52</text>`; }
+  return s+'</svg>'; }
+
+S.trend = () => {
+  const sm = HAZ.map(([n])=>n).sort((a,b)=>'태풍호우대설풍랑강풍낙뢰한파우박폭염산불가뭄기타'.indexOf(a)-'태풍호우대설풍랑강풍낙뢰한파우박폭염산불가뭄기타'.indexOf(b))
+    .map(n=>`<div class="box"><h5>${n}</h5>${trendSVG(160,60,false)}</div>`).join('');
+  const controls = `<div class="filters"><span class="ctl">유형 전체 ▾</span><span class="ctl">광역 전국 ▾</span><span class="seg"><span class="on">연도 전체</span><span>1.1~12.6끼리 비교</span></span></div>`;
+  const pcIn = `<div class="h1">연도별 추이</div>${controls}
+    <div class="box chart"><h4>경보 발령일(막대) · 피해 보도일(점) <span class="hint">2026은 부분 연도(빗금)</span></h4>${trendSVG(560,220,true)}
+      <div class="note">ⓘ 피해 보도는 2026년부터 수집했습니다. 그 전 해에는 점이 없습니다.<br>ⓘ 재난문자 발송 체계가 해마다 달라졌을 수 있습니다. <a href="#about">자세히</a></div></div>
+    <h4 style="margin:12px 0 6px">유형별로 나눠 보기 <span class="hint">모든 칸 y축 같음 · 누르면 위 그래프 유형 필터</span></h4><div class="sm">${sm}</div>`;
+  const moIn = `<div class="h1" style="font-size:16px">연도별 추이</div>
+    <div class="filters"><span class="ctl">유형 ▾</span><span class="ctl">광역 ▾</span><span class="ctl">같은 기간 비교 ○</span></div>
+    <div class="box chart">${trendSVG(560,220,true)}<div class="note">ⓘ 피해 보도는 2026년부터 수집</div></div>
+    <h4 style="margin:10px 0 6px">유형별</h4><div class="sm" style="grid-template-columns:1fr 1fr">${sm}</div>`;
+  return pair('⑤ 연도별 추이', pc('/trend?hazard=all&province=all',pcIn,{noMetric:true,noYear:true}), mo('/trend',moIn,{noMetric:true,noYear:true}),
+   '두 지표를 한 그래프에 그리므로 공통 상단의 지표 전환과 연도 선택은 숨깁니다. 진행 중인 해는 빗금 + "~12.6" 라벨. \'같은 기간끼리 비교\'를 켜면 모든 연도를 1월 1일~오늘로 잘라 셉니다. small multiples는 PC 4×3, 모바일 2열.');
+};
+
+S.about = () => {
+  const toc = ['이 지도가 세는 것','경보 발령일과 피해 보도일','수집 기간','여러 시군구·시도 전체 문자 세는 법','시도 단위 보도를 지도에 넣지 않는 이유','행정구역 변경과 재배분','한계와 오류 제보','데이터 출처와 이용 조건'];
+  const body = `<div class="doc"><div class="h1">집계 기준 안내</div>
+    <div class="toc"><ol>${toc.map(t=>`<li><a href="#about">${t}</a></li>`).join('')}</ol></div>
+    <h3>1. 이 지도가 세는 것</h3><p>사건 하나 = <b>(시군구, 날짜, 유형)</b>. 같은 날 같은 시군구에 호우 문자가 3통 와도 1건입니다.</p>
+    <div class="box" style="margin:6px 0"><span class="hint">[예시 그림: 문자 3통 → 사건 1건]</span></div>
+    <h3>2. 경보 발령일과 피해 보도일</h3>
+    <table><tr><th></th><th>경보 발령일</th><th>피해 보도일</th></tr><tr><td>원천</td><td>긴급재난문자</td><td>뉴스(자동 판정)</td></tr><tr><td>기간</td><td>2023년~</td><td>2026년~</td></tr><tr><td>뜻</td><td>위험을 알린 날</td><td>실제 피해가 보도된 날</td></tr></table>
+    <h3>6. 행정구역 변경과 재배분</h3>
+    <table><tr><th>개편 전(인천)</th><th>배정되는 곳</th></tr><tr><td>중구</td><td>제물포구, 영종구 (각 1건)</td></tr><tr><td>동구</td><td>제물포구</td></tr><tr><td>서구</td><td>서구, 검단구 (각 1건)</td></tr></table>
+    <p class="hint" style="margin-top:8px">… (나머지 절은 화면설계.md 9절 참고)</p></div>`;
+  return pair('⑥ 집계 기준 안내', pc('/about',body), mo('/about',body),
+   '글 위주 페이지입니다. 다른 화면의 ⓘ 주석은 이 페이지의 해당 절 앵커로 연결됩니다.');
+};
+
+// ─────────────── 지도 말풍선 ───────────────
+function wireMaps(){
+  document.querySelectorAll('.map').forEach(box=>{
+    box.addEventListener('click', ev=>{
+      const r = ev.target.closest('path.rgn');
+      box.querySelectorAll('.pop').forEach(p=>p.remove());
+      box.querySelectorAll('path.sel').forEach(c=>c.classList.remove('sel'));
+      if(!r || ev.target.classList.contains('x')) return;
+      r.classList.add('sel'); r.parentNode.appendChild(r);
+      const b = box.getBoundingClientRect(), rr = r.getBoundingClientRect();
+      let left = rr.right - b.left + 4; if(left + 150 > b.width) left = rr.left - b.left - 154;
+      box.insertAdjacentHTML('beforeend', `<div class="pop" style="left:${Math.max(4,left)}px;top:${Math.max(4,rr.top-b.top-10)}px">
+        <span class="x">×</span><b>${r.dataset.sido} ${r.dataset.name}</b><br>경보 발령일 <b>${r.dataset.v}일</b><br><span class="hint">피해 보도일 ${Math.floor(r.dataset.v/3)}일</span>
+        <a class="go" href="#region">자세히 보기 →</a></div>`);
+    });
+  });
+}
+
+function render(){
+  const key = (location.hash||'#main').slice(1); const f = S[key]||S.main;
+  document.getElementById('stage').innerHTML = f();
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on', a.getAttribute('href')==='#'+(S[key]?key:'main')));
+  wireMaps(); window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', render); render();
+</script>
+</body>
+</html>
