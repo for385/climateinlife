@@ -57,9 +57,14 @@
   /* 지도(모형) */
   .map { position: relative; }
   .map svg { display: block; width: 100%; height: auto; }
-  .map rect.cell { stroke: #fff; stroke-width: 1; cursor: pointer; }
-  .map rect.cell:hover { stroke: #000; stroke-width: 2; }
-  .map rect.sel { stroke: #000; stroke-width: 3; }
+  .map path.rgn { cursor: pointer; stroke: currentColor; stroke-width: 0; }
+  .map path.rgn:hover { stroke: #000; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+  .map path.rgn.sel { stroke: #000; stroke-width: 2.5px; vector-effect: non-scaling-stroke; }
+  .map path.mesh { fill: none; pointer-events: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+  .map path.mesh.sgg { stroke: #fff; stroke-width: 0.5px; }
+  .map path.mesh.sido { stroke: #555; stroke-width: 1px; }
+  .map path.mesh.coast { stroke: #777; stroke-width: 0.6px; }
+  .map path.mesh.inset { stroke: #999; stroke-width: 1px; stroke-dasharray: 4 3; }
   .pop { position: absolute; background: #fff; border: 2px solid #333; border-radius: 4px; padding: 8px 10px; font-size: 12px; width: 150px; box-shadow: 2px 2px 0 #999; line-height: 1.5; }
   .pop .x { position: absolute; right: 6px; top: 2px; cursor: pointer; color: #666; }
   .pop .go { display: block; margin-top: 6px; text-align: center; border: 2px solid #555; background: #ddd; padding: 3px; text-decoration: none; font-weight: bold; }
@@ -121,7 +126,7 @@
 <body>
 
 <div class="page-title">우리동네 기후위험 지도 — 와이어프레임</div>
-<div class="page-subtitle">회색 와이어프레임(배치·흐름 확인용). 숫자와 지도는 가짜입니다. 실제 색은 설계서 10.0을 따릅니다. 지도 칸·막대·표의 지역명을 눌러 화면을 이동해 보세요.</div>
+<div class="page-subtitle">회색 와이어프레임(배치·흐름 확인용). 숫자는 가짜, 지도 경계는 실제(통계청 2018 기반 229개 시군구)입니다. 실제 색은 설계서 10.0을 따릅니다. 지도 칸·막대·표의 지역명을 눌러 화면을 이동해 보세요.</div>
 
 <div class="nav" id="nav">
   <a href="#main">① 메인</a>
@@ -134,25 +139,22 @@
 
 <div id="stage"></div>
 
+<script src="korea-sigungu.js"></script>
 <script>
 // ─────────────── 가짜 데이터 ───────────────
 const PROV = [['경기',48],['강원',37],['경북',35],['전남',33],['경남',30],['충남',27],['전북',25],['충북',21],['서울',16],['부산',12],['인천',11],['대구',10],['울산',8],['대전',6],['광주',6],['제주',5],['세종',3]];
 const HAZ = [['호우',31],['폭염',20],['대설',14],['한파',13],['강풍',11],['태풍',9],['풍랑',8],['산불',6],['건조·황사(기타)',4],['낙뢰',3],['가뭄',2],['우박',1]].map(([n,v])=>[n.replace('건조·황사(기타)','기타'),v]);
 const SHADES = ['#f4f4f4','#d6d6d6','#a8a8a8','#6e6e6e','#333'];  // 0건 + 4단계(회색 대용)
-const NAMES = ['남원시','공주시','강릉시','포항시','순천시','김해시','춘천시','청주시','수원시','중구','제물포구','영종구','안동시','여수시','진주시','원주시'];
-
-function seeded(i){ const x=Math.sin(i*99.13)*10000; return x-Math.floor(x); }
-
-// 한반도 비슷한 모양을 칸으로 흉내 낸 모형 지도
-const SHAPE = [
-  '....XXX.....','...XXXXX....','..XXXXXXX...','..XXXXXXXX..','.XXXXXXXXX..','.XXXXXXXXXX.',
-  '..XXXXXXXXX.','..XXXXXXXXX.','..XXXXXXXXX.','...XXXXXXXX.','...XXXXXXX..','....XXXXX...','............','.....XX.....'];
-function mapSVG(id, w){
-  const cs=22; let s=`<svg viewBox="0 0 ${12*cs} ${14*cs}" data-map="${id}">`; let k=0;
-  SHAPE.forEach((row,r)=>[...row].forEach((c,col)=>{ if(c!=='X')return; k++;
-    const lv = Math.min(4, Math.floor(seeded(k)*5.5)); const nm=NAMES[k%NAMES.length];
-    s+=`<rect class="cell" x="${col*cs}" y="${r*cs}" width="${cs}" height="${cs}" fill="${SHADES[lv]}" data-name="${nm}" data-v="${[0,2,5,9,15][lv]}"><title>${nm} ${[0,2,5,9,15][lv]}일</title></rect>`;}));
-  return s+'</svg>';
+// 실제 시군구 경계(korea-sigungu.js, 229개). 값은 가짜(코드로 만든 고정 난수).
+const LV_V = [0,2,5,9,15];
+function fakeLevel(code){ let h=0; for(const c of code) h=(h*31+c.charCodeAt(0))%9973; const x=Math.sin(h*12.9898)*43758.5453; return Math.min(4, Math.floor((x-Math.floor(x))*5.3)); }
+function mapSVG(id){
+  const K = window.KOREA_SGG;
+  let s = `<svg viewBox="${K.viewBox}" data-map="${id}" role="img" aria-label="전국 기초지자체 지도">`;
+  for(const r of K.regions){ const lv=fakeLevel(r.code+id.length);
+    s += `<path class="rgn" d="${r.d}" fill="${SHADES[lv]}" data-name="${r.name}" data-sido="${r.sido}" data-v="${LV_V[lv]}"><title>${r.sidoShort} ${r.name} ${LV_V[lv]}일</title></path>`; }
+  s += `<path class="mesh sgg" d="${K.sggMesh}"/><path class="mesh sido" d="${K.sidoMesh}"/><path class="mesh coast" d="${K.coast}"/><path class="mesh inset" d="${K.inset}"/><text x="696" y="190" font-size="13" fill="#777">울릉·독도</text>`;
+  return s+'</svg><div class="hint" style="margin-top:2px">경계: 통계청 SGIS 2018 기반 가공(일반구→시 통합, 군위군 대구 편입 반영, 울릉·독도는 위치를 옮겨 상자로 표시). 인천 2026-07 개편은 미반영.</div>';
 }
 function legend(){ return `<div class="legend">범례(경보 발령일):`+['0','1–3','4–7','8–12','13+'].map((t,i)=>`<span><i style="background:${SHADES[i]}"></i>${t}</span>`).join('')+`</div>`; }
 function bars(list, href, max){ max=max||list[0][1]; return `<div class="bars">`+list.map(([n,v])=>`<a href="${href}"><span class="nm">${n}</span><span class="b" style="width:${Math.round(v/max*150)}px"></span><span class="v">${v}</span></a>`).join('')+`</div>`; }
@@ -169,7 +171,7 @@ function topM(opts={}){
   return `<div class="top"><span class="brand">우리동네 기후위험 지도</span><span class="ctl">☰</span>
     <div style="width:100%;display:flex;gap:6px">${opts.noYear?'':'<span class="ctl">2026 ▾</span>'}${opts.noMetric?'':'<span class="ctl">경보 발령일 ▾</span>'}<span class="ctl">필터</span></div></div>`;
 }
-const FOOT = `<div class="foot">데이터 출처: 행정안전부 긴급재난문자(공공누리 제1유형) · 네이버 뉴스 검색 · 마지막 갱신 2026-12-07 05:00 · <a href="#about">집계 기준 안내</a></div>`;
+const FOOT = `<div class="foot">데이터 출처: 행정안전부 긴급재난문자(공공누리 제1유형) · 네이버 뉴스 검색 · 행정구역 경계 통계청 SGIS(공공누리 제1유형) · 마지막 갱신 2026-12-07 05:00 · <a href="#about">집계 기준 안내</a></div>`;
 function pc(url, inner, opts){ return `<div class="browser"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">${url}</span></div><div class="app">${topPC(opts)}<div class="body">${inner}</div>${FOOT}</div></div>`; }
 function mo(url, inner, opts){ return `<div class="phone"><div class="bar"><span class="url">${url}</span></div><div class="app">${topM(opts)}<div class="body">${inner}</div>${FOOT}</div></div>`; }
 function pair(label, pcHTML, moHTML, desc){
@@ -322,15 +324,15 @@ S.about = () => {
 function wireMaps(){
   document.querySelectorAll('.map').forEach(box=>{
     box.addEventListener('click', ev=>{
-      const r = ev.target.closest('rect.cell');
+      const r = ev.target.closest('path.rgn');
       box.querySelectorAll('.pop').forEach(p=>p.remove());
-      box.querySelectorAll('rect.sel').forEach(c=>c.classList.remove('sel'));
+      box.querySelectorAll('path.sel').forEach(c=>c.classList.remove('sel'));
       if(!r || ev.target.classList.contains('x')) return;
-      r.classList.add('sel');
+      r.classList.add('sel'); r.parentNode.appendChild(r);
       const b = box.getBoundingClientRect(), rr = r.getBoundingClientRect();
       let left = rr.right - b.left + 4; if(left + 150 > b.width) left = rr.left - b.left - 154;
       box.insertAdjacentHTML('beforeend', `<div class="pop" style="left:${Math.max(4,left)}px;top:${Math.max(4,rr.top-b.top-10)}px">
-        <span class="x">×</span><b>전북 ${r.dataset.name}</b><br>경보 발령일 <b>${r.dataset.v}일</b><br><span class="hint">피해 보도일 ${Math.floor(r.dataset.v/3)}일</span>
+        <span class="x">×</span><b>${r.dataset.sido} ${r.dataset.name}</b><br>경보 발령일 <b>${r.dataset.v}일</b><br><span class="hint">피해 보도일 ${Math.floor(r.dataset.v/3)}일</span>
         <a class="go" href="#region">자세히 보기 →</a></div>`);
     });
   });
