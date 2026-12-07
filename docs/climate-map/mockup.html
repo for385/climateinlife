@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>우리동네 기후위험 지도 — 시안</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet" />
+<style>
+  /* ── 팔레트: '절대지켜 카드뉴스' 디자인 시스템(설계서 10.0). 이 밖의 색은 쓰지 않는다. ── */
+  :root {
+    --milky-way: #FFF9F0;  /* 화면 바탕 */
+    --white: #FFFFFF;      /* 카드·표 바탕 */
+    --galaxy: #081F5C;     /* 제목·본문 글자, 지도 4단계 */
+    --planetary: #334EAC;  /* 링크·버튼·경보 막대, 지도 3단계 */
+    --universe: #7096D1;   /* 그래픽 전용(글자 금지), 지도 2단계 */
+    --venus: #BAD6EB;      /* 지도 1단계 */
+    --sky: #D0E3FF;        /* hover·선택 표시, 표 줄 강조 */
+    --meteor: #F7F2EB;     /* 지도 0건, 옅은 칸 */
+    --line: rgba(8, 31, 92, .14);   /* galaxy 14% — 구분선 */
+    --muted: rgba(8, 31, 92, .72);  /* galaxy 72% — 보조 글자(milky-way 위 7:1 이상) */
+    --font: "나눔스퀘어", "NanumSquare", "Nanum Gothic", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font); font-weight: 400; color: var(--galaxy); background: var(--milky-way); font-size: 15px; line-height: 1.55; }
+  a { color: var(--planetary); text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--planetary); outline-offset: 2px; border-radius: 4px; }
+  h1, h2, h3 { font-weight: 800; line-height: 1.3; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* ── 상단 ── */
+  .demo-note { background: var(--galaxy); color: var(--white); font-size: 12px; text-align: center; padding: 5px 12px; }
+  header.top { background: var(--white); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
+  .top-in { max-width: 1280px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+  .brand { font-size: 19px; font-weight: 800; color: var(--galaxy); text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 8px; }
+  .brand svg { flex: none; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  select.ctl { font: inherit; font-size: 14px; color: var(--galaxy); background: var(--white); border: 1.5px solid var(--planetary); border-radius: 8px; padding: 6px 30px 6px 10px; appearance: none;
+    background-image: linear-gradient(45deg, transparent 50%, var(--planetary) 50%), linear-gradient(135deg, var(--planetary) 50%, transparent 50%);
+    background-position: calc(100% - 15px) 52%, calc(100% - 10px) 52%; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+  .seg { display: inline-flex; border: 1.5px solid var(--planetary); border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; background: var(--white); padding: 6px 11px; font-size: 14px; cursor: pointer; color: var(--planetary); }
+  .seg button + button { border-left: 1.5px solid var(--planetary); }
+  .seg button[aria-pressed="true"] { background: var(--planetary); color: var(--white); font-weight: 700; }
+  .seg button:disabled { color: var(--muted); background: var(--meteor); cursor: not-allowed; }
+  nav.links { display: flex; gap: 14px; font-size: 14px; }
+  nav.links a { font-weight: 700; text-decoration: none; }
+  nav.links a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
+  .menu-btn { display: none; border: 1.5px solid var(--planetary); background: var(--white); border-radius: 8px; padding: 5px 10px; color: var(--planetary); font-weight: 700; cursor: pointer; }
+
+  main { max-width: 1280px; margin: 0 auto; padding: 20px 24px 40px; }
+  .lead { font-size: 16px; margin-bottom: 14px; }
+  .lead b { font-weight: 800; }
+  .card { background: var(--white); border-radius: 14px; border: 1px solid var(--line); padding: 16px 18px; }
+  .card h2 { font-size: 16px; margin-bottom: 4px; }
+  .card .sub { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+  .grid-main { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr); gap: 16px; align-items: start; }
+  .stack { display: grid; gap: 16px; }
+  footer { max-width: 1280px; margin: 0 auto; padding: 18px 24px 40px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
+
+  /* ── 지도 ── */
+  .search { position: relative; margin-bottom: 10px; }
+  .search input { width: 100%; font: inherit; font-size: 15px; color: var(--galaxy); border: 1.5px solid var(--planetary); border-radius: 10px; padding: 9px 12px 9px 36px; background: var(--white); }
+  .search input::placeholder { color: var(--muted); }
+  .search svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); }
+  .sugg { position: absolute; z-index: 15; left: 0; right: 0; top: calc(100% + 4px); background: var(--white); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 6px 20px rgba(8,31,92,.12); overflow: hidden; }
+  .sugg a { display: flex; justify-content: space-between; padding: 8px 12px; text-decoration: none; color: var(--galaxy); }
+  .sugg a:hover, .sugg a.on { background: var(--sky); }
+  .sugg small { color: var(--muted); }
+  .mapwrap { position: relative; touch-action: pan-y; user-select: none; }
+  .mapwrap svg.map { display: block; width: 100%; height: auto; max-height: 72vh; }
+  .map path.rgn { cursor: pointer; stroke: var(--white); stroke-width: .6px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+  .map path.rgn:hover, .map path.rgn.hov { stroke: var(--galaxy); stroke-width: 1.5px; }
+  .map path.rgn.sel { stroke: var(--galaxy); stroke-width: 3px; }
+  .map path.mesh { fill: none; pointer-events: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+  .map path.sido { stroke: var(--galaxy); stroke-opacity: .55; stroke-width: 1px; }
+  .map path.inset { stroke: var(--universe); stroke-width: 1px; stroke-dasharray: 4 3; }
+  .map text { fill: var(--galaxy); font-size: 11px; font-family: var(--font); }
+  .mapbtns { position: absolute; right: 6px; bottom: 6px; display: flex; flex-direction: column; gap: 4px; }
+  .mapbtns button { width: 32px; height: 32px; border-radius: 8px; border: 1.5px solid var(--planetary); background: var(--white); color: var(--planetary); font-size: 18px; font-weight: 700; cursor: pointer; line-height: 1; }
+  .tip { position: absolute; pointer-events: none; background: var(--galaxy); color: var(--white); font-size: 13px; padding: 4px 8px; border-radius: 6px; white-space: nowrap; z-index: 12; }
+  .pop { position: absolute; z-index: 14; width: 210px; background: var(--white); border-radius: 12px; box-shadow: 0 8px 24px rgba(8,31,92,.22); overflow: hidden; }
+  .pop .ph { background: var(--sky); padding: 8px 34px 8px 12px; font-weight: 800; font-size: 15px; }
+  .pop .ph small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+  .pop .pb { padding: 10px 12px 12px; font-size: 14px; }
+  .pop .big { font-size: 22px; font-weight: 800; }
+  .pop .x { position: absolute; right: 6px; top: 6px; width: 28px; height: 28px; border: 0; background: transparent; font-size: 18px; cursor: pointer; color: var(--galaxy); }
+  .btn { display: inline-block; text-align: center; background: var(--planetary); color: var(--white); text-decoration: none; font-weight: 700; border-radius: 8px; padding: 8px 12px; border: 0; cursor: pointer; }
+  .btn.full { display: block; margin-top: 10px; }
+  .btn.ghost { background: var(--white); color: var(--planetary); border: 1.5px solid var(--planetary); }
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 13px; margin-top: 10px; }
+  .legend .sw { display: inline-block; width: 22px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
+  .legend .sw.zero { box-shadow: inset 0 0 0 1px var(--line); }
+  .note { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .note.box { background: var(--meteor); border-radius: 10px; padding: 9px 12px; color: var(--galaxy); }
+
+  /* ── 가로 막대 ── */
+  .hbars { display: grid; gap: 2px; }
+  .hbar { display: grid; grid-template-columns: 44px 1fr; align-items: center; gap: 8px; padding: 2px 6px; border-radius: 6px; text-decoration: none; color: var(--galaxy); font-size: 14px; cursor: pointer; }
+  .hbar.wide { grid-template-columns: 76px 1fr; }
+  .hbar:hover, .hbar:focus-visible, .hbar.on { background: var(--sky); }
+  .hbar .track { display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .hbar .fill { height: 14px; background: var(--planetary); border-radius: 0 4px 4px 0; min-width: 2px; }
+  .hbar .v { font-size: 13px; font-variant-numeric: tabular-nums; }
+  .tabs { display: none; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
+  .tabs button { flex: 1; border: 0; background: none; padding: 8px; font-size: 15px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; }
+  .tabs button[aria-selected="true"] { color: var(--galaxy); font-weight: 800; border-bottom-color: var(--planetary); }
+
+  /* ── 상세 ── */
+  .crumb { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; font-size: 14px; }
+  .title { font-size: 26px; margin-bottom: 14px; }
+  .title a { color: var(--galaxy); text-decoration: none; }
+  .title a:hover { text-decoration: underline; }
+  .title .cap { display: block; font-size: 14px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+  .kpis { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 12px; margin-bottom: 16px; }
+  .kpi { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .kpi.on { box-shadow: inset 0 0 0 2px var(--planetary); }
+  .kpi .k { font-size: 14px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+  .kpi .n { font-size: 34px; font-weight: 800; line-height: 1.2; }
+  .kpi .n small { font-size: 16px; font-weight: 700; }
+  .kpi .d { font-size: 12px; color: var(--muted); }
+  .kpi.off .n { font-size: 16px; font-weight: 700; color: var(--muted); padding: 10px 0 4px; }
+  a.kpi { text-decoration: none; color: var(--galaxy); display: block; }
+  a.kpi:hover { background: var(--sky); }
+  .key-bar { display: inline-block; width: 10px; height: 12px; background: var(--planetary); border-radius: 2px 2px 0 0; }
+  .key-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--galaxy); box-shadow: 0 0 0 2px var(--white); }
+
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 4px 0 10px; }
+  .filters label { font-size: 13px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
+  .filters .count { margin-left: auto; font-size: 13px; color: var(--muted); }
+  table.ev { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); font-size: 14px; }
+  table.ev th { text-align: left; font-size: 13px; font-weight: 700; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--line); background: var(--white); }
+  table.ev td { padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.ev tr:last-child td { border-bottom: 0; }
+  table.ev tbody tr:hover { background: var(--sky); }
+  table.ev .date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 9px; border: 1.5px solid var(--planetary); color: var(--planetary); background: var(--white); cursor: pointer; margin: 1px 4px 1px 0; white-space: nowrap; text-decoration: none; }
+  .chip.news { background: var(--galaxy); border-color: var(--galaxy); color: var(--white); }
+  .chip[aria-expanded="true"] { background: var(--planetary); color: var(--white); }
+  .rel { font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .raw { margin-top: 8px; background: var(--meteor); border-radius: 8px; padding: 8px 10px; font-size: 13px; }
+  .raw .meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .raw + .raw { margin-top: 6px; }
+  .hz { display: inline-block; font-weight: 700; }
+  .more { display: block; width: 100%; margin-top: 10px; }
+  .empty { text-align: center; padding: 36px 16px; background: var(--white); border-radius: 14px; border: 1px solid var(--line); }
+  .cards-m { display: none; }
+  .ev-card { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; }
+  .ev-card .h { font-size: 13px; color: var(--muted); margin-bottom: 2px; }
+  .ev-card .h b { color: var(--galaxy); }
+
+  /* ── 세로 막대 차트 ── */
+  .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .chart text { font-family: var(--font); fill: var(--galaxy); }
+  .chart .axis { stroke: var(--line); stroke-width: 1; }
+  .chart .grid { stroke: var(--line); stroke-width: 1; }
+  .chart rect.bar { fill: var(--planetary); }
+  .chart rect.bar.partial { fill: var(--universe); }
+  .chart rect.hit { fill: transparent; cursor: pointer; }
+  .chart g.col:hover rect.hl { fill: var(--sky); }
+  .sm svg { display: block; width: 100%; height: auto; }
+  .sm svg text { font-family: var(--font); fill: var(--galaxy); }
+  .sm .axis { stroke: var(--line); }
+  .trendkpi .chart svg { height: 104px; }
+  .chart .dline { fill: none; stroke: var(--galaxy); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .chart .ddot { fill: var(--galaxy); stroke: var(--white); stroke-width: 2; }
+  .chart-legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; margin: 2px 0 6px; align-items: center; }
+  .chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .sm-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .sm { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px 6px; cursor: pointer; text-align: left; font: inherit; color: inherit; }
+  .sm:hover, .sm.on { background: var(--sky); }
+  .sm h3 { font-size: 14px; display: flex; justify-content: space-between; }
+  .sm h3 span { font-weight: 400; font-size: 12px; color: var(--muted); }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  details.prov { margin-bottom: 16px; }
+  details.prov summary { cursor: pointer; font-weight: 800; font-size: 16px; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  details.prov summary::after { content: "펼치기"; font-size: 13px; font-weight: 700; color: var(--planetary); }
+  details.prov[open] summary::after { content: "접기"; }
+  details.prov ul { list-style: none; margin-top: 10px; }
+  details.prov li { display: flex; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; align-items: baseline; }
+  details.prov li .date { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  .doc { max-width: 760px; }
+  .doc h1 { font-size: 26px; margin-bottom: 14px; }
+  .doc h2 { font-size: 18px; margin: 26px 0 8px; scroll-margin-top: 90px; }
+  .doc p, .doc li { font-size: 15px; margin-bottom: 8px; }
+  .doc ol, .doc ul { padding-left: 20px; }
+  .doc table { border-collapse: collapse; width: 100%; background: var(--white); margin: 8px 0; font-size: 14px; }
+  .doc th, .doc td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+  .doc th { background: var(--meteor); }
+  .toc { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 12px 18px; }
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--galaxy); color: var(--white); padding: 10px 16px; border-radius: 10px; font-size: 14px; z-index: 50; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  /* ── 반응형 ── */
+  @media (max-width: 1023px) {
+    .grid-main { grid-template-columns: 1fr; }
+    .stack.side { grid-template-columns: 1fr 1fr; }
+    .kpis { grid-template-columns: 1fr 1fr; }
+    .kpis .trendkpi { grid-column: 1 / -1; }
+  }
+  @media (max-width: 599px) {
+    body { font-size: 14px; }
+    header.top { position: static; }
+    .top-in { padding: 10px 14px; gap: 8px; }
+    .brand { font-size: 17px; }
+    .menu-btn { display: inline-block; }
+    nav.links { display: none; width: 100%; flex-direction: column; gap: 6px; padding: 6px 0 2px; }
+    nav.links.open { display: flex; }
+    .controls { width: 100%; }
+    .seg button { padding: 6px 8px; font-size: 13px; }
+    select.ctl { font-size: 13px; }
+    main { padding: 14px 14px 30px; }
+    .stack.side { grid-template-columns: 1fr; }
+    .tabs { display: flex; }
+    .tabbed > .card { display: none; }
+    .tabbed > .card.show { display: block; }
+    .tabbed > .card h2, .tabbed > .card .sub { display: none; }
+    .two { grid-template-columns: 1fr; }
+    .sm-grid { grid-template-columns: 1fr 1fr; }
+    .title { font-size: 21px; }
+    .kpi .n { font-size: 28px; }
+    table.ev { display: none; }
+    .cards-m { display: block; }
+    .pop { width: 190px; }
+  }
+</style>
+</head>
+<body>
+<div class="demo-note">시안입니다. 숫자·사건·기사는 모두 가짜이며, 지도 경계만 실제(국토교통부 V-World 2025-06-30 기준)입니다.</div>
+<header class="top"><div class="top-in" id="top"></div></header>
+<main id="app" tabindex="-1"></main>
+<footer id="foot"></footer>
+
+<script src="korea-sigungu.js"></script>
+<script>
+"use strict";
+// ════════════════ 기본값 ════════════════
+const K = window.KOREA_SGG;
+const YEARS = [2023, 2024, 2025, 2026];
+const NOW = { y: 2026, m: 12, d: 6 };                  // 오늘 = 2026-12-07, 집계는 12-06까지
+const SHADE = ['#F7F2EB', '#BAD6EB', '#7096D1', '#334EAC', '#081F5C'];  // meteor + venus→universe→planetary→galaxy
+const HAZ = ['태풍','호우','대설','풍랑','강풍','낙뢰','한파','우박','폭염','산불','가뭄','기타'];
+const HAZ_NOTE = { '기타': '건조·황사' };
+const SIDO_ORDER = ['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주'];
+const REG = K.regions; const REG_BY = Object.fromEntries(REG.map(r => [r.code, r]));
+const SIDO_CODE = {}; REG.forEach(r => { SIDO_CODE[r.sidoShort] = r.code.slice(0, 2); });
+const SIDO_FULL = {}; REG.forEach(r => { SIDO_FULL[r.sidoShort] = r.sido; });
+
+// ════════════════ 가짜 데이터(고정 난수) ════════════════
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+const SEASON = { // 월별 가중치
+  '태풍': [0,0,0,0,0,1,4,6,4,1,0,0], '호우': [0,0,0,1,2,6,9,7,3,1,0,0], '대설': [6,4,1,0,0,0,0,0,0,0,1,5],
+  '풍랑': [3,3,2,1,1,1,2,2,2,2,3,3], '강풍': [3,3,4,3,1,1,1,1,1,1,2,3], '낙뢰': [0,0,0,1,2,4,5,4,2,0,0,0],
+  '한파': [6,4,1,0,0,0,0,0,0,0,2,5], '우박': [0,0,1,3,3,2,0,0,0,1,0,0], '폭염': [0,0,0,0,1,4,8,9,2,0,0,0],
+  '산불': [1,3,6,5,1,0,0,0,0,1,1,1], '가뭄': [0,0,1,2,4,3,0,0,0,1,0,0], '기타': [1,2,5,5,2,0,0,0,0,1,1,1] };
+const RATE = { '태풍':.8,'호우':4,'대설':1.4,'풍랑':.8,'강풍':1.4,'낙뢰':.3,'한파':1.8,'우박':.2,'폭염':4,'산불':.7,'가뭄':.3,'기타':1 };
+const BOOST = { '대설': {'강원':3,'충북':1.4,'전북':1.6,'전남':1.2}, '태풍': {'제주':2.4,'경남':2,'부산':2,'전남':1.8,'울산':1.6},
+  '폭염': {'대구':1.8,'경북':1.4,'경남':1.2,'광주':1.3}, '산불': {'강원':2.4,'경북':2.2}, '풍랑': {'제주':3,'전남':2,'경남':1.6,'인천':1.6,'강원':1.4,'부산':1.6},
+  '호우': {'경기':1.2,'충남':1.3,'충북':1.2,'전북':1.1,'서울':1.1}, '한파': {'강원':1.8,'경기':1.3,'충북':1.3} };
+const YEAR_F = { 2023: 1, 2024: 1.07, 2025: 1.02, 2026: 1.05 };
+const SUM = {
+  '호우': ['하천이 불어나 저지대 주민이 대피함','농경지와 주택 일부가 물에 잠김','도로가 침수돼 차량 통행이 막힘','산사태로 주택이 일부 부서짐'],
+  '태풍': ['강한 바람에 가로수가 쓰러지고 정전이 발생함','양식장과 선박 일부가 파손됨','간판이 떨어지는 등 시설 피해가 보도됨'],
+  '폭염': ['온열질환자가 잇따라 응급실로 옮겨짐','가축이 더위로 폐사함','농작물이 시드는 피해가 보도됨'],
+  '대설': ['비닐하우스와 축사가 눈 무게로 무너짐','눈길 교통사고가 잇따름','마을 길이 끊겨 고립 가구가 생김'],
+  '한파': ['수도관 동파 신고가 이어짐','양식 어류가 얼어 죽는 피해가 보도됨'],
+  '강풍': ['지붕과 간판이 떨어지는 피해가 보도됨','공사장 가림막이 넘어짐'],
+  '풍랑': ['항구에 묶인 선박이 파손됨','여객선 운항이 멈춰 섬 주민 발이 묶임'],
+  '산불': ['산불로 산림이 타고 주민이 대피함','산불이 민가 가까이 번져 주민이 대피함'],
+  '낙뢰': ['낙뢰로 정전과 화재가 발생함'], '우박': ['우박으로 과수 농가 피해가 보도됨'], '가뭄': ['저수지가 말라 농업용수가 부족함'],
+  '기타': ['황사로 호흡기 질환자가 늘었다는 보도','건조한 날씨로 작은 불이 잇따름'] };
+const PRESS = ['한빛일보','새누리방송','동해신문','중앙라디오','바다뉴스','들판일보'];
+
+const EVENTS = []; // {code, y, m, d, hz, alert:{n, step, sender}|null, news:{n, title, press}|null, summary}
+(function gen() {
+  for (const r of REG) for (const y of YEARS) {
+    const R = rng(hash(r.code + ':' + y));
+    const regF = 0.55 + R() * 1.1;
+    for (const hz of HAZ) {
+      const lam = RATE[hz] * regF * YEAR_F[y] * ((BOOST[hz] || {})[r.sidoShort] || 1);
+      let n = Math.floor(lam + R() * 1.2 - 0.3); if (n < 0) n = 0;
+      const seen = new Set(); const w = SEASON[hz]; const tot = w.reduce((a, b) => a + b, 0);
+      for (let i = 0; i < n; i++) {
+        let x = R() * tot, m = 0; while (x > w[m]) { x -= w[m]; m++; } m++;
+        const d = 1 + Math.floor(R() * 28); const key = m * 100 + d;
+        if (seen.has(key)) continue; seen.add(key);
+        if (y === NOW.y && (m > NOW.m || (m === NOW.m && d > NOW.d))) continue;
+        let alert = null, news = null;
+        const hasAlert = y < 2026 || R() < 0.85; const hasNews = y === 2026 && (R() < 0.3 || !hasAlert);
+        if (hasAlert) { const s = R(); alert = { n: 1 + Math.floor(R() * 3), step: s < .04 ? '위급' : s < .32 ? '긴급' : '안전안내', sender: R() < .35 ? '기상청' : r.name }; }
+        const pool = SUM[hz]; const sm = pool[Math.floor(R() * pool.length)];
+        if (hasNews) news = { n: 1 + Math.floor(R() * 6), press: PRESS[Math.floor(R() * PRESS.length)], title: `${r.name} ${hz} 피해… ${sm.replace(/함$|됨$|짐$|김$|음$|이어짐$/, '')}` };
+        EVENTS.push({ code: r.code, y, m, d, hz, alert, news, summary: news ? sm : `${r.name} ${hz}${hz === '기타' ? '(건조·황사)' : ''} 특보 관련 재난문자 발송` });
+      }
+    }
+  }
+})();
+const PROV_REPORTS = []; // 시도 단위 보도(지도 집계 제외)
+SIDO_ORDER.forEach((s, i) => { const R = rng(hash('prov' + s)); const n = Math.floor(R() * 4);
+  for (let k = 0; k < n; k++) { const hz = ['호우','폭염','태풍','대설'][Math.floor(R() * 4)]; const m = { '호우': 7, '폭염': 8, '태풍': 9, '대설': 1 }[hz];
+    PROV_REPORTS.push({ sido: s, y: 2026, m, d: 1 + Math.floor(R() * 27), hz, title: `${SIDO_FULL[s].replace(/특별자치도|특별자치시|광역시|특별시/, '')} 곳곳 ${hz} 피해 이어져`, press: PRESS[k % PRESS.length] }); } });
+
+// ════════════════ 상태 · 주소 ════════════════
+const S = { year: 2026, metric: 'alert', step: 'all' };
+function parse() {
+  const h = location.hash.replace(/^#/, '') || '/';
+  const [path, qs] = h.split('?'); const q = new URLSearchParams(qs || '');
+  S.year = +q.get('year') || 2026; if (!YEARS.includes(S.year)) S.year = 2026;
+  S.metric = q.get('metric') === 'damage' && S.year >= 2026 ? 'damage' : 'alert';
+  S.step = q.get('step') === 'urgent' ? 'urgent' : 'all';
+  S.q = q; return path.split('/').filter(Boolean).map(decodeURIComponent);
+}
+function link(path, extra = {}) {
+  const q = new URLSearchParams({ year: S.year, metric: S.metric, step: S.step, ...extra });
+  for (const [k, v] of [...q]) if (v === '' || v == null) q.delete(k);
+  return '#' + path + '?' + q.toString();
+}
+function go(path, extra) { location.hash = link(path, extra).slice(1); }
+
+// ════════════════ 집계 ════════════════
+const isAlertOk = e => e.alert && (S.step === 'all' || e.alert.step !== '안전안내');
+const counts = (metric = S.metric) => e => metric === 'alert' ? isAlertOk(e) : !!e.news;
+const ytdOk = e => e.m < NOW.m || (e.m === NOW.m && e.d <= NOW.d);
+function evs({ y = S.year, code, sido, hz, metric = S.metric, ytd = false } = {}) {
+  const f = counts(metric);
+  return EVENTS.filter(e => (y == null || e.y === y) && (!code || e.code === code) && (!sido || REG_BY[e.code].sidoShort === sido) && (!hz || e.hz === hz) && f(e) && (!ytd || ytdOk(e)));
+}
+function byRegion(list) { const c = {}; REG.forEach(r => c[r.code] = 0); list.forEach(e => c[e.code]++); return c; }
+function quantBreaks(vals) {
+  const nz = vals.filter(v => v > 0).sort((a, b) => a - b); if (!nz.length) return [1, 1, 1];
+  const q = p => nz[Math.min(nz.length - 1, Math.floor(p * nz.length))];
+  let b = [q(.25), q(.5), q(.75)]; for (let i = 1; i < 3; i++) if (b[i] <= b[i - 1]) b[i] = b[i - 1] + 1; return b;  // 단계 i의 하한(1,b0+..)
+}
+function level(v, b) { if (v <= 0) return 0; if (v <= b[0]) return 1; if (v <= b[1]) return 2; if (v <= b[2]) return 3; return 4; }
+function legendRanges(b) { return [['0'], [`1–${b[0]}`], [b[1] > b[0] + 1 ? `${b[0] + 1}–${b[1]}` : `${b[1]}`], [b[2] > b[1] + 1 ? `${b[1] + 1}–${b[2]}` : `${b[2]}`], [`${b[2] + 1} 이상`]]; }
+
+// ════════════════ 공통 문구 ════════════════
+const metricName = (m = S.metric) => m === 'alert' ? '경보 발령일' : '피해 보도일';
+const isPartial = y => y === NOW.y;
+const period = y => isPartial(y) ? `${y}년 1월 1일 ~ ${NOW.m}월 ${NOW.d}일` : `${y}년`;
+const stepNote = () => S.step === 'urgent' && S.metric === 'alert' ? ' · 긴급 이상 문자만' : '';
+const fmtDate = e => `${e.m}월 ${e.d}일`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800); }
+
+// ════════════════ 상단 · 하단 ════════════════
+function renderTop(route) {
+  const noMetric = route === 'trend', noYear = route === 'trend' || route === 'about';
+  const yr = YEARS.map(y => `<option value="${y}" ${y === S.year ? 'selected' : ''}>${y}${isPartial(y) ? ` (${NOW.m}월 ${NOW.d}일까지)` : ''}</option>`).join('');
+  const dmgOff = S.year < 2026;
+  document.getElementById('top').innerHTML = `
+    <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z" fill="#334EAC"/><circle cx="12" cy="10" r="3.2" fill="#FFF9F0"/></svg>우리동네 기후위험 지도</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="links" id="menuBtn">메뉴</button>
+    <div class="controls">
+      ${noYear ? '' : `<label class="sr" for="yearSel">연도</label><select class="ctl" id="yearSel">${yr}</select>`}
+      ${noMetric || route === 'about' ? '' : `<div class="seg" role="group" aria-label="지표">
+        <button data-metric="alert" aria-pressed="${S.metric === 'alert'}">경보 발령일</button>
+        <button data-metric="damage" aria-pressed="${S.metric === 'damage'}" ${dmgOff ? 'disabled title="피해 보도는 2026년부터 수집합니다"' : ''}>피해 보도일</button></div>`}
+      ${route === 'about' ? '' : `<div class="seg" role="group" aria-label="경보 단계">
+        <button data-step="all" aria-pressed="${S.step === 'all'}" ${S.metric === 'damage' ? 'disabled title="피해 보도일에는 해당하지 않습니다"' : ''}>전체 단계</button>
+        <button data-step="urgent" aria-pressed="${S.step === 'urgent'}" ${S.metric === 'damage' ? 'disabled title="피해 보도일에는 해당하지 않습니다"' : ''}>긴급 이상</button></div>`}
+    </div>
+    <nav class="links" id="links"><a href="${link('/trend')}" ${route === 'trend' ? 'aria-current="page"' : ''}>연도별 추이</a><a href="${link('/about')}" ${route === 'about' ? 'aria-current="page"' : ''}>집계 기준 안내</a></nav>`;
+  const cur = location.hash.replace(/^#/, '').split('?')[0] || '/';
+  const ys = document.getElementById('yearSel'); if (ys) ys.onchange = () => go(cur, { year: ys.value, metric: +ys.value < 2026 ? 'alert' : S.metric, ...keep() });
+  document.querySelectorAll('[data-metric]').forEach(b => b.onclick = () => go(cur, { metric: b.dataset.metric, ...keep() }));
+  document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => go(cur, { step: b.dataset.step, ...keep() }));
+  const mb = document.getElementById('menuBtn'); mb.onclick = () => { const l = document.getElementById('links'); const o = l.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
+}
+function keep() { const o = {}; for (const k of ['hazard', 'province', 'compare']) if (S.q.get(k)) o[k] = S.q.get(k); return o; }
+document.getElementById('foot').innerHTML = `데이터 출처: 행정안전부 긴급재난문자(공공누리 제1유형) · 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 마지막 갱신 2026-12-07 05:00 · <a href="#/about">집계 기준 안내</a>`;
+
+// ════════════════ 지도 ════════════════
+function mapHTML(id, values, breaks) {
+  let s = `<svg class="map" id="${id}" viewBox="${K.viewBox}" role="img" aria-label="전국 기초지자체 지도. 시군구 이름으로 찾기를 함께 쓸 수 있습니다.">`;
+  for (const r of REG) s += `<path class="rgn" d="${r.d}" fill="${SHADE[level(values[r.code], breaks)]}" data-code="${r.code}"></path>`;
+  s += `<path class="mesh sido" d="${K.sidoMesh}"/><path class="mesh inset" d="${K.inset}"/><text x="${K.insetLabel[0]}" y="${K.insetLabel[1]}">울릉·독도</text></svg>`;
+  return s;
+}
+function legendHTML(breaks, label) {
+  return `<div class="legend" aria-label="범례"><b>${label}</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i ? '' : 'zero'}" style="background:${SHADE[i]}"></span>${t[0]}일</span>`).join('') + `</div>`;
+}
+function wireMap(wrap, values, { other } = {}) {
+  const svg = wrap.querySelector('svg.map'); const vb0 = K.viewBox.split(' ').map(Number); let vb = vb0.slice();
+  const setVB = () => svg.setAttribute('viewBox', vb.join(' '));
+  let tip = null, drag = null, moved = false;
+  const closePop = () => { wrap.querySelectorAll('.pop').forEach(p => p.remove()); svg.querySelectorAll('.sel').forEach(p => p.classList.remove('sel')); };
+  svg.addEventListener('pointermove', ev => {
+    if (drag) { const k = vb[2] / svg.clientWidth; const dx = (ev.clientX - drag.x) * k, dy = (ev.clientY - drag.y) * k; if (Math.abs(dx) + Math.abs(dy) > 2) moved = true; vb[0] = drag.vx - dx; vb[1] = drag.vy - dy; setVB(); return; }
+    if (ev.pointerType !== 'mouse') return;
+    const p = ev.target.closest('path.rgn'); if (!p) { tip && tip.remove(); tip = null; return; }
+    const r = REG_BY[p.dataset.code]; const b = wrap.getBoundingClientRect();
+    if (!tip) { tip = document.createElement('div'); tip.className = 'tip'; wrap.appendChild(tip); }
+    tip.textContent = `${r.sidoShort} ${r.name} · ${values[r.code]}일`;
+    tip.style.left = (ev.clientX - b.left + 12) + 'px'; tip.style.top = (ev.clientY - b.top + 12) + 'px';
+  });
+  svg.addEventListener('pointerleave', () => { tip && tip.remove(); tip = null; });
+  svg.addEventListener('pointerdown', ev => { if (vb[2] < vb0[2] && ev.pointerType === 'mouse') { drag = { x: ev.clientX, y: ev.clientY, vx: vb[0], vy: vb[1] }; moved = false; } });
+  window.addEventListener('pointerup', () => { drag = null; });
+  svg.addEventListener('click', ev => {
+    if (moved) { moved = false; return; }
+    const p = ev.target.closest('path.rgn'); closePop(); if (!p) return;
+    p.classList.add('sel'); p.parentNode.insertBefore(p, svg.querySelector('path.mesh'));
+    const r = REG_BY[p.dataset.code]; const b = wrap.getBoundingClientRect();
+    let x = ev.clientX - b.left + 10, y = ev.clientY - b.top - 20; if (x + 215 > b.width) x = ev.clientX - b.left - 220; if (x < 4) x = 4;
+    const o = other ? other(r.code) : '';
+    const pop = document.createElement('div'); pop.className = 'pop'; pop.style.left = x + 'px'; pop.style.top = Math.max(4, Math.min(y, b.height - 170)) + 'px';
+    pop.innerHTML = `<button class="x" aria-label="닫기">×</button><div class="ph">${r.name}<small>${r.sido}</small></div>
+      <div class="pb">${metricName()} <span class="big">${values[r.code]}</span>일${o ? `<div class="note" style="margin-top:2px">${o}</div>` : ''}
+      <a class="btn full" href="${link('/region/' + r.code)}">자세히 보기 →</a></div>`;
+    pop.querySelector('.x').onclick = e => { e.stopPropagation(); closePop(); };
+    wrap.appendChild(pop); pop.querySelector('a').focus({ preventScroll: true });
+  });
+  const zoom = f => { const cx = vb[0] + vb[2] / 2, cy = vb[1] + vb[3] / 2; vb[2] = Math.min(vb0[2], Math.max(vb0[2] / 8, vb[2] * f)); vb[3] = vb[2] * vb0[3] / vb0[2]; vb[0] = cx - vb[2] / 2; vb[1] = cy - vb[3] / 2; if (vb[2] === vb0[2]) vb = vb0.slice(); setVB(); closePop(); };
+  wrap.querySelector('[data-z="in"]').onclick = () => zoom(0.6);
+  wrap.querySelector('[data-z="out"]').onclick = () => zoom(1 / 0.6);
+  wrap.querySelector('[data-z="home"]').onclick = () => { vb = vb0.slice(); setVB(); closePop(); };
+}
+const MAPBTNS = `<div class="mapbtns"><button data-z="in" aria-label="확대">+</button><button data-z="out" aria-label="축소">−</button><button data-z="home" aria-label="전국 보기" style="font-size:13px">전국</button></div>`;
+
+function searchHTML() { return `<div class="search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#334EAC" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#334EAC" stroke-width="2.4" stroke-linecap="round"/></svg>
+  <input id="q" type="search" placeholder="시군구 이름으로 찾기 (예: 남원, 해운대, 중구)" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugg" aria-label="시군구 이름으로 찾기"><div class="sugg" id="sugg" role="listbox" hidden></div></div>`; }
+function wireSearch() {
+  const q = document.getElementById('q'), box = document.getElementById('sugg'); let items = [], idx = -1;
+  const ALIAS = { '23010': '인천 중구 → 2026.7 제물포구·영종구', '23020': '인천 동구 → 2026.7 제물포구', '23080': '인천 서구 → 2026.7 서구·검단구' };
+  const draw = () => {
+    const t = q.value.replace(/\s/g, ''); if (t.length < 1) { box.hidden = true; q.setAttribute('aria-expanded', false); return; }
+    items = REG.filter(r => (r.sidoShort + r.name + r.sido).replace(/\s/g, '').includes(t) || r.name.startsWith(t)).slice(0, 8);
+    if (/제물포|영종|검단/.test(t)) items = REG.filter(r => ['23010', '23020', '23080'].includes(r.code));
+    idx = -1;
+    box.innerHTML = items.length ? items.map((r, i) => `<a role="option" href="${link('/region/' + r.code)}" data-i="${i}"><span>${r.name}${ALIAS[r.code] ? ` <small>(${ALIAS[r.code].split('→')[1].trim()})</small>` : ''}</span><small>${r.sido}</small></a>`).join('') : `<div style="padding:8px 12px" class="note">찾는 시군구가 없습니다</div>`;
+    box.hidden = false; q.setAttribute('aria-expanded', true);
+  };
+  q.oninput = draw;
+  q.onkeydown = e => { const as = box.querySelectorAll('a'); if (!as.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); idx = (idx + (e.key === 'ArrowDown' ? 1 : -1) + as.length) % as.length; as.forEach((a, i) => a.classList.toggle('on', i === idx)); }
+    if (e.key === 'Enter') { e.preventDefault(); (as[Math.max(0, idx)]).click(); } };
+  document.addEventListener('click', e => { if (!e.target.closest('.search')) box.hidden = true; }, { once: false });
+}
+
+// ════════════════ 막대 · 차트 ════════════════
+function hbars(rows, href, { wide, onCls } = {}) {
+  const max = Math.max(1, ...rows.map(r => r[1]));
+  return `<div class="hbars">` + rows.map(([label, v, key]) => `<a class="hbar ${wide ? 'wide' : ''} ${onCls === key ? 'on' : ''}" href="${href(key)}" title="${label} ${v}일"><span>${label}</span><span class="track"><span class="fill" style="width:calc(${(v / max * 100).toFixed(1)}% - 34px)"></span><span class="v">${v}</span></span></a>`).join('') + `</div>`;
+}
+// 세로 막대 + (선택) 피해 보도 점·선. 한 축(일수)만 쓴다.
+function colChart({ cats, alert, damage, partialIdx = -1, w = 640, h = 260, labels = true, small = false, yMax, tipFn }) {
+  const padL = small ? 4 : 34, padR = 8, padT = small ? 8 : 22, padB = small ? 18 : 30;
+  const max = yMax || Math.max(1, ...alert, ...(damage || []).filter(v => v != null));
+  const nice = small ? max : niceMax(max); const ph = h - padT - padB, pw = w - padL - padR; const band = pw / cats.length;
+  const bw = Math.min(small ? 18 : 24, band * 0.55); const Y = v => padT + ph - v / nice * ph;
+  let s = `<svg viewBox="0 0 ${w} ${h}" role="img">`;
+  if (!small) for (const t of ticks(nice)) s += `<line class="grid" x1="${padL}" x2="${w - padR}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${padL - 6}" y="${Y(t) + 4}" font-size="11" text-anchor="end" fill-opacity=".72">${t}</text>`;
+  s += `<line class="axis" x1="${padL}" x2="${w - padR}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+  cats.forEach((c, i) => {
+    const cx = padL + band * i + band / 2, v = alert[i], y = Y(v), bh = Y(0) - y;
+    s += `<g class="col"><rect class="hl" x="${padL + band * i + 2}" y="${padT - 4}" width="${band - 4}" height="${ph + 4}" rx="6" fill="transparent"/>`;
+    s += bh > 0 ? `<path class="bar-p" d="${barPath(cx - bw / 2, y, bw, bh)}" fill="${i === partialIdx ? '#7096D1' : '#334EAC'}"/>` : '';
+    if (labels && !small) s += `<text x="${cx}" y="${y - 6}" font-size="12" font-weight="700" text-anchor="middle">${v}</text>`;
+    s += `<text x="${cx}" y="${h - (small ? 4 : 10)}" font-size="${small ? 10 : 12}" text-anchor="middle" ${small ? 'fill-opacity=".72"' : ''}>${c}</text>`;
+    s += `<rect class="hit" fill="transparent" x="${padL + band * i}" y="0" width="${band}" height="${h}"><title>${tipFn ? tipFn(i) : `${c}: ${v}일`}</title></rect></g>`;
+  });
+  if (damage) {
+    const pts = damage.map((v, i) => v == null ? null : [padL + band * i + band / 2, Y(v), v]).filter(Boolean);
+    if (pts.length > 1) s += `<path class="dline" d="M${pts.map(p => p[0] + ' ' + p[1]).join('L')}"/>`;
+    pts.forEach(([x, y, v]) => { s += `<circle class="ddot" cx="${x}" cy="${y}" r="${small ? 4 : 5.5}"/>`; if (!small) s += `<text x="${x + bw / 2 + 8}" y="${y + 4}" font-size="12" font-weight="700">${v}</text>`; });
+  }
+  return s + `</svg>`;
+}
+function barPath(x, y, w, h) { const r = Math.min(4, h, w / 2); return `M${x} ${y + h}V${y + r}Q${x} ${y} ${x + r} ${y}H${x + w - r}Q${x + w} ${y} ${x + w} ${y + r}V${y + h}Z`; }
+function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= v) return m * p; return v; }
+function ticks(max) { const st = max / 4; return [0, 1, 2, 3, 4].map(i => +(st * i).toFixed(1)); }
+const chartLegend = (dmg) => `<div class="chart-legend"><span><span class="key-bar"></span>경보 발령일</span>${dmg ? '<span><span class="key-dot"></span>피해 보도일 (2026년부터)</span>' : ''}</div>`;
+
+// ════════════════ 사건 표 ════════════════
+function srcCell(e) {
+  let s = '';
+  if (e.alert) s += `<button class="chip" aria-expanded="false" data-raw="${EVENTS.indexOf(e)}">문자 ${e.alert.n}통</button>`;
+  if (e.news) s += `<a class="chip news" href="#" onclick="return false" title="원문 기사로 이동(시안에서는 동작하지 않음)">기사 ↗</a>${e.news.n > 1 ? `<span class="rel">관련 ${e.news.n}건</span>` : ''}`;
+  return s;
+}
+function rawHTML(e) {
+  const r = REG_BY[e.code]; let s = '';
+  for (let i = 0; i < e.alert.n; i++) {
+    const hh = String(5 + i * 3).padStart(2, '0');
+    s += `<div class="raw">[${e.alert.sender}] ${e.hz === '폭염' ? '폭염경보 발효 중. 낮 시간 야외활동을 자제하고 물을 자주 드세요.' : e.hz === '호우' ? '호우경보 발효 중. 하천변·산책로 출입을 삼가고 저지대 주민은 대피에 대비 바랍니다.' : `${e.hz} 특보 발효 중. 시설물 관리와 안전에 유의 바랍니다.`}
+      <div class="meta">${e.y}.${e.m}.${e.d} ${hh}:12 · 송출 ${e.alert.sender} · ${e.alert.step} · 원문 그대로 표시</div></div>`;
+  }
+  if (e.news && e.news.n > 1) s += `<div class="raw"><b>관련 기사 ${e.news.n}건</b><div class="meta">${e.news.title} — ${e.news.press}${e.news.n > 1 ? ` 외 ${e.news.n - 1}건` : ''}</div></div>`;
+  return s;
+}
+function evTable(list, cols, { page = 20 } = {}) {
+  const sorted = list.slice().sort((a, b) => (b.m * 100 + b.d) - (a.m * 100 + a.d) || HAZ.indexOf(a.hz) - HAZ.indexOf(b.hz));
+  const head = { sido: '광역', region: '기초지자체', hz: '유형', date: '일자', sum: '요약', src: '출처' };
+  const cell = (c, e) => { const r = REG_BY[e.code];
+    if (c === 'sido') return `<td>${r.sidoShort}</td>`;
+    if (c === 'region') return `<td><a href="${link('/region/' + e.code)}">${r.name}</a></td>`;
+    if (c === 'hz') return `<td><a class="hz" href="${link('/hazard/' + e.hz)}">${e.hz}</a></td>`;
+    if (c === 'date') return `<td class="date">${fmtDate(e)}</td>`;
+    if (c === 'sum') return `<td>${esc(e.summary)}</td>`;
+    return `<td class="src">${srcCell(e)}</td>`; };
+  const rows = sorted.slice(0, page);
+  const t = `<table class="ev"><thead><tr>${cols.map(c => `<th scope="col">${head[c]}</th>`).join('')}</tr></thead><tbody>${rows.map(e => `<tr>${cols.map(c => cell(c, e)).join('')}</tr>`).join('')}</tbody></table>`;
+  const cards = `<div class="cards-m">${rows.map(e => { const r = REG_BY[e.code];
+    return `<div class="ev-card"><div class="h"><b>${e.hz}</b> · ${fmtDate(e)}${cols.includes('region') ? ` · ${cols.includes('sido') ? r.sidoShort + ' ' : ''}<a href="${link('/region/' + e.code)}">${r.name}</a>` : ''}</div>${esc(e.summary)}<div class="src" style="margin-top:6px">${srcCell(e)}</div></div>`; }).join('')}</div>`;
+  const more = sorted.length > page ? `<button class="btn ghost more" data-more="${page + 20}">${Math.min(20, sorted.length - page)}개 더 보기 (${sorted.length - page}개 남음)</button>` : '';
+  return t + cards + more;
+}
+function wireTable(root, rerender) {
+  root.querySelectorAll('[data-raw]').forEach(b => b.onclick = () => {
+    const box = b.closest('td, .ev-card'); const open = b.getAttribute('aria-expanded') === 'true';
+    box.querySelectorAll('.raw').forEach(x => x.remove()); b.setAttribute('aria-expanded', !open);
+    if (!open) box.insertAdjacentHTML('beforeend', rawHTML(EVENTS[+b.dataset.raw]));
+  });
+  root.querySelectorAll('[data-more]').forEach(b => b.onclick = () => rerender(+b.dataset.more));
+}
+
+// ════════════════ 화면 ════════════════
+const V = {};
+
+V.main = () => {
+  const list = evs(); const vals = byRegion(list); const br = quantBreaks(Object.values(vals));
+  const other = code => S.metric === 'alert' ? (S.year >= 2026 ? `피해 보도일 ${evs({ code, metric: 'damage' }).length}일` : '피해 보도는 2026년부터 수집') : `경보 발령일 ${evs({ code, metric: 'alert' }).length}일`;
+  const prov = SIDO_ORDER.map(s => [s, list.filter(e => REG_BY[e.code].sidoShort === s).length, s]).sort((a, b) => b[1] - a[1]);
+  const hz = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).sort((a, b) => b[1] - a[1]);
+  app.innerHTML = `
+    <p class="lead"><b>${period(S.year)}</b>, ${S.metric === 'alert' ? '기후 재해 경보가 발령된 날' : '기후 재해 피해가 보도된 날'}을 시군구별로 세었습니다${stepNote()}.</p>
+    <div class="grid-main">
+      <section class="card" aria-label="지도">
+        ${searchHTML()}
+        <div class="mapwrap" id="mw">${mapHTML('m1', vals, br)}${MAPBTNS}</div>
+        ${legendHTML(br, metricName())}
+        <p class="note">색 단계는 ${S.year}년 전국 시군구 분포를 4등분해 정했습니다. 시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.</p>
+      </section>
+      <div class="stack side tabbed" id="side">
+        <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">광역별</button><button role="tab" aria-selected="false" data-tab="1">유형별</button></div>
+        <section class="card show"><h2>광역지자체별</h2><p class="sub">시군구별 ${metricName()} 합계 · 누르면 광역 화면</p>${hbars(prov, k => link('/province/' + k))}</section>
+        <section class="card"><h2>재해 유형별</h2><p class="sub">전국 합계 · 누르면 유형 화면</p>${hbars(hz.map(([h, v]) => [h === '기타' ? '기타' : h, v, h]), k => link('/hazard/' + k))}</section>
+      </div>
+    </div>`;
+  wireMap(document.getElementById('mw'), vals, { other }); wireSearch();
+  document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
+    document.querySelectorAll('[data-tab]').forEach(x => x.setAttribute('aria-selected', x === b));
+    document.querySelectorAll('#side > .card').forEach((c, i) => c.classList.toggle('show', i === +b.dataset.tab)); });
+};
+
+V.region = ([code]) => {
+  const r = REG_BY[code];
+  if (!r) { app.innerHTML = `<div class="empty"><h2>찾을 수 없는 지역입니다</h2><p class="note">주소를 확인하거나 <a href="${link('/')}">지도에서 찾아 주세요</a>.</p></div>`; return; }
+  const aN = evs({ code, metric: 'alert' }).length, dN = evs({ code, metric: 'damage' }).length;
+  const yAlert = YEARS.map(y => evs({ code, y, metric: 'alert' }).length), yDmg = YEARS.map(y => y >= 2026 ? evs({ code, y, metric: 'damage' }).length : null);
+  const all = EVENTS.filter(e => e.code === code && e.y === S.year && (S.metric === 'alert' ? (isAlertOk(e) || e.news) : (e.news || isAlertOk(e))));
+  const fHz = S.q.get('hz') || '', fSrc = S.q.get('src') || '';
+  const hzs = HAZ.filter(h => all.some(e => e.hz === h));
+  const incheon = { '23010': '2026년 7월 행정구역 개편으로 중구는 제물포구·영종구로 바뀌었습니다. 개편 전 중구 전체에 보낸 문자는 두 구에 각각 1건으로 셉니다.', '23020': '2026년 7월 개편으로 동구는 제물포구에 합쳐졌습니다.', '23080': '2026년 7월 개편으로 서구에서 검단구가 나뉘었습니다. 개편 전 서구 전체에 보낸 문자는 서구·검단구에 각각 1건으로 셉니다.' }[code];
+  const draw = (page = 20) => {
+    const list = all.filter(e => (!fHz || e.hz === fHz) && (!fSrc || (fSrc === 'alert' ? e.alert : e.news)));
+    document.getElementById('tbl').innerHTML = list.length ? evTable(list, ['hz', 'date', 'sum', 'src'], { page }) : `<div class="empty"><b>${period(S.year)} ${r.name}에는 ${fHz || fSrc ? '조건에 맞는 ' : ''}집계된 경보·피해 보도가 없습니다.</b><p class="note">${YEARS.filter(y => y !== S.year).map(y => `<a href="${link('/region/' + code, { year: y })}">${y}년 보기</a>`).join(' · ')}</p></div>`;
+    document.getElementById('cnt').textContent = `${list.length}건`;
+    wireTable(document.getElementById('tbl'), draw);
+  };
+  const dmgOff = S.year < 2026;
+  app.innerHTML = `
+    <div class="crumb"><a href="${link('/')}">← 지도로</a><button class="btn ghost" id="copy">링크 복사</button></div>
+    <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}<span class="cap">${period(S.year)}${stepNote()}</span></h1>
+    <div class="kpis">
+      <div class="kpi ${S.metric === 'alert' ? 'on' : ''}"><div class="k"><span class="key-bar"></span>경보 발령일</div><div class="n">${aN}<small>일</small></div><div class="d">재난문자가 1통 이상 온 날 × 유형</div></div>
+      ${dmgOff ? `<div class="kpi off"><div class="k"><span class="key-dot"></span>피해 보도일</div><div class="n">2026년부터 수집</div></div>`
+        : `<div class="kpi ${S.metric === 'damage' ? 'on' : ''}"><div class="k"><span class="key-dot"></span>피해 보도일</div><div class="n">${dN}<small>일</small></div><div class="d">실제 피해 기사가 1건 이상 있는 날 × 유형</div></div>`}
+      <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">연도별 경보 발령일 · ${r.sidoShort} 추이 보기 →</div>
+        <div class="chart">${colChart({ cats: YEARS.map(y => isPartial(y) ? `${y}*` : y), alert: yAlert, damage: yDmg, partialIdx: 3, w: 300, h: 96, small: true, tipFn: i => `${YEARS[i]}: 경보 ${yAlert[i]}일${yDmg[i] != null ? `, 피해 보도 ${yDmg[i]}일` : ''}` })}</div>
+        <div class="d">* ${NOW.m}월 ${NOW.d}일까지</div></a>
+    </div>
+    ${incheon ? `<p class="note box">ⓘ ${incheon} 지도 경계는 개편 전 기준입니다. <a href="${link('/about')}#reassign">재배분 규칙</a></p><br>` : ''}
+    <div class="filters">
+      <label>유형 <select class="ctl" id="fHz"><option value="">전체</option>${hzs.map(h => `<option ${h === fHz ? 'selected' : ''}>${h}</option>`).join('')}</select></label>
+      <label>출처 <select class="ctl" id="fSrc"><option value="">전체</option><option value="alert" ${fSrc === 'alert' ? 'selected' : ''}>문자 있는 사건</option><option value="news" ${fSrc === 'news' ? 'selected' : ''} ${dmgOff ? 'disabled' : ''}>기사 있는 사건</option></select></label>
+      <span class="count">최신순 · <span id="cnt"></span></span>
+    </div>
+    ${S.step === 'urgent' ? `<p class="note">긴급 이상 문자만 보는 중입니다. 안전안내 문자만 있는 날은 빠졌습니다. <a href="${link('/region/' + code, { step: 'all' })}">전체 단계 보기</a></p>` : ''}
+    <div id="tbl"></div>`;
+  draw();
+  const upd = () => go('/region/' + code, { hz: document.getElementById('fHz').value, src: document.getElementById('fSrc').value });
+  document.getElementById('fHz').onchange = upd; document.getElementById('fSrc').onchange = upd;
+  document.getElementById('copy').onclick = () => { navigator.clipboard && navigator.clipboard.writeText(location.href).catch(() => {}); toast('링크를 복사했습니다'); };
+};
+
+V.province = ([sido]) => {
+  if (!SIDO_ORDER.includes(sido)) sido = '충남';
+  const list = evs({ sido }); const regs = REG.filter(r => r.sidoShort === sido);
+  const fHz = S.q.get('hz') || '', fReg = S.q.get('r') || '';
+  const reps = PROV_REPORTS.filter(p => p.sido === sido && p.y === S.year);
+  const regRows = regs.map(r => [r.name, list.filter(e => e.code === r.code).length, r.code]).sort((a, b) => b[1] - a[1]);
+  const hzRows = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
+  const draw = (page = 20) => { const l = list.filter(e => (!fHz || e.hz === fHz) && (!fReg || e.code === fReg));
+    document.getElementById('tbl').innerHTML = l.length ? evTable(l, ['region', 'hz', 'date', 'sum', 'src'], { page }) : `<div class="empty">조건에 맞는 사건이 없습니다.</div>`;
+    document.getElementById('cnt').textContent = `${l.length}건`; wireTable(document.getElementById('tbl'), draw); };
+  app.innerHTML = `
+    <div class="crumb"><a href="${link('/')}">← 지도로</a><label class="filters" style="margin:0">광역 <select class="ctl" id="pSel">${SIDO_ORDER.map(s => `<option ${s === sido ? 'selected' : ''}>${s}</option>`).join('')}</select></label></div>
+    <h1 class="title">${SIDO_FULL[sido]}<span class="cap">${period(S.year)} · ${metricName()} 시군구 합계 <b>${list.length}</b>일${stepNote()}</span></h1>
+    ${sido === '세종' ? `<p class="note box">세종특별자치시는 시 전체가 한 구역입니다. <a href="${link('/region/29010')}">세종시 상세 보기 →</a></p><br>` : ''}
+    <div class="two">
+      ${sido === '세종' ? '' : `<section class="card"><h2>시군구별</h2><p class="sub">누르면 시군구 상세</p>${hbars(regRows, k => link('/region/' + k), { wide: true })}</section>`}
+      <section class="card"><h2>재해 유형별</h2><p class="sub">누르면 아래 목록을 그 유형으로 좁힘</p>${hbars(hzRows, k => link('/province/' + sido, { hz: k === fHz ? '' : k }), { onCls: fHz })}</section>
+    </div>
+    ${S.year >= 2026 ? `<details class="prov card" ${S.metric === 'damage' ? 'open' : ''}><summary>시도 단위 보도 ${reps.length}건</summary>
+      <p class="note">특정 시군구를 지목하지 않은 피해 보도입니다. 엉뚱한 동네에 찍히지 않도록 지도와 시군구 집계에는 넣지 않았습니다. <a href="${link('/about')}#province">자세히</a></p>
+      ${reps.length ? `<ul>${reps.map(p => `<li><span class="date">${p.m}월 ${p.d}일</span><b>${p.hz}</b><span style="flex:1">${p.title} <span class="rel">${p.press}</span></span><a class="chip news" href="#" onclick="return false">기사 ↗</a></li>`).join('')}</ul>` : '<p class="note">올해 시도 단위 보도가 없습니다.</p>'}</details>` : ''}
+    <h2 style="font-size:18px;margin:6px 0 4px">사건 목록</h2>
+    <div class="filters">
+      <label>유형 <select class="ctl" id="fHz"><option value="">전체</option>${hzRows.map(([h]) => `<option ${h === fHz ? 'selected' : ''}>${h}</option>`).join('')}</select></label>
+      ${sido === '세종' ? '' : `<label>시군구 <select class="ctl" id="fReg"><option value="">전체</option>${regs.map(r => `<option value="${r.code}" ${r.code === fReg ? 'selected' : ''}>${r.name}</option>`).join('')}</select></label>`}
+      <span class="count">최신순 · <span id="cnt"></span></span></div>
+    <div id="tbl"></div>`;
+  draw();
+  document.getElementById('pSel').onchange = e => go('/province/' + e.target.value);
+  const upd = () => go('/province/' + sido, { hz: document.getElementById('fHz').value, r: (document.getElementById('fReg') || {}).value || '' });
+  document.getElementById('fHz').onchange = upd; const fr = document.getElementById('fReg'); if (fr) fr.onchange = upd;
+};
+
+V.hazard = ([hz]) => {
+  if (!HAZ.includes(hz)) hz = '호우';
+  const list = evs({ hz }); const vals = byRegion(list); const br = quantBreaks(Object.values(vals));
+  const fS = S.q.get('sido') || '';
+  const months = Array.from({ length: 12 }, (_, i) => list.filter(e => e.m === i + 1).length);
+  const draw = (page = 20) => { const l = list.filter(e => !fS || REG_BY[e.code].sidoShort === fS);
+    document.getElementById('tbl').innerHTML = l.length ? evTable(l, ['sido', 'region', 'date', 'sum', 'src'], { page }) : `<div class="empty">조건에 맞는 사건이 없습니다.</div>`;
+    document.getElementById('cnt').textContent = `${l.length}건`; wireTable(document.getElementById('tbl'), draw); };
+  app.innerHTML = `
+    <div class="crumb"><a href="${link('/')}">← 지도로</a><label class="filters" style="margin:0">유형 <select class="ctl" id="hSel">${HAZ.map(h => `<option ${h === hz ? 'selected' : ''}>${h}</option>`).join('')}</select></label></div>
+    <h1 class="title">${hz}${HAZ_NOTE[hz] ? ` <span style="font-size:16px;font-weight:700">(${HAZ_NOTE[hz]})</span>` : ''}<span class="cap">${period(S.year)} · ${metricName()} 시군구 합계 <b>${list.length}</b>일${stepNote()}</span></h1>
+    <div class="grid-main" style="margin-bottom:16px">
+      <section class="card"><h2>${hz}만 본 지도</h2><p class="sub">색 단계는 ${hz} 기준으로 다시 나눴습니다</p>
+        <div class="mapwrap" id="mw">${mapHTML('m2', vals, br)}${MAPBTNS}</div>${legendHTML(br, metricName())}</section>
+      <section class="card"><h2>월별 분포</h2><p class="sub">${period(S.year)} · ${metricName()}</p>
+        <div class="chart">${colChart({ cats: months.map((_, i) => `${i + 1}월`), alert: months, w: 420, h: 240, labels: true, tipFn: i => `${i + 1}월: ${months[i]}일` })}</div></section>
+    </div>
+    <div class="filters"><label>광역 <select class="ctl" id="fS"><option value="">전체</option>${SIDO_ORDER.map(s => `<option ${s === fS ? 'selected' : ''}>${s}</option>`).join('')}</select></label><span class="count">최신순 · <span id="cnt"></span></span></div>
+    <div id="tbl"></div>`;
+  draw(); wireMap(document.getElementById('mw'), vals);
+  document.getElementById('hSel').onchange = e => go('/hazard/' + e.target.value);
+  document.getElementById('fS').onchange = e => go('/hazard/' + hz, { sido: e.target.value });
+};
+
+V.trend = () => {
+  const hz = S.q.get('hazard') || '', pv = S.q.get('province') || '', ytd = S.q.get('compare') === 'ytd';
+  const base = { hz: hz || undefined, sido: pv || undefined, ytd };
+  const A = YEARS.map(y => evs({ ...base, y, metric: 'alert' }).length);
+  const D = YEARS.map(y => y >= 2026 ? evs({ ...base, y, metric: 'damage' }).length : null);
+  const cats = YEARS.map(y => isPartial(y) && !ytd ? `${y} (~${NOW.m}.${NOW.d})` : `${y}`);
+  const per = HAZ.map(h => YEARS.map(y => evs({ hz: h, sido: pv || undefined, y, metric: 'alert', ytd }).length));
+  const smMax = Math.max(...per.flat());
+  app.innerHTML = `
+    <h1 class="title">연도별 추이<span class="cap">${pv ? SIDO_FULL[pv] : '전국'} · ${hz || '전체 유형'} · ${ytd ? `해마다 1월 1일 ~ ${NOW.m}월 ${NOW.d}일만 비교` : '연도 전체'}${S.step === 'urgent' ? ' · 긴급 이상 문자만' : ''}</span></h1>
+    <div class="filters">
+      <label>유형 <select class="ctl" id="tHz"><option value="">전체</option>${HAZ.map(h => `<option ${h === hz ? 'selected' : ''}>${h}</option>`).join('')}</select></label>
+      <label>광역 <select class="ctl" id="tPv"><option value="">전국</option>${SIDO_ORDER.map(s => `<option ${s === pv ? 'selected' : ''}>${s}</option>`).join('')}</select></label>
+      <div class="seg" role="group" aria-label="비교 기간"><button data-cmp="" aria-pressed="${!ytd}">연도 전체</button><button data-cmp="ytd" aria-pressed="${ytd}">1월 1일~${NOW.m}월 ${NOW.d}일끼리</button></div>
+    </div>
+    <section class="card" style="margin-bottom:16px">
+      ${chartLegend(true)}
+      <div class="chart">${colChart({ cats, alert: A, damage: D, partialIdx: ytd ? -1 : 3, w: 720, h: 300, tipFn: i => `${YEARS[i]}: 경보 발령일 ${A[i]}일${D[i] != null ? `, 피해 보도일 ${D[i]}일` : ''}` })}</div>
+      ${ytd ? '' : `<p class="note">2026년은 ${NOW.m}월 ${NOW.d}일까지 센 부분 연도라 연한 막대로 표시했습니다. 앞선 해와 같은 기간끼리 보려면 '1월 1일~${NOW.m}월 ${NOW.d}일끼리'를 누르세요.</p>`}
+      <p class="note box" style="margin-top:8px">ⓘ 피해 보도는 2026년부터 수집해 그 전 해에는 점이 없습니다. 경보 발령일과 피해 보도일은 다른 기준이라 서로 더하지 않습니다.<br>ⓘ 재난문자 발송 체계가 해마다 달라졌을 수 있어 경보 발령일의 변화가 모두 기후 변화 때문은 아닙니다. <a href="${link('/about')}#limits">자세히</a></p>
+    </section>
+    <h2 style="font-size:18px;margin-bottom:2px">유형별로 나눠 보기</h2>
+    <p class="note" style="margin-bottom:10px">경보 발령일 · 모든 칸이 같은 세로 눈금(최대 ${smMax}일)이라 유형끼리 크기를 비교할 수 있습니다. 누르면 위 그래프가 그 유형으로 바뀝니다.</p>
+    <div class="sm-grid">${HAZ.map((h, i) => `<button class="sm ${h === hz ? 'on' : ''}" data-hz="${h}" aria-label="${h}: ${YEARS.map((y, j) => `${y}년 ${per[i][j]}일`).join(', ')}"><h3>${h}<span>${per[i][3]}일</span></h3>${colChart({ cats: YEARS.map(y => `'${String(y).slice(2)}`), alert: per[i], partialIdx: ytd ? -1 : 3, w: 200, h: 80, small: true, yMax: smMax })}</button>`).join('')}</div>`;
+  document.getElementById('tHz').onchange = e => go('/trend', { ...keep(), hazard: e.target.value });
+  document.getElementById('tPv').onchange = e => go('/trend', { ...keep(), province: e.target.value });
+  document.querySelectorAll('[data-cmp]').forEach(b => b.onclick = () => go('/trend', { ...keep(), compare: b.dataset.cmp }));
+  document.querySelectorAll('[data-hz]').forEach(b => b.onclick = () => { go('/trend', { ...keep(), hazard: b.dataset.hz === hz ? '' : b.dataset.hz }); });
+};
+
+V.about = () => {
+  app.innerHTML = `<article class="doc">
+    <h1>집계 기준 안내</h1>
+    <nav class="toc" aria-label="목차"><ol>
+      <li><a href="${link('/about')}#count">이 지도가 세는 것</a></li><li><a href="${link('/about')}#metrics">경보 발령일과 피해 보도일</a></li><li><a href="${link('/about')}#period">수집 기간</a></li>
+      <li><a href="${link('/about')}#multi">여러 시군구·시도 전체 문자 세는 법</a></li><li><a href="${link('/about')}#province">시도 단위 보도를 지도에 넣지 않는 이유</a></li>
+      <li><a href="${link('/about')}#reassign">행정구역 변경과 재배분</a></li><li><a href="${link('/about')}#limits">한계와 오류 제보</a></li><li><a href="${link('/about')}#source">데이터 출처와 이용 조건</a></li></ol></nav>
+    <h2 id="count">1. 이 지도가 세는 것</h2>
+    <p>사건 하나는 <b>(시군구, 날짜, 재해 유형)</b>입니다. 같은 날 같은 시군구에 호우 문자가 3통 와도 1건으로 셉니다. 여러 날 이어진 재해는 날마다 1건씩 셉니다.</p>
+    <h2 id="metrics">2. 경보 발령일과 피해 보도일</h2>
+    <table><tr><th></th><th>경보 발령일</th><th>피해 보도일</th></tr><tr><td>원천</td><td>행정안전부 긴급재난문자</td><td>네이버 뉴스 검색 + 자동 판정</td></tr><tr><td>뜻</td><td>위험을 알린 날</td><td>실제 피해가 보도된 날</td></tr><tr><td>기간</td><td>2023년부터</td><td>2026년부터</td></tr></table>
+    <p>같은 시군구·유형의 문자와 기사가 하루 차이 안에 있으면 한 사건으로 묶고, 목록에 한 줄로 보여줍니다.</p>
+    <h2 id="period">3. 수집 기간</h2><p>재난문자는 2023년 1월부터, 뉴스는 2026년 1월부터입니다. 2026년 1월부터 서비스 시작 전까지의 기사는 나중에 모아 넣은 것이라 일부 빠졌을 수 있습니다.</p>
+    <h2 id="multi">4. 여러 시군구·시도 전체 문자 세는 법</h2><p>한 문자가 여러 시군구에 갔으면 시군구마다 1건으로 셉니다. "경기도 전체"처럼 시도 전체에 간 문자는 그 시도의 모든 시군구에 1건씩 셉니다. 그래서 광역 막대의 숫자는 시군구별 합계입니다.</p>
+    <h2 id="province">5. 시도 단위 보도를 지도에 넣지 않는 이유</h2><p>"충남 곳곳 호우 피해"처럼 시군구를 지목하지 않은 기사는 어느 동네의 일인지 알 수 없습니다. 엉뚱한 동네에 사건이 찍히지 않도록 지도에는 넣지 않고, 광역 화면의 '시도 단위 보도'에 따로 보여줍니다.</p>
+    <h2 id="reassign">6. 행정구역 변경과 재배분</h2>
+    <p>모든 숫자는 2026년 12월 현재 행정구역 기준입니다. 2026년 7월 인천 개편 전에 보낸 문자는 다음처럼 나눕니다.</p>
+    <table><tr><th>개편 전</th><th>배정되는 곳</th></tr><tr><td>중구 전체</td><td>제물포구, 영종구에 각 1건</td></tr><tr><td>동구 전체</td><td>제물포구</td></tr><tr><td>서구 전체</td><td>서구, 검단구에 각 1건</td></tr></table>
+    <p>강원특별자치도(2023.6), 전북특별자치도(2024.1)는 이름만 바뀌었고, 군위군은 2023년 7월 대구광역시로 옮겨졌습니다.</p>
+    <h2 id="limits">7. 한계와 오류 제보</h2><ul><li>언론이 많이 다룬 지역일수록 피해 보도일이 많게 나올 수 있습니다.</li><li>재난문자 발송 기준과 기관이 해마다 달라졌을 수 있습니다.</li><li>기사 판정은 자동으로 하므로 틀릴 수 있습니다. 틀린 곳은 이메일로 알려 주세요.</li></ul>
+    <h2 id="source">8. 데이터 출처와 이용 조건</h2><p>행정안전부 긴급재난문자(공공누리 제1유형, 원문을 바꾸지 않고 표시) · 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World.</p>
+  </article>`;
+};
+
+// ════════════════ 라우터 ════════════════
+const app = document.getElementById('app');
+function render() {
+  const parts = parse(); const route = parts[0] || 'main'; const view = V[route] || V.main;
+  renderTop(V[route] ? route : 'main');
+  view(parts.slice(1));
+  const anchor = location.hash.split('#')[2]; if (anchor) { const el = document.getElementById(anchor); el && el.scrollIntoView(); } else window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', render); render();
+</script>
+</body>
+</html>
