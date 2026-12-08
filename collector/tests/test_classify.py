@@ -107,7 +107,9 @@ class FakeClient:
         msg = SimpleNamespace(stop_reason=stop_reason, model='fake-model', stop_details=None,
                               content=[SimpleNamespace(type='text', text=json.dumps(payload, ensure_ascii=False))])
         self.calls = []
-        self.beta = SimpleNamespace(messages=SimpleNamespace(create=lambda **kw: self.calls.append(kw) or msg))
+        create = lambda **kw: self.calls.append(kw) or msg
+        self.messages = SimpleNamespace(create=create)
+        self.beta = SimpleNamespace(messages=SimpleNamespace(create=create))
 
 
 ITEM = {'title': '경북 <b>호우</b> 피해…문경·의성 주택 침수', 'pubDate': PUB, 'originallink': 'https://example.com/a',
@@ -135,9 +137,13 @@ def test_llm_regions_are_validated(gaz):
 
 def test_llm_request_shape(gaz):
     fc = FakeClient(llm_payload())
-    classify(ITEM, gaz, client=fc)
+    classify(ITEM, gaz, client=fc)                       # 기본 모델(Haiku): fallbacks 없음
     kw = fc.calls[0]
+    assert kw['model'] == 'claude-haiku-5-5'
     assert kw['output_config']['format']['type'] == 'json_schema'
+    assert 'fallbacks' not in kw
+    classify(ITEM, gaz, client=fc, model='claude-opus-5-5')
+    kw = fc.calls[1]
     assert kw['fallbacks'] == 'default' and 'server-side-fallback-2026-07-01' in kw['betas']
 
 

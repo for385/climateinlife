@@ -22,7 +22,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument('--rules-only', action='store_true', help='LLM 없이 규칙만')
     ap.add_argument('--strict', action='store_true', help='소급 수집용 엄격 규칙')
     ap.add_argument('--only-damage', action='store_true', help='실제 피해 기사만 출력')
-    ap.add_argument('--model', default=None, help='LLM 모델 ID(기본: CLIMATE_LLM_MODEL 또는 claude-opus-5-5)')
+    ap.add_argument('--model', default=None, help='LLM 모델 ID(기본: CLIMATE_LLM_MODEL 또는 claude-haiku-5-5)')
     args = ap.parse_args(argv)
 
     client = None

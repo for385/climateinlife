@@ -16,7 +16,9 @@ from .rules import HAZARDS
 
 log = logging.getLogger(__name__)
 
-DEFAULT_MODEL = os.environ.get('CLIMATE_LLM_MODEL', 'claude-opus-5-5')
+DEFAULT_MODEL = os.environ.get('CLIMATE_LLM_MODEL', 'claude-haiku-5-5')   # 설계서: 경량 모델, 최소 비용
+# 서버 측 거절 대체(fallbacks)를 받는 모델. Haiku는 받지 않으므로 거절되면 규칙 판정으로 돌아간다.
+FALLBACK_MODELS = ('claude-opus-5-5', 'claude-sonnet-5-5', 'claude-fable-5-2', 'claude-opus-5')
 EFFORT = os.environ.get('CLIMATE_LLM_EFFORT', 'low')
 
 SYSTEM = """당신은 한국 기후재난 지도의 기사 분류 담당자입니다. 네이버 뉴스 검색 결과(제목, 요약, 발행일시)를 읽고 정해진 JSON으로만 답합니다.
@@ -133,12 +135,12 @@ def judge(client: anthropic.Anthropic, title: str, description: str, published: 
           model: str = DEFAULT_MODEL) -> LlmJudgment | None:
     params = build_params(title, description, published, model)
     try:
-        # 안전 분류기가 거절하면 서버가 대신 모델로 다시 돌린다(fallbacks="default").
-        message = client.beta.messages.create(
-            **params,
-            betas=['server-side-fallback-2026-07-01'],
-            fallbacks='default',
-        )
+        if model in FALLBACK_MODELS:
+            # 안전 분류기가 거절하면 서버가 대신 모델로 다시 돌린다(fallbacks="default").
+            message = client.beta.messages.create(
+                **params, betas=['server-side-fallback-2026-07-01'], fallbacks='default')
+        else:
+            message = client.messages.create(**params)
     except anthropic.RateLimitError:
         log.warning('rate limited after SDK retries; leave for next run')
         return None
