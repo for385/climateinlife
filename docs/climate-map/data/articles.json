@@ -14886,5 +14886,6286 @@
   "summary": "우박으로 농지 대규모 피해 발생, 농작물 손실 커짐",
   "method": "llm",
   "query": "폭우 피해"
+ },
+ {
+  "id": "236f4554aedd7fe3",
+  "title": "수도권도 한때 호우경보·침수주의보…곳곳서 피해 속출",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008650456&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T20:27:00+09:00",
+  "date": "2026-07-09",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": null,
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "ac577508279e6473",
+  "title": "전국 덮친 집중호우에 피해 속출…70대 남성 1명 실종",
+  "link": "https://www.wikitree.co.kr/articles/1145697",
+  "press": "위키트리",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T07:14:00+09:00",
+  "date": "2026-07-09",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수 피해가 발생하고 70대 남성이 실종됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "64167fe8da036c0a",
+  "title": "한 총리 \"호우 피해 발생 지역, 장비·인력 총투입해 응급복구 실시\"",
+  "link": "https://www.news1.kr/politics/president/6231590",
+  "press": "뉴스1",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T12:06:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주택과 도로 침수 피해가 발생해 응급복구 진행 중",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "c4aae9329649c690",
+  "title": "한 총리 “호우 피해지역 복구 위해 가용 장비·인력 총동원”",
+  "link": "http://www.segyebiz.com/newsView/20260718508499?OutUrl=naver",
+  "press": "segyebiz.com",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T15:28:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "32030"
+  ],
+  "sidos": [
+   "31",
+   "33",
+   "34"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 경기·충청·강릉 곳곳 침수 피해 발생함",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "934c3cf63700fa8f",
+  "title": "서울 종로구 삼청동 도로 지반침하‥\"새벽 호우 영향\"",
+  "link": "https://imnews.imbc.com/news/2026/society/article/6845135_36918.html",
+  "press": "MBC",
+  "published": "2026-08-16",
+  "published_at": "2026-08-16T19:51:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "새벽 호우로 도로 지반이 무너져 차로와 산책로가 통제됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "e1b08ffda5318565",
+  "title": "폭우에 삼청동 지반 침하…일부구간 한때 차량통제",
+  "link": "https://www.hankyung.com/article/2026081643761",
+  "press": "한국경제",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:34:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 지반이 무너져 일부 구간 차량 통제됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "ab417ae2c5cf830f",
+  "title": "삼청로 일부 지반 침하, 도로 통제",
+  "link": "https://www.newsis.com/view/NISI20260816_0021400839",
+  "press": "뉴시스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:57:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 도로 아래 흙이 유실되어 지반이 침하하고 도로가 통제됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "e6d56520e9ce8dba",
+  "title": "삼청로 일부 지반 침하, 도로 통제",
+  "link": "https://www.newsis.com/view/NISI20260816_0021400840",
+  "press": "뉴시스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:57:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 도로 아래 흙이 유실되어 지반 침하 및 도로 통제 발생함",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "d083bc4690ea1a6f",
+  "title": "삼청로 일부 지반 침하, 도로 통제",
+  "link": "https://www.newsis.com/view/NISI20260816_0021400842",
+  "press": "뉴시스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:57:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 도로 아래 흙이 유실되며 지반이 침하해 도로가 통제됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "4737cefe2cc981c0",
+  "title": "삼청로 일부 지반 침하, 도로 통제",
+  "link": "https://www.newsis.com/view/NISI20260816_0021400843",
+  "press": "뉴시스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:57:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 도로 아래 흙이 유실되며 지반이 침하해 도로가 통제됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "102acbc99f8a54f0",
+  "title": "삼청로 일부 지반 침하, 도로 통제",
+  "link": "https://www.newsis.com/view/NISI20260816_0021400837",
+  "press": "뉴시스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:57:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 도로 아래 흙이 유실되며 지반이 침하해 도로가 통제됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "f6c277d435b53cd1",
+  "title": "삼청로 일부 지반 침하, 도로 통제",
+  "link": "https://www.newsis.com/view/NISI20260816_0021400841",
+  "press": "뉴시스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:57:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 도로 아래 흙이 유실되며 지반이 침하해 도로 통제됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "2fac1ab3f45a00f4",
+  "title": "삼청로 일부 지반 침하, 도로 통제",
+  "link": "https://www.newsis.com/view/NISI20260816_0021400835",
+  "press": "뉴시스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:57:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 도로 아래 흙이 유실되며 지반이 침하해 도로가 통제됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "911a340cc86fd029",
+  "title": "이 대통령, 거제 등 남부 폭우에 \"피해 최소화에 역량 집중\"",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008708717&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T21:18:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "남해안 집중호우로 피해 발생, 대통령이 피해 최소화 지시함",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "fb2c231e8bf1c7db",
+  "title": "한 총리, 거제 산사태·수해 현장 점검…\"신속 복구 및 선제적 대피 지...",
+  "link": "https://www.edaily.co.kr/news/newspath.asp?newsid=02646966645548304",
+  "press": "이데일리",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T21:45:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 수해가 나 이재민이 생김",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "1ea9b3c5b2517cf2",
+  "title": "구윤철 \"경남 등에 특별재난지역 검토…9차 석유 최고가 내일 발표\"",
+  "link": "https://www.ajunews.com/view/20260820081302836",
+  "press": "ajunews.com",
+  "published": "2026-08-20",
+  "published_at": "2026-08-20T08:16:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수·파손 피해 발생, 특별재난지역 검토 중",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "867ddc4b0694b9ab",
+  "title": "구윤철 \"집중호우 피해 입은 거제·통영 등 특별재난지역 선포 검토\"",
+  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4430892",
+  "press": "einfomax.co.kr",
+  "published": "2026-08-20",
+  "published_at": "2026-08-20T08:40:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 거제·통영 일대 피해 발생, 특별재난지역 선포 검토됨",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "48671a9ff66a6aab",
+  "title": "구 부총리 \"집중호우 피해 거제·통영 특별재난지역 선포 검토\"",
+  "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148970346&call_from=naver_news",
+  "press": "korea.kr",
+  "published": "2026-08-20",
+  "published_at": "2026-08-20T16:30:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 집중호우로 거제·통영 등 경남 지역 피해 발생, 특별재난지역 선포 검토",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "0918233bee609aa5",
+  "title": "한 총리 \"민생·개혁 실질성과 내야…해결책 만드는 당정청\"",
+  "link": "http://www.yonhapnewstv.co.kr/news/AKR20260823115924tXB",
+  "press": "연합뉴스TV",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T12:00:00+09:00",
+  "date": "2026-08-23",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 거제·통영 주민 피해 발생함",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "7837752f0ebd27b4",
+  "title": "서울 곳곳 침수·강풍 피해…호우주의보 일부 해제",
+  "link": "https://www.ziksir.com/news/articleView.html?idxno=149780",
+  "press": "ziksir.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:14:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도로 침수와 가로수 쓰러짐 등 도심 곳곳 피해 발생함",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "97418b849ded6ef5",
+  "title": "거센 가을비에 서울 곳곳 비 피해···침수·행사 취소 등 잇따라",
+  "link": "https://www.khan.co.kr/article/202610181722001",
+  "press": "경향신문",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:22:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130",
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 침수와 행사 취소가 이어짐",
+  "method": "llm",
+  "query": "종로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "85b45d87272c501a",
+  "title": "경기 '영하 13도' 북극발 한파 피해 속출...한랭질환 1명·동파 3건",
+  "link": "https://www.newspim.com/news/view/20260112000079",
+  "press": "뉴스핌",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T08:45:00+09:00",
+  "date": "2026-01-12",
+  "codes": [],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "북극발 한파로 한랭질환 1명 발생, 수도계량기 동파 3건 접수됨",
+  "method": "llm",
+  "query": "종로구 대설",
+  "backfill": true
+ },
+ {
+  "id": "8abd2d0223783659",
+  "title": "경기도, 한파 열흘간 한랭질환자 45명·계량기 동파 401건",
+  "link": "https://www.newspim.com/news/view/20260128000236",
+  "press": "뉴스핌",
+  "published": "2026-01-28",
+  "published_at": "2026-01-28T09:58:00+09:00",
+  "date": "2026-01-28",
+  "codes": [],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "한파",
+   "대설"
+  ],
+  "summary": "한파 속 한랭질환자 45명 발생, 계량기 동파 401건 접수됨",
+  "method": "llm",
+  "query": "종로구 대설",
+  "backfill": true
+ },
+ {
+  "id": "96e045bcfa14aeb7",
+  "title": "서울 도심 폭우·강풍 피해 속출…도로 침수·나무 쓰러져",
+  "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1302448",
+  "press": "jeonmae.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:52:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도심 도로 침수와 나무 쓰러짐 등 피해 잇따름",
+  "method": "llm",
+  "query": "종로구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "48f749ef0d1509bb",
+  "title": "\"여보, 안 되겠는데\" 서울·경기 마비...맨손으로 배수구 뚫기도",
+  "link": "https://www.edaily.co.kr/News/Read?newsId=02837206645614232&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+  "press": "이데일리",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:54:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11",
+   "31"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도로 침수로 차량 통행이 마비되고 배수구 작업이 이어짐",
+  "method": "llm",
+  "query": "종로구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "06bd2bd7e4053810",
+  "title": "내일 아침 서울 2도…전국 대부분 한파특보",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000557100",
+  "press": "채널A",
+  "published": "2026-10-27",
+  "published_at": "2026-10-27T19:33:00+09:00",
+  "date": "2026-10-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 나무와 가로등이 쓰러지는 피해 발생함",
+  "method": "llm",
+  "query": "종로구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "9adbe59a9a89b75a",
+  "title": "이어지는 한파... 경북 한랭질환 환자·사망자 속출",
+  "link": "http://www.hidomin.com/news/articleView.html?idxno=606229",
+  "press": "hidomin.com",
+  "published": "2026-01-25",
+  "published_at": "2026-01-25T13:54:00+09:00",
+  "date": "2026-01-22",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 한랭질환 환자와 사망자가 발생함",
+  "method": "llm",
+  "query": "종로구 한파",
+  "backfill": true
+ },
+ {
+  "id": "e514ae484f435083",
+  "title": "극한 폭염에 전국 피해 속출…온열질환 급증·프로야구도 중단",
+  "link": "https://daily.hankooki.com/news/articleView.html?idxno=1393591",
+  "press": "daily.hankooki.com",
+  "published": "2026-08-06",
+  "published_at": "2026-08-06T20:28:00+09:00",
+  "date": "2026-08-06",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [
+   "26"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환자가 급증하고 프로야구 경기가 중단됨",
+  "method": "llm",
+  "query": "종로구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e1c806bd76050910",
+  "title": "지난 7일 서울 온열질환 사망자는 50·80대…길가·자택서 발견",
+  "link": "https://www.yna.co.kr/view/AKR20260809018700004?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T11:20:00+09:00",
+  "date": "2026-08-07",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환으로 50대와 80대가 숨져 누적 사망 4명으로 늘어남",
+  "method": "llm",
+  "query": "종로구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "2be77b533d0c87db",
+  "title": "서울 38도 폭염에 온열질환 사망자 2명…올해 하루 환자 최다",
+  "link": "https://www.newspim.com/news/view/20260809000046",
+  "press": "뉴스핌",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T12:42:00+09:00",
+  "date": "2026-08-02",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환 사망자 2명 발생, 하루 환자 최다 기록함",
+  "method": "llm",
+  "query": "종로구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "68f6d8da83dbac87",
+  "title": "집 안까지 덮친 '살인 폭염'…사망자 잇따라",
+  "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202608090105&t=NN",
+  "press": "wowtv.co.kr",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T13:19:00+09:00",
+  "date": "2026-08-07",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환자 발생, 사망자 2명 확인됨",
+  "method": "llm",
+  "query": "종로구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5778e9f555a898d3",
+  "title": "[그래픽] 서울 온열질환자 수 추이",
+  "link": "https://www.yna.co.kr/view/GYH20260809000200044?input=1363m",
+  "press": "연합뉴스",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T13:23:00+09:00",
+  "date": "2026-08-07",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환으로 2명이 숨짐",
+  "method": "llm",
+  "query": "종로구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "1e291be179bc447c",
+  "title": "“길가·자택서 온열질환”…서울 ‘40.2도’ 찍은 날, 2명 사망했다",
+  "link": "https://www.joongang.co.kr/article/25451895",
+  "press": "중앙일보",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T13:26:00+09:00",
+  "date": "2026-08-07",
+  "codes": [
+   "11010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환이 발생해 2명이 사망함",
+  "method": "llm",
+  "query": "종로구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "adad3cde8464fe5b",
+  "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+  "link": "https://www.yna.co.kr/view/AKR20260809027800011?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T15:00:00+09:00",
+  "date": "2026-08-07",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "서울에서 폭염으로 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "종로구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b83b762a4c4f536f",
+  "title": "서울 온열질환 50대ㆍ80대 사망",
+  "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160286528213362",
+  "press": "siminilbo.co.kr",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T15:26:00+09:00",
+  "date": "2026-08-07",
+  "codes": [
+   "11070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환으로 50대 남성과 80대 여성이 사망함",
+  "method": "llm",
+  "query": "종로구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9388b518c90d89d8",
+  "title": "뒤늦게 왔는데 갑자기 물폭탄...'도깨비 장마' 정체는?",
+  "link": "https://www.newspenguin.com/news/articleView.html?idxno=21893",
+  "press": "newspenguin.com",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T17:30:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산불 이재민 임시주택 침수와 도로 유실 발생",
+  "method": "llm",
+  "query": "종로구 산불",
+  "backfill": true
+ },
+ {
+  "id": "33e1d43a267a48f5",
+  "title": "전국 강풍·호우 피해 속출…부산 침수·강원 폭우·제주 강풍 통제",
+  "link": "https://www.edaily.co.kr/news/newspath.asp?newsid=01403846645483688",
+  "press": "이데일리",
+  "published": "2026-06-20",
+  "published_at": "2026-06-20T13:24:00+09:00",
+  "date": "2026-06-19",
+  "codes": [],
+  "sidos": [
+   "21",
+   "32",
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "호우와 강풍으로 침수, 탐방로 출입 통제 등 피해 발생함",
+  "method": "llm",
+  "query": "서울 중구 호우",
+  "backfill": true
+ },
+ {
+  "id": "309fdf53675ddddf",
+  "title": "농협, 평소엔 위기 대비…위기 땐 긴급복구",
+  "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=309466",
+  "press": "straightnews.co.kr",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T10:30:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 거제 농협과 농가에 피해 발생함",
+  "method": "llm",
+  "query": "서울 중구 호우",
+  "backfill": true
+ },
+ {
+  "id": "72f21ad30a5c5b1a",
+  "title": "[ESG리포트] 세븐일레븐, 육군 제2작전사령부에 감사 물품 전달 外",
+  "link": "https://theviewers.co.kr/View.aspx?No=4246176",
+  "press": "theviewers.co.kr",
+  "published": "2026-09-30",
+  "published_at": "2026-09-30T15:00:00+09:00",
+  "date": "2026-09-30",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 토사 피해 발생, 군 장병 투입해 복구 작업 진행 중",
+  "method": "llm",
+  "query": "서울 중구 호우",
+  "backfill": true
+ },
+ {
+  "id": "f306a408675f7620",
+  "title": "교회 첨탑에 가로수까지 ‘쾅’…태풍급 강풍에 수도권 아수라장",
+  "link": "https://www.joongang.co.kr/article/25470667",
+  "press": "중앙일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:42:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "23010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "호우"
+  ],
+  "summary": "도심 곳곳 도로 침수와 가로수 쓰러짐, 시설물 파손이 잇따라 발생함",
+  "method": "llm",
+  "query": "서울 중구 호우",
+  "backfill": true
+ },
+ {
+  "id": "c4d56698bfaaa1ad",
+  "title": "한파 속 집회서 80대 사망…집회 안전관리 공백 드러났다",
+  "link": "https://www.mt.co.kr/society/2026/01/07/2026010708170193337",
+  "press": "mt.co.kr",
+  "published": "2026-01-07",
+  "published_at": "2026-01-07T16:58:00+09:00",
+  "date": "2026-01-04",
+  "codes": [
+   "11020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파 속 옥외 집회에서 고령 참가자가 숨져 안전관리 허점이 지적됨",
+  "method": "llm",
+  "query": "서울 중구 한파",
+  "backfill": true
+ },
+ {
+  "id": "624d408515b26a3f",
+  "title": "동장군 기승에 밤사이 서울 수도 계량기 동파 피해 속출",
+  "link": "https://ilyo.co.kr/?ac=article_view&entry_id=507115",
+  "press": "ilyo.co.kr",
+  "published": "2026-01-25",
+  "published_at": "2026-01-25T11:10:00+09:00",
+  "date": "2026-01-25",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "밤사이 수도계량기 동파 피해 다수 발생",
+  "method": "llm",
+  "query": "서울 중구 한파",
+  "backfill": true
+ },
+ {
+  "id": "23215c840db64a2a",
+  "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+  "link": "https://www.yna.co.kr/view/AKR20260727146900011?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T18:00:00+09:00",
+  "date": "2026-07-27",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환 사망자 2명 추가 발생함",
+  "method": "llm",
+  "query": "서울 중구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "30c4126273166e76",
+  "title": "생명 위협하는 '극단적 폭염' 장기화 조짐…서울시, 무더위쉼터·생수 ...",
+  "link": "https://www.dailian.co.kr/news/view/1672822/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T15:55:00+09:00",
+  "date": "2026-07-30",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "서울 지역 온열질환자 144명 발생, 이 중 2명 사망함",
+  "method": "llm",
+  "query": "서울 중구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f17ede3e4e524127",
+  "title": "“한국은 절대 안 망한다” 철석같이 믿었는데…충격적 현실에 ‘발칵’...",
+  "link": "https://biz.heraldcorp.com/article/10701637?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-03-25",
+  "published_at": "2026-03-25T15:41:00+09:00",
+  "date": "2026-03-24",
+  "codes": [
+   "11030"
+  ],
+  "sidos": [
+   "24"
+  ],
+  "hazards": [
+   "호우",
+   "대설",
+   "한파"
+  ],
+  "summary": "국지성 집중호우로 침수 피해가 잇따르고 폭설·한파로 도로 곳곳 통행 불편 생김",
+  "method": "llm",
+  "query": "용산구 호우",
+  "backfill": true
+ },
+ {
+  "id": "2f74c80bb83093b0",
+  "title": "김민석, 민주당 대표 선출 뒤 첫 일정 ‘집중호우 피해’ 거제 찾아",
+  "link": "https://www.munhwa.com/article/11609982?ref=naver",
+  "press": "문화일보",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T07:06:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수 피해가 발생해 복구 현장 점검이 이뤄짐",
+  "method": "llm",
+  "query": "용산구 호우",
+  "backfill": true
+ },
+ {
+  "id": "992d6e036771592c",
+  "title": "김민석 첫 행보 거제 수해현장…“새벽부터 민생 지키는 여당”",
+  "link": "https://biz.heraldcorp.com/article/10843375?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T08:09:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수 등 수해가 난 거제 현장 방문",
+  "method": "llm",
+  "query": "용산구 호우",
+  "backfill": true
+ },
+ {
+  "id": "8dd09b0ddf41facd",
+  "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+  "link": "https://www.yna.co.kr/view/AKR20260905021600011?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-09-05",
+  "published_at": "2026-09-05T10:30:00+09:00",
+  "date": "2026-09-05",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 거제·통영 응급복구 마무리, 개인 피해 여전함",
+  "method": "llm",
+  "query": "용산구 호우",
+  "backfill": true
+ },
+ {
+  "id": "14ccf65197793554",
+  "title": "한풀 꺾인 폭염에 온열질환자 이틀 연속 20명대…누적사망 31명",
+  "link": "https://www.newsis.com/view/NISX20260811_0003744911",
+  "press": "뉴시스",
+  "published": "2026-08-11",
+  "published_at": "2026-08-11T16:51:00+09:00",
+  "date": "2026-08-11",
+  "codes": [
+   "11030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "실외 작업 중 온열질환으로 50대 작업자 사망, 누적 사망 31명",
+  "method": "llm",
+  "query": "용산구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9e8365b0aacdfb6a",
+  "title": "'여름의 악몽' 끊어라…민선 9기 첫 시험대는 폭우·폭염",
+  "link": "https://news.tf.co.kr/read/life/2339706.htm",
+  "press": "tf.co.kr",
+  "published": "2026-07-05",
+  "published_at": "2026-07-05T00:01:00+09:00",
+  "date": "2026-06-29",
+  "codes": [
+   "11190"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염특보 속 온열질환으로 사망자가 발생함",
+  "method": "llm",
+  "query": "동대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "ebada0c651518b61",
+  "title": "최동민 동대문구청장, 집중호우 현장 긴급 점검…110.5mm 폭우 속 밤샘 ...",
+  "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594991768699",
+  "press": "megaeconomy.co.kr",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T15:42:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 집중호우로 노후주택 침수 피해가 발생함",
+  "method": "llm",
+  "query": "동대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "103d789f37754bd7",
+  "title": "지역 현안부터 인재 육성까지…현장 점검·지원 정책 잇따라",
+  "link": "https://www.ekn.kr/web/view.php?key=20260114023528630",
+  "press": "ekn.kr",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T22:56:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설하우스 파손 피해 발생, 농협 현장 점검 진행됨",
+  "method": "llm",
+  "query": "동대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "87aeb704e42d7ad7",
+  "title": "가을 폭우에 서울 곳곳 침수·교통통제…市 \"저지대 방문 금지\"",
+  "link": "https://www.pressian.com/pages/articles/2026101816591660928?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:01:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "도심 저지대와 주요 도로가 침수되어 교통이 통제됨",
+  "method": "llm",
+  "query": "동대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "1c81eb36b9ade998",
+  "title": "5월인데 서울 31도…올해 첫 온열질환 사망자 발생",
+  "link": "https://biz.heraldcorp.com/article/10739288?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T18:25:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 이상고온 속 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e7f8b9d976a6350f",
+  "title": "5월 중순인데…역대 가장 이른 때에 온열질환 첫 사망자 발생(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260516050051530?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T18:31:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 중순 이른 더위로 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b0ea743a06617095",
+  "title": "이른 더위에 올여름 온열질환 첫 사망자 발생…역대 가장 빨라",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/05/16/2026051690178.html",
+  "press": "TV조선",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T18:41:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 더위로 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "26f6317ed044911a",
+  "title": "올여름 온열질환 첫 사망자 발생..역대 가장 일러",
+  "link": "https://www.ajunews.com/view/20260516183926167",
+  "press": "ajunews.com",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T18:48:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 추정 사망자 첫 발생, 역대 가장 이른 시기",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "854499102bc804d2",
+  "title": "‘갑툭튀’ 무더위…5월 중순에 온열질환 사망자 발생",
+  "link": "https://www.sedaily.com/article/20044859?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T18:53:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 중순 이른 무더위로 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "4f1e744fca619be9",
+  "title": "서울 31.3도에 첫 온열질환 사망…5월 중순부터 폭염 경고등",
+  "link": "https://www.g-enews.com/view.php?ud=202605161845329793112616b072_1",
+  "press": "g-enews.com",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T18:56:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 남성이 온열질환으로 사망함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "feeaf6bdb1c9af54",
+  "title": "5월 중순인데…올해 온열질환 첫 사망자 발생",
+  "link": "https://www.etoday.co.kr/news/view/2585134",
+  "press": "etoday.co.kr",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T18:58:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5a5db517f98508b6",
+  "title": "이른 무더위에 올여름 온열질환 첫 사망자…역대 가장 일러",
+  "link": "https://www.news1.kr/bio/welfare-medical/6168865",
+  "press": "뉴스1",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T19:04:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 더위로 80대 남성이 온열질환으로 숨져 올여름 첫 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f4bf475bc53c8bef",
+  "title": "‘한낮 31도’ 서울서 올해 첫 온열 질환 사망자 발생…역대 가장 일러",
+  "link": "https://www.hani.co.kr/arti/society/society_general/1258981.html",
+  "press": "한겨레",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T19:08:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "한낮 기온 상승으로 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "6968c39d605bc29d",
+  "title": "올해 온열질환 첫 사망자 발생...이른 무더위로 역대 가장 일러",
+  "link": "https://www.dailian.co.kr/news/view/1645119/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T19:12:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 무더위로 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "507228ac59608305",
+  "title": "5월인데 온열질환 사망자 발생…역대 가장 이른 첫 사망",
+  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000035504",
+  "press": "전남일보",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T19:49:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 이른 더위로 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "eee17123b75d6bde",
+  "title": "올해 첫 온열질환 사망자 발생…감시체계 이래 가장 빨라",
+  "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1256928",
+  "press": "jeonmae.co.kr",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T19:54:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "올해 첫 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "124097b0b4a52179",
+  "title": "때 이른 31도 더위에 80대 숨져…역대 가장 빠른 온열질환 사망",
+  "link": "https://www.segye.com/newsView/20260516505636?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T20:02:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "때 이른 폭염에 80대 온열질환 사망 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5ebec5939dc86b23",
+  "title": "5월 중순인데 온열질환 첫 사망자 발생…무리한 야외활동 피해야",
+  "link": "https://www.mk.co.kr/article/12050079",
+  "press": "매일경제",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T20:12:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "a7737cadc8b2fb8a",
+  "title": "5월 불볕더위에 첫 온열질환 사망자 발생…역대 가장 이른 기록",
+  "link": "https://www.kyeonggi.com/article/20260516580212",
+  "press": "kyeonggi.com",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T20:29:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 폭염으로 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5fa1ed1fdb06e48c",
+  "title": "5월 폭염에 첫 온열질환 사망자… 역대 가장 빨랐다",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3401309",
+  "press": "newscj.com",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T21:02:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 폭염으로 온열질환 사망 추정 사례 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "225dcbf79020003d",
+  "title": "때 이른 무더위에 '역대 가장 이른' 온열질환 사망자 발생..서울 80대 남...",
+  "link": "https://www.ikbc.co.kr/article/view/kbc202605160042",
+  "press": "ikbc.co.kr",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T21:55:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "때 이른 폭염으로 서울에서 80대 남성 온열질환 사망함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "d04d48b5982c1790",
+  "title": "아직 5월인데...올해 첫 온열질환 사망자 발생",
+  "link": "https://www.ytn.co.kr/_ln/0103_202605162243118215",
+  "press": "YTN",
+  "published": "2026-05-16",
+  "published_at": "2026-05-16T22:43:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "길가에서 80대 남성이 더위로 쓰러져 숨져 온열질환 사망 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "107146e663dee79e",
+  "title": "아직 5월인데...올해 첫 온열질환 사망자 발생",
+  "link": "https://www.ytn.co.kr/_ln/0103_202605170212375982",
+  "press": "YTN",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T02:12:00+09:00",
+  "date": "2026-05-17",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "올해 첫 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5816a202acf59f50",
+  "title": "역대 가장 이른 온열 질환 사망자 발생…“5월 중순인데”",
+  "link": "https://biz.chosun.com/topics/topics_social/2026/05/17/ZHY57MPQQVBSVAUHZRWB24SIYI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+  "press": "조선일보",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T10:18:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 남성이 온열질환으로 사망함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "8b4c1da412c0c36a",
+  "title": "한여름도 아닌데 벌써... 역대 가장 이른 시점에 전해진 안타까운 소식",
+  "link": "https://www.wikitree.co.kr/articles/1136906",
+  "press": "위키트리",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T13:38:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 중순 이른 더위로 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "bf087956c15ab741",
+  "title": "서울 31도 이른 무더위에…역대 가장 빠른 온열질환 사망자 발생",
+  "link": "https://www.donga.com/news/Society/article/all/20260517/133936584/1",
+  "press": "동아일보",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T13:51:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 남성이 온열질환으로 숨져 올해 가장 이른 온열질환 사망 사례로 기록됨",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b60c0c7b3809b120",
+  "title": "온열질환 감시 첫날부터 사망자 발생… 18일에도 온열질환자 나올 전망",
+  "link": "https://www.chosun.com/national/welfare-medical/2026/05/17/3LIAWIJPTNGS5CN3AWLKUMOS74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T14:23:00+09:00",
+  "date": "2026-05-17",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 사망자 발생함, 폭염 피해 이어질 것으로 보임",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "7140db01a78e5c2a",
+  "title": "‘5월 무더위’에 온열질환자 속출…사망자 발생, 역대 가장 빨라",
+  "link": "https://www.joongang.co.kr/article/25428959",
+  "press": "중앙일보",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T14:37:00+09:00",
+  "date": "2026-05-17",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 남성이 온열질환으로 사망함, 5월 무더위에 온열질환자 속출",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "bdb54ac3866c12d8",
+  "title": "무더위에 전국 온열질환자 속출...이틀 동안 26명",
+  "link": "https://www.ytn.co.kr/_ln/0103_202605171806575171",
+  "press": "YTN",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T18:06:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이틀간 온열질환자 26명 발생, 80대 남성 온열질환 사망",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "248c985c88f8b58c",
+  "title": "이른 무더위 전국 온열질환자 속출…이틀 동안 26명 발생",
+  "link": "https://www.news1.kr/bio/welfare-medical/6169326",
+  "press": "뉴스1",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T18:11:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 더위로 온열질환자 발생, 80대 남성 사망",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "0a37fd6697ff030f",
+  "title": "온열질환 사망자 올해 첫 발생…때이른 폭염에 역대 가장 빨라",
+  "link": "https://www.hankyung.com/article/2026051719171",
+  "press": "한국경제",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T18:30:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "때이른 폭염으로 80대 남성이 온열질환으로 사망함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "6510c063eb408439",
+  "title": "‘5월 폭염’에 때 이른 온열질환 비상",
+  "link": "https://www.segye.com/newsView/20260517508776?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T19:09:00+09:00",
+  "date": "2026-05-17",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "때 이른 더위로 80대 남성 온열질환 사망 발생",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "7e65860ab19eef87",
+  "title": "이른 무더위에 온열질환자 잇달아 발생…이틀간 26명",
+  "link": "https://www.newsis.com/view/NISX20260517_0003633062",
+  "press": "뉴시스",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T21:45:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 무더위로 온열질환 환자 발생, 80대 남성 사망",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "bd6e7abc569f56f4",
+  "title": "[박근종 칼럼] 때 이른 폭염에 역대 가장 빠른 사망자 발생, 온열질환 예...",
+  "link": "https://www.mhns.co.kr/news/articleView.html?idxno=747689",
+  "press": "mhns.co.kr",
+  "published": "2026-05-17",
+  "published_at": "2026-05-17T23:50:00+09:00",
+  "date": "2026-05-17",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "서울 동대문구에서 온열질환 추정 사망자가 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "dbf4159f69cc03a7",
+  "title": "5월 불볕더위… 온열질환자 감시 첫날 사망자 나왔다",
+  "link": "https://www.chosun.com/national/transport-environment/2026/05/18/NVDGOYV3QRGQTFY7E6236OK3AU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T00:46:00+09:00",
+  "date": "2026-05-17",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 무더위로 80대 남성이 온열질환으로 숨짐",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9f91245ff8299af0",
+  "title": "‘5월 무더위’에 온열질환 사망자 가장 일찍 나와",
+  "link": "https://www.donga.com/news/Society/article/all/20260518/133940191/2",
+  "press": "동아일보",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T04:31:00+09:00",
+  "date": "2026-05-18",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 남성이 열사병으로 숨져 올해 온열질환 사망이 처음 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "d92b7a14db874adc",
+  "title": "역대 가장 이른 온열질환 사망...5월 중순 이례적 폭염에 비상",
+  "link": "https://www.hinews.co.kr/view.php?ud=202605181233208699dacadeb388_48",
+  "press": "hinews.co.kr",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T12:40:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 폭염으로 80대 남성 온열질환 사망 발생",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "97478b8638db719c",
+  "title": "이른 폭염, 주의해야 할 점은? / 온열질환 사망자 가장 이르게 나타나",
+  "link": "http://topclass.chosun.com/news/articleView.html?idxno=36260",
+  "press": "조선일보",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T13:30:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 남성이 열사병으로 쓰러져 숨짐",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "d702c4d19eb98ddb",
+  "title": "이른 5월 더위에 온열질환 첫 사망자 발생… 역대 최단 기록",
+  "link": "https://www.sisaweek.com/news/articleView.html?idxno=235567",
+  "press": "sisaweek.com",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T15:12:00+09:00",
+  "date": "2026-05-18",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 5월 더위로 온열질환 사망자 1명 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9a019bab4ff81b4e",
+  "title": "[헬스톡톡] 이른 무더위에 올해 첫 온열질환 사망자 발생...폭염에 건강...",
+  "link": "http://www.sisacast.kr/news/articleView.html?idxno=95962",
+  "press": "sisacast.kr",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T15:42:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 무더위로 올해 첫 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "dbc47b59d6cea708",
+  "title": "“5월인데 벌써 사망자” 역대급 초여름 폭염에 온열질환 비상",
+  "link": "https://sports.donga.com/region/article/all/20260518/133944002/1",
+  "press": "동아일보",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T15:48:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 중순 폭염으로 80대 남성 온열질환 사망 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "3220229c38ce4727",
+  "title": "\"폭염에 어지럽고 구토까지?\"…의식 흐려지면 '열사병' 의심",
+  "link": "https://www.news1.kr/bio/welfare-medical/6170395",
+  "press": "뉴스1",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T16:47:00+09:00",
+  "date": "2026-05-16",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 남성이 온열질환으로 사망함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "2288e3bee509dd0e",
+  "title": "\"덥다 더워\" 전국에 온열질환자 속출…사흘간 57명에 달해",
+  "link": "https://www.news1.kr/bio/welfare-medical/6170428",
+  "press": "뉴스1",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T16:52:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환으로 80대 남성 사망, 사흘간 57명 환자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e0bbb604830ea7b6",
+  "title": "5월에 벌써 찜통더위…전국 온열질환자 ‘속출’",
+  "link": "https://www.dailian.co.kr/news/view/1645733/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-05-18",
+  "published_at": "2026-05-18T17:54:00+09:00",
+  "date": "2026-05-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환자 10명 발생, 80대 남성 사망",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e646d8f39818ed4c",
+  "title": "5월인데 30도 훌쩍…경기도 온열질환자 15명 발생 '전국 최다'",
+  "link": "https://www.kyeonggi.com/article/20260519580123",
+  "press": "kyeonggi.com",
+  "published": "2026-05-19",
+  "published_at": "2026-05-19T11:21:00+09:00",
+  "date": "2026-05-19",
+  "codes": [],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "5월 고온으로 경기도 온열질환자 15명 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "36cb316f9708bea7",
+  "title": "불볕더위에 온열질환자 나흘간 69명…전년보다 4배↑",
+  "link": "https://www.newsis.com/view/NISX20260519_0003636027",
+  "press": "뉴시스",
+  "published": "2026-05-19",
+  "published_at": "2026-05-19T16:24:00+09:00",
+  "date": "2026-05-19",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환자 나흘간 69명 발생, 80대 남성 사망",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "7acfe1f860972651",
+  "title": "“아직 5월인데”…온열질환자 급증, 지난해보다 4배 넘었다",
+  "link": "http://www.segyebiz.com/newsView/20260519515179?OutUrl=naver",
+  "press": "segyebiz.com",
+  "published": "2026-05-19",
+  "published_at": "2026-05-19T16:48:00+09:00",
+  "date": "2026-05-19",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "이른 더위로 온열질환 사망자 발생, 응급실 환자 급증함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "458ad2c9fac0a98c",
+  "title": "연휴에 온열질환자 32명 추가…11일 만에 100명 넘어",
+  "link": "https://www.newsis.com/view/NISX20260526_0003644518",
+  "press": "뉴시스",
+  "published": "2026-05-26",
+  "published_at": "2026-05-26T16:42:00+09:00",
+  "date": "2026-05-26",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환자 추가 발생, 80대 남성 사망 신고됨",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "feb9dd98c05c9c9d",
+  "title": "숨막히는 무더위에…온열질환자 한 달만에 270명 넘어",
+  "link": "https://www.newsis.com/view/NISX20260615_0003669944",
+  "press": "뉴시스",
+  "published": "2026-06-15",
+  "published_at": "2026-06-15T17:18:00+09:00",
+  "date": "2026-06-15",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 남성 온열질환 사망 등 온열질환자 누적 270명 넘음",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "1b44dfdeecd494c1",
+  "title": "폭염 본격 시작도 전에 온열질환 322명…작년보다 42%↑",
+  "link": "https://www.nocutnews.co.kr/news/6535992?utm_source=naver&utm_medium=article&utm_campaign=20260621050101",
+  "press": "노컷뉴스",
+  "published": "2026-06-21",
+  "published_at": "2026-06-21T05:02:00+09:00",
+  "date": "2026-06-21",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환자 322명 발생, 작년보다 크게 증가함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "6ae69c70889aabb9",
+  "title": "서울 폭염주의보에 온열질환 사망자 발생…올해 두번째",
+  "link": "https://www.newsis.com/view/NISX20260630_0003690281",
+  "press": "뉴시스",
+  "published": "2026-06-30",
+  "published_at": "2026-06-30T18:22:00+09:00",
+  "date": "2026-06-30",
+  "codes": [
+   "11190"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 영등포구에서 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "65a1119b167809b1",
+  "title": "서울 폭염주의보 속 온열질환 사망자 발생…올해 두 번째 사례",
+  "link": "http://www.segyebiz.com/newsView/20260630518765?OutUrl=naver",
+  "press": "segyebiz.com",
+  "published": "2026-06-30",
+  "published_at": "2026-06-30T18:42:00+09:00",
+  "date": "2026-06-29",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환으로 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "0f16193534d82119",
+  "title": "무더위 덮친 서울, 온열질환 사망 발생…감시체계 가동 후 두 번째",
+  "link": "https://www.hankookilbo.com/news/article/A2026063021450000919?did=NA",
+  "press": "한국일보",
+  "published": "2026-06-30",
+  "published_at": "2026-06-30T23:08:00+09:00",
+  "date": "2026-06-30",
+  "codes": [
+   "11060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환으로 사망자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "0270f6ce3364616b",
+  "title": "초복 무더위 본격…온열질환 응급실 사망 3명으로 늘어",
+  "link": "https://www.newsis.com/view/NISX20260715_0003710865",
+  "press": "뉴시스",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T16:42:00+09:00",
+  "date": "2026-07-15",
+  "codes": [
+   "11060",
+   "11190"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환으로 사망자 3명이 늘고 누적 환자가 900명에 육박함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "ffd874ede139598f",
+  "title": "폭염 속 온열질환 응급실 사망자 총 4명…제주 80대 여성",
+  "link": "https://www.newsis.com/view/NISX20260720_0003715855",
+  "press": "뉴시스",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T18:21:00+09:00",
+  "date": "2026-07-20",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "무더위로 온열질환 응급실 사망자 발생, 누적 4명 집계됨",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "66bbc15cd72be98b",
+  "title": "39도 찜통더위에 온열질환자 1300명 돌파…누적 사망자 6명",
+  "link": "https://www.news1.kr/bio/welfare-medical/6239352",
+  "press": "뉴스1",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T18:01:00+09:00",
+  "date": "2026-07-26",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환자 1300명 넘고 누적 사망자 6명 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5b1913cd6a7fccba",
+  "title": "온열질환 응급실 신고 1301명…추정 사망 6명",
+  "link": "https://www.vegannews.co.kr/news/article.html?no=384287",
+  "press": "vegannews.co.kr",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T09:42:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "11060",
+   "11190",
+   "32030",
+   "39010",
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 응급실 신고 1301명, 추정 사망 6명 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "2fa969186852217a",
+  "title": "열대야에 전기량 급증으로 정전 잇따라…야구장 온열질환자 속출",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5210336",
+  "press": "MBN",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T07:11:00+09:00",
+  "date": "2026-08-04",
+  "codes": [
+   "31010",
+   "11060"
+  ],
+  "sidos": [
+   "24"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "열대야로 전기 사용 급증해 정전과 화재 잇따르고 온열질환자 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "7d1cc67acbc4c985",
+  "title": "온열질환 사망자 잇따라...도심도 노면은 50℃",
+  "link": "https://www.ytn.co.kr/_ln/0103_202608051233578439",
+  "press": "YTN",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T12:33:00+09:00",
+  "date": "2026-08-05",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환 사망자가 잇따라 발생함",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "ee9cfdeeeb4e5169",
+  "title": "폭염 속 잇단 아파트 정전...노후 변압기 '빨간불'",
+  "link": "https://www.ytn.co.kr/_ln/0103_202608062155279852",
+  "press": "YTN",
+  "published": "2026-08-06",
+  "published_at": "2026-08-06T21:55:00+09:00",
+  "date": "2026-08-06",
+  "codes": [
+   "11060",
+   "23070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염과 전기 사용 급증으로 아파트 정전 피해 잇따름",
+  "method": "llm",
+  "query": "동대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "29b61282e4046c08",
+  "title": "서울 곳곳 침수 피해 잇따라…강서·은평·마포 침수경보, 동부간선도로...",
+  "link": "http://www.fnnews.com/news/202607180838552404",
+  "press": "파이낸셜뉴스",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T08:42:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "서울 곳곳 침수와 배수 지원 요청, 수목 전도 등 호우 피해 발생함",
+  "method": "llm",
+  "query": "중랑구 호우",
+  "backfill": true
+ },
+ {
+  "id": "d87df9b8a3df311f",
+  "title": "서울 집중호우 피해 잇따라…강서·은평·마포 침수경보",
+  "link": "https://news.jtbc.co.kr/article/NB12308880?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:23:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 배수 지원, 수목 전도 등 피해 민원 120건 접수됨",
+  "method": "llm",
+  "query": "중랑구 호우",
+  "backfill": true
+ },
+ {
+  "id": "49fde1d70a3e2665",
+  "title": "쏟아진 '물 폭탄'에 서울 첫 호우 재난문자…오는 19일까지 더 온다",
+  "link": "https://www.sisajournal.com/news/articleView.html?idxno=380247",
+  "press": "sisajournal.com",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T11:42:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 전국 208건 피해 발생, 동부간선도로 전면 통제됨",
+  "method": "llm",
+  "query": "중랑구 호우",
+  "backfill": true
+ },
+ {
+  "id": "8e24579ab8ac067f",
+  "title": "“내 세금으로 파크골프장 또 짓는다고?”…정부가 돌연 ‘칼’ 빼든 이...",
+  "link": "https://www.segye.com/newsView/20260822500307?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-08-22",
+  "published_at": "2026-08-22T05:33:00+09:00",
+  "date": "2026-08-22",
+  "codes": [
+   "11070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 중랑천변 파크골프장 침수되고 펜스 파손됨",
+  "method": "llm",
+  "query": "중랑구 호우",
+  "backfill": true
+ },
+ {
+  "id": "6d46471f7f590978",
+  "title": "온열질환자 202명 늘어 누적 3089명…서울·경기서 3명 사망",
+  "link": "https://www.news1.kr/bio/welfare-medical/6253137",
+  "press": "뉴스1",
+  "published": "2026-08-08",
+  "published_at": "2026-08-08T16:59:00+09:00",
+  "date": "2026-08-08",
+  "codes": [
+   "11070",
+   "11230",
+   "31030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환자 202명 늘고 추정 사망자 3명 추가됨",
+  "method": "llm",
+  "query": "중랑구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "98e8acf9353bc512",
+  "title": "입추 당일 이럴 수가...3명 목숨 앗아간 '살인 폭염'",
+  "link": "https://www.mt.co.kr/society/2026/08/08/2026080817011214289",
+  "press": "mt.co.kr",
+  "published": "2026-08-08",
+  "published_at": "2026-08-08T17:26:00+09:00",
+  "date": "2026-08-08",
+  "codes": [
+   "11070",
+   "11230",
+   "31030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 추정 사망자 3명 추가 발생, 온열질환자도 급증함",
+  "method": "llm",
+  "query": "중랑구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "a153664ffd46289a",
+  "title": "7일 서울 강남·중랑구 온열질환 사망자 발생…올해 최다",
+  "link": "http://www.yonhapnewstv.co.kr/news/AKR20260808232547CQo",
+  "press": "연합뉴스TV",
+  "published": "2026-08-08",
+  "published_at": "2026-08-08T23:26:00+09:00",
+  "date": "2026-08-07",
+  "codes": [
+   "11070",
+   "11190",
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "서울 곳곳에서 온열질환 사망자가 나오고 환자가 대거 발생함",
+  "method": "llm",
+  "query": "중랑구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e5729682cd2cec5e",
+  "title": "'살인 더위'에 서울서 7일 하루 2명 숨졌다",
+  "link": "https://www.dailian.co.kr/news/view/1676235/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T11:51:00+09:00",
+  "date": "2026-08-07",
+  "codes": [
+   "11070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 길가에서 50대 남성이 숨진 채 발견됨",
+  "method": "llm",
+  "query": "중랑구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "2fcd389f701ed9fc",
+  "title": "지난 7일 서울 온열질환 사망자, 50대 남성·80대 여성…누적 온열질환...",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8632191&ref=A",
+  "press": "KBS",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T14:54:00+09:00",
+  "date": "2026-08-07",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환으로 50대 남성과 80대 여성이 숨짐",
+  "method": "llm",
+  "query": "중랑구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "0d5a856da32d2dc0",
+  "title": "지난 7일 서울 온열질환 사망자는 50대·80대",
+  "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1533419",
+  "press": "obsnews.co.kr",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T14:58:00+09:00",
+  "date": "2026-08-07",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환으로 50대와 80대가 숨짐",
+  "method": "llm",
+  "query": "중랑구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "ee7933836e13fefc",
+  "title": "위성에 포착된 ‘충격 장면’…옥천저수지 89% 바닥 드러났다",
+  "link": "https://www.joongang.co.kr/article/25452011",
+  "press": "중앙일보",
+  "published": "2026-08-10",
+  "published_at": "2026-08-10T05:00:00+09:00",
+  "date": "2026-08-07",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "중랑구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "250f2da9a3ca55c1",
+  "title": "5시간 동안 주차장 갇혀…폭우로 신세계백화점 강남점 출차 대란",
+  "link": "https://www.segye.com/newsView/20261018517047?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T22:23:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11220"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 백화점 주차장 차량이 5시간 동안 출차하지 못함",
+  "method": "llm",
+  "query": "성북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "fd4ff92d30c1564b",
+  "title": "폭우에 서울 곳곳 침수·교통통제…강북구 시간당 53.5㎜ 쏟아져",
+  "link": "https://biz.sbs.co.kr/article_hub/20000340624?division=NAVER",
+  "press": "SBS",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T04:19:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090",
+   "11080",
+   "11100",
+   "11110"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우로 서울 도심 곳곳 침수와 교통통제 발생함",
+  "method": "llm",
+  "query": "성북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "f0b4f8aa625a4b26",
+  "title": "\"이게 무슨 난리야\" 지붕 날아가고 하늘길 마비…가을 폭우에 아수라장",
+  "link": "https://www.mt.co.kr/society/2026/10/19/2026101908450960729",
+  "press": "mt.co.kr",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T09:00:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍 동반 폭우로 지붕 파손과 항공기 결항이 잇따라 발생함",
+  "method": "llm",
+  "query": "성북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0d5158e024596af8",
+  "title": "여름처럼 짧고 강한 폭우…또 낙엽에 막힌 배수구",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000555651",
+  "press": "채널A",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:43:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우와 강풍으로 침수 피해 잇따라 발생함",
+  "method": "llm",
+  "query": "강북구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "05c27f2c6a97569d",
+  "title": "\"가을비가 태풍급 돌풍으로\"… 전국 도로 잠기고 하천 통제·항공기 결...",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3441238",
+  "press": "newscj.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T23:00:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도로 침수와 시설물 파손, 쓰러진 나무 피해 발생함",
+  "method": "llm",
+  "query": "강북구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "6d06637242fd2558",
+  "title": "[이슈날씨] 10월, 이례적 '가을 호우'...목요일 기온 급강하",
+  "link": "https://www.ytn.co.kr/_ln/0108_202610192132278752",
+  "press": "YTN",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T21:32:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "시간당 50mm 안팎 집중호우와 돌풍으로 피해 속출함",
+  "method": "llm",
+  "query": "강북구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "36539e55b25c1357",
+  "title": "가을 폭우에 서울 도심 곳곳 침수… 도로 통제에 나무까지 쓰러져",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3441180",
+  "press": "newscj.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:02:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "서울 도심 곳곳 도로 침수, 도로 통제 및 나무 쓰러짐 발생함",
+  "method": "llm",
+  "query": "강북구 호우",
+  "backfill": true
+ },
+ {
+  "id": "3d3654c6d0b6d194",
+  "title": "서울 곳곳 도로 침수…강북구 시간당 '이만큼' 쏟아졌다",
+  "link": "https://www.wikitree.co.kr/articles/1167171",
+  "press": "위키트리",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:40:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "집중호우로 강북구 일대 도로 침수, 도심 곳곳 비 피해 129건 발생함",
+  "method": "llm",
+  "query": "강북구 호우",
+  "backfill": true
+ },
+ {
+  "id": "a1dd7df53c31498d",
+  "title": "기습 폭우에 서울 곳곳 도로 침수…강북 시간당 53.5㎜ '물폭탄'",
+  "link": "https://www.edaily.co.kr/News/Read?newsId=02873286645614232&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+  "press": "이데일리",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T22:22:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "집중호우로 도로 침수와 가로수 쓰러짐 피해 발생",
+  "method": "llm",
+  "query": "강북구 호우",
+  "backfill": true
+ },
+ {
+  "id": "d65583f9e75af631",
+  "title": "강남 신세계 출차 대란…주차장에 5시간 넘게 갇혀",
+  "link": "https://www.munhwa.com/article/11624335?ref=naver",
+  "press": "문화일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T22:46:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍 동반 집중호우로 도심 곳곳 침수와 시설물 피해 발생함",
+  "method": "llm",
+  "query": "강북구 호우",
+  "backfill": true
+ },
+ {
+  "id": "5cb5e642953d2bd4",
+  "title": "어제 서울에 쏟아진 폭우로 강남 백화점 주차장·고속터미널서 벌어진 ...",
+  "link": "https://www.wikitree.co.kr/articles/1167223",
+  "press": "위키트리",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T08:08:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 침수와 나무 쓰러짐 등 피해 발생",
+  "method": "llm",
+  "query": "강북구 호우",
+  "backfill": true
+ },
+ {
+  "id": "3d32a28e3fe4e50d",
+  "title": "\"10월에 물난리라니\"…발목까지 잠긴 시장, 범인은 '낙엽'?",
+  "link": "https://www.mt.co.kr/society/2026/10/20/2026101908123397923",
+  "press": "mt.co.kr",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T15:59:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120",
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍 동반 폭우로 시장 바닥이 침수되고 빗물받이 막힘이 원인으로 지목됨",
+  "method": "llm",
+  "query": "강북구 호우",
+  "backfill": true
+ },
+ {
+  "id": "93f94894836bb30d",
+  "title": "폭염·호우 부른 '열대 수증기 통로'...초복 더위 뒤 또 호우",
+  "link": "https://www.ytn.co.kr/_ln/0108_202607151430518925",
+  "press": "YTN",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T14:30:00+09:00",
+  "date": "2026-07-15",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "강북구 중심 130mm 넘는 폭우로 침수 피해 우려 속 피해 발생",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "7a4d5cecde8ce823",
+  "title": "'10월 중순에' 강풍 동반 호우에 곳곳 침수... 엘니뇨 때문일까?",
+  "link": "https://www.bbc.com/korean/articles/cmwyq5742xy6o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
+  "press": "bbc.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:38:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11",
+   "31",
+   "23"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍 동반 호우로 수도권 곳곳에 침수 피해 발생",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0e7c95bd58edf02e",
+  "title": "서울 곳곳 침수·교통통제…강북구 시간당 53.5㎜ 폭우 쏟아져(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20261018039751004?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:14:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도심 곳곳 침수와 도로 통제가 발생함",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "1f527f2cae49a343",
+  "title": "서울 곳곳 침수에 소방출동 129건 이상…강북구 시간당 53.5㎜ 폭우",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/10/18/2026101890127.html",
+  "press": "TV조선",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:29:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우로 도로 곳곳이 침수되고 소방출동이 130건 가까이 이어짐",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "9246dd46e7c77dfa",
+  "title": "기습 폭우에 태풍급 강풍으로 전국 곳곳 침수…기상 악화로 축제 잇따라...",
+  "link": "https://www.kwnews.co.kr/article/20261018501668",
+  "press": "강원일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:37:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍 동반 폭우로 침수와 낙하물 피해 발생함",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "b41b7f9c6bd29248",
+  "title": "‘가을비’가 물폭탄으로…서울 침수·나무 전도 등 피해 129건",
+  "link": "https://www.g-enews.com/view.php?ud=20261018194140387740eacf404_1",
+  "press": "g-enews.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:44:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우와 강풍으로 도로·하천 통제, 가로수 쓰러짐, 침수 피해 발생함",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "c94a4f5d961d4593",
+  "title": "서울에 강풍 동반 폭우…침수·가로수 전도 잇따라",
+  "link": "http://www.yonhapnewstv.co.kr/news/AKR20261018201108FV2",
+  "press": "연합뉴스TV",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T20:11:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍과 폭우로 도로 침수와 가로수 쓰러짐이 잇따라 발생함",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "943c49821edca81c",
+  "title": "강풍 동반 폭우에 서울 곳곳 침수…강북구 시간당 '53.5㎜'",
+  "link": "https://www.nocutnews.co.kr/news/6593109?utm_source=naver&utm_medium=article&utm_campaign=20261018094738",
+  "press": "노컷뉴스",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T21:48:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도심 곳곳 침수와 배수 지원 129건 접수됨, 야외공연 취소됨",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "e4d5d1faceb7b494",
+  "title": "폭우에 서울 곳곳 침수·교통통제…강북구 시간당 53.5㎜ 쏟아져(종합2보...",
+  "link": "https://www.yna.co.kr/view/AKR20261018039752004?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T22:00:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로 침수와 교통통제가 발생함",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "ec55581f6a49ed85",
+  "title": "수도권 기습 폭우·강풍에 피해 속출…오늘은 남부 비",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5225714",
+  "press": "MBN",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T07:11:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090",
+   "11160"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "수도권 폭우·강풍으로 사고와 피해가 잇따름",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a2ce3644176cf209",
+  "title": "[영상] 10월에 난데없는 '물난리'...도로 잠기고 하늘길도 막히고",
+  "link": "https://www.newstree.kr/newsView/ntr202610190002",
+  "press": "newstree.kr",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T10:06:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [
+   "23"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도로 침수로 차량 고립 발생, 인천에서도 침수·강풍 피해 발생함",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "4a4a4659757c23e9",
+  "title": "순식간에 무릎까지 차오른 물...낙엽이 침수 피해 키웠다",
+  "link": "https://www.newstree.kr/newsView/ntr202610190005",
+  "press": "newstree.kr",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T10:24:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍에 떨어진 낙엽이 배수구를 막아 도로 침수 발생함",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "f4f1719c5791632a",
+  "title": "순직 소방관 마지막 배웅...현장 안전체계 도마 위 [2PM]",
+  "link": "https://www.ytn.co.kr/_ln/0103_202610191505039122",
+  "press": "YTN",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T15:05:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [
+   "23"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍 동반 가을비로 도로 침수와 시설물 붕괴 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "강북구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "f3dcff2b712d6864",
+  "title": "서울 전역 한파주의보, 계량기 동파 피해 발생",
+  "link": "https://www.news1.kr/photos/7678514",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:28:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "계량기 동파 8건이 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "22c60bc5aa2f0758",
+  "title": "'영하 12도' 냉동고 한파, 서울 얼렸다…수도계량기 8건 동파",
+  "link": "https://www.news1.kr/photos/7678512",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:28:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파 8건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "6fd8911835a7361b",
+  "title": "서울 전역 한파주의보, 계량기 동파 피해 발생",
+  "link": "https://www.news1.kr/photos/7678516",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:28:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "계량기 동파 8건이 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "4e0c26cba7ef3041",
+  "title": "밤사이 계량기 동파 8건...서울 전역 한파주의보",
+  "link": "https://www.news1.kr/photos/7678511",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:28:00+09:00",
+  "date": "2026-01-02",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "밤사이 계량기 동파 8건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "45aa35b9d530ba7a",
+  "title": "'영하 12도' 냉동고 한파, 서울 얼렸다…수도계량기 8건 동파",
+  "link": "https://www.news1.kr/photos/7678513",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:28:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파 8건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "f3c89e8b020562f8",
+  "title": "'영하 12도' 냉동고 한파, 서울 얼렸다…수도계량기 8건 동파",
+  "link": "https://www.news1.kr/photos/7678510",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:28:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파 8건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "422e22487afdeca0",
+  "title": "밤사이 계량기 동파 8건...서울 전역 한파주의보",
+  "link": "https://www.news1.kr/photos/7678519",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:29:00+09:00",
+  "date": "2026-01-02",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "밤사이 계량기 동파 8건이 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "3e186b6a39c410a3",
+  "title": "서울 전역 한파주의보, 계량기 동파 피해 발생",
+  "link": "https://www.news1.kr/photos/7678522",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:29:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "계량기 동파 8건이 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "db032f53911b0efc",
+  "title": "'영하 12도' 냉동고 한파, 서울 얼렸다…수도계량기 8건 동파",
+  "link": "https://www.news1.kr/photos/7678523",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:29:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파 8건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "659901e309924c5a",
+  "title": "서울 전역 한파주의보, 계량기 동파 피해 발생",
+  "link": "https://www.news1.kr/photos/7678515",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:29:00+09:00",
+  "date": "2026-01-02",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "계량기 동파 8건이 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "101a416636102a73",
+  "title": "서울 전역 한파주의보, 계량기 동파 피해 발생",
+  "link": "https://www.news1.kr/photos/7678520",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:29:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "계량기 동파 8건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "7648ba54b90aed9f",
+  "title": "'영하 12도' 냉동고 한파, 서울 얼렸다…수도계량기 8건 동파",
+  "link": "https://www.news1.kr/photos/7678517",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:29:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파 8건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "dead3c1d86f22fc7",
+  "title": "'영하 12도' 냉동고 한파, 서울 얼렸다…수도계량기 8건 동파",
+  "link": "https://www.news1.kr/photos/7678521",
+  "press": "뉴스1",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:29:00+09:00",
+  "date": "2026-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파가 8건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "4882dff902bb1a87",
+  "title": "이어지는 한파에 수도 계량기 동파 신고 잇따라",
+  "link": "https://www.newsis.com/view/NISI20260122_0021135890",
+  "press": "뉴시스",
+  "published": "2026-01-22",
+  "published_at": "2026-01-22T14:39:00+09:00",
+  "date": "2026-01-22",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기 동파 피해 잇따라 교체 작업 진행됨",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "3ffd8572b44c2ff0",
+  "title": "이어지는 한파에 동파된 수도 계량기",
+  "link": "https://www.newsis.com/view/NISI20260122_0021135892",
+  "press": "뉴시스",
+  "published": "2026-01-22",
+  "published_at": "2026-01-22T14:39:00+09:00",
+  "date": "2026-01-22",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기가 동파되어 교체 작업이 이어짐",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "7af2c4f32bec4af7",
+  "title": "한파 이어지며 수도 계량기 동파 신고 잇따라",
+  "link": "https://www.newsis.com/view/NISI20260122_0021135888",
+  "press": "뉴시스",
+  "published": "2026-01-22",
+  "published_at": "2026-01-22T14:39:00+09:00",
+  "date": "2026-01-22",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기가 동파되는 피해 잇따름",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "7fc6a814a187bd90",
+  "title": "이어지는 한파에 수도 계량기 동파 신고 잇따라",
+  "link": "https://www.newsis.com/view/NISI20260122_0021135894",
+  "press": "뉴시스",
+  "published": "2026-01-22",
+  "published_at": "2026-01-22T14:39:00+09:00",
+  "date": "2026-01-22",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기 동파 피해 잇따라 교체 작업 진행",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "17b2b1bd98051a5c",
+  "title": "이어지는 한파에 수도 계량기 동파 신고 잇따라",
+  "link": "https://www.newsis.com/view/NISI20260122_0021135893",
+  "press": "뉴시스",
+  "published": "2026-01-22",
+  "published_at": "2026-01-22T14:39:00+09:00",
+  "date": "2026-01-22",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "이어지는 한파로 수도계량기 동파 피해 잇따름",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "822ba26b00298f87",
+  "title": "한파 이어지며 동파된 수도 계량기",
+  "link": "https://www.newsis.com/view/NISI20260122_0021135895",
+  "press": "뉴시스",
+  "published": "2026-01-22",
+  "published_at": "2026-01-22T14:39:00+09:00",
+  "date": "2026-01-22",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기 동파 피해가 잇따라 교체 작업이 이뤄짐",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "90279b3a8b47a136",
+  "title": "한파에 계속되며 수도 계량기 동파 신고 잇따라",
+  "link": "https://www.newsis.com/view/NISI20260122_0021135887",
+  "press": "뉴시스",
+  "published": "2026-01-22",
+  "published_at": "2026-01-22T14:39:00+09:00",
+  "date": "2026-01-22",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기 동파 피해 잇따라 교체 작업 진행 중",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "0c30e5c6b0a58539",
+  "title": "“헌 옷으로 감싸고 물 조금 틀어두세요”…한파에 밤사이 계량기 동파...",
+  "link": "https://www.segye.com/newsView/20260124504218?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-01-24",
+  "published_at": "2026-01-24T13:13:00+09:00",
+  "date": "2026-01-24",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기 동파가 잇따라 누적 382건 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "c71cf953e384ed50",
+  "title": "한파에 수도 계량기 동파 피해 속출",
+  "link": "https://www.newsis.com/view/NISI20260126_0021139583",
+  "press": "뉴시스",
+  "published": "2026-01-26",
+  "published_at": "2026-01-26T13:56:00+09:00",
+  "date": "2026-01-26",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도 계량기가 얼어 터지는 동파 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "809c90178cca777b",
+  "title": "한파에 수도 계량기 동파 피해 속출",
+  "link": "https://www.newsis.com/view/NISI20260126_0021139578",
+  "press": "뉴시스",
+  "published": "2026-01-26",
+  "published_at": "2026-01-26T13:56:00+09:00",
+  "date": "2026-01-26",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도 계량기 동파가 잇따라 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "81d3b6b4b7975dc1",
+  "title": "한파에 수도 계량기 동파 피해 속출",
+  "link": "https://www.newsis.com/view/NISI20260126_0021139576",
+  "press": "뉴시스",
+  "published": "2026-01-26",
+  "published_at": "2026-01-26T13:56:00+09:00",
+  "date": "2026-01-26",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도 계량기 동파가 잇따라 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "dc9aa98542aa52c4",
+  "title": "한파에 수도 계량기 동파 피해 속출",
+  "link": "https://www.newsis.com/view/NISI20260126_0021139580",
+  "press": "뉴시스",
+  "published": "2026-01-26",
+  "published_at": "2026-01-26T13:56:00+09:00",
+  "date": "2026-01-26",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도 계량기 동파가 잇따라 발생함",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "0971076505758e10",
+  "title": "한파에 수도계량기 동파 피해 속출 [포토로그]",
+  "link": "https://www.etoday.co.kr/news/view/2549743",
+  "press": "etoday.co.kr",
+  "published": "2026-01-27",
+  "published_at": "2026-01-27T11:32:00+09:00",
+  "date": "2026-01-27",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기가 동파되어 복구 작업 진행됨",
+  "method": "llm",
+  "query": "강북구 한파",
+  "backfill": true
+ },
+ {
+  "id": "44be30ed6028ecb3",
+  "title": "에어컨 멈추고 승강기에 갇히고‥폭염 속 정전 피해 잇따라",
+  "link": "https://imnews.imbc.com/news/2026/society/article/6843225_36918.html",
+  "press": "MBC",
+  "published": "2026-08-07",
+  "published_at": "2026-08-07T19:49:00+09:00",
+  "date": "2026-08-07",
+  "codes": [
+   "11090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 정전으로 오피스텔 약 500세대 전기 공급 중단됨",
+  "method": "llm",
+  "query": "강북구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f5dc86d764ab9292",
+  "title": "아파트부터 백화점까지…폭염 덮친 전국 곳곳 정전 피해",
+  "link": "https://www.edaily.co.kr/news/newspath.asp?newsid=08534566645545024",
+  "press": "이데일리",
+  "published": "2026-08-07",
+  "published_at": "2026-08-07T20:13:00+09:00",
+  "date": "2026-08-07",
+  "codes": [
+   "11090",
+   "11210",
+   "36030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 아파트와 백화점 등 곳곳에서 정전이 발생해 수백 명이 대피함",
+  "method": "llm",
+  "query": "강북구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "d12a41388087b681",
+  "title": "[10일 사건사고] 진천 상가 내 전동킥보드 배터리 화재로 재산 피해 발생...",
+  "link": "https://idsn.co.kr/news/view/1065601117960675",
+  "press": "idsn.co.kr",
+  "published": "2026-05-10",
+  "published_at": "2026-05-10T17:20:00+09:00",
+  "date": "2026-05-10",
+  "codes": [
+   "33550",
+   "34530"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "충남 부여 야산에서 산불이 나 헬기 등이 투입돼 진화 중임",
+  "method": "llm",
+  "query": "강북구 산불",
+  "backfill": true
+ },
+ {
+  "id": "feafc12680517a53",
+  "title": "[25일 사건사고] 영월 자동차 정비소 화재…초기 진화 나선 60대 남성 2도...",
+  "link": "https://idsn.co.kr/news/view/1065622120419576",
+  "press": "idsn.co.kr",
+  "published": "2026-05-25",
+  "published_at": "2026-05-25T23:10:00+09:00",
+  "date": "2026-05-25",
+  "codes": [
+   "32540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "평창 진부면 사유림 산불 발생, 헬기 투입해 30여분 만에 진화됨",
+  "method": "llm",
+  "query": "강북구 산불",
+  "backfill": true
+ },
+ {
+  "id": "b5baa9a065506a01",
+  "title": "'극한 호우'에 수도권·대구 피해 속출...오늘 밤 비 더 온다",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607181237485685",
+  "press": "YTN",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T12:37:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "11",
+   "22"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 극한 호우로 수도권과 대구에 피해 신고가 잇따름",
+  "method": "llm",
+  "query": "도봉구 호우",
+  "backfill": true
+ },
+ {
+  "id": "a4e29919770b63bc",
+  "title": "밤사이 수도권 물 폭탄...침수 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607181752115108",
+  "press": "YTN",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T17:52:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "11",
+   "31"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 집중호우로 수도권 곳곳에 침수 피해 발생함",
+  "method": "llm",
+  "query": "도봉구 호우",
+  "backfill": true
+ },
+ {
+  "id": "bc0dca9d0bccc43c",
+  "title": "밤사이 수도권 물 폭탄...침수 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607182217431193",
+  "press": "YTN",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T22:17:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "11",
+   "31"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 수도권 곳곳에 침수 피해 발생함",
+  "method": "llm",
+  "query": "도봉구 호우",
+  "backfill": true
+ },
+ {
+  "id": "59cf5b8d1ca493c6",
+  "title": "밤사이 수도권 물 폭탄...침수 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607190101348794",
+  "press": "YTN",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T01:01:00+09:00",
+  "date": "2026-07-19",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 폭우로 수도권 곳곳에 침수 피해 발생함",
+  "method": "llm",
+  "query": "도봉구 호우",
+  "backfill": true
+ },
+ {
+  "id": "1ee352ddd58c6c3c",
+  "title": "수도권 강풍 피해 속출…간판 떨어져 1명 사망·유리 파손",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8455480&ref=A",
+  "press": "KBS",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:41:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "11100"
+  ],
+  "sidos": [
+   "23"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 외벽 유리와 간판이 떨어지고 가로등 일부가 파손됨",
+  "method": "llm",
+  "query": "도봉구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "3f10c9165a26b799",
+  "title": "서울 곳곳 강풍 피해…외벽 유리·간판 떨어져",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/01/10/2026011090149.html",
+  "press": "TV조선",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T18:44:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "11100"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 외벽 유리와 간판이 떨어져 피해 발생함",
+  "method": "llm",
+  "query": "도봉구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "39da2a95117cffda",
+  "title": "서울 강서·은평·마포 '침수 경보'... 고립·정전 전국 호우 피해 잇따...",
+  "link": "https://www.hankookilbo.com/news/article/A2026071809380005800?did=NA",
+  "press": "한국일보",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:15:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "22020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍·호우에 나무가 고압선을 건드려 약 400호 정전됨",
+  "method": "llm",
+  "query": "도봉구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "aa6f58d26a58479e",
+  "title": "서울 도봉, 경기 수원·안산 등 아파트 정전 피해 속출",
+  "link": "https://imnews.imbc.com/news/2026/society/article/6842742_36918.html",
+  "press": "MBC",
+  "published": "2026-08-06",
+  "published_at": "2026-08-06T04:16:00+09:00",
+  "date": "2026-08-06",
+  "codes": [
+   "11100",
+   "31010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 아파트 변압기 고장으로 정전이 잇따라 주민 불편 발생함",
+  "method": "llm",
+  "query": "도봉구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "12f6c9214cb5476c",
+  "title": "프로야구도 멈춘 극한 더위…오늘도 39도 폭염 지속[오늘아침]",
+  "link": "https://www.nocutnews.co.kr/news/6558926?utm_source=naver&utm_medium=article&utm_campaign=20260806070049",
+  "press": "노컷뉴스",
+  "published": "2026-08-06",
+  "published_at": "2026-08-06T07:01:00+09:00",
+  "date": "2026-08-06",
+  "codes": [
+   "11100",
+   "31010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 아파트 단지 정전이 잇따라 주민 불편이 생김",
+  "method": "llm",
+  "query": "도봉구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5e959c9e681bcb5d",
+  "title": "화학 공장서 자연 발화, 아파트 정전 피해도... 폭염 재난 잦아진다",
+  "link": "https://www.hankookilbo.com/news/article/A2026080615340003684?did=NA",
+  "press": "한국일보",
+  "published": "2026-08-07",
+  "published_at": "2026-08-07T04:31:00+09:00",
+  "date": "2026-08-06",
+  "codes": [
+   "11100"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 전력 과부하로 아파트 변압기 화재, 520여 가구 정전됨",
+  "method": "llm",
+  "query": "도봉구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "fa89f7f8abe67fde",
+  "title": "강원 산간에 40㎝ 폭설…제주엔 태풍급 강풍으로 피해 속출",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/03/02/2026030290211.html",
+  "press": "TV조선",
+  "published": "2026-03-02",
+  "published_at": "2026-03-02T21:29:00+09:00",
+  "date": "2026-03-02",
+  "codes": [],
+  "sidos": [
+   "39",
+   "32"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "제주 태풍급 강풍으로 피해가 속출함",
+  "method": "llm",
+  "query": "노원구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "4d762ba454a96943",
+  "title": "안복동 노원구의원, 수해피해 상계3ㆍ4동 주민센터 점검... '예비비 2억원...",
+  "link": "https://www.hg-times.com/news/articleView.html?idxno=303844",
+  "press": "hg-times.com",
+  "published": "2026-07-23",
+  "published_at": "2026-07-23T17:18:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11110"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주민센터 4층 육아지원센터에 누수·누전 피해 발생함",
+  "method": "llm",
+  "query": "노원구 호우",
+  "backfill": true
+ },
+ {
+  "id": "f5c5fda7e570c693",
+  "title": "낙엽 막힌 배수구에 도로 침수…서울 덮친 가을 폭우",
+  "link": "http://www.segyebiz.com/newsView/20261018515420?OutUrl=naver",
+  "press": "segyebiz.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:26:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍 동반 폭우로 도로 침수와 나무 쓰러짐 발생",
+  "method": "llm",
+  "query": "노원구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "5c3753013f4cef4b",
+  "title": "서울 곳곳 침수·교통통제…강북구 시간당 53.5㎜ 폭우",
+  "link": "https://www.slist.kr/news/articleView.html?idxno=774337",
+  "press": "slist.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T20:34:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "서울 도심 곳곳에 침수와 교통통제 피해가 발생함",
+  "method": "llm",
+  "query": "노원구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "cc34aef8554acd05",
+  "title": "1월 26일 '뉴스 퍼레이드' 오프닝",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/01/26/2026012690004.html",
+  "press": "TV조선",
+  "published": "2026-01-26",
+  "published_at": "2026-01-26T07:32:00+09:00",
+  "date": "2026-01-26",
+  "codes": [
+   "11110"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수락산 일대 산불 진화 중이며 한파 사망 8명 이상, 대규모 정전 발생함",
+  "method": "llm",
+  "query": "노원구 한파",
+  "backfill": true
+ },
+ {
+  "id": "366d5e41fa56ae26",
+  "title": "찜통더위에 곳곳 정전...\"부채질로 버텨\"",
+  "link": "https://www.ytn.co.kr/_ln/0103_202608041857396789",
+  "press": "YTN",
+  "published": "2026-08-04",
+  "published_at": "2026-08-04T18:57:00+09:00",
+  "date": "2026-08-03",
+  "codes": [
+   "11110",
+   "31230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 아파트 전력 설비 과부하가 생겨 정전 피해가 발생함",
+  "method": "llm",
+  "query": "노원구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9618becab2a851d2",
+  "title": "찜통더위에 곳곳 정전...\"부채질로 버텨\"",
+  "link": "https://www.ytn.co.kr/_ln/0103_202608042155435275",
+  "press": "YTN",
+  "published": "2026-08-04",
+  "published_at": "2026-08-04T21:55:00+09:00",
+  "date": "2026-08-03",
+  "codes": [
+   "11110",
+   "31230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 아파트 전력 설비 과부하가 생겨 정전 피해 발생함",
+  "method": "llm",
+  "query": "노원구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e8bc87966c5b984f",
+  "title": "찜통더위에 곳곳 정전...\"부채질로 버텨\"",
+  "link": "https://www.ytn.co.kr/_ln/0103_202608050002385507",
+  "press": "YTN",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T00:02:00+09:00",
+  "date": "2026-08-03",
+  "codes": [
+   "11110",
+   "31230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염에 아파트 전력 설비 과부하로 정전 피해 발생함",
+  "method": "llm",
+  "query": "노원구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f09657c5adc24e77",
+  "title": "'낮 최고 40.2도' 서울 온열질환 사망자 2명 추가...전국 26명",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3659672",
+  "press": "gukjenews.com",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T12:52:00+09:00",
+  "date": "2026-08-08",
+  "codes": [
+   "11110"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염에 온열질환 사망자 2명이 추가로 발생함",
+  "method": "llm",
+  "query": "노원구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "6aed5e0e333cf5a1",
+  "title": "서울 '물폭탄'에 강서·은평·마포 침수경보…동부간선도로 등 전면 통...",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3639231",
+  "press": "gukjenews.com",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T08:46:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 집중호우로 저지대 침수와 주요 도로 통제 피해 발생",
+  "method": "llm",
+  "query": "은평구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "856d69e9c9eb00b5",
+  "title": "태풍 같은 요란한 가을비... 낙엽이 배수구 막아 곳곳 침수",
+  "link": "https://www.chosun.com/national/transport-environment/2026/10/18/J3UNN7INFRAPFGZQHXOISQCU7A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:31:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130",
+   "11120",
+   "11230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "가을비로 도로가 침수되고 교통이 통제되며 강풍 피해도 발생함",
+  "method": "llm",
+  "query": "은평구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "235f38497356f7fc",
+  "title": "[9일 사건사고] 서울 은평구 빌라 화재…초등학생 남매 2명 숨져 등",
+  "link": "https://idsn.co.kr/news/view/1065602436442487",
+  "press": "idsn.co.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:44:00+09:00",
+  "date": "2026-07-09",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "강원 산지와 남부 내륙에 집중호우로 주민 대피, 낙석, 도로 통제 피해 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "8c2631428dd88c01",
+  "title": "폭우에 덜덜, 폭염에 헉헉… \"비가 와도, 안와도 무섭다\"",
+  "link": "https://www.mt.co.kr/society/2026/07/15/2026071419312879394",
+  "press": "mt.co.kr",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T04:01:00+09:00",
+  "date": "2026-07-10",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "폭염"
+  ],
+  "summary": "집중호우로 저지대 침수 피해가 반복되고 폭염까지 겹침",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "48831b8bfb85c655",
+  "title": "폭우에 하천길·운동기구 잠겼다…증산교 출입통제",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000540377",
+  "press": "채널A",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T08:44:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 하천길과 운동기구가 물에 잠겨 하천 출입이 통제됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "fb6eaed691b8979c",
+  "title": "폭우에 동부간선도로 막혔다…서울 침수 피해 잇따라",
+  "link": "https://www.news1.kr/local/moi/6231514",
+  "press": "뉴스1",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T09:06:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로가 막히고 저지대 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "be19f253c67e4d19",
+  "title": "서울 집중호우에 강서·은평·마포 침수경보…\"동부간선 전면 통제\"",
+  "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=362236",
+  "press": "ftoday.co.kr",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T11:04:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11160",
+   "11120",
+   "11140"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 집중호우로 침수와 도로 전면 통제 발생",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "f3a243c943d425e0",
+  "title": "서울 폭우에 동부간선도로 통제…침수 피해 잇따라",
+  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000050627",
+  "press": "전남일보",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T11:58:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11160",
+   "11120",
+   "11140"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "서울 서남·서북권 폭우로 침수 피해 잇따르고 동부간선도로 통제됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "9f522953c7f14986",
+  "title": "밤새 집중호우로 서울 피해 신고 120건... 동부간선도로 전면 통제",
+  "link": "https://vop.co.kr/A00001695870.html",
+  "press": "vop.co.kr",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T12:00:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 집중호우로 피해 신고 120건 접수, 도로 통제됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "0af25466b93d7026",
+  "title": "수도권 최대 200㎜ 물폭탄…시설 피해 잇따라",
+  "link": "http://www.segyebiz.com/newsView/20260718506738?OutUrl=naver",
+  "press": "segyebiz.com",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T12:16:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11160",
+   "11120",
+   "11140"
+  ],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "수도권 곳곳 침수와 차량 통행 제한, 시설 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "b3be2fb3e5aabd7d",
+  "title": "집안 가득 흙탕물…경기 북부 침수 피해 잇따라",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260718131711GZI",
+  "press": "연합뉴스TV",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T13:18:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 집중호우로 주택 침수 피해 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "d8895fd083674eef",
+  "title": "수위 높아진 한강…이 시각 잠수교",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000540422",
+  "press": "채널A",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T18:42:00+09:00",
+  "date": "2026-07-17",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불광천 산책로 침수되고 통행 중단됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "de4ad72a49e350ce",
+  "title": "주말 중부지방 시간당 50~60㎜ ‘물폭탄’에 피해 잇따라···침수·낙석...",
+  "link": "https://www.khan.co.kr/article/202607182023001",
+  "press": "경향신문",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T20:23:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11160",
+   "11120",
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "중부지방 집중호우로 침수와 낙석 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "ff6e8976fe2995e8",
+  "title": "서울 도심 곳곳 침수·가로수 쓰러져…가을 폭우에 피해 속출",
+  "link": "https://biz.sbs.co.kr/article_hub/20000340608?division=NAVER",
+  "press": "SBS",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:33:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 서울 도심 도로와 하부도로 침수됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "4b5d3ffe9ece848a",
+  "title": "도로 잠기고 나무 쓰러지고…가을 폭우에 서울 곳곳 '물바다'",
+  "link": "https://www.hankyung.com/article/2026101887357",
+  "press": "한국경제",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:35:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도로 침수와 나무 쓰러짐 등 시설물 피해 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "474bf15528731ab8",
+  "title": "\"연신내역·사우역 침수\"...서울·수도권 강풍 동반 폭우 속 피해 속출",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3724881",
+  "press": "gukjenews.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:00:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120",
+   "11130",
+   "31230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "연신내역 인근과 사우역 사거리 도로 침수로 차량 통행 불편 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "b8645461b954bd5d",
+  "title": "서울 곳곳 도로 잠기고 통행 막혀…강한 비·돌풍에 피해 속출",
+  "link": "https://www.sedaily.com/article/20102942?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:00:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 침수되어 일부 구간 통행 통제됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "1b030e186fb253e3",
+  "title": "가을 폭우에 서울·인천 곳곳 물바다…도로 침수에 항공기 40편 결항",
+  "link": "https://www.the-today.com/news/articleView.html?idxno=91939",
+  "press": "the-today.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:28:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [
+   "23"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로 침수 발생, 차량 서행 및 항공기 결항 이어짐",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "1d6f3e761d627591",
+  "title": "폭우에 서울 곳곳 피해 속출…도로 침수에 통행 통제",
+  "link": "https://news.tf.co.kr/read/livingculture/2377589.htm",
+  "press": "tf.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:48:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120",
+   "11230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로가 침수돼 일부 구간 통행이 통제됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "a6cfa05162517f30",
+  "title": "차량 고립되고 가로수 쓰러져… 집중호우에 수도권 도로 곳곳 침수",
+  "link": "https://www.hankookilbo.com/news/article/A2026101818190001367?did=NA",
+  "press": "한국일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:34:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 침수와 차량 고립, 가로수 쓰러짐이 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "1a518d1be4d47e7e",
+  "title": "침수 유발 원인은 '이것'?…폭우 올 때 침수 피하는 대처법은?",
+  "link": "https://www.wikitree.co.kr/articles/1167167",
+  "press": "위키트리",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:16:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 은평구 상가 밀집 지역 침수 피해 발생, 차량 통행 전면 통제됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "24125d934964ec37",
+  "title": "첨탑 날아가고‥도로 곳곳 물바다",
+  "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6858805_37004.html",
+  "press": "MBC",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:59:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우로 도로 침수돼 양방향 전면 통제됨, 호우·강풍 피해 500건 넘게 접수됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "7cc412e756dc66e6",
+  "title": "전국 폭우... 서울 도심도 곳곳 침수 피해",
+  "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=873955",
+  "press": "hansbiz.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T20:00:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120",
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도심 하부도로가 침수되어 통행이 차단됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "3180666bbcbb1752",
+  "title": "낙엽이 배수로 막아 하천 불어나…세찬 가을비에 항공편 결항",
+  "link": "https://www.donga.com/news/Society/article/all/20261018/134862345/1",
+  "press": "동아일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T20:38:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 침수되어 차량 서행 및 통제 발생함",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "1de622de143eec75",
+  "title": "강풍속 세찬 가을비… 서울 곳곳 도로 침수-항공운항 차질",
+  "link": "https://www.donga.com/news/Society/article/all/20261019/134863680/2",
+  "press": "동아일보",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T04:33:00+09:00",
+  "date": "2026-10-19",
+  "codes": [
+   "11130",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "집중호우로 서울 증산교 하부도로와 연신내 일대 도로가 침수됨",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "ffaa007f05b2396b",
+  "title": "\"주차장서 5시간째 제자리\"…강남 신세계百 이용객들 \"난생 처음\"",
+  "link": "https://www.fnnews.com/news/202610190619534681",
+  "press": "파이낸셜뉴스",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T06:57:00+09:00",
+  "date": "2026-10-19",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "돌풍에 나무가 쓰러지고 도로가 침수되어 통행에 차질 빚어짐",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "0ac71e018f49f381",
+  "title": "빗물받이마다 수북⋯가을마다 쌓인 낙엽에 배수구 몸살",
+  "link": "https://www.jjan.kr/article/20261025500323",
+  "press": "전북일보",
+  "published": "2026-10-25",
+  "published_at": "2026-10-25T16:34:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "갑작스러운 폭우로 점포 침수 피해 발생, 배수구 막힘 원인 지적",
+  "method": "llm",
+  "query": "은평구 호우",
+  "backfill": true
+ },
+ {
+  "id": "f9b23bd8c822c59c",
+  "title": "서울 곳곳 침수·교통통제…폭우 내리는 데 낙엽이 배수구막아",
+  "link": "https://www.yna.co.kr/view/AKR20261018039700004?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:12:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도심 곳곳 침수와 나무 쓰러짐으로 교통 통제 및 통행 방해 발생",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "b7efebfdfc5ce1a9",
+  "title": "강한 비·돌풍에 수도권 곳곳 침수…야외 공연도 취소",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8688420&ref=A",
+  "press": "KBS",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:26:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120",
+   "11230",
+   "11190"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도로 침수로 차량 서행, 나무 쓰러짐과 시설물 낙하 발생함",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "3e396f3bc34355c8",
+  "title": "서울 곳곳 침수…폭우 내리는데 낙엽이 배수구 막아",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008803012&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:28:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "서울 곳곳 침수와 강남구 나무 쓰러짐으로 도로 통행 방해됨",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "6dd58b13b98bf068",
+  "title": "서울 증산교 하부도로 침수돼 양방향 통제…도심 곳곳 폭우 피해",
+  "link": "https://www.kado.net/news/articleView.html?idxno=2078764",
+  "press": "강원도민일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:29:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우로 도로 침수와 나무 쓰러짐이 발생해 하부도로 양방향 통제됨",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "237f637f8e74b471",
+  "title": "서울 폭우에 곳곳서 교통통제…낙엽 배수로 막아 침수도",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/10/18/2026101890064.html",
+  "press": "TV조선",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:34:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍에 나무가 쓰러지고 도로가 침수되며 교통이 통제됨",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "118c42b61a8c268c",
+  "title": "서울 곳곳 침수·교통통제…폭우 내리는 데 낙엽이 배수구막아",
+  "link": "https://www.jasm.co.kr/news/view/321994/?sc=Naver",
+  "press": "jasm.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:36:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "서울 곳곳 침수와 강풍으로 나무가 도로에 쓰러져 통행 방해됨",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a6574e8d2f5c3407",
+  "title": "서울 폭우에 도심 곳곳 침수·강풍 피해…일부 도로 침수",
+  "link": "https://www.sentv.co.kr/article/view/sentv202610180019",
+  "press": "sentv.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:40:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도심 곳곳 침수와 강풍에 가로수 쓰러짐, 도로 통행 불편 발생함",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "fd82b7cbf8c7366f",
+  "title": "서울·경기 곳곳 침수, 낙엽이 배수구 막아…시민 ‘맨손 파내기’ 선행...",
+  "link": "https://www.seoul.co.kr/news/society/2026/10/18/20261018500094?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:40:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍과 폭우로 침수와 나무 쓰러짐 피해 발생함",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "12520cd14bb5fa44",
+  "title": "도로 잠기고 가로수 쾅…서울 강풍·폭우 피해 잇따라",
+  "link": "https://news.jtbc.co.kr/article/NB12323573?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:41:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120",
+   "11230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도로 침수와 가로수 쓰러짐 등 강풍·폭우 피해 발생함",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "cb3abd67f1aacb85",
+  "title": "가을 폭우에 서울 곳곳 물바다…낙엽에 막힌 배수구도 한몫",
+  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000074351",
+  "press": "전남일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:45:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "서울 도심 곳곳 침수와 강풍으로 나무가 쓰러져 통행 방해됨",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "67dddc9aef0395eb",
+  "title": "서울 곳곳 침수·교통통제…낙엽에 배수구 막혀",
+  "link": "http://www.yonhapnewstv.co.kr/news/AKR20261018165035YIY",
+  "press": "연합뉴스TV",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:51:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우와 강풍으로 도로 침수 및 교통 통제 발생",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "3041fb5b272e01c0",
+  "title": "낙엽, 배수구 막아…가을비에 서울 곳곳 침수·교통통제·행사 취소",
+  "link": "https://biz.heraldcorp.com/article/10906271?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:55:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "서울 곳곳 침수와 나무 쓰러짐으로 도로 통제 및 행사 취소됨",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "448b8df5ee167db8",
+  "title": "“낙엽 때문에 진짜 물난리나요”…폭우에 서울 곳곳서 피해",
+  "link": "https://www.mk.co.kr/article/12178992",
+  "press": "매일경제",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:21:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우와 강풍으로 서울 곳곳 도로 침수와 차량 정체가 생김",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "7b1736f19585117f",
+  "title": "도로 잠기고 나무 쓰러져…서울 도심 곳곳 비 피해",
+  "link": "http://www.segyebiz.com/newsView/20261018514028?OutUrl=naver",
+  "press": "segyebiz.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:36:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍과 폭우로 도로 침수와 나무 쓰러짐이 발생함",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "b417a54339708b34",
+  "title": "\"물이 무릎까지 찼어요\"...폭우에 서울 곳곳 '물난리'",
+  "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202610180054&t=NN",
+  "press": "wowtv.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:38:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우와 돌풍에 도심 침수와 나무 쓰러짐 피해 발생",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "7def383b11008179",
+  "title": "'요란한' 가을비에 피해 속출…월요일엔 남부지방 강한 비",
+  "link": "https://www.ikbc.co.kr/article/view/kbc202610180028",
+  "press": "ikbc.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:43:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120",
+   "11230",
+   "11190"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "도로 침수와 나무 쓰러짐으로 차량 서행과 통행 지장 생김",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "391518af877504c2",
+  "title": "서울 폭우에 곳곳 침수·교통통제…낙엽이 배수구 막아",
+  "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4113023",
+  "press": "bbsi.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:00:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도심 곳곳 도로 침수와 나무 쓰러짐으로 차량 통행 장애 발생함",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "9be4fe11f709ac40",
+  "title": "가로수·물탱크 쓰러지고 도로 침수…거센 가을비에 피해 속출",
+  "link": "https://www.donga.com/news/Society/article/all/20261018/134862390/1",
+  "press": "동아일보",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:20:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강풍 동반 가을비로 도로 침수와 가로수 쓰러짐 발생",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "873dc150e3619ce6",
+  "title": "\"가을비가 이렇게 무서울 줄이야\"…서울 곳곳 침수·도로 통제 [종합]",
+  "link": "https://www.hankyung.com/article/2026101889747",
+  "press": "한국경제",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:34:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "서울 곳곳 도로 침수와 가로수 쓰러짐, 교통 통제가 생김",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "2b374c3b70f2a81d",
+  "title": "거센 가을비에 곳곳 물바다…정전에 도로 통제까지",
+  "link": "https://www.kukinews.com/article/view/kuk202610180043",
+  "press": "kukinews.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:48:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "거센 가을비로 도로 침수와 정전, 도로 통제가 이어짐",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "8ead6a8a0a182c43",
+  "title": "강한 비·돌풍에 전국 곳곳 피해 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8688446&ref=A",
+  "press": "KBS",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:00:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11120",
+   "11230"
+  ],
+  "sidos": [
+   "23"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강한 비와 돌풍으로 도로 침수와 나무 쓰러짐 발생함",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "e7d3284cc874d3cf",
+  "title": "강북구에 시간당 53.5㎜ 쏟아져…서울 폭우 피해 129건",
+  "link": "https://www.sedaily.com/article/20103044?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T21:16:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090",
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "강북구 시간당 53.5㎜ 폭우로 서울 곳곳 피해 129건 발생함, 강남구 나무 쓰러짐, 은평구 도로 침수됨",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "e34b3095b6633f61",
+  "title": "폭우·강풍에 도로 잠기고 백화점 출차 지연…담양 우송당 화재까지",
+  "link": "https://www.etoday.co.kr/news/view/2637086",
+  "press": "etoday.co.kr",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T06:54:00+09:00",
+  "date": "2026-10-19",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우와 강풍에 낙엽이 배수구를 막아 도로 곳곳이 침수됨",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "c799a485412bb9a4",
+  "title": "\"주차장서 5시간째 고립\"…신세계백화점 강남점 출차 대란, 무슨 일?",
+  "link": "http://weekly.chosun.com/news/articleView.html?idxno=56322",
+  "press": "조선일보",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T09:41:00+09:00",
+  "date": "2026-10-19",
+  "codes": [
+   "11230",
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도로 침수로 차량 통행 차질, 강풍에 나무 쓰러짐, 주차장 차량 고립 발생",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0f51f0e543a5079b",
+  "title": "기습 폭우 덮치더니 또 비…그런데 목요일 날씨가 심상찮다",
+  "link": "https://www.wikitree.co.kr/articles/1167351",
+  "press": "위키트리",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T14:38:00+09:00",
+  "date": "2026-10-19",
+  "codes": [
+   "11120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "도로 침수로 차량 서행, 일부 지역 무릎 위까지 빗물 참",
+  "method": "llm",
+  "query": "은평구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "d66dbf5d9a4c0f24",
+  "title": "75㎜ 폭우와 태풍급 강풍… 수도권 곳곳 아수라장",
+  "link": "https://www.chosun.com/national/welfare-medical/2026/10/19/3RZZ7UHA7VB6LC4XVNYMUSNWQY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T00:47:00+09:00",
+  "date": "2026-10-19",
+  "codes": [
+   "11130",
+   "23080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "집중호우와 태풍급 강풍으로 도로 침수되고 차량 통행 통제됨",
+  "method": "llm",
+  "query": "서대문구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "97290978e11ace7c",
+  "title": "도로 잠기고 곳곳 피해 속출…비 그친 뒤엔 이른 추위",
+  "link": "https://news.jtbc.co.kr/article/NB12323609?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-10-19",
+  "published_at": "2026-10-19T07:57:00+09:00",
+  "date": "2026-10-19",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "폭우로 도로 침수와 곳곳의 비 피해가 발생함",
+  "method": "llm",
+  "query": "서대문구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "adf4d66998be8de1",
+  "title": "[바로간다] \"쓰러진 나무가 덮친다\"‥산사태 취약지 가보니",
+  "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6838024_37004.html",
+  "press": "MBC",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T19:56:00+09:00",
+  "date": "2026-07-15",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "뒷산 붕괴로 바위가 주차된 차량을 덮침",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "23dfe75f7b34b921",
+  "title": "물에 잠긴 산책로",
+  "link": "https://www.news1.kr/photos/8014082",
+  "press": "뉴스1",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T09:17:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "새벽부터 내린 집중호우로 산책로가 침수됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "43cbeacd570613b0",
+  "title": "물에 잠긴 산책로",
+  "link": "https://www.news1.kr/photos/8014086",
+  "press": "뉴스1",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T09:17:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "새벽부터 내린 집중호우로 산책로 일대가 침수됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "a7bcc61f8bad5873",
+  "title": "물에 잠긴 산책로",
+  "link": "https://www.news1.kr/photos/8014084",
+  "press": "뉴스1",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T09:17:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산책로 일대가 침수됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "34b81862033f04de",
+  "title": "불어난 물에 잠긴 징검다리",
+  "link": "https://www.yna.co.kr/view/PYH20260718019400013?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:33:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 홍제천 수위가 올라 징검다리 출입이 통제됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "550b1ad81ebb2e57",
+  "title": "불어난 물에 잠긴 징검다리",
+  "link": "https://www.yna.co.kr/view/PYH20260718018300013?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:34:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 홍제천 수위가 올라 징검다리 출입이 통제됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "b1a48300ec3260cd",
+  "title": "불어난 물에 잠긴 징검다리",
+  "link": "https://www.yna.co.kr/view/PYH20260718018500013?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:34:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 홍제천 수위가 올라 징검다리 출입이 통제됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "977a938c3f591afd",
+  "title": "불어난 물에 잠긴 징검다리",
+  "link": "https://www.yna.co.kr/view/PYH20260718018200013?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:34:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 홍제천 수위가 올라 징검다리 통행이 통제됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "e624eed0587fe6b9",
+  "title": "불어난 물에 잠긴 징검다리",
+  "link": "https://www.yna.co.kr/view/PYH20260718018400013?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:34:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 홍제천 수위가 올라 징검다리 출입이 통제됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "c7e35e64a01e5add",
+  "title": "[온마이크] 나무 쓰러지고 도로 잠기고…전국 곳곳 피해 속출",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260718104516MNA",
+  "press": "연합뉴스TV",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:46:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 나무가 쓰러지고 도로가 침수됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "8ecc650ddcc3e4b4",
+  "title": "서울 호우 잦아들며 도로 통제 해제…오늘 밤 다시 강한 비",
+  "link": "https://www.edaily.co.kr/news/newspath.asp?newsid=02112326645515832",
+  "press": "이데일리",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T14:38:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11120",
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로가 통제되고 누적 강수량 166㎜ 기록됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "98b0cea1123897c3",
+  "title": "\"헉, 수상버스 아니야?\" 낙엽에 막힌 배수로에 '폭우 속 마비'",
+  "link": "https://imnews.imbc.com/news/2026/society/article/6858795_36918.html",
+  "press": "MBC",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:40:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "낙엽으로 배수로가 막혀 증산교 하부도로가 침수되고 양방향 통제됨",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "7650dda39c6c19cc",
+  "title": "침수에 천막까지 '와르르'…요란한 가을비에 곳곳 물바다",
+  "link": "https://news.jtbc.co.kr/article/NB12323581?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:34:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "가을비로 도로가 물에 잠기고 천막이 무너짐",
+  "method": "llm",
+  "query": "서대문구 호우",
+  "backfill": true
+ },
+ {
+  "id": "5f4b5677c4c2e14f",
+  "title": "비바람에 빌라 외벽 '와르르'...낙석 사고까지",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607151247335508",
+  "press": "YTN",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T12:47:00+09:00",
+  "date": "2026-07-15",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우와 강풍에 빌라 외벽이 무너지고 낙석이 발생함",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "ffd75c474f9afd22",
+  "title": "비바람에 외벽 무너져...낙석 사고로 차량 파손도",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607151339476016",
+  "press": "YTN",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T13:39:00+09:00",
+  "date": "2026-07-15",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우와 강풍에 건물 외벽이 무너져 배관이 드러남",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "737c32f3a587857b",
+  "title": "외벽 붕괴에 바위 추락…비바람에 피해 속출",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260715183558bR5",
+  "press": "연합뉴스TV",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T18:36:00+09:00",
+  "date": "2026-07-15",
+  "codes": [
+   "11130",
+   "11210"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "비바람에 외벽 붕괴와 낙석 사고, 정전이 잇따라 발생함",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "56d150741f95c5b6",
+  "title": "서울 곳곳서 폭우로 인한 침수·교통 통제…야외 공연도 취소",
+  "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5225662",
+  "press": "매일경제",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T16:51:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "도심 도로 침수로 양방향 전면 통제됨",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "1500cdc85c06bf55",
+  "title": "거센 가을비에 도로 침수·양방향 통제…강풍에 가로수도 쓰러져",
+  "link": "https://www.news1.kr/society/general-society/6323732",
+  "press": "뉴스1",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:27:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "서대문구 증산교 하부도로 침수로 양방향 통제됨, 강풍에 가로수 쓰러짐",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a2ef949556afdc92",
+  "title": "서울 호우특보 해제…하천 29개소 통제, 은평·강북·노원구 침수예보(...",
+  "link": "https://www.news1.kr/local/moi/6323757",
+  "press": "뉴스1",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T18:10:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "서대문구 증산교 하부도로 침수로 양방향 전면 통제됨",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "cfb9490bf45ca274",
+  "title": "서울 시간당 53.5㎜ 폭우에 곳곳 침수…낙엽이 배수구 막아 침수 키워",
+  "link": "https://view.asiae.co.kr/article/2026101819302486668",
+  "press": "아시아경제",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T19:30:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130",
+   "11190"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "시간당 50㎜ 넘는 폭우로 도로 침수와 전면 통제 발생함",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0c6b92d30e7a738e",
+  "title": "앞이 안 보일 정도로 퍼붓더니…도로 곳곳 침수",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008803105&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T20:03:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "도로 침수와 하부도로 전면 통제, 맨홀 뚜껑 이탈 등 피해 발생함",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "eecdf96e2c0979d4",
+  "title": "배수구 막혀 불어났다…나무 꺾이고 교회 첨탑 '쾅' (풀영상)",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008803158&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T20:08:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "폭우로 침수와 도로 통제, 맨홀 유실, 나무 꺾임 피해 발생함",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "9ff537a1df001fa3",
+  "title": "서울 곳곳 침수·교통통제...강북구 시간당 53.5㎜ 폭우",
+  "link": "https://www.ikbc.co.kr/article/view/kbc202610180032",
+  "press": "ikbc.co.kr",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T20:43:00+09:00",
+  "date": "2026-10-18",
+  "codes": [
+   "11090",
+   "11130"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도심 곳곳 침수와 도로 전면 통제가 발생함",
+  "method": "llm",
+  "query": "서대문구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "535d1f859d56f716",
+  "title": "폭염 속 서울서 ‘온열질환’ 2명 숨져…올해 최다",
+  "link": "https://www.edaily.co.kr/news/newspath.asp?newsid=01088966645545680",
+  "press": "이데일리",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T00:47:00+09:00",
+  "date": "2026-08-07",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환으로 2명이 숨짐",
+  "method": "llm",
+  "query": "서대문구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "4e7136e6862fbd1a",
+  "title": "간판 떨어지고 차량 파손…매서운 비바람에 피해 잇따라",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5200974",
+  "press": "MBN",
+  "published": "2026-06-20",
+  "published_at": "2026-06-20T19:55:00+09:00",
+  "date": "2026-06-20",
+  "codes": [
+   "11140"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "간판 추락과 차량 파손 등 강풍·호우 피해 발생함",
+  "method": "llm",
+  "query": "마포구 호우",
+  "backfill": true
+ },
+ {
+  "id": "4644cd7beacb5a41",
+  "title": "[날씨] 수도권 중심 집중호우…주택 침수·교통 통제 피해 속출",
+  "link": "http://www.metroseoul.co.kr/article/20260718500041",
+  "press": "metroseoul.co.kr",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T10:48:00+09:00",
+  "date": "2026-07-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로와 주택 침수, 교통 통제 피해 발생함",
+  "method": "llm",
+  "query": "마포구 호우",
+  "backfill": true
+ },
+ {
+  "id": "e7b0b875bf8ed58b",
+  "title": "[뉴스특보] 침수에 토사·낙석 유출까지…전국 곳곳 피해 속출",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260718145051Vh8",
+  "press": "연합뉴스TV",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T14:52:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11140"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 호우로 도로 침수와 토사·낙석 유출 피해 발생함",
+  "method": "llm",
+  "query": "마포구 호우",
+  "backfill": true
+ },
+ {
+  "id": "2a680edf54c76406",
+  "title": "연휴에 수도권 물폭탄…밤사이 피해 잇따라",
+  "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1531105",
+  "press": "obsnews.co.kr",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T20:10:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11140"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 서울 곳곳 침수 및 도로 통제, 비 피해 120여 건 발생함",
+  "method": "llm",
+  "query": "마포구 호우",
+  "backfill": true
+ },
+ {
+  "id": "11aac97968338e42",
+  "title": "[사진] 지난 주말 비 피해 입은 불광천",
+  "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003252791&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+  "press": "오마이뉴스",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T08:46:00+09:00",
+  "date": "2026-07-21",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 하천변 울타리 등이 수해를 입음",
+  "method": "llm",
+  "query": "마포구 호우",
+  "backfill": true
+ },
+ {
+  "id": "82a44013cac08f7c",
+  "title": "[단독]술 취한 20대 남성, 친구와 장난치다 한강 빠져 숨져",
+  "link": "https://www.nocutnews.co.kr/news/6551259?utm_source=naver&utm_medium=article&utm_campaign=20260721062750",
+  "press": "노컷뉴스",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T18:28:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "11140"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 한강에서 20대 남성이 숨짐",
+  "method": "llm",
+  "query": "마포구 호우",
+  "backfill": true
+ },
+ {
+  "id": "b5822f572913a445",
+  "title": "'김민석 호' 출범 첫날, '꽃다발' 대신 거제 '흙탕물'로",
+  "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=643511",
+  "press": "gnnews.co.kr",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T19:44:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 거제 옥포동에 산사태와 인명 피해 발생함",
+  "method": "llm",
+  "query": "마포구 호우",
+  "backfill": true
+ },
+ {
+  "id": "a0ed9c668ac67c86",
+  "title": "서울 도심 곳곳 '폭우'에 교통통제…낙엽이 배수구 막아 침수까지",
+  "link": "https://www.edaily.co.kr/News/Read?newsId=02643686645614232&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+  "press": "이데일리",
+  "published": "2026-10-18",
+  "published_at": "2026-10-18T17:26:00+09:00",
+  "date": "2026-10-18",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "낙엽이 배수구를 막아 도심 곳곳 침수와 교통통제가 생김",
+  "method": "llm",
+  "query": "마포구 호우",
+  "backfill": true
+ },
+ {
+  "id": "c0bdfe2fc156da4a",
+  "title": "북쪽 찬공기, 눈비 품은 저기압 충돌… 한겨울 ‘태풍급 강풍’ 불러",
+  "link": "https://www.donga.com/news/Society/article/all/20260112/133134651/2",
+  "press": "동아일보",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T04:33:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "31030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 의정부에서 간판이 떨어져 행인이 숨짐",
+  "method": "llm",
+  "query": "마포구 한파",
+  "backfill": true
+ },
+ {
+  "id": "149312d83e97ceb7",
+  "title": "가축 41만 마리 폐사·온열질환자 1600명 넘어…전국 덮친 ‘극한 폭염’",
+  "link": "https://www.segye.com/newsView/20260731514943?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-31",
+  "published_at": "2026-07-31T16:34:00+09:00",
+  "date": "2026-07-31",
+  "codes": [
+   "11140"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 사망 속출, 가축 41만 마리 이상 폐사함",
+  "method": "llm",
+  "query": "마포구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f042f5dacecab71b",
+  "title": "\"밤새 전기 끊기고 빌라 외벽까지 무너졌다\" 서울·경기 연쇄 정전…수...",
+  "link": "http://www.newsworker.co.kr/news/articleView.html?idxno=436726",
+  "press": "newsworker.co.kr",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T15:30:00+09:00",
+  "date": "2026-07-16",
+  "codes": [
+   "11150",
+   "31150"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "밤사이 정전과 빌라 외벽 붕괴로 주민 수백 세대 불편 발생",
+  "method": "llm",
+  "query": "양천구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "962e431ee66a3d51",
+  "title": "[사설] 자연재해는 행정을 기다리지 않는다",
+  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000052487",
+  "press": "전남일보",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T11:05:00+09:00",
+  "date": "2026-07-27",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "시간당 100mm 극한 호우로 80대 주민 사망, 주택·상가 70여 채 침수됨",
+  "method": "llm",
+  "query": "양천구 호우",
+  "backfill": true
+ },
+ {
+  "id": "d7468e55da71526e",
+  "title": "폭우·강풍에 밤사이 정전 속출…한때 홍수주의보",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008657976&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T06:08:00+09:00",
+  "date": "2026-07-14",
+  "codes": [
+   "11150",
+   "31150"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "밤사이 폭우·강풍으로 주택가 정전이 잇따라 발생함",
+  "method": "llm",
+  "query": "양천구 강풍",
+  "backfill": true
+ },
+ {
+  "id": "4a2982d9ab968f4b",
+  "title": "새벽 폭우에 침수돼 멈춘 차량…맨손 구조한 경찰",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000541088",
+  "press": "채널A",
+  "published": "2026-07-22",
+  "published_at": "2026-07-22T11:58:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11160"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수 구간에 차량이 고립돼 경찰이 구조함",
+  "method": "llm",
+  "query": "서울 강서구 호우",
+  "backfill": true
+ },
+ {
+  "id": "baa336c5d120f2d8",
+  "title": "폭염에 유리창까지‥온열질환자 '급증'",
+  "link": "https://imnews.imbc.com/replay/2026/nw1200/article/6841991_36967.html",
+  "press": "MBC",
+  "published": "2026-08-03",
+  "published_at": "2026-08-03T12:05:00+09:00",
+  "date": "2026-08-02",
+  "codes": [
+   "11020",
+   "21120",
+   "31230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환 사망과 건물 유리 파손 피해 발생함",
+  "method": "llm",
+  "query": "서울 강서구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "8a35dae0e0eb8270",
+  "title": "폭염에 유리창 '와장창'‥온열질환자 급증",
+  "link": "https://imnews.imbc.com/replay/2026/nw1400/article/6842040_36974.html",
+  "press": "MBC",
+  "published": "2026-08-03",
+  "published_at": "2026-08-03T15:19:00+09:00",
+  "date": "2026-08-02",
+  "codes": [
+   "11020",
+   "21120",
+   "31230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환 사망과 건물 유리 파손 피해 발생함",
+  "method": "llm",
+  "query": "서울 강서구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "1231d1ee0842554d",
+  "title": "서울 39도 극한 더위‥첫 폭염중대경보",
+  "link": "https://imnews.imbc.com/replay/2026/nw1700/article/6842066_36981.html",
+  "press": "MBC",
+  "published": "2026-08-03",
+  "published_at": "2026-08-03T16:57:00+09:00",
+  "date": "2026-08-02",
+  "codes": [
+   "21120",
+   "31230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "텃밭·비닐하우스 작업 중 70대와 80대 남성이 온열질환으로 숨짐",
+  "method": "llm",
+  "query": "서울 강서구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "95bb1969b6f37595",
+  "title": "40도 넘는 극한 폭염…농업인 숨지고 가축 수십만 마리 폐사",
+  "link": "https://www.ajunews.com/view/20260803153631395",
+  "press": "ajunews.com",
+  "published": "2026-08-03",
+  "published_at": "2026-08-03T17:16:00+09:00",
+  "date": "2026-08-03",
+  "codes": [
+   "21120",
+   "31230"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 농업인 사망 및 가축 대량 폐사 발생",
+  "method": "llm",
+  "query": "서울 강서구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "743707d690af5785",
+  "title": "농민 머리 위 열감지 드론, 돼지에 열사병 약, 동물원엔 얼음 풀장",
+  "link": "https://www.chosun.com/national/national_general/2026/08/04/3GOFY6JMMZEGFLAVNEAPLE3AUU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-08-04",
+  "published_at": "2026-08-04T00:47:00+09:00",
+  "date": "2026-08-02",
+  "codes": [
+   "21120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 중 텃밭 작업하던 70대 남성 숨짐",
+  "method": "llm",
+  "query": "서울 강서구 폭염",
+  "backfill": true
+ },
+ {
+  "id": "54b4eda6fcdd9a12",
+  "title": "[26일 오늘의 사건사고] 역삼역 인근 식당 화재...포항 군부대 사격장 일...",
+  "link": "https://idsn.co.kr/news/view/1065603821391327",
+  "press": "idsn.co.kr",
+  "published": "2026-03-26",
+  "published_at": "2026-03-26T18:10:00+09:00",
+  "date": "2026-03-26",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 현장에서 80대 남성 사망 발견됨",
+  "method": "llm",
+  "query": "서울 강서구 산불",
+  "backfill": true
+ },
+ {
+  "id": "631de428fe649674",
+  "title": "강풍에 떨어진 간판 행인 덮쳐‥전국 피해 속출",
+  "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6792578_37004.html",
+  "press": "MBC",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T20:02:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 간판과 외벽이 떨어져 행인 사망 및 건물 파손 발생함",
+  "method": "llm",
+  "query": "구로구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "151edd81fe45304f",
+  "title": "강풍에 곳곳 '날벼락'‥간판 추락 20대 숨져",
+  "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6792622_37012.html",
+  "press": "MBC",
+  "published": "2026-01-11",
+  "published_at": "2026-01-11T07:29:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "31030",
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 간판이 떨어져 20대가 숨지고 건물 구조물이 추락함",
+  "method": "llm",
+  "query": "구로구 태풍",
+  "backfill": true
+ },
+ {
+  "id": "a6b291036c4a3433",
+  "title": "폭우로 물에 잠겨버린 운동기구",
+  "link": "https://www.news1.kr/photos/8000979",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T16:26:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 목감천 주변 운동기구가 물에 잠김",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "819c81b2aead6461",
+  "title": "집중호우로 물에 잠긴 운동기구",
+  "link": "https://www.news1.kr/photos/8000978",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T16:26:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 목감천 주변 운동기구가 물에 잠김",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "8d1239cc24f9fd26",
+  "title": "집중호우로 끊어진 도보길",
+  "link": "https://www.news1.kr/photos/8000977",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T16:26:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 목감천 도보길이 물에 잠겨 하천 출입이 통제됨",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "c28656e7933d9e69",
+  "title": "집중호우로 물에 잠긴 운동기구",
+  "link": "https://www.news1.kr/photos/8000981",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T16:26:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 목감천 주변 운동기구가 물에 잠김",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "6299050d2daefe30",
+  "title": "폭우에 물에 잠긴 운동기구",
+  "link": "https://www.news1.kr/photos/8001002",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T16:27:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 목감천 하천변 운동기구가 물에 잠김",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "e15a1809896cb4c1",
+  "title": "집중호우에 피해 확산…1명 실종·753명 대피",
+  "link": "https://www.segye.com/newsView/20260710500253?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T00:56:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "11170"
+  ],
+  "sidos": [
+   "34",
+   "33"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 1명 실종, 753명 대피함",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "2becb7ef6a818172",
+  "title": "호우특보 내려진 수도권...도로 곳곳 통제·홍수특보",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607180554571944",
+  "press": "YTN",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T05:54:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11170",
+   "31060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "도로 침수로 통행이 제한되고 홍수특보가 내려짐",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "d631e422fba68b57",
+  "title": "'호우경보' 수도권 많은 비...곳곳 통제·홍수주의보",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607180654392292",
+  "press": "YTN",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T06:54:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "11170",
+   "31060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "도로 침수로 통행 제한되고 하천 수위 상승함",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "f397a25b46f98152",
+  "title": "극한 폭염 꺾였나…서울 열대야 17일만에 끝, 밤 최저 24.5도",
+  "link": "https://www.donga.com/news/Society/article/all/20260809/134443432/1",
+  "press": "동아일보",
+  "published": "2026-08-09",
+  "published_at": "2026-08-09T14:09:00+09:00",
+  "date": "2026-08-08",
+  "codes": [
+   "32030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "시간당 80mm 넘는 집중호우로 도로 곳곳 침수됨",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
+ },
+ {
+  "id": "587c92290aa08b1f",
+  "title": "낮 최고 34도 한풀 꺾인 더위… 서울, 17일만에 열대야 ‘탈출’",
+  "link": "https://www.donga.com/news/Society/article/all/20260810/134446370/2",
+  "press": "동아일보",
+  "published": "2026-08-10",
+  "published_at": "2026-08-10T04:32:00+09:00",
+  "date": "2026-08-08",
+  "codes": [
+   "32030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "시간당 81.4mm 집중호우로 도로 침수됨",
+  "method": "llm",
+  "query": "구로구 호우",
+  "backfill": true
  }
 ]
