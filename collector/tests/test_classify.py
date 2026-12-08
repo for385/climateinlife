@@ -51,6 +51,11 @@ def test_gwangju(gaz):
     assert names(gaz, gaz.find('경기 광주 곤지암').codes) == ['경기도 광주시']
 
 
+def test_town_named_like_other_city(gaz):
+    # 서귀포시 남원읍은 전북 남원시가 아니다.
+    assert gaz.find('서귀포시 남원읍 감귤 농가 우박 피해').codes == ['39020']
+
+
 def test_incheon_new_names(gaz):
     assert gaz.find('영종구 해안도로').codes == ['23010']
 
