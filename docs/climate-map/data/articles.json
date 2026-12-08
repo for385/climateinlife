@@ -54948,5 +54948,3024 @@
   "method": "llm",
   "query": "포천시 산불",
   "backfill": true
+ },
+ {
+  "id": "2dc344bc77bd45fd",
+  "title": "1부 오늘의 주요뉴스",
+  "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871662_37012.html",
+  "press": "MBC",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:02:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 저수지 제방 일부 유실되고 주민 150여 명 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "a5e88a96c2a77efa",
+  "title": "'겨울 폭우'에 저수지 제방 유실…한때 대피령",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881941&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:13:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 저수지 제방이 유실되어 주민 100여 명이 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "aa64bfd76eceadc0",
+  "title": "저수지 제방 일부 유실‥한때 150여 명 긴급 대피",
+  "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871668_37012.html",
+  "press": "MBC",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:17:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 저수지 제방 일부가 무너져 주민 150여 명이 긴급 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "f37beffae3e17fd8",
+  "title": "고속도로 연쇄 추돌에 2명 사망‥포항 하천 범람",
+  "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871669_37012.html",
+  "press": "MBC",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:19:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "하천 범람으로 도로가 잠기는 침수 피해 발생",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "1b8bbf923a469b18",
+  "title": "대구 사흘간 110.3㎜ 겨울비…가천잠수교 또 통제(종합)",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6379049",
+  "press": "뉴스1",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:20:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "22"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "금호강 수위 상승으로 가천잠수교 다시 통제됨, 도로 침수 신고도 접수됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "d751a5530ef6f306",
+  "title": "때아닌 겨울 폭우에 영덕·포항 주민 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732546&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:28:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 주민 대피와 저수지 피해 복구 중단됨",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "f6cbf87b370bf503",
+  "title": "한겨울 '폭우 습격', 전북 곳곳 '침수 피해'...롤러코스터 '이상 기온', ...",
+  "link": "http://www.jbsori.com/news/articleView.html?idxno=18328",
+  "press": "jbsori.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:32:00+09:00",
+  "date": "2026-12-07",
+  "codes": [],
+  "sidos": [
+   "35"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중 호우로 전북 곳곳에서 침수 피해 신고 16건 접수됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "0d589626650215be",
+  "title": "[포토] 우박 피해 살피는 농민",
+  "link": "https://www.jasm.co.kr/news/view/327634/?sc=Naver",
+  "press": "jasm.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:32:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤밭에 기습 우박이 내려 농작물 피해가 생김",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "66873b8d967aa7ae",
+  "title": "'겨울 장마' 영덕 회동저수지·포항 하천 범람…주민 대피 후 귀가",
+  "link": "https://www.kbsm.net/news/view.php?idx=544963",
+  "press": "kbsm.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:40:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 유실로 하류 침수 우려가 생겨 주민 대피와 긴급 복구가 진행됨",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "b092091a829746f0",
+  "title": "12월 물난리…38곳 강수 기록 깬 겨울비",
+  "link": "https://www.etoday.co.kr/news/view/2657947",
+  "press": "etoday.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:48:00+09:00",
+  "date": "2026-12-05",
+  "codes": [],
+  "sidos": [
+   "26",
+   "38"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "도로와 주택 마당 침수, 나무 쓰러짐 등 풍수해 신고가 잇따름",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "93fccb5f55307a4c",
+  "title": "겨울 폭우에 영덕 제방 유실·포항 자명천 범람",
+  "link": "https://www.kbmaeil.com/article/20261208500015",
+  "press": "kbmaeil.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:48:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 저수지 제방 일부 유실되고 하천 범람해 주민 대피·고립됨",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "75ddf10b7d08a0b7",
+  "title": "제방 유실·하천 범람에 지진까지…대구·경북 동해안 밤사이 재난 잇따...",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6379052",
+  "press": "뉴스1",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T06:55:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "제방 유실과 하천 범람으로 주택과 도로 피해가 생김",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "1b930883bb1e7b6a",
+  "title": "12월 8일(화) 굿모닝 MBN 주요뉴스",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235107",
+  "press": "MBN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T07:05:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 저수지 제방 일부가 유실되고 주민 150여 명이 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "68b8737294d337a8",
+  "title": "\"붕괴 위험\" 영덕 주민 150여 명 대피...제주 우박 피해 '몸살'",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5235082",
+  "press": "MBN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T07:29:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "골프공 크기 우박에 비닐하우스 지붕이 찢어지고 농가 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "1bc61f971ce0458f",
+  "title": "감귤 터지고 하우스 뚫리고…우박 피해 농가 ‘막막’",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732597&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T07:35:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 학교 실습 온실·비닐하우스 10여 동 우박 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "4d628e8dab036ede",
+  "title": "12월 일 강수량 ‘역대 최대’…“눈 대신 비”",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732606&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T07:38:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "38510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "낙뢰"
+  ],
+  "summary": "경남 곳곳 도로 침수와 나무 쓰러짐, 의령 낙뢰 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "8c980ab3b6798aff",
+  "title": "때 아닌 겨울 폭우에 영덕·포항 주민 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732686&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T07:57:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 주민 대피와 긴급 복구 작업 중단이 이어짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "8d3b8db9df17e8ae",
+  "title": "“80살 아빠도 이런 우박은 처음이래요” 차량 유리까지 박살…거대 얼...",
+  "link": "https://www.sedaily.com/article/20123902?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T08:18:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 남부 지역에 우박이 내려 감귤·밭작물과 차량 유리, 건물 창문 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "c035498e19edb2e7",
+  "title": "겨울 폭우에 영덕 주민 150여명 대피···포항선 고립된 6명 구조",
+  "link": "https://www.khan.co.kr/article/202612080830001",
+  "press": "경향신문",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T08:30:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 저수지 제방 유실·하천 범람, 주민 대피와 고립자 구조 이어짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "09c4f7a6ac522e8a",
+  "title": "[제주 24시] 굵은 우박 쏟아져 서귀포 감귤·월동무 큰 피해…위성곤 지...",
+  "link": "https://www.sisajournal.com/news/articleView.html?idxno=396646",
+  "press": "sisajournal.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T08:34:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "굵은 우박으로 감귤과 월동무 농작물 피해 발생",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "536d3471bd7f3048",
+  "title": "경북 동해안, 겨울 기습 폭우 피해 잇따라…포항 하천 범람·영덕 제방...",
+  "link": "https://www.kukinews.com/article/view/kuk202612080007",
+  "press": "kukinews.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T08:56:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37010",
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 기습 폭우로 하천 범람과 상가 침수 발생",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "2cfdf114bc115191",
+  "title": "제주 우박피해 면적 최대 5740㏊…특별재난지역 요건 검토",
+  "link": "https://www.nongmin.com/article/20261207500642",
+  "press": "농민신문",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T08:56:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "우박"
+  ],
+  "summary": "강풍과 우박으로 농작물·주택·비닐하우스 피해 집계 중, 최대 5740㏊",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "208a5c822e61bf34",
+  "title": "[사건사고] 수확철 덮친 겨울 우박…제주 감귤 농가 날벼락 外",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208091307X2R",
+  "press": "연합뉴스TV",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T09:14:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "36630"
+  ],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "농작물과 시설물에 우박 피해가 잇따라 160건 넘게 신고 접수됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "2f66565846c03ae4",
+  "title": "호우·우박 피해 신고 5969ha…제주 농작물 조사",
+  "link": "https://www.vegannews.co.kr/news/article.html?no=418436",
+  "press": "vegannews.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T09:28:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "호우·우박으로 농작물 피해 신고 5969ha 접수됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "df7cd94add701a7c",
+  "title": "때 아닌 겨울 폭우에 영덕·포항 주민 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732745&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T09:35:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 주민 대피와 저수지 피해 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "bcaf77d2de862e59",
+  "title": "[르포] 날 밝자 바닥 드러낸 영덕 저수지…제방 복구 한창",
+  "link": "https://www.yna.co.kr/view/AKR20261208042600053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T09:36:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 제방 유실로 하류 마을 주민 대피, 일부 농작물 피해 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "eb2e8d9c6ed6e067",
+  "title": "겨울 우박에 제주 농가 직격탄…정부·제주도 피해 복구 총력",
+  "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76420",
+  "press": "newswhoplus.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T09:40:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "제주 농가에 우박 피해 발생, 재파종비·농업시설 복구비 지원 추진",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "2ce211b7fdc66d01",
+  "title": "\"무너진다, 모두 대피!!!\"...12월 장마에 난리 난 영덕 마을 [자막뉴스]",
+  "link": "https://www.ytn.co.kr/_ln/0134_202612080956550693",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T09:56:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "경북 동해안 겨울비로 하천 범람, 가게 침수 및 주민 고립 발생함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "12dacf64aa42121d",
+  "title": "저수지 제방 유실·하천 범람 … 겨울 폭우 '2차 피해' 현실화",
+  "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248335",
+  "press": "safetimes.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:00:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울비로 저수지 방수로 벽체가 무너져 제방이 유실됨",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "8b0317aaeb70862d",
+  "title": "12월 폭우에 제방 무너지고 하천 범람… 대구·경북 곳곳 물난리",
+  "link": "https://www.hankookilbo.com/news/article/A2026120809110001224?did=NA",
+  "press": "한국일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:12:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "22",
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 제방 붕괴와 하천 범람, 침수 발생 및 주민 대피",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "f649ac9e937595df",
+  "title": "우박에 감귤·밭작물 피해 속출...피해 신고·조사 착수",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612081012076920",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:12:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤과 밭작물 피해가 넓게 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "92df76c6d569668a",
+  "title": "국민의힘 제주도당 \"서귀포 우박 피해 특별재난지역 선포해야\"",
+  "link": "https://www.newsjeju.net/news/articleView.html?idxno=429487",
+  "press": "newsjeju.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:18:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤·월동무 등 농작물과 일부 시설하우스에 우박 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "715528681a056308",
+  "title": "겨울 폭우에 포항 자명천 범람…상가 고립 6명 구조",
+  "link": "https://www.gokorea.kr/news/articleView.html?idxno=888531",
+  "press": "gokorea.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:20:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 하천 범람, 상가 침수와 주민 6명 고립 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "c6d7052910a6eb4b",
+  "title": "경북 동해안 겨울 폭우 피해 속출…제방 유실·주민 대피",
+  "link": "https://www.kmib.co.kr/article/20261208500434",
+  "press": "국민일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:31:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 제방 유실, 하천 범람, 주민 대피와 고립 발생",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "08f0b03e59e8d75c",
+  "title": "제방 무너지고 하천 범람하고 원전 인근에 지진…경북, 겨울폭우에 사고...",
+  "link": "https://www.newspim.com/news/view/20261208000367",
+  "press": "뉴스핌",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:32:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 저수지 제방이 유실되고 하천이 범람해 주민이 긴급 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "841df28ee20d75c7",
+  "title": "대구·경북서 때아닌 폭우에 제방 무너지고 하천 범람",
+  "link": "https://biz.chosun.com/topics/topics_social/2026/12/08/XBQI7J44CNGKNK5KTBT4MDO5VI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+  "press": "조선일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:38:00+09:00",
+  "date": "2026-12-07",
+  "codes": [],
+  "sidos": [
+   "22",
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 제방 붕괴와 하천 범람, 침수 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ab4e925f4abafcd5",
+  "title": "제주 우박 피해 농장·렌트카 보상 어떻게 이뤄지나",
+  "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=274931",
+  "press": "asiaa.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:40:00+09:00",
+  "date": "2026-12-05",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "폭우와 우박으로 농장과 렌터카 업체에 피해 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "b243082cbaf07239",
+  "title": "때아닌 겨울 폭우에 영덕·포항 주민 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732801&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:43:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 주민 대피와 저수지 피해 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "dffe00f3d61464c1",
+  "title": "겨울 폭우에 '제방 유실'…영덕군 주민 대피",
+  "link": "https://biz.sbs.co.kr/article_hub/20000351415?division=NAVER",
+  "press": "SBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:45:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 보강공사 중인 저수지 제방 일부가 유실되어 주민 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "552b782bd320ccae",
+  "title": "국민의힘 제주도당 \"우박 피해 농가 전수조사·특별재난지역 선포 적극...",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603435",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:46:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 서귀포 일대 농가 피해 속출, 피해 조사 및 지원 촉구됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "879de0e604d99f35",
+  "title": "나흘간 최대 200mm 내린 대구경북, 모레까지 더 쏟아진다",
+  "link": "https://www.nocutnews.co.kr/news/6618508?utm_source=naver&utm_medium=article&utm_campaign=20261208104847",
+  "press": "노컷뉴스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:49:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37010",
+   "37590"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "전날 경북 지역 호우 피해 15건 접수, 소방 배수 등 안전조치 진행",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "c4b81b961c58048a",
+  "title": "제주녹색당 \"겨울철 우박·이상고온…제주도, 기후위기 대응·적응에 총...",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603436",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T10:50:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "겨울철 우박으로 차량 파손과 감귤 피해 발생",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "a815844afcc8c15b",
+  "title": "겨울 폭우에 포항 하천 범람·영덕 저수지 제방 유실…주민 긴급 대피",
+  "link": "https://www.pressian.com/pages/articles/2026120811002979348?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:00:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37010",
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "하천 범람으로 상가 침수와 고립자 구조, 저수지 방수로 붕괴 발생",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "39bb2dc800772af3",
+  "title": "겨울 폭우에 영덕 주민 한때 대피…포항선 6명 구조",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208111013W8q",
+  "press": "연합뉴스TV",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:11:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 주민 대피가 이뤄졌고 고립된 주민 6명이 구조됨",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "987d262b524f60c9",
+  "title": "경북 동해안 호우 피해 잇따라",
+  "link": "http://news.lghellovision.net/news/articleView.html?idxno=565228",
+  "press": "lghellovision.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:14:00+09:00",
+  "date": "2026-12-07",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "동해안 집중호우로 곳곳에서 침수 등 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "8f5d63c60eaf10ef",
+  "title": "함께 살아가는 따뜻한 사회를",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=563629",
+  "press": "dkilbo.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:16:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "겨울철 호우·우박으로 농작물 5969㏊ 피해 신고 접수, 제주 대부분",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "aba83492c44487a8",
+  "title": "대구·경북 겨울 폭우 피해 확산…도로 통제·시설물 피해 잇따라",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=732767",
+  "press": "hidomin.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:18:00+09:00",
+  "date": "2026-12-05",
+  "codes": [],
+  "sidos": [
+   "22"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 침수와 시설물 피해가 잇따르고 캠핑카 고립됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "3f536f8e7d77fd23",
+  "title": "우박 떨어진 제주, 피해 신고만 5740헥타르...영농 재개 지원 추진",
+  "link": "https://news.jtbc.co.kr/article/NB12331864?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:19:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물 피해 신고가 5740헥타르에 달함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "f8b231709a283aeb",
+  "title": "저수지 비웠는데 왜 제방 무너졌나…영덕 회동저수지 안전관리 논란",
+  "link": "http://www.breaknews.com/1257675",
+  "press": "breaknews.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:22:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 저수지 제방이 무너지고 긴급 보수 중에도 피해가 커짐",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "99361c06a91d58bd",
+  "title": "우박에 감귤·밭작물 피해 속출...피해 신고·조사 착수",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612081127069327",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:27:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤과 밭작물 피해가 넓게 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "649dd60a243b5782",
+  "title": "호우·우박 농업피해 신고 96% 제주… 특별재난지역 검토 요구",
+  "link": "https://www.fnnews.com/news/202612081122244592",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:31:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39",
+   "36",
+   "38",
+   "37"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "호우·우박으로 농작물 피해 면적 5969㏊ 접수됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "283a50e1a1e66be5",
+  "title": "우박에 터진 감귤, 수확해도 걱정… 자조금·수급안정 적립금까지 활용...",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68397?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:32:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 일원 우박으로 감귤 낙과와 흠집 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "9b9486a809e0a8d4",
+  "title": "우박 피해 제주감귤 농가에 신속 경영안정 지원·수급조절 검토",
+  "link": "https://www.news1.kr/local/jeju/6379571",
+  "press": "뉴스1",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:33:00+09:00",
+  "date": "2026-12-07",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "강풍"
+  ],
+  "summary": "월동무·노지감귤·하우스감귤 농작물 피해 발생, 신고 접수 중",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "25fa087aac527d14",
+  "title": "\"물까지 뺐는데 왜\"…영덕 제방 유실에 주민들 부실공사 의혹 제기",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6379581",
+  "press": "뉴스1",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:39:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 저수지 제방이 유실되고 인근 마을 농경지가 침수됨",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "c28f1039365d5d5d",
+  "title": "[르포]“겨울 폭우에 대피하긴 처음”…한밤중 제방 유실에 가슴 쓸어내...",
+  "link": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500122?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:41:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 제방이 유실되어 주민 대피가 이어짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "35cd9495030dbfde",
+  "title": "겨울 폭우에 영덕 주민 한때 대피…포항선 6명 구조",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208114420DJk",
+  "press": "연합뉴스TV",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:45:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 주민 일시 대피와 고립자 6명 구조가 이뤄짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "44a56496b0ee080f",
+  "title": "이례적 12월 고온·폭우...겨울 성수기 공식 깨졌다 [뉴스나우]",
+  "link": "https://www.ytn.co.kr/_ln/0108_202612081157211411",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T11:57:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 겨울 농작물 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "07ebf277ab646e5e",
+  "title": "[영상] 겨울 장마 '주룩주룩' 진흙밭 된 스키장…동해안은 강물 넘쳐",
+  "link": "https://www.yna.co.kr/view/AKR20261208095200704?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T12:00:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울비로 동해안 저수지 제방 유실과 하천 범람이 생겨 주민이 대피함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "cc046c7c71ea82f0",
+  "title": "‘골프공 우박’ 전남광주 170㏊ 피해",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732911&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T12:02:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "36630",
+   "36620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "겨울 우박으로 양파·배추·마늘 등 월동작물과 비닐하우스, 축사가 피해를 입음",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "c303f2e66ee91c2d",
+  "title": "때 아닌 겨울 폭우에 영덕·포항 주민 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732916&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T12:03:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 주민 대피와 저수지 긴급 복구 작업이 이뤄짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "11d6f15433b71dbd",
+  "title": "겨울 폭우에 대구·경북 저수지 제방 무너지고 하천 범람",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=563634",
+  "press": "dkilbo.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T12:04:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "22",
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 저수지 제방 유실과 하천 범람이 잇따라 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "172c0d64bdd57de0",
+  "title": "영덕 붕괴 저수지 긴급 복구 착수...대구·경북 100mm 안팎 '겨울 호우'",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612081230064380",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T12:30:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 붕괴 후 긴급 복구가 시작됨, 도로 침수와 하천 범람 신고 잇따름",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "d4e099bb241019fb",
+  "title": "죽은 새끼 곁 지키는 어미…제주 우박에 목숨 잃은 송아지",
+  "link": "https://www.nocutnews.co.kr/news/6618595?utm_source=naver&utm_medium=article&utm_campaign=20261208123248",
+  "press": "노컷뉴스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T12:33:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "강풍"
+  ],
+  "summary": "우박과 강풍으로 송아지 폐사 및 농축산시설 피해 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "9f01c23139274b51",
+  "title": "우박에 멍든 제주 노지감귤…농가 지원 대책 마련",
+  "link": "https://www.newsjeju.net/news/articleView.html?idxno=429493",
+  "press": "newsjeju.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T12:46:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "수확 앞둔 노지감귤에 낙과와 과피 손상 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "332440bad4de7fb8",
+  "title": "제주 우박 피해 최대 5740㏊···농가 지원책 마련",
+  "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94130",
+  "press": "thereport.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:00:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물 피해가 확산되어 피해 조사와 농가 지원이 추진됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "e7ad03610ec4c90d",
+  "title": "겨울비에 뚫린 영덕 저수지 제방…주민 150여 명 야간 긴급 대피",
+  "link": "https://news.tf.co.kr/read/national/2398250.htm",
+  "press": "tf.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:21:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 저수지 제방이 뚫려 주민 150여 명이 야간 긴급 대피함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "e6fe772b180da43b",
+  "title": "[이시각헤드라인] 12월 8일 뉴스현장",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH202612081323368u6",
+  "press": "연합뉴스TV",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:24:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 제방 붕괴와 하천 범람으로 주민 대피가 이어짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "2743a74c361a1bef",
+  "title": "재주 우박 피해 5740㏊…농가 지원·복구 대책 속도",
+  "link": "https://www.newsjeju.net/news/articleView.html?idxno=429494",
+  "press": "newsjeju.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:24:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "직경 3~5cm 우박으로 농작물 대규모 피해 발생, 농가 지원과 복구 대책 논의됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "e287798d9e04d7eb",
+  "title": "영덕 붕괴 저수지 긴급 복구...100mm 넘는 겨울비에 피해 속출",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612081333506628",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:33:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울비로 저수지 붕괴와 도로 침수, 하천 범람이 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "63a10bbd91b43d7c",
+  "title": "겨울 폭우에 영덕 저수지 제방 일부 유실…한때 대피령",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208133306clj",
+  "press": "연합뉴스TV",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:34:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 저수지 제방 일부가 유실되고 주민 대피가 이뤄짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "f1039462bcfdc89d",
+  "title": "우박에 감귤·밭작물 피해 속출...피해 신고·조사 착수",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612081335489109",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:35:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤·밭작물 피해가 넓게 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "aab8faa6da9737b6",
+  "title": "제주 감귤 우박 피해에 자조금 활용 지원 검토",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=850776",
+  "press": "jemin.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:36:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "노지감귤이 우박에 피해를 입어 농가 지원과 수급 대책 논의가 시작됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "d878dcb2f3320583",
+  "title": "국민의힘 제주도당 \"우박 피해 특별재난지역 선포 촉구\"",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=850775",
+  "press": "jemin.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:36:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 동부 우박으로 농가 피해 발생, 특별재난지역 선포 요구됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "8e1bc7b206a0e1e5",
+  "title": "120mm 폭우에 제방도 붕괴...강원 산지 30cm 폭설 온다 [뉴스퀘어 2PM]",
+  "link": "https://www.ytn.co.kr/_ln/0108_202612081344021895",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:44:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "폭우로 저수지 제방 일부가 유실되어 주민 150여 명이 대피함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "455682a568bf61b0",
+  "title": "'골프공 우박' 쏟아진 제주, 수확 앞둔 농작물 피해 '눈덩이'",
+  "link": "https://www.jejusori.net/news/articleView.html?idxno=509070",
+  "press": "jejusori.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:54:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 제주 수확기 농작물 피해가 커짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "71c788807538a71d",
+  "title": "제주감귤연합회·농협, 우박 피해 농가 지원·수급안정 대책 논의",
+  "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123416",
+  "press": "bbsi.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T13:56:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "수확을 앞둔 노지감귤에 우박이 내려 과실 피해가 생김",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "cca171771d65b977",
+  "title": "\"태풍 나리 이후 처음\" 공업사로 몰려든 우박 피해 차량들",
+  "link": "https://www.jejusori.net/news/articleView.html?idxno=509071",
+  "press": "jejusori.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:06:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "공업사에 우박 피해 차량이 몰려 수리 대기 중임",
+  "method": "llm",
+  "query": "태풍 피해"
+ },
+ {
+  "id": "45c2e21f23a94410",
+  "title": "‘회동저수지’ 유실에…영덕군, 관내 재해취약시설 전수점검",
+  "link": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500179?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:18:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "전날 폭우로 회동저수지 방수로 시설물이 유실되어 점검이 진행됨",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "2389035f8bf62a2c",
+  "title": "[속보]농어촌공사, 영덕군 회동저수지 공사만 5년째...주민불안 여전",
+  "link": "https://www.wikitree.co.kr/articles/1181397",
+  "press": "위키트리",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:28:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "12월 집중호우로 회동저수지 제방 일부 유실 및 구조물 전도 피해 발생",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ce4d9229845218c7",
+  "title": "겨울 폭우에 피해 잇따라…강원 산지엔 폭설",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208143024773",
+  "press": "연합뉴스TV",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:31:00+09:00",
+  "date": "2026-12-04",
+  "codes": [],
+  "sidos": [
+   "22",
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울철 폭우로 침수 등 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "3cc154eada0eeddf",
+  "title": "제주감귤연합회, 우박피해 현황 점검",
+  "link": "https://www.nongmin.com/article/20261208500299",
+  "press": "농민신문",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:31:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "제주 감귤 농가에 우박 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "66d5de998295959f",
+  "title": "엘니뇨가 몰고 온 겨울 폭우가 남긴 피해, 환경의 역습인가? 안전불감증...",
+  "link": "https://www.kbmaeil.com/article/20261208500421",
+  "press": "kbmaeil.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:34:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 저수지 제방이 무너져 주민 대피령이 내려짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "65125fbb4fe8f11a",
+  "title": "이제 성수기인데… 느닷없는 겨울 장마에 덩달아 '초비상' 걸린 이곳",
+  "link": "https://www.wikitree.co.kr/articles/1181391",
+  "press": "위키트리",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:34:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박이 쏟아져 119에 피해 신고 9건이 접수됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "3f7867c50f21f26c",
+  "title": "대설에 내린 겨울비가 전주에 남긴 것",
+  "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292334&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+  "press": "오마이뉴스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:41:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "35010",
+   "35550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "전주에 도로 침수 피해 신고가 잇따라 접수됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "d96f65b5549eb33f",
+  "title": "영덕군, 회동저수지 제방 유실, 저수지 118곳 전수 안전점검",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=732811",
+  "press": "hidomin.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:42:00+09:00",
+  "date": "2026-12-03",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 저수지 제방이 유실됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "c745f5c905be29f9",
+  "title": "영덕군, 재해취약시설 118곳 안전점검…9개반 27명 투입",
+  "link": "https://www.kmib.co.kr/article/20261208500905",
+  "press": "국민일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:44:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "회동저수지 시설물 피해 발생, 관내 취약시설 안전점검 실시",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "b289e42239c15b2c",
+  "title": "양파·양배추밭 덮친 겨울 우박…전남농협, 농가 지원",
+  "link": "https://www.newsis.com/view/NISX20261208_0003900445",
+  "press": "뉴시스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T14:57:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "36620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "겨울 우박으로 양파·양배추 농작물 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "24b93a3ce2fce550",
+  "title": "감귤·배추는 물론 단단한 월동무까지...제주 농작물, 우박에 다 뚫렸다...",
+  "link": "https://www.ytn.co.kr/_ln/0134_202612081505193020",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:05:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤·배추·월동무에 우박 피해가 나 농가가 수확을 포기함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "4505494f1e06ee65",
+  "title": "[사설] 제주 우박 피해 심각…피해 지원 대책 서둘러야",
+  "link": "http://www.jejunews.com/news/articleView.html?idxno=2229291",
+  "press": "제주일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:08:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "제주 농작물 우박 피해 집계 및 특별재난지역 선포 요청됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "0c091ee18e006e48",
+  "title": "영덕 회동저수지 제방 일부 붕괴, 주민들 \"공사·관리 부실 의혹\"",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=732829",
+  "press": "hidomin.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:16:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "회동저수지 제방 일부가 무너져 주민 긴급 대피함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "2451dc9147d560b0",
+  "title": "농식품부, 제주 우박'호우 피해 현장 점검",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68420?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:23:00+09:00",
+  "date": "2026-12-07",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "감귤·월동무·양배추 농경지에 호우와 우박 피해가 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "738db4b4b5c077b1",
+  "title": "영덕군, 회동저수지 피해 계기 저수지 118곳 전수점검",
+  "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368641",
+  "press": "sisafocus.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:24:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "방수로 구조물 하부 토사 유실과 구조물 일부 전도 피해 발생",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "fff2bd85f6893768",
+  "title": "대규모 우박 피해...\"특별재난지역 선포 촉구\"",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68421?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:24:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "대규모 우박으로 농작물 등 피해가 발생해 특별재난지역 선포 요구가 이어짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "237f33e509b84ef0",
+  "title": "농협전남본부, 무안군 우박 피해 농가 현장점검",
+  "link": "http://www.jndn.com/article.php?aid=1796710957444547098",
+  "press": "jndn.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:26:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "36620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "무안군 등 농작물 우박 피해 확산, 농협 현장점검 실시함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "aba7dd830d712018",
+  "title": "대구·경북 이례적 겨울 폭우…영덕 저수지 제방 유실·포항 하천 범람",
+  "link": "http://www.breaknews.com/1257789",
+  "press": "breaknews.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:28:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 제방 유실과 하천 범람으로 주민 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "a1f738b8c1561f65",
+  "title": "겨울비에 무너진 회동저수지 방수로… 영덕군, 저수지 118곳 긴급 전수점...",
+  "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502027",
+  "press": "enewstoday.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:45:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 저수지 방수로 시설이 무너져 주민 긴급 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "563efc874dded8be",
+  "title": "대구 금호강 수위 상승…가천잠수교 12시간만에 통행 재개",
+  "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251266",
+  "press": "sisunnews.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:46:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "22",
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 제방 유실과 하천 범람으로 주민 대피 및 농경지 유실 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "f3a8b3977388da1c",
+  "title": "우박 피해 본 감귤 과수원, 부패 등 2차 피해 막아야",
+  "link": "https://www.newsam.co.kr/news/article.html?no=44657",
+  "press": "newsam.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:50:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤 열매 피해 발생, 2차 부패 우려 제기됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "01248f6a11822bae",
+  "title": "뻥 뚫린 제방·부서진 방수로...영덕 붕괴 저수지 긴급 복구",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612081553378111",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T15:53:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "영덕 저수지 제방 붕괴로 긴급 복구 진행, 도로 침수와 하천 범람 신고 이어짐",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "e9ed45b5f380d6ac",
+  "title": "제주도의회 농수축위 \"우박 피해 특별재난지역 선포를\"",
+  "link": "https://www.newsis.com/view/NISX20261208_0003900669",
+  "press": "뉴시스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T16:16:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 일대 대규모 우박 피해에 특별재난지역 선포 촉구 결의안 채택됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "81a17314fa5af06e",
+  "title": "포항서 하천 범람·침수 등 비 피해 잇따라…18명 대피",
+  "link": "https://www.imaeil.com/page/view/2026120816264873650",
+  "press": "매일신문",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T16:31:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "하천 범람으로 상가 침수되고 주민 18명 대피함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "517ddcd57ed3e263",
+  "title": "겨울 폭우에 영덕 제방 유실…포항 하천 범람",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208165356ubX",
+  "press": "연합뉴스TV",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T16:54:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 제방 유실되고 하천 범람해 주민 일시 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "97791b05fe350bee",
+  "title": "전남광주 '겨울농사' 차질…파종면적 줄고, 씨도 못 뿌리기도",
+  "link": "https://www.yna.co.kr/view/AKR20261208158200054?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:09:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "잦은 가을비와 고온으로 겨울농사 파종 차질과 생육불량 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "8e7212d89ba031c3",
+  "title": "[자막뉴스] \"할 수 있는 게 없어요\" 우박·이상고온에 농가 '허탈'",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68426?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:21:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "월동무 농가에 우박 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "f2323c8b0145a1a7",
+  "title": "제주 여행 중 우박에 파손된 렌터카 수리비 누가 낼까",
+  "link": "https://zdnet.co.kr/view/?no=20261208162858",
+  "press": "zdnet.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:27:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "제주 우박으로 렌터카 보닛·지붕 파손 피해 잇따라 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "4a59d62fb9a14590",
+  "title": "제주·전남광주 우박에 차량 1천71대 피해…손해율 상승 우려",
+  "link": "https://www.yna.co.kr/view/AKR20261208164500002?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:30:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39",
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 차량 1,071대가 파손되어 보험 접수가 이어짐",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "a51a8604156c4cb5",
+  "title": "이례적 겨울 장마에 피해 속출… 서울 역대 최장 경신 전망",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3455796",
+  "press": "newscj.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:32:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 긴급 보수 작업이 중단되고 하류 주민 대피가 확대됨",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "33ee8b25c43b9bf7",
+  "title": "제주도의회 \"우박 피해...특별재난지역 선포해야\"",
+  "link": "http://www.jejunews.com/news/articleView.html?idxno=2229317",
+  "press": "제주일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:32:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤과수원에 우박 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "31130f0efdc406af",
+  "title": "영덕군, 회동저수지 제방 붕괴 우려에 주민 긴급 대피…밤 11시 30분 귀가",
+  "link": "https://www.eroun.net/news/articleView.html?idxno=98115",
+  "press": "eroun.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:34:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 저수지 제방 세굴 위험이 커져 주민 대피함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "d5dffd205ae9edd5",
+  "title": "전남광주특별시의회 농수산위원회, 무안 콩·양파 피해 현장 긴급 점검",
+  "link": "http://www.breaknews.com/1257841",
+  "press": "breaknews.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:40:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "36620",
+   "36630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "무안·함평 콩·양파 우박 피해 총 177ha로 집계됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "12c8cb3235832823",
+  "title": "'이례적' 겨울 호우에 피해도···대구·경북 목요일까지 비·눈",
+  "link": "https://dgmbc.com/NewsArticle/877711",
+  "press": "dgmbc.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:44:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "하천 범람으로 상가 등이 물에 잠기는 침수 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "6045350f259b4478",
+  "title": "우박 맞은 감귤·렌터카, 보험 되나…제주 피해 보상 어디까지",
+  "link": "https://www.dailian.co.kr/news/view/1724701/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:46:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박에 감귤·월동무가 상하고 차량이 파손되는 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "fc4a7b7e42ea0aeb",
+  "title": "서귀포 중산간 '주먹 크기 우박' 강타…농진청 \"감귤 부패 2차 피해 막아...",
+  "link": "https://www.dailian.co.kr/news/view/1724768/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T17:58:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 중산간 과수원에 우박 피해가 발생해 감귤 2차 부패 우려가 커짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "4492a8eb86d525a8",
+  "title": "유리창 깨지는 서귀포 우박에 '차 옮겨라'…50분 늦은 재난안전문자",
+  "link": "https://view.asiae.co.kr/article/2026120817435308865",
+  "press": "아시아경제",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:03:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 우박으로 유리창 파손 발생, 재난문자 50분 지연 논란",
+  "method": "llm",
+  "query": "낙뢰 피해"
+ },
+ {
+  "id": "9740988627e048b5",
+  "title": "제주에 우박 폭탄…국회 \"특별재난지역 선포\" 촉구",
+  "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409561",
+  "press": "한국농어민신문",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:06:00+09:00",
+  "date": "2026-12-05",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "월동무·감귤 등 농작물 피해가 확산됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "b7079a9e2fa5de0f",
+  "title": "제주감귤연합회, 우박 피해 대응 긴급회의 개최",
+  "link": "https://www.mediajeju.com/news/articleView.html?idxno=367809",
+  "press": "mediajeju.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:06:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 일원 우박으로 감귤 수확 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "4ffed6f9a8c1f533",
+  "title": "노지감귤 우박 피해 농협·감귤연합회 긴급회의",
+  "link": "https://www.jejusori.net/news/articleView.html?idxno=509089",
+  "press": "jejusori.net",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:10:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "제주 노지감귤에 우박 피해가 발생해 농협과 생산자단체가 긴급 대응함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "29b2484541fee352",
+  "title": "제주·전남광주 우박에 차량 1천71대 피해 접수",
+  "link": "http://www.fins.co.kr/news/articleView.html?idxno=110860",
+  "press": "fins.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:24:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39",
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 차량 1,071대 피해 접수됨",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "934c73f254c46fac",
+  "title": "경북 동해안 겨울 폭우 피해 속출…제방 유실·주민 대피",
+  "link": "https://biz.heraldcorp.com/article/10963077?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:45:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 제방 일부 유실되고 하천 범람하며 주민 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "e74b083850b356f7",
+  "title": "뻥 뚫린 제방·부서진 방수로...영덕 저수지 붕괴 '아찔'",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612081850599003",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:50:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울철 이례적 호우로 저수지 제방이 무너져 긴급 복구가 진행됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "2fe4ff33c264df77",
+  "title": "\"올해를 버텨야 내년이 있잖아요\"...농민, 지원 호소",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612081852541661",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:52:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "겨울 우박으로 농작물 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "bf233a181be52c03",
+  "title": "사흘전 물 뺀 저수지 제방 왜 무너졌나?… 주민들 부실공사 의혹 제기 ...",
+  "link": "https://www.segye.com/newsView/20261208517602?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T18:57:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "영덕 회동저수지 제방이 무너져 부실공사 의혹이 제기됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "e6141f224e7b0df7",
+  "title": "도의회 농수위, 제주 우박 피해 특별재난지역 선포 촉구",
+  "link": "http://www.samdailbo.com/news/articleView.html?idxno=273699",
+  "press": "samdailbo.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:12:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "대규모 우박 피해 발생, 정부에 특별재난지역 선포 촉구됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "f72a593e668ccf14",
+  "title": "맨홀 역류하고 다리 잠기고…한여름 같은 물난리",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563541",
+  "press": "채널A",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:14:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "35010",
+   "35060",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 맨홀 역류와 다리 침수 등 침수 피해 속출함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "56369d4f8809174f",
+  "title": "우박에 태양광 패널도 ‘와장창’…복구 막막",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733243&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:16:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 태양광 패널과 차량이 파손됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "8c5561e3086f214b",
+  "title": "[법노세 상담소] 제주 우박 피해 확산…보상은 어떻게?",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733330&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:41:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "골프공 크기 우박에 밭 피해가 확산됨",
+  "method": "llm",
+  "query": "태풍 피해"
+ },
+ {
+  "id": "2ed8477c3445444a",
+  "title": "[네트워크 현장] 목포시의회 “서남권 대전환 프로젝트 발표해야” 외",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733328&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:41:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "36620",
+   "36630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "전남 농경지에 우박 피해가 퍼져 농작물 손실이 집계됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "352c312ec31fdbdf",
+  "title": "제주도의회 농수축위원회 “우박 피해…특별재난지역 선포 촉구”",
+  "link": "https://www.segye.com/newsView/20261208517799?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:45:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 일대 우박으로 수확기 농작물 피해 발생, 특별재난지역 선포 요구 대두",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "504af2e86573afa5",
+  "title": "서울 10일까지 엿새 연속 비… 12월 최장 기록",
+  "link": "https://www.segye.com/newsView/20261208515407?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:47:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "겨울 폭우로 저수지 유실·하천 범람이 생기고 우박 피해도 이어짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "b46a3f7c1af18018",
+  "title": "침수된 밭에 썩는 마늘‥겨울 장마에 농작물 직격탄",
+  "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871887_37004.html",
+  "press": "MBC",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:56:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 장마로 마늘밭이 침수되어 작물이 썩음",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "62ce26aeb40d8259",
+  "title": "태양광 깨지고 송아지 폐사‥'골프공 우박' 피해 확산",
+  "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871888_37004.html",
+  "press": "MBC",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T19:57:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "골프공 크기 우박으로 태양광 시설 파손과 송아지 폐사 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "05c53edca8b16255",
+  "title": "대구 12월 일강수량 69년 만에 최고…영덕 제방 유실·포항 하천 범람",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093611",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T20:26:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 제방 일부 유실과 하천 범람으로 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "796f2ffb67186247",
+  "title": "저수지 물이 폭포수처럼…\"상상 못했다\" 한밤 돌연 비상",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883518&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T20:30:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "공사 중 저수지 제방 붕괴, 아래 마을 주민 150여 명 대피",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "4aa57165d09f1ac6",
+  "title": "\"올해를 버텨야 내년이 있잖아요\"...농민, 지원 호소",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612082032316573",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T20:32:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "겨울 우박으로 농작물 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "cf42679392b0ea5b",
+  "title": "주택 화재 진화 8시간 뒤 산불, 연관성 있나? …강릉 산불 원인 합동 조...",
+  "link": "https://www.mbceg.co.kr/post/142768",
+  "press": "mbceg.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T20:34:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "32030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "강풍 타고 번진 산불로 512명 대피, 산림 37.8헥타르 소실됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "b6c75da1e0058836",
+  "title": "[리포트] 강릉 산불 현장 조사… 원인 놓고 종합 진단 착수",
+  "link": "https://chmbc.co.kr/article/14177045",
+  "press": "chmbc.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T20:36:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "32030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "강풍 타고 산불 번져 산림 37.8헥타르 소실, 512명 대피함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "955af9b516f002ac",
+  "title": "'겨울 장마'에 굵은 우박까지?..잇단 재해에 농가 '쑥대밭'",
+  "link": "https://kjmbc.co.kr/NewsArticle/1549315",
+  "press": "kjmbc.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T20:40:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "양파·양배추 등 농작물에 우박 피해 177헥타르 발생",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "28d7c497c713f0b6",
+  "title": "태양광 패널 깨지고 송아지 폐사‥우박 피해 확산",
+  "link": "https://jejumbc.com/NewsArticle/877739",
+  "press": "jejumbc.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T21:12:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 태양광 패널 파손과 송아지 폐사 생김",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "10da0a99893eacdf",
+  "title": "'겨울 장마' 이어 기습 우박까지…밭작물 '쑥대밭’",
+  "link": "https://ysmbc.co.kr/NewsArticle/1549331",
+  "press": "ysmbc.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T21:12:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "밭작물에 우박 피해가 번져 양파·양배추 중심으로 177헥타르 피해 집계됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "5ed65956a4b41588",
+  "title": "겨울 폭우에 하천 넘치고 제방 유실…개·보수 저수지 '비상'",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890274.html",
+  "press": "TV조선",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T21:23:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 폭우로 하천이 넘치고 저수지 둑이 무너져 주민 170여 명이 대피함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "4d844bde73a73f77",
+  "title": "농식품부, 제주 우박·호우 피해 현장 점검",
+  "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026120818210374130?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T21:25:00+09:00",
+  "date": "2026-12-07",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "감귤·월동무·양배추 재배지에 우박과 호우 피해가 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "e97289d88db58663",
+  "title": "대규모 우박 피해...\"특별재난지역 선포 촉구\"",
+  "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026120818210371294?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T21:25:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "대규모 우박 피해로 농작물 등 피해 발생, 특별재난지역 선포 요구 확산",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "e7f6f1f9bc590afa",
+  "title": "뻥 뚫린 제방·부서진 방수로...영덕 저수지 붕괴 '아찔'",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612082140263639",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T21:40:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울철 이례적 호우로 저수지 제방이 붕괴되어 긴급 복구 중임",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "35c64cac08b174ab",
+  "title": "우박에 태양광 패널도 ‘와장창’…복구 막막",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733491&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T21:52:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 태양광 패널과 차량 870대가 파손됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "87dc9dc5b6ead0a8",
+  "title": "[김종석의 리포트]여름 장마보다 무서운 ‘12월 장마’",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563581",
+  "press": "채널A",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T21:58:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "35010",
+   "35060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "시간당 30mm 안팎 폭우로 전북 북부 침수 등 피해 잇따름",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "ee8db4df59940150",
+  "title": "120mm 폭우에 영덕 저수지 둑 유실…포항에선 하천 범람",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261208221339Ti4",
+  "press": "연합뉴스TV",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T22:14:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "37550",
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 영덕 저수지 둑 유실되고 포항 하천 범람, 고립 구조 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "62ae9c90d4853eda",
+  "title": "수확 앞두고 날벼락 맞은 제주 농가…도의회, 특별재난지역 선포 촉구",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776301",
+  "press": "gukjenews.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T22:20:00+09:00",
+  "date": "2026-12-08",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 일대 농가에 우박 피해가 발생해 특별재난지역 선포가 요구됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "d26a2a3e96aea5f4",
+  "title": "'겨울 장마'에 굵은 우박까지?..잇단 재해에 농가 '쑥대밭'",
+  "link": "https://mpmbc.co.kr/NewsArticle/1549287",
+  "press": "mpmbc.co.kr",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T22:22:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 양파·양배추 등 농작물 177ha 피해 집계됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "9114b1fc8d7a9855",
+  "title": "호우·우박 농작물 피해 6천ha 육박…경남 62ha",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733594&ref=A",
+  "press": "KBS",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T22:23:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "겨울 호우·우박으로 양파·마늘 등 농작물 62ha 피해 집계됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "d6f687a60d2907ac",
+  "title": "\"한 해 농사 십여 분 만에 무너져\"…송영훈 의장, 우박 피해 현장 점검",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776309",
+  "press": "gukjenews.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T22:32:00+09:00",
+  "date": "2026-12-07",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤원과 축사에 우박 피해 발생, 피해 실태 점검 진행",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "0181b8e4dd6d07ca",
+  "title": "\"올해를 버텨야 내년이 있잖아요\"...농민, 지원 호소",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612082235074258",
+  "press": "YTN",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T22:35:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "겨울 우박으로 농작물 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "41ccc7234b62daf4",
+  "title": "우박에 멍든 제주감귤…제주농협, 농가 지원·수급안정 총력",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776313",
+  "press": "gukjenews.com",
+  "published": "2026-12-08",
+  "published_at": "2026-12-08T22:48:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤 과실에 우박 피해가 생겨 농가 지원과 수급 안정 대책 논의 중",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "ccb6e6ade5fd6fd8",
+  "title": "전남광주통합특별시의회 농수산위... '우박 995ha 콩 피해 전량 매입' 촉...",
+  "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518619",
+  "press": "newsworker.co.kr",
+  "published": "2026-12-09",
+  "published_at": "2026-12-09T00:06:00+09:00",
+  "date": "2026-12-09",
+  "codes": [
+   "36620",
+   "36630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 양파·콩 등 농작물 177ha 피해 추정됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "d07ddb44cfd54349",
+  "title": "“이렇게 많은 겨울비 처음” 양파 썩고 콩 수확 포기 피해 속출",
+  "link": "https://www.donga.com/news/Society/article/all/20261209/135165440/2",
+  "press": "동아일보",
+  "published": "2026-12-09",
+  "published_at": "2026-12-09T04:36:00+09:00",
+  "date": "2026-12-09",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울비가 계속 내려 양파가 썩고 콩 수확이 포기됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "dbcc10af47674efd",
+  "title": "수확기 덮친 우박…농작물 상품성 잃고 농업시설 구멍 뚫리고",
+  "link": "https://www.nongmin.com/article/20261207500647",
+  "press": "농민신문",
+  "published": "2026-12-09",
+  "published_at": "2026-12-09T05:02:00+09:00",
+  "date": "2026-12-04",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24",
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "굵은 우박에 농작물 상품성 저하, 비닐하우스와 축사 지붕 파손 발생",
+  "method": "llm",
+  "query": "우박 피해"
  }
 ]
