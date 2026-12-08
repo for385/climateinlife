@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write     # 다음 소급 실행을 스스로 띄우기 위해(예약 실행이 자주 빠져서)
 
 concurrency:
   group: collect-news
@@ -29,6 +30,7 @@ jobs:
           else
             echo "done=false" >> "$GITHUB_OUTPUT"
           fi
+          python3 -c "import json; print(len(json.load(open('collector/state/backfill.json'))['done']))" > /tmp/before 2>/dev/null || echo 0 > /tmp/before
       - uses: actions/setup-python@v5
         if: steps.check.outputs.done != 'true'
         with:
@@ -53,3 +55,16 @@ jobs:
           git commit -m "소급 수집 진행 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
           git pull --rebase origin main
           git push origin HEAD:main
+      # GitHub 예약 실행은 지연·누락이 잦아 끝나면 다음 실행을 바로 띄운다.
+      # 진전이 없었거나(네이버 한도 등) 실패했으면 띄우지 않는다. KST 05시대에 끝나면 06:07 정기 수집이 먼저 돌고, 그 뒤에 정기 수집이 이어 띄운다.
+      - name: 다음 실행 띄우기
+        if: ${{ success() && steps.check.outputs.done != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          before=$(cat /tmp/before)
+          read after done < <(python3 -c "import json; s=json.load(open('collector/state/backfill.json')); print(len(s['done']), s['status']['done'])")
+          echo "검색어 완료 $before → $after, 끝남=$done"
+          if [ "$done" = "True" ] || [ "$after" -le "$before" ]; then echo "띄우지 않음"; exit 0; fi
+          if [ "$(date -u +%H)" = "20" ]; then echo "정기 수집 앞이라 띄우지 않음"; exit 0; fi
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/backfill-news.yml/dispatches" -f ref=main

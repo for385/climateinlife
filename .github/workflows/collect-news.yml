@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write     # 소급 수집이 남았으면 이어 띄우기 위해
 
 concurrency:
   group: collect-news
@@ -44,3 +45,18 @@ jobs:
           git commit -m "데이터 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
           git pull --rebase origin main
           git push origin HEAD:main
+      # 소급 수집이 아직 남았고 대기 중인 소급 실행이 없으면 이어서 띄운다(KST 05시대에 멈춘 사슬 잇기).
+      - name: 소급 수집 이어 띄우기
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          done=$(python3 -c "import json; print(json.load(open('collector/state/backfill.json'))['status']['done'])" 2>/dev/null || echo True)
+          if [ "$done" = "True" ]; then echo "소급 수집 없음"; exit 0; fi
+          n=0
+          for st in queued in_progress pending waiting requested; do
+            c=$(gh api "repos/${{ github.repository }}/actions/workflows/backfill-news.yml/runs?status=$st&per_page=1" --jq .total_count)
+            n=$((n + c))
+          done
+          if [ "$n" -gt 0 ]; then echo "소급 실행이 이미 대기 중"; exit 0; fi
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/backfill-news.yml/dispatches" -f ref=main
