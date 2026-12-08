@@ -250,7 +250,7 @@
 // ════════════════ 기본값 ════════════════
 const K = window.KOREA_SGG;
 const YEAR = 2026;
-const LIVE = window.CLIMATE_NEWS || null;    // collector/run.py가 만든 실데이터
+const LIVE = window.CLIMATE_NEWS && window.CLIMATE_NEWS.nArticles > 0 ? window.CLIMATE_NEWS : null;    // collector/run.py가 만든 실데이터(아직 0건이면 시안 데이터)
 const NOW = LIVE ? LIVE.through : { m: 12, d: 6 };                 // 가짜: 오늘 = 2026-12-07, 집계는 12-06까지
 const LAUNCH = LIVE ? { m: +LIVE.start.slice(5, 7), d: +LIVE.start.slice(8, 10) } : { m: 12, d: 1 };   // 실데이터: 수집 시작일
 const BEFORE = LIVE ? '수집 전' : '소급 수집';  // 개시일 이전 달의 이름표

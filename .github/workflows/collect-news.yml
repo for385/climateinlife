@@ -35,6 +35,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m collector.run
       - name: 결과 커밋
+        if: ${{ !cancelled() }}   # LLM 실패로 중단돼도 그때까지의 진행 상태는 저장
         run: |
           git config user.name "climate-collector[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

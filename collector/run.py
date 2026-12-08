@@ -202,6 +202,7 @@ def main(argv=None) -> int:
     llm_calls = 0
     done_until = until                       # 여기까지는 모두 처리했다(구간 끝)
     n_damage = 0
+    llm_failed = False
     for k, it in todo:
         pub = parsedate_to_datetime(it['pubDate'])
         if client is not None and llm_calls >= args.max_llm:
@@ -213,6 +214,7 @@ def main(argv=None) -> int:
             llm_calls += 1
             if j.method == 'rules-fallback':
                 log.warning('LLM 판정 실패: %s 이후 기사는 다음 실행으로', pub.isoformat())
+                llm_failed = True
                 done_until = pub
                 break
         state['seen'][k] = pub.date().isoformat()
@@ -239,6 +241,10 @@ def main(argv=None) -> int:
     save_json(DATA / 'articles.json', articles)
     save_json(STATE, state)
     write_site(site)
+    if llm_failed:
+        # 진행 상태는 저장했지만 Actions에 실패로 표시해 알림을 받게 한다(크레딧 부족·키 오류 등).
+        log.error('LLM 판정이 실패해 중단했습니다. 위 오류를 확인하세요.')
+        return 3
     return 0
 
 
