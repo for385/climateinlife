@@ -1,4 +1,4 @@
-"""정기 수집 실행기(GitHub Actions에서 3시간마다).
+"""정기 수집 실행기(GitHub Actions에서 매일 06:07 KST, 전날 06:00~당일 06:00 기사).
 
 1. 네이버 뉴스 검색(API HUB)으로 검색어별 최신 기사를 받는다(지난 실행 이후분만).
 2. 규칙 → Claude Haiku → 사후 검증으로 실제 피해 기사를 고른다.
@@ -17,6 +17,7 @@ import json
 import logging
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -38,6 +39,13 @@ QUERIES = ['호우 피해', '폭우 피해', '침수 피해', '태풍 피해', '
            '강풍 피해', '풍랑 피해', '낙뢰 피해', '우박 피해', '산불 피해', '가뭄 피해']
 DEFAULT_START = '2026-12-01T00:00:00+09:00'   # 첫 실행 때 이 시각 이후 기사부터
 SEEN_KEEP_DAYS = 60
+CUTOFF_HOUR = 6   # 하루 집계 구간: 전날 06:00 ~ 당일 06:00(KST)
+
+
+def window_end(now: datetime) -> datetime:
+    """가장 최근의 06:00(KST). 06:00 전에 돌면 전날 06:00."""
+    end = now.astimezone(KST).replace(hour=CUTOFF_HOUR, minute=0, second=0, microsecond=0)
+    return end if end <= now else end - timedelta(days=1)
 
 PRESS = {  # 원문 주소 → 언론사 이름(없으면 주소를 보여줌)
     'yna.co.kr': '연합뉴스', 'yonhapnewstv.co.kr': '연합뉴스TV', 'newsis.com': '뉴시스', 'news1.kr': '뉴스1',
@@ -80,8 +88,9 @@ def press_of(link: str) -> str:
 
 
 # ── 수집 ──
-def fetch_query(query: str, since: datetime, cid: str, secret: str) -> list[dict]:
-    """최신순으로 쪽을 넘기며 since 이전 기사가 나오면 멈춘다(검색어당 최대 1,000건)."""
+def fetch_query(query: str, since: datetime, until: datetime, cid: str, secret: str) -> list[dict]:
+    """최신순으로 쪽을 넘기며 since 이전 기사가 나오면 멈춘다(검색어당 최대 1,000건).
+    until 이후(다음 구간) 기사는 건너뛴다."""
     out = []
     for start in range(1, 1001, 100):
         qs = urllib.parse.urlencode({'query': query, 'display': 100, 'start': start, 'sort': 'date'})
@@ -93,9 +102,12 @@ def fetch_query(query: str, since: datetime, cid: str, secret: str) -> list[dict
             break
         stop = False
         for it in items:
-            if parsedate_to_datetime(it['pubDate']) < since:
+            pub = parsedate_to_datetime(it['pubDate'])
+            if pub < since:
                 stop = True
                 break
+            if pub >= until:
+                continue
             it['_query'] = query
             out.append(it)
         if stop or len(items) < 100:
@@ -146,7 +158,7 @@ def write_site(site: dict) -> None:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--rules-only', action='store_true', help='LLM 없이(시험용, 상태를 저장하지 않음)')
-    ap.add_argument('--max-llm', type=int, default=int(os.environ.get('MAX_LLM_CALLS', '600')),
+    ap.add_argument('--max-llm', type=int, default=int(os.environ.get('MAX_LLM_CALLS', '1000')),
                     help='실행당 LLM 호출 상한(설계서: 일일 판정 상한)')
     ap.add_argument('--dry-run', action='store_true', help='파일을 쓰지 않음')
     args = ap.parse_args(argv)
@@ -165,13 +177,18 @@ def main(argv=None) -> int:
         client = anthropic.Anthropic()
 
     now = datetime.now(KST)
+    until = window_end(now)
     state = load_json(STATE, {'checkpoint': DEFAULT_START, 'start': DEFAULT_START, 'seen': {}})
     since = datetime.fromisoformat(state['checkpoint'])
     gaz = Gazetteer()
 
     items: dict[str, dict] = {}
     for q in QUERIES:
-        got = fetch_query(q, since, cid, secret)
+        try:
+            got = fetch_query(q, since, until, cid, secret)
+        except urllib.error.HTTPError as e:
+            log.error('네이버 API 오류 %s (%s): 키가 맞는지 확인하세요. 상태는 저장하지 않습니다.', e.code, q)
+            return 1
         log.info('%s: %d건', q, len(got))
         for it in got:
             link = it.get('originallink') or it.get('link')
@@ -179,11 +196,11 @@ def main(argv=None) -> int:
             if k not in state['seen'] and k not in items:
                 items[k] = it
     todo = sorted(items.items(), key=lambda kv: parsedate_to_datetime(kv[1]['pubDate']))
-    log.info('새 기사 %d건 (기준 %s 이후)', len(todo), since.isoformat())
+    log.info('새 기사 %d건 (%s ~ %s)', len(todo), since.isoformat(), until.isoformat())
 
     articles = load_json(DATA / 'articles.json', [])
     llm_calls = 0
-    done_until = now                         # 여기까지는 모두 처리했다
+    done_until = until                       # 여기까지는 모두 처리했다(구간 끝)
     n_damage = 0
     for k, it in todo:
         pub = parsedate_to_datetime(it['pubDate'])
@@ -209,10 +226,11 @@ def main(argv=None) -> int:
 
     cutoff = (now - timedelta(days=SEEN_KEEP_DAYS)).date().isoformat()
     state['seen'] = {k: d for k, d in state['seen'].items() if d >= cutoff}
-    state['checkpoint'] = max(since, done_until - timedelta(minutes=1)).isoformat()
+    # 다 처리했으면 구간 끝(당일 06:00)이 다음 실행의 시작. 중간에 멈췄으면 멈춘 기사부터 다시.
+    state['checkpoint'] = max(since, done_until if done_until == until else done_until - timedelta(minutes=1)).isoformat()
     state['last_run'] = now.isoformat(timespec='seconds')
 
-    site = build_site_data(articles, datetime.fromisoformat(state['start']), now, gaz)
+    site = build_site_data(articles, datetime.fromisoformat(state['start']), datetime.fromisoformat(state['checkpoint']), gaz)
     if args.dry_run or args.rules_only:
         log.info('시험 실행: 파일을 쓰지 않음 (사건 %d건, 시도 단위 %d건)', len(site['events']), len(site['province']))
         if args.rules_only and not args.dry_run:

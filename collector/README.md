@@ -44,13 +44,14 @@ python3 -m collector.classify 응답.json --rules-only --strict    # 소급 수�
 
 ## 정기 실행(배포)
 
-`.github/workflows/collect-news.yml`이 3시간마다 `python -m collector.run`을 돌립니다.
+`.github/workflows/collect-news.yml`이 매일 06:07(KST)에 `python -m collector.run`을 돌립니다.
 
-1. 검색어 13개로 지난 실행 이후 기사를 받습니다(첫 실행은 2026-12-01부터).
+1. 검색어 13개로 **전날 06:00 ~ 당일 06:00**에 발행된 기사를 받습니다. 지난 실행이 중간에 멈췄으면 멈춘 곳부터 받습니다(첫 실행은 2026-12-01부터).
 2. 판정해서 실제 피해 기사만 `docs/climate-map/data/articles.json`에 쌓습니다. 기사 요약문은 저장하지 않습니다(공개 저장소).
 3. 화면용 `docs/climate-map/data/news.js`를 다시 만들고 main에 커밋합니다. Vercel이 화면을 다시 배포합니다.
 
-- 실행당 LLM 호출 상한은 600회(`MAX_LLM_CALLS`)입니다. 넘거나 LLM 호출이 실패하면 그 기사부터 다음 실행으로 미룹니다.
+- 검색어마다 하루 최대 1,000건까지 받습니다(네이버 API 한도). 태풍처럼 기사가 폭증하는 날은 일부가 빠질 수 있습니다.
+- 실행당 LLM 호출 상한은 1,000회(`MAX_LLM_CALLS`)입니다. 넘거나 LLM 호출이 실패하면 그 기사부터 다음 실행으로 미룹니다.
 - 진행 위치와 이미 본 기사 목록은 `collector/state/state.json`에 있습니다.
 - 저장소 Settings → Secrets and variables → Actions에 `NAVER_HUB_CLIENT_ID`, `NAVER_HUB_CLIENT_SECRET`, `ANTHROPIC_API_KEY`가 있어야 합니다.
 - 시안(`mockup.html`)은 `data/news.js`가 있으면 실데이터를, 없으면 가짜 데이터를 보여줍니다.
