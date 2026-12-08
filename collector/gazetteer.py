@@ -56,6 +56,7 @@ class Region:
     sido_code: str
     sido: str
     name: str
+    sido_short: str = ''
 
 
 @dataclass
@@ -69,7 +70,8 @@ class Gazetteer:
     def __init__(self, path: Path = MAP_JS):
         text = path.read_text(encoding='utf-8')
         data = json.loads(text[text.index('{'):text.rindex('}') + 1])
-        self.regions = {r['code']: Region(r['code'], r['code'][:2], r['sido'], r['name']) for r in data['regions']}
+        self.regions = {r['code']: Region(r['code'], r['code'][:2], r['sido'], r['name'], r['sidoShort']) for r in data['regions']}
+        self.sido_short = {r.sido_code: r.sido_short for r in self.regions.values()}
         # 이름 → 후보 코드들(동명 지자체는 여러 개)
         self.by_name: dict[str, list[str]] = {}
         for r in self.regions.values():
@@ -107,6 +109,9 @@ class Gazetteer:
                     sidos.append(c)
         hits: list[tuple[int, str]] = [(m.start(), m.group(1)) for m in self._name_re.finditer(text)]
         for pos, nm in hits:
+            # '남원읍'(제주 서귀포시)처럼 짧은 이름 뒤에 읍·면이 붙으면 다른 시군의 읍면일 수 있어 세지 않는다.
+            if nm[-1] not in '시군구' and text[pos + len(nm):pos + len(nm) + 1] in ('읍', '면'):
+                continue
             cands = self.by_name[nm]
             if len(cands) == 1:
                 code = cands[0]

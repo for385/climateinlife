@@ -41,3 +41,16 @@ python3 -m collector.classify 응답.json --rules-only --strict    # 소급 수�
 - 실제 피해 기사 16건 중 15건이 LLM 단계로 넘어감(1건은 "9년 전 악몽" 같은 회고 표현 때문에 버려짐).
 - 피해 아닌 기사 74건 중 60건(81%)을 규칙에서 버림. LLM 호출이 그만큼 줄어듦.
 - 규칙만으로 `likely`가 된 89건을 훑어보면 약 83%가 실제 피해 보도. 정책·사설 기사가 섞임.
+
+## 정기 실행(배포)
+
+`.github/workflows/collect-news.yml`이 3시간마다 `python -m collector.run`을 돌립니다.
+
+1. 검색어 13개로 지난 실행 이후 기사를 받습니다(첫 실행은 2026-12-01부터).
+2. 판정해서 실제 피해 기사만 `docs/climate-map/data/articles.json`에 쌓습니다. 기사 요약문은 저장하지 않습니다(공개 저장소).
+3. 화면용 `docs/climate-map/data/news.js`를 다시 만들고 main에 커밋합니다. Vercel이 화면을 다시 배포합니다.
+
+- 실행당 LLM 호출 상한은 600회(`MAX_LLM_CALLS`)입니다. 넘거나 LLM 호출이 실패하면 그 기사부터 다음 실행으로 미룹니다.
+- 진행 위치와 이미 본 기사 목록은 `collector/state/state.json`에 있습니다.
+- 저장소 Settings → Secrets and variables → Actions에 `NAVER_HUB_CLIENT_ID`, `NAVER_HUB_CLIENT_SECRET`, `ANTHROPIC_API_KEY`가 있어야 합니다.
+- 시안(`mockup.html`)은 `data/news.js`가 있으면 실데이터를, 없으면 가짜 데이터를 보여줍니다.
