@@ -358,7 +358,7 @@ function renderTop(route) {
   const mb = document.getElementById('menuBtn'); mb.onclick = () => { const l = document.getElementById('links'); const o = l.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
 }
 document.getElementById('foot').innerHTML = LIVE
-  ? `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 수집 시작 ${LIVE.start} · 마지막 갱신 ${LIVE.updated} · 판정: 규칙 + Claude(자동) · <a href="${link('/about')}">집계 기준 안내</a>`
+  ? `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 수집 시작 ${LIVE.start} · ${LIVE.updated}까지 집계(매일 06시 갱신) · 판정: 규칙 + Claude(자동) · <a href="${link('/about')}">집계 기준 안내</a>`
   : `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 수집 시작 2026-01-01(${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전은 소급 수집) · 마지막 갱신 2026-12-07 05:00 · <a href="${link('/about')}">집계 기준 안내</a>`;
 
 // ════════════════ 지도 ════════════════

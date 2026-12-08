@@ -183,3 +183,14 @@ def test_rules_only_mode(gaz):
     assert names(gaz, j.region_codes) == ['경상북도 문경시']
     unsure = classify(ITEM, gaz, client=None)      # 명사형 제목 + 예보 언급 → uncertain → 세지 않음
     assert unsure.rule_verdict == 'uncertain' and not unsure.actual_damage
+
+
+# ── 하루 집계 구간(전날 06:00 ~ 당일 06:00 KST) ──
+def test_window_end():
+    from datetime import datetime
+    from collector.run import KST, window_end
+    assert window_end(datetime(2026, 12, 9, 6, 7, tzinfo=KST)) == datetime(2026, 12, 9, 6, 0, tzinfo=KST)
+    assert window_end(datetime(2026, 12, 9, 5, 59, tzinfo=KST)) == datetime(2026, 12, 8, 6, 0, tzinfo=KST)
+    # GitHub 서버(UTC) 시각으로 들어와도 같다: UTC 21:07 = KST 다음날 06:07
+    from datetime import timezone
+    assert window_end(datetime(2026, 12, 8, 21, 7, tzinfo=timezone.utc)) == datetime(2026, 12, 9, 6, 0, tzinfo=KST)
