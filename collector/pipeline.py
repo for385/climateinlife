@@ -58,13 +58,6 @@ def _event_date(raw: str | None, published: date) -> str:
     return d.isoformat()
 
 
-def _mentioned(gaz: Gazetteer, code: str, text: str) -> bool:
-    """LLM이 지어낸 지역을 막는다: 그 시군구 이름(또는 '시·군'을 뗀 이름)이 글에 있어야 한다."""
-    name = gaz.regions[code].name
-    return name in text or (name[-1] in '시군' and len(name) > 2 and name[:-1] in text) or \
-        any(n in text for n, cs in gaz.by_name.items() if code in cs and len(n) >= 2)
-
-
 def classify(item: dict, gaz: Gazetteer, client=None, strict: bool = False,
              model: str = llm_judge.DEFAULT_MODEL) -> Judgment:
     """item: 네이버 뉴스 검색 API의 항목 하나(title, description, pubDate, originallink, link).
@@ -100,7 +93,7 @@ def classify(item: dict, gaz: Gazetteer, client=None, strict: bool = False,
         for r in lj.regions:
             if r.get('sigungu'):
                 code = gaz.resolve(r.get('sido'), r['sigungu'])
-                if code and _mentioned(gaz, code, text):
+                if code and (code in rr.region_codes or gaz.regions[code].name in text):
                     if code not in codes:
                         codes.append(code)
                 else:
@@ -112,9 +105,16 @@ def classify(item: dict, gaz: Gazetteer, client=None, strict: bool = False,
     # 시군구가 하나라도 확정되면 같은 시도의 시도 단위 항목은 뺀다.
     sidos = [s for s in sidos if not any(c.startswith(s) for c in codes)]
     reasons = base.pop('reasons') + [f'LLM: {lj.evidence}'] + [f'지역 확정 못함: {d}' for d in dropped]
-    damage = lj.actual_damage and bool(codes or sidos) and bool(lj.hazard_types)
+    # 재해 유형 교차 확인: 글에 그 재해 낱말이 있는 유형만 남긴다(우박 기사를 '한파'로 고르는 오류 방지).
+    hazards = [h for h in lj.hazard_types if h in rr.hazards]
+    if lj.hazard_types and not hazards:
+        hazards = rr.hazards[:1]
+    dropped_hz = [h for h in lj.hazard_types if h not in hazards]
+    if dropped_hz:
+        reasons.append('유형 뺌(글에 낱말 없음): ' + ','.join(dropped_hz))
+    damage = lj.actual_damage and bool(codes or sidos) and bool(hazards)
     return Judgment(method='llm', actual_damage=damage,
                     region_codes=codes if damage else [], province_sidos=sidos if damage else [],
-                    hazard_types=lj.hazard_types if damage else [],
+                    hazard_types=hazards if damage else [],
                     event_date=_event_date(lj.event_date, published) if damage else None,
                     summary=lj.summary if damage else None, reasons=reasons, model=lj.model, **base)

@@ -157,6 +157,21 @@ def test_llm_says_no_damage(gaz):
     assert not j.actual_damage and j.region_codes == [] and j.summary is None
 
 
+def test_llm_region_from_town_name_is_dropped(gaz):
+    # '서귀포시 남원읍'을 LLM이 '남원시'로 답해도 전북 남원시로 세지 않는다.
+    item = dict(ITEM, title='서귀포 우박 피해', description='제주 서귀포시 남원읍 감귤 농가가 우박 피해를 입었다.')
+    j = classify(item, gaz, client=FakeClient(llm_payload(hazard_types=['우박'], regions=[
+        {'sido': '전북특별자치도', 'sigungu': '남원시'}, {'sido': '제주특별자치도', 'sigungu': '서귀포시'}])))
+    assert names(gaz, j.region_codes) == ['제주특별자치도 서귀포시']
+
+
+def test_llm_hazard_must_appear_in_text(gaz):
+    item = dict(ITEM, title='서귀포 우박에 차량 2대 도랑에 빠져', description='제주 서귀포시 남원읍 감귤 농가와 차량이 우박 피해를 입었다.')
+    j = classify(item, gaz, client=FakeClient(llm_payload(hazard_types=['한파', '우박'],
+                                                         regions=[{'sido': '제주특별자치도', 'sigungu': '서귀포시'}])))
+    assert j.hazard_types == ['우박']
+
+
 def test_bad_event_date_falls_back_to_published(gaz):
     j = classify(ITEM, gaz, client=FakeClient(llm_payload(event_date='2025-07-01')))
     assert j.event_date == '2026-12-08'
