@@ -5,7 +5,7 @@ name: 소급 수집(2026년 1~11월)
 
 on:
   schedule:
-    - cron: '37 * * * *'
+    - cron: '37 0-19,21-23 * * *'   # 매시 37분. 단 KST 05:37(UTC 20시)은 건너뜀: 06:07 정기 수집이 대기열에서 밀리지 않게
   workflow_dispatch:
 
 permissions:
