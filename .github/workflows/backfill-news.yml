@@ -1,0 +1,55 @@
+# 2026년 1~11월 소급 수집(1회성). 매시 37분에 이어서 돌고, 모두 끝나면 아무것도 하지 않는다.
+# 매일 06시 정기 수집과 같은 동시 실행 그룹이라 둘이 겹치지 않는다.
+# 필요한 저장소 Secrets: NAVER_HUB_CLIENT_ID, NAVER_HUB_CLIENT_SECRET, ANTHROPIC_API_KEY
+name: 소급 수집(2026년 1~11월)
+
+on:
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-news
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: 완료 여부 확인
+        id: check
+        run: |
+          if [ -f collector/state/backfill.json ] && python3 -c "import json,sys; sys.exit(0 if json.load(open('collector/state/backfill.json')).get('status',{}).get('done') else 1)"; then
+            echo "소급 수집이 이미 끝났습니다."; echo "done=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "done=false" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.done != 'true'
+        with:
+          python-version: '3.12'
+      - name: 설치
+        if: steps.check.outputs.done != 'true'
+        run: pip install -r collector/requirements.txt
+      - name: 소급 수집·판정
+        if: steps.check.outputs.done != 'true'
+        env:
+          NAVER_HUB_CLIENT_ID: ${{ secrets.NAVER_HUB_CLIENT_ID }}
+          NAVER_HUB_CLIENT_SECRET: ${{ secrets.NAVER_HUB_CLIENT_SECRET }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m collector.backfill --minutes 40
+      - name: 결과 커밋
+        if: ${{ !cancelled() && steps.check.outputs.done != 'true' }}
+        run: |
+          git config user.name "climate-collector[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/climate-map/data collector/state
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "소급 수집 진행 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
+          git push origin HEAD:main

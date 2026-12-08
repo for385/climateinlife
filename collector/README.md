@@ -55,3 +55,13 @@ python3 -m collector.classify 응답.json --rules-only --strict    # 소급 수�
 - 진행 위치와 이미 본 기사 목록은 `collector/state/state.json`에 있습니다.
 - 저장소 Settings → Secrets and variables → Actions에 `NAVER_HUB_CLIENT_ID`, `NAVER_HUB_CLIENT_SECRET`, `ANTHROPIC_API_KEY`가 있어야 합니다.
 - 시안(`mockup.html`)은 `data/news.js`가 있으면 실데이터를, 없으면 가짜 데이터를 보여줍니다.
+
+## 소급 수집(2026년 1~11월, 1회성)
+
+`.github/workflows/backfill-news.yml`이 매시 37분에 `python -m collector.backfill --minutes 40`을 돌립니다.
+
+- 검색어: 시군구 229개 × 유형 12개(`문경시 호우`, 동명 지자체는 `부산 중구 호우`, '기타'는 `황사`).
+- 기간: 2026-01-01 ~ 정기 수집 시작(2026-12-01) 전.
+- 규칙은 엄격 모드(강한 피해 표현이 있어야 통과) → Haiku 판정. 실행당 40분, LLM 3,000회까지.
+- 끝낸 검색어는 `collector/state/backfill.json`에 기록하고, 다 끝나면 워크플로는 아무것도 하지 않습니다.
+- 한계: 검색어당 최신 1,000건까지만 받으므로 기사가 아주 많은 시군구·유형(예: 큰 산불)은 이른 시기 기사가 빠질 수 있습니다.

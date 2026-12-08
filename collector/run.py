@@ -142,7 +142,8 @@ def build_site_data(articles: list[dict], start: datetime, updated: datetime, ga
                                     for x in [rep] + [y for y in arts if y is not rep]]})
     events.sort(key=lambda e: (e['m'], e['d'], e['code'], e['hz']))
     through = updated
-    return {'start': start.date().isoformat(), 'updated': updated.strftime('%Y-%m-%d %H:%M'),
+    backfill = load_json(STATE.parent / 'backfill.json', {}).get('status')   # 소급 수집 진행 상황
+    return {'start': start.date().isoformat(), 'updated': updated.strftime('%Y-%m-%d %H:%M'), 'backfill': backfill,
             'through': {'m': through.month, 'd': through.day},
             'nArticles': len(articles), 'events': events, 'province': prov}
 
