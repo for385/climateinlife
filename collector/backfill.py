@@ -128,7 +128,7 @@ def main(argv=None) -> int:
 
     run.save_json(run.DATA / 'articles.json', articles)
     run.save_json(BACKFILL_STATE, state)
-    site = run.build_site_data(articles, datetime.fromisoformat(live['start']),
+    site = run.build_sites(articles, datetime.fromisoformat(live['start']),
                                datetime.fromisoformat(live.get('checkpoint', live['start'])), gaz)
     run.write_site(site)
     return exit_code
