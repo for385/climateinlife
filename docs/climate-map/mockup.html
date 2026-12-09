@@ -42,6 +42,8 @@
   select.ctl { font: inherit; font-size: 14px; color: var(--galaxy); background: var(--white); border: 1.5px solid var(--planetary); border-radius: 8px; padding: 6px 30px 6px 10px; appearance: none;
     background-image: linear-gradient(45deg, transparent 50%, var(--planetary) 50%), linear-gradient(135deg, var(--planetary) 50%, transparent 50%);
     background-position: calc(100% - 15px) 52%, calc(100% - 10px) 52%; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+  .metric { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 10px 0; }
+  .metric .note { margin: 0; }
   .mapflex { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px; align-items: start; }
   .hzbtns { display: flex; flex-direction: column; gap: 4px; }
   .hzbtns button { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; min-height: 34px; padding: 5px 8px; border: 1.5px solid var(--venus); border-radius: 8px; background: var(--white); color: var(--galaxy); font-size: 14px; cursor: pointer; text-align: left; }
@@ -362,6 +364,22 @@ function evs({ code, sido, hz } = {}) {
   return EVENTS.filter(e => (!code || e.code === code) && (!sido || REG_BY[e.code].sidoShort === sido) && (!hz || e.hz === hz));
 }
 function byRegion(list) { const c = {}; REG.forEach(r => c[r.code] = 0); list.forEach(e => c[e.code]++); return c; }
+// 피해 사건: 같은 시군구·같은 유형에서 날짜가 이어지면(하루 간격 이내) 하나로 묶는다.
+// 사흘 내리 보도돼도, 하루만 보도돼도 1건이라 '보도가 며칠 났나'에 덜 흔들린다.
+function episodes(list) {
+  const g = {};
+  list.forEach(e => (g[e.code + '|' + e.hz] ||= []).push(Date.UTC(YEAR, e.m - 1, e.d)));
+  const out = [];
+  for (const [k, ts] of Object.entries(g)) {
+    const [code, hz] = k.split('|'); const ds = [...new Set(ts)].sort((a, b) => a - b);
+    let st = ds[0], prev = ds[0];
+    for (const t of ds.slice(1)) { if (t - prev > 864e5) { out.push({ code, hz, from: st, to: prev }); st = t; } prev = t; }
+    out.push({ code, hz, from: st, to: prev });
+  }
+  return out;
+}
+function byRegionEp(list) { const c = {}; REG.forEach(r => c[r.code] = 0); episodes(list).forEach(x => c[x.code]++); return c; }
+const METRIC = { '': { label: '피해 보도일', unit: '일', of: byRegion }, ev: { label: '피해 사건', unit: '건', of: byRegionEp } };
 const byMonth = list => Array.from({ length: 12 }, (_, i) => list.filter(e => e.m === i + 1).length);
 function quantBreaks(vals) {
   const nz = vals.filter(v => v > 0).sort((a, b) => a - b); if (!nz.length) return [1, 2, 3];
@@ -396,10 +414,11 @@ function mapHTML(id, values, breaks) {
   for (const r of REG) s += `<path class="rgn" d="${r.d}" fill="${SHADE[level(values[r.code], breaks)]}" data-code="${r.code}"></path>`;
   return s + `<path class="mesh sido" d="${K.sidoMesh}"/><path class="mesh inset" d="${K.inset}"/><text x="${K.insetLabel[0]}" y="${K.insetLabel[1]}">울릉·독도</text></svg>`;
 }
-function legendHTML(breaks) {
-  return `<div class="legend" aria-label="범례"><b>피해 보도일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i ? '' : 'zero'}" style="background:${SHADE[i]}"></span>${t}일</span>`).join('') + `</div>`;
+function legendHTML(breaks, label = '피해 보도일', unit = '일') {
+  return `<div class="legend" aria-label="범례"><b>${label}</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i ? '' : 'zero'}" style="background:${SHADE[i]}"></span>${t.endsWith(' 이상') ? t.replace(' 이상', unit + ' 이상') : t + unit}</span>`).join('') + `</div>`;
 }
-function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 유형(메인 지도)
+function wireMap(wrap, values, opt = {}) {   // opt.hz(): 고른 재해 유형, opt.metric(): {label, unit} (메인 지도)
+  const met = () => opt.metric ? opt.metric() : METRIC[''];
   const svg = wrap.querySelector('svg.map'); const vb0 = K.viewBox.split(' ').map(Number); let vb = vb0.slice();
   const setVB = () => svg.setAttribute('viewBox', vb.join(' '));
   let tip = null, drag = null, moved = false;
@@ -410,7 +429,7 @@ function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 �
     const p = ev.target.closest('path.rgn'); if (!p) { tip && tip.remove(); tip = null; return; }
     const r = REG_BY[p.dataset.code]; const b = wrap.getBoundingClientRect();
     if (!tip) { tip = document.createElement('div'); tip.className = 'tip'; wrap.appendChild(tip); }
-    tip.textContent = `${r.sidoShort} ${r.name} · ${values[r.code]}일`;
+    tip.textContent = `${r.sidoShort} ${r.name} · ${values[r.code]}${met().unit}`;
     tip.style.left = (ev.clientX - b.left + 12) + 'px'; tip.style.top = (ev.clientY - b.top + 12) + 'px';
   });
   svg.addEventListener('pointerleave', () => { tip && tip.remove(); tip = null; });
@@ -426,7 +445,7 @@ function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 �
     const nArt = evs({ code: r.code, hz }).reduce((a, e) => a + e.articles.length, 0);
     const pop = document.createElement('div'); pop.className = 'pop'; pop.style.left = x + 'px'; pop.style.top = Math.max(4, Math.min(y, b.height - 170)) + 'px';
     pop.innerHTML = `<button class="x" aria-label="닫기">×</button><div class="ph">${r.name}<small>${r.sido}</small></div>
-      <div class="pb">${hz ? hz + ' ' : ''}피해 보도일 <span class="big">${values[r.code]}</span>일<div class="note" style="margin-top:2px">관련 기사 ${nArt}건</div>
+      <div class="pb">${hz ? hz + ' ' : ''}${met().label} <span class="big">${values[r.code]}</span>${met().unit}<div class="note" style="margin-top:2px">관련 기사 ${nArt}건</div>
       <a class="btn full" href="${link('/region/' + r.code, { hz })}">자세히 보기 →</a></div>`;
     pop.querySelector('.x').onclick = e => { e.stopPropagation(); closePop(); };
     wrap.appendChild(pop); pop.querySelector('a').focus({ preventScroll: true });
@@ -529,24 +548,30 @@ const V = {};
 const app = document.getElementById('app');
 
 V.main = () => {
-  const list = evs(); const vals = byRegion(list); const br = quantBreaks(Object.values(vals));   // 색 구간은 전체 유형 기준으로 고정
+  const list = evs(); const vals = byRegion(list);
   let selHz = HAZ.includes(S.q.get('hz')) ? S.q.get('hz') : '';
+  let by = S.q.get('by') === 'ev' ? 'ev' : '';
+  // 색 구간은 지표마다 전체 유형 기준으로 정하고, 유형을 골라도 그대로 쓴다.
+  const BR = { '': quantBreaks(Object.values(vals)), ev: quantBreaks(Object.values(byRegionEp(list))) };
+  let br = BR[by];
   const hzCount = h => list.filter(e => e.hz === h).length;
   const hzBtns = [['', '전체', list.length], ...HAZ.map(h => [h, h, hzCount(h)])]
     .map(([k, t, n]) => `<button type="button" data-hz="${k}" aria-pressed="${k === selHz}" ${k && !n ? 'disabled' : ''} title="${k ? `${k}${HAZ_NOTE[k] ? '(' + HAZ_NOTE[k] + ')' : ''}` : '모든 유형'} 피해 보도일 시군구 합계 ${n}일">${t}<small>${n}</small></button>`).join('');
   const prov = SIDO_ORDER.map(s => [s, list.filter(e => REG_BY[e.code].sidoShort === s).length, s]).sort((a, b) => b[1] - a[1]);
   const hz = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).sort((a, b) => b[1] - a[1]);
   app.innerHTML = `
-    <p class="lead"><b>${PERIOD}</b>, <span id="leadHz">${selHz ? `<b>${selHz}</b> ` : '기후 재해 '}</span>피해가 보도된 날을 시군구별로 세었습니다.</p>
+    <p class="lead"><b>${PERIOD}</b>, <span id="leadHz"></span></p>
     <div class="grid-main">
       <section class="card" aria-label="지도">
         ${searchHTML()}
+        <div class="metric"><div class="seg" role="group" aria-label="지도 기준"><button type="button" data-by="" aria-pressed="${!by}">피해 보도일</button><button type="button" data-by="ev" aria-pressed="${by === 'ev'}">피해 사건</button></div>
+          <span class="note" id="metricNote"></span></div>
         <div class="mapflex">
           <div class="hzbtns" role="group" aria-label="재해 유형으로 지도 바꾸기">${hzBtns}</div>
           <div class="mapwrap" id="mw">${mapHTML('m1', vals, br)}${MAPBTNS}</div>
         </div>
-        ${legendHTML(br)}
-        <p class="note">색 단계는 전체 유형 기준으로 전국 시군구 분포를 4등분해 정했고, 유형을 골라도 그대로 씁니다. 시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.</p>
+        <div id="lg">${legendHTML(br, METRIC[by].label, METRIC[by].unit)}</div>
+        <p class="note">언론 보도로 본 지표입니다. 보도되지 않은 피해는 빠지고, 관심이 큰 지역·재해는 많이 잡혀 실제 피해 규모와 다를 수 있습니다. <a href="${link('/about')}#limits">자세히</a><br>색 단계는 전체 유형 기준으로 전국 시군구 분포를 4등분해 정했고, 유형을 골라도 그대로 씁니다. 시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.</p>
       </section>
       <div class="stack side tabbed" id="side">
         <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">광역별</button><button role="tab" aria-selected="false" data-tab="1">유형별</button></div>
@@ -556,20 +581,29 @@ V.main = () => {
     </div>`;
   const shown = { ...vals };   // 지도 색·툴팁·팝업이 읽는 값. 유형을 고르면 바꿔 끼운다
   const paint = () => {
-    const v = selHz ? byRegion(evs({ hz: selHz })) : vals;
+    br = BR[by];
+    const v = METRIC[by].of(selHz ? evs({ hz: selHz }) : list);
     Object.assign(shown, v);
     document.querySelectorAll('#m1 path.rgn').forEach(p => p.setAttribute('fill', SHADE[level(shown[p.dataset.code], br)]));
     document.querySelectorAll('.hzbtns button').forEach(b => b.setAttribute('aria-pressed', b.dataset.hz === selHz));
-    document.getElementById('leadHz').innerHTML = selHz ? `<b>${esc(selHz)}</b> ` : '기후 재해 ';
+    const what = selHz ? `<b>${esc(selHz)}</b>` : '기후 재해';
+    document.getElementById('leadHz').innerHTML = by ? `${what} 피해 사건(이어진 보도를 하나로 묶음)을 시군구별로 세었습니다.` : `${what} 피해가 보도된 날을 시군구별로 세었습니다.`;
+    const cnt = by ? episodes(list) : list;   // 버튼 옆 전국 합계도 지표에 맞춘다
+    document.querySelectorAll('.hzbtns button').forEach(b => { b.querySelector('small').textContent = b.dataset.hz ? cnt.filter(e => e.hz === b.dataset.hz).length : cnt.length; });
+    document.querySelectorAll('.metric .seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.by === by));
+    document.getElementById('lg').innerHTML = legendHTML(br, METRIC[by].label, METRIC[by].unit);
+    document.getElementById('metricNote').textContent = by ? '같은 시군구·유형에서 날짜가 이어진 보도는 1건으로 묶음' : '피해가 보도된 날 × 유형을 하루씩 셈';
   };
+  const save = () => history.replaceState(null, '', link('/', { hz: selHz, by }));   // 새로고침·공유해도 유지(다시 그리지 않아 확대 상태도 유지)
   document.querySelectorAll('.hzbtns button').forEach(b => b.onclick = () => {
     selHz = b.dataset.hz === selHz ? '' : b.dataset.hz;
-    history.replaceState(null, '', link('/', { hz: selHz }));   // 새로고침·공유해도 유지(다시 그리지 않아 확대 상태도 유지)
-    document.querySelectorAll('#mw .pop').forEach(p => p.remove());
-    paint();
+    save(); document.querySelectorAll('#mw .pop').forEach(p => p.remove()); paint();
   });
-  wireMap(document.getElementById('mw'), shown, { hz: () => selHz }); wireSearch();
-  if (selHz) paint();
+  document.querySelectorAll('.metric .seg button').forEach(b => b.onclick = () => {
+    by = b.dataset.by; save(); document.querySelectorAll('#mw .pop').forEach(p => p.remove()); paint();
+  });
+  wireMap(document.getElementById('mw'), shown, { hz: () => selHz, metric: () => METRIC[by] }); wireSearch();
+  paint();
   document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
     document.querySelectorAll('[data-tab]').forEach(x => x.setAttribute('aria-selected', x === b));
     document.querySelectorAll('#side > .card').forEach((c, i) => c.classList.toggle('show', i === +b.dataset.tab)); });
@@ -590,7 +624,7 @@ V.region = ([code]) => {
     <div class="crumb"><a href="${link('/')}">← 지도로</a><button class="btn ghost" id="copy">링크 복사</button></div>
     <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}<span class="cap">${PERIOD}</span></h1>
     <div class="kpis two-col">
-      <div class="kpi"><div class="k">피해 보도일</div><div class="n">${all.length}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 실제 피해 기사가 1건 이상 있는 날 × 유형</div></div>
+      <div class="kpi"><div class="k">피해 보도일</div><div class="n">${all.length}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 실제 피해 기사가 1건 이상 있는 날 × 유형<br>이어진 날을 묶으면 피해 사건 ${episodes(all).length}건</div></div>
       <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">월별 피해 보도일 · ${r.sidoShort} 추이 보기 →</div>
         <div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 360, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일` })}</div>
         <div class="d">12월은 ${NOW.d}일까지</div></a>
@@ -697,6 +731,7 @@ V.about = () => {
       <li><a href="${L('reassign')}">행정구역 변경</a></li><li><a href="${L('limits')}">한계와 오류 제보</a></li><li><a href="${L('source')}">데이터 출처와 이용 조건</a></li></ol></nav>
     <h2 id="count">1. 이 지도가 세는 것</h2>
     <p>사건 하나는 <b>(시군구, 날짜, 재해 유형)</b>입니다. 그날 그 시군구에서 그 유형의 <b>실제 피해</b>를 다룬 기사가 1건 이상 있으면 '피해 보도일' 1일로 셉니다. 같은 사건을 다룬 기사가 10건이어도 1일입니다. 여러 날 이어진 재해는 날마다 1일씩 셉니다.</p>
+    <p><b>피해 사건</b>은 같은 시군구·같은 유형에서 날짜가 이어진(하루 간격 이내) 피해 보도일을 하나로 묶은 것입니다. 사흘 내리 보도된 장마 피해도, 하루만 보도된 피해도 1건입니다. 언론이 며칠 동안 다뤘는지에 덜 흔들리므로, 지도 위 [피해 사건]으로 바꿔 함께 보세요.</p>
     <h2 id="which">2. 어떤 기사를 세고 어떤 기사를 빼나</h2>
     <table><tr><th>셉니다</th><th>빼는 기사</th></tr><tr><td>침수·붕괴·대피·온열질환·농작물 피해 등 실제로 일어난 피해를 전한 기사</td><td>예보·특보 발령·대비 요령 기사, 지난 통계를 돌아보는 기사, 다른 지역 이야기</td></tr></table>
     <p>기사 제목과 요약문을 보고 자동으로 판정합니다. 날짜는 기사에 나온 피해 발생일을, 없으면 기사 발행일을 씁니다.</p>
@@ -705,7 +740,7 @@ V.about = () => {
     <h2 id="province">5. 시도 단위 보도를 지도에 넣지 않는 이유</h2><p>"충남 곳곳 호우 피해"처럼 시군구를 지목하지 않은 기사는 어느 동네의 일인지 알 수 없습니다. 엉뚱한 동네에 사건이 찍히지 않도록 지도에는 넣지 않고, 광역 화면의 '시도 단위 보도'에 따로 보여줍니다. 동명 자치구(중구·동구·서구 등)도 시도가 확인될 때만 셉니다.</p>
     <h2 id="reassign">6. 행정구역 변경</h2>
     <p>모든 숫자는 2026년 12월 현재 행정구역 기준입니다. 2026년 7월 인천 개편(중구·동구 → 제물포구·영종구, 서구 → 서구·검단구) 전 기사는 기사에 나온 지명으로 새 구를 가려 셉니다. 가릴 수 없으면 세지 않습니다. 강원·전북 특별자치도처럼 이름만 바뀐 곳은 옛 이름도 같은 곳으로 봅니다.</p>
-    <h2 id="limits">7. 한계와 오류 제보</h2><ul><li>언론이 많이 다루는 지역일수록 피해 보도일이 많게 나올 수 있습니다. 숫자가 많다고 피해가 더 컸다는 뜻은 아닙니다.</li><li>자동 판정이라 틀릴 수 있습니다. 틀린 곳은 이메일로 알려 주세요.</li><li>서비스 개시 전 기간은 일부 누락이 있습니다.</li></ul>
+    <h2 id="limits">7. 한계와 오류 제보</h2><p>이 지도는 <b>실제 피해 규모가 아니라 언론 보도로 본 지표</b>입니다. 다음과 같은 치우침이 있습니다.</p><ul><li><b>보도되지 않은 피해는 빠집니다.</b> 작은 농가 피해나 큰 재해 날 묻힌 지역 피해, 검색되지 않는 지역 언론 기사는 세지 못합니다.</li><li><b>보도 일수에 따라 달라집니다.</b> 같은 피해도 며칠 이어 보도되면 피해 보도일이 늘어납니다. [피해 사건] 기준이 이를 줄여 줍니다.</li><li><b>언론 관심이 큰 곳이 많이 잡힙니다.</b> 수도권·관광지, 드문 재해(우박 등)는 많이, 가뭄·폭염처럼 천천히 오는 피해는 적게 보도되는 경향이 있습니다.</li><li><b>행정구역 크기가 다릅니다.</b> 넓은 시군(제주시·서귀포시 등)은 피해가 한 칸에 몰리고, 작은 자치구는 '서울 곳곳'처럼 시도 단위로 보도돼 덜 잡힙니다.</li><li>숫자가 많다고 피해가 더 컸다는 뜻은 아닙니다.</li><li>자동 판정이라 틀릴 수 있습니다. 틀린 곳은 이메일로 알려 주세요.</li><li>서비스 개시 전 기간은 일부 누락이 있습니다.</li></ul>
     <h2 id="source">8. 데이터 출처와 이용 조건</h2><p>네이버 뉴스 검색(기사 제목과 원문 링크만 표시하고 본문은 옮기지 않습니다) · 행정구역 경계: 국토교통부 V-World.</p>
   </article>`;
 };
