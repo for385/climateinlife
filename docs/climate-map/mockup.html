@@ -73,6 +73,7 @@
   .card .sub { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
   .grid-main { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr); gap: 16px; align-items: start; }
   .stack { display: grid; gap: 16px; }
+  footer .contact { margin: 0 0 6px; text-align: left; color: var(--galaxy); }
   footer { max-width: 1280px; margin: 0 auto; padding: 18px 24px 40px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 
   /* ── 지도 ── */
@@ -386,9 +387,9 @@ function renderTop(route) {
     <nav class="links" id="links">${YEARS.length > 1 ? YEARS.map(y => `<a href="#/?year=${y}" ${y === YEAR ? 'aria-current="true"' : ''}>${y}년</a>`).join('') : ''}<a href="${link('/trend')}" ${route === 'trend' ? 'aria-current="page"' : ''}>추이</a><a href="${link('/about')}" ${route === 'about' ? 'aria-current="page"' : ''}>집계 기준 안내</a></nav>`;
   const mb = document.getElementById('menuBtn'); mb.onclick = () => { const l = document.getElementById('links'); const o = l.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
 }
-document.getElementById('foot').innerHTML = LIVE
+document.getElementById('foot').innerHTML = `<p class="contact">문의 : <a href="mailto:climateinlife@gmail.com">climateinlife@gmail.com</a></p>` + (LIVE
   ? `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · ${YEAR}년 집계 · ${FINAL ? `${YEAR}년 12월 31일까지 확정` : `${LIVE.updated}까지 집계(매일 06시 갱신, 1월 1일에 새로 셈)`} · 판정: 규칙 + Claude(자동) · <a href="${link('/about')}">집계 기준 안내</a>`
-  : `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 수집 시작 2026-01-01(${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전은 소급 수집) · 마지막 갱신 2026-12-07 05:00 · <a href="${link('/about')}">집계 기준 안내</a>`;
+  : `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 수집 시작 2026-01-01(${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전은 소급 수집) · 마지막 갱신 2026-12-07 05:00 · <a href="${link('/about')}">집계 기준 안내</a>`);
 
 // ════════════════ 지도 ════════════════
 function mapHTML(id, values, breaks) {
