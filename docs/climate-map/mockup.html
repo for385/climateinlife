@@ -244,21 +244,32 @@
 <footer id="foot"></footer>
 
 <script src="korea-sigungu.js"></script>
-<script src="data/news.js"></script><!-- 수집기가 만드는 실데이터. 없으면 가짜 데이터로 동작 -->
+<script src="data/years.js"></script><!-- 수집기가 만드는 연도 목록 -->
+<script>
+// 주소의 year(없으면 가장 최근 해)에 맞는 연도 파일을 읽는다. 연도 목록이 없으면 data/news.js. 없으면 가짜 데이터로 동작.
+(function () {
+  var ys = window.CLIMATE_YEARS || [], m = /[?&]year=(\d{4})/.exec(location.hash);
+  var y = m && ys.indexOf(+m[1]) >= 0 ? +m[1] : ys[ys.length - 1];
+  document.write('<script src="data/' + (y ? 'news-' + y : 'news') + '.js"><\/script>');
+})();
+</script>
 <script>
 "use strict";
 // ════════════════ 기본값 ════════════════
 const K = window.KOREA_SGG;
-const YEAR = 2026;
 const LIVE = window.CLIMATE_NEWS && window.CLIMATE_NEWS.nArticles > 0 ? window.CLIMATE_NEWS : null;    // collector/run.py가 만든 실데이터(아직 0건이면 시안 데이터)
+const YEAR = LIVE && LIVE.year || 2026;           // 매년 1월 1일에 새로 센다. 지난해는 연도별 파일로 남는다
+const YEARS = (window.CLIMATE_YEARS || [YEAR]).slice().sort();
+const FINAL = !!(LIVE && LIVE.final);              // 지난해: 12월 31일까지로 확정
 const NOW = LIVE ? LIVE.through : { m: 12, d: 6 };                 // 가짜: 오늘 = 2026-12-07, 집계는 12-06까지
 const LAUNCH = LIVE ? { m: +LIVE.start.slice(5, 7), d: +LIVE.start.slice(8, 10) } : { m: 12, d: 1 };   // 실데이터: 수집 시작일
 const BF = LIVE && LIVE.backfill;            // 1~11월 소급 수집 진행 상황 {done, queries_done, queries_total}
-const BF_DONE = !LIVE || (BF && BF.done);
+const PRE = LAUNCH.m > 1 || LAUNCH.d > 1;          // 서비스 개시 전 기간이 있는 해(2026년)만 소급 수집 안내
+const BF_DONE = !LIVE || !PRE || (BF && BF.done);
 const BEFORE = BF_DONE ? '소급 수집' : (BF ? '소급 수집 중' : '수집 전');  // 개시일 이전 달의 이름표
 if (LIVE) document.getElementById('note').textContent =
-  `시험 운영 중입니다. 네이버 뉴스를 자동으로 판정해 오분류가 있을 수 있습니다. ` +
-  (BF_DONE ? `${LIVE.start.replace(/-/g, '.')} 전 기사는 나중에 모아 넣은 것이라 일부 빠졌을 수 있습니다.`
+  (FINAL ? `${YEAR}년 확정 자료입니다. ` : `시험 운영 중입니다. `) + `네이버 뉴스를 자동으로 판정해 오분류가 있을 수 있습니다. ` +
+  (!PRE ? '' : BF_DONE ? `${LIVE.start.replace(/-/g, '.')} 전 기사는 나중에 모아 넣은 것이라 일부 빠졌을 수 있습니다.`
     : BF ? `1~${+LIVE.start.slice(5, 7) - 1}월 기사를 모으는 중입니다(${Math.round(100 * BF.queries_done / BF.queries_total)}%).`
     : `${LIVE.start.replace(/-/g, '.')} 전 기간은 아직 비어 있습니다.`);
 const SHADE = ['#F7F2EB', '#BAD6EB', '#7096D1', '#334EAC', '#081F5C'];  // meteor + venus→universe→planetary→galaxy
@@ -359,11 +370,11 @@ function renderTop(route) {
   document.getElementById('top').innerHTML = `
     <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z" fill="#334EAC"/><circle cx="12" cy="10" r="3.2" fill="#FFF9F0"/></svg>우리동네 기후위험 지도</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="links" id="menuBtn">메뉴</button>
-    <nav class="links" id="links"><a href="${link('/trend')}" ${route === 'trend' ? 'aria-current="page"' : ''}>추이</a><a href="${link('/about')}" ${route === 'about' ? 'aria-current="page"' : ''}>집계 기준 안내</a></nav>`;
+    <nav class="links" id="links">${YEARS.length > 1 ? YEARS.map(y => `<a href="#/?year=${y}" ${y === YEAR ? 'aria-current="true"' : ''}>${y}년</a>`).join('') : ''}<a href="${link('/trend')}" ${route === 'trend' ? 'aria-current="page"' : ''}>추이</a><a href="${link('/about')}" ${route === 'about' ? 'aria-current="page"' : ''}>집계 기준 안내</a></nav>`;
   const mb = document.getElementById('menuBtn'); mb.onclick = () => { const l = document.getElementById('links'); const o = l.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
 }
 document.getElementById('foot').innerHTML = LIVE
-  ? `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 수집 시작 ${LIVE.start} · ${LIVE.updated}까지 집계(매일 06시 갱신) · 판정: 규칙 + Claude(자동) · <a href="${link('/about')}">집계 기준 안내</a>`
+  ? `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · ${YEAR}년 집계 · ${FINAL ? `${YEAR}년 12월 31일까지 확정` : `${LIVE.updated}까지 집계(매일 06시 갱신, 1월 1일에 새로 셈)`} · 판정: 규칙 + Claude(자동) · <a href="${link('/about')}">집계 기준 안내</a>`
   : `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 수집 시작 2026-01-01(${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전은 소급 수집) · 마지막 갱신 2026-12-07 05:00 · <a href="${link('/about')}">집계 기준 안내</a>`;
 
 // ════════════════ 지도 ════════════════
@@ -545,7 +556,7 @@ V.region = ([code]) => {
     <div class="kpis two-col">
       <div class="kpi"><div class="k">피해 보도일</div><div class="n">${all.length}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 실제 피해 기사가 1건 이상 있는 날 × 유형</div></div>
       <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">월별 피해 보도일 · ${r.sidoShort} 추이 보기 →</div>
-        <div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: NOW.m - 1, w: 360, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일` })}</div>
+        <div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 360, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일` })}</div>
         <div class="d">12월은 ${NOW.d}일까지</div></a>
     </div>
     ${incheon ? `<p class="note box">ⓘ ${incheon} 지도 경계는 개편 전 기준입니다. <a href="${link('/about')}#reassign">자세히</a></p><br>` : ''}
@@ -606,7 +617,7 @@ V.hazard = ([hz]) => {
       <section class="card"><h2>${hz}만 본 지도</h2><p class="sub">색 단계는 ${hz} 기준으로 다시 나눴습니다</p>
         <div class="mapwrap" id="mw">${mapHTML('m2', vals, br)}${MAPBTNS}</div>${legendHTML(br)}</section>
       <section class="card"><h2>월별 분포</h2><p class="sub">${PERIOD} · 피해 보도일</p>
-        <div class="chart">${colChart({ cats: MONTHS, vals: mon, partialIdx: NOW.m - 1, w: 440, h: 250, tipFn: i => `${i + 1}월: ${mon[i]}일` })}</div></section>
+        <div class="chart">${colChart({ cats: MONTHS, vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 440, h: 250, tipFn: i => `${i + 1}월: ${mon[i]}일` })}</div></section>
     </div>
     <div class="filters"><label>광역 <select class="ctl" id="fS"><option value="">전체</option>${SIDO_ORDER.map(s => `<option ${s === fS ? 'selected' : ''}>${s}</option>`).join('')}</select></label><span class="count">최신순 · <span id="cnt"></span></span></div>
     <div id="tbl"></div>`;
@@ -628,13 +639,13 @@ V.trend = () => {
       <label>광역 <select class="ctl" id="tPv"><option value="">전국</option>${SIDO_ORDER.map(s => `<option ${s === pv ? 'selected' : ''}>${s}</option>`).join('')}</select></label>
     </div>
     <section class="card" style="margin-bottom:16px">
-      <div class="chart">${colChart({ cats, vals: mon, partialIdx: NOW.m - 1, w: 760, h: 320, bracket: BACKFILL, tipFn: i => `${i + 1}월: ${mon[i]}일${i < LAUNCH.m - 1 ? ` (${BEFORE})` : ''}` })}</div>
+      <div class="chart">${colChart({ cats, vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 760, h: 320, bracket: BACKFILL, tipFn: i => `${i + 1}월: ${mon[i]}일${i < LAUNCH.m - 1 ? ` (${BEFORE})` : ''}` })}</div>
       <p class="note">${NOW.m}월은 ${NOW.d}일까지 센 값이라 연한 막대로 표시했습니다.</p>
-      <p class="note box" style="margin-top:8px">ⓘ ${!BF_DONE ? `${LAUNCH.m}월 ${LAUNCH.d}일 수집 시작 전(1~${LAUNCH.m - 1}월)은 ${BF ? '지난 기사를 모으는 중이라 덜 채워져' : '아직 비어'} 있습니다.` : `${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전(1~${LAUNCH.m - 1}월)은 나중에 모아 넣은 기사라 일부 빠졌을 수 있습니다. 개시 후와 같은 무게로 비교하지 마세요.`} <a href="${link('/about')}#period">자세히</a><br>ⓘ 연도별 비교는 2027년부터 제공합니다.</p>
+      <p class="note box" style="margin-top:8px">ⓘ ${!PRE ? `${YEAR}년 1월 1일부터 매일 수집한 기사입니다.` : !BF_DONE ? `${LAUNCH.m}월 ${LAUNCH.d}일 수집 시작 전(1~${LAUNCH.m - 1}월)은 ${BF ? '지난 기사를 모으는 중이라 덜 채워져' : '아직 비어'} 있습니다.` : `${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전(1~${LAUNCH.m - 1}월)은 나중에 모아 넣은 기사라 일부 빠졌을 수 있습니다. 개시 후와 같은 무게로 비교하지 마세요.`} <a href="${link('/about')}#period">자세히</a><br>ⓘ 연도별 비교는 2027년부터 제공합니다.</p>
     </section>
     <h2 style="font-size:18px;margin-bottom:2px">유형별로 나눠 보기</h2>
     <p class="note" style="margin-bottom:10px">월별 피해 보도일 · 모든 칸이 같은 세로 눈금(최대 ${smMax}일)이라 유형끼리 크기를 비교할 수 있습니다. 누르면 위 그래프가 그 유형으로 바뀝니다.</p>
-    <div class="sm-grid">${HAZ.map((h, i) => `<button class="sm ${h === hz ? 'on' : ''}" data-hz="${h}" aria-label="${h}: ${per[i].map((v, j) => `${j + 1}월 ${v}일`).join(', ')}"><h3>${h}<span>합계 ${per[i].reduce((a, b) => a + b, 0)}일</span></h3>${colChart({ cats: MONTHS.map((m, j) => [0, 5, 11].includes(j) ? m : ''), vals: per[i], partialIdx: NOW.m - 1, w: 220, h: 80, small: true, yMax: smMax })}</button>`).join('')}</div>`;
+    <div class="sm-grid">${HAZ.map((h, i) => `<button class="sm ${h === hz ? 'on' : ''}" data-hz="${h}" aria-label="${h}: ${per[i].map((v, j) => `${j + 1}월 ${v}일`).join(', ')}"><h3>${h}<span>합계 ${per[i].reduce((a, b) => a + b, 0)}일</span></h3>${colChart({ cats: MONTHS.map((m, j) => [0, 5, 11].includes(j) ? m : ''), vals: per[i], partialIdx: FINAL ? -1 : NOW.m - 1, w: 220, h: 80, small: true, yMax: smMax })}</button>`).join('')}</div>`;
   document.getElementById('tHz').onchange = e => go('/trend', { hazard: e.target.value, province: pv });
   document.getElementById('tPv').onchange = e => go('/trend', { hazard: hz, province: e.target.value });
   document.querySelectorAll('[data-hz]').forEach(b => b.onclick = () => go('/trend', { hazard: b.dataset.hz === hz ? '' : b.dataset.hz, province: pv }));
@@ -653,7 +664,7 @@ V.about = () => {
     <h2 id="which">2. 어떤 기사를 세고 어떤 기사를 빼나</h2>
     <table><tr><th>셉니다</th><th>빼는 기사</th></tr><tr><td>침수·붕괴·대피·온열질환·농작물 피해 등 실제로 일어난 피해를 전한 기사</td><td>예보·특보 발령·대비 요령 기사, 지난 통계를 돌아보는 기사, 다른 지역 이야기</td></tr></table>
     <p>기사 제목과 요약문을 보고 자동으로 판정합니다. 날짜는 기사에 나온 피해 발생일을, 없으면 기사 발행일을 씁니다.</p>
-    <h2 id="period">3. 수집 기간</h2><p>${!BF_DONE ? `현재 ${LIVE.start.replace(/-/g, '.')} 이후 기사만 온전합니다. 2026년 1월 1일부터의 지난 기사는 시군구 이름으로 검색해 모아 넣을 예정이며, 그렇게 넣은 기사는 일부 빠졌을 수 있습니다.` : `2026년 1월 1일부터 셉니다. ${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전 기사는 나중에 시군구 이름으로 검색해 모아 넣은 것이라 일부 빠졌을 수 있습니다.`} 2023~2025년 자료는 없습니다(뉴스 검색 서비스가 지난 기사를 기간별로 내주지 않습니다). 연도별 비교는 2027년부터 제공합니다.</p>
+    <h2 id="period">3. 수집 기간</h2><p>매년 1월 1일에 새로 셉니다. 지난해 자료는 위쪽 연도 메뉴에서 그해 지도로 볼 수 있습니다. ${!PRE ? `${YEAR}년은 1월 1일부터 매일 수집한 기사로 셉니다.` : !BF_DONE ? `현재 ${LIVE.start.replace(/-/g, '.')} 이후 기사만 온전합니다. 2026년 1월 1일부터의 지난 기사는 시군구 이름으로 검색해 모아 넣을 예정이며, 그렇게 넣은 기사는 일부 빠졌을 수 있습니다.` : `2026년 1월 1일부터 셉니다. ${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전 기사는 나중에 시군구 이름으로 검색해 모아 넣은 것이라 일부 빠졌을 수 있습니다.`} 2023~2025년 자료는 없습니다(뉴스 검색 서비스가 지난 기사를 기간별로 내주지 않습니다). 연도별 비교는 2027년부터 제공합니다.</p>
     <h2 id="multi">4. 여러 시군구를 다룬 기사 세는 법</h2><p>한 기사가 여러 시군구의 피해를 전하면 시군구마다 1일로 셉니다. 그래서 광역 막대의 숫자는 시군구별 합계입니다.</p>
     <h2 id="province">5. 시도 단위 보도를 지도에 넣지 않는 이유</h2><p>"충남 곳곳 호우 피해"처럼 시군구를 지목하지 않은 기사는 어느 동네의 일인지 알 수 없습니다. 엉뚱한 동네에 사건이 찍히지 않도록 지도에는 넣지 않고, 광역 화면의 '시도 단위 보도'에 따로 보여줍니다. 동명 자치구(중구·동구·서구 등)도 시도가 확인될 때만 셉니다.</p>
     <h2 id="reassign">6. 행정구역 변경</h2>
@@ -670,6 +681,8 @@ function render() {
   view(parts.slice(1));
   const anchor = location.hash.split('#')[2]; if (anchor) { const el = document.getElementById(anchor); el && el.scrollIntoView(); } else window.scrollTo(0, 0);
 }
+// 다른 해를 고르면 그해 파일을 읽으러 새로 연다.
+window.addEventListener('hashchange', () => { const y = +(/[?&]year=(\d{4})/.exec(location.hash) || [])[1]; if (y && y !== YEAR && YEARS.includes(y)) location.reload(); });
 window.addEventListener('hashchange', render); render();
 </script>
 </body>

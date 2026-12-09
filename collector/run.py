@@ -116,8 +116,15 @@ def fetch_query(query: str, since: datetime, until: datetime, cid: str, secret: 
 
 
 # ── 화면 데이터 ──
-def build_site_data(articles: list[dict], start: datetime, updated: datetime, gaz: Gazetteer) -> dict:
-    """사건 = (시군구, 날짜, 유형). 같은 키 기사는 묶고 가장 먼저 난 기사를 대표로."""
+def build_site_data(articles: list[dict], start: datetime, updated: datetime, gaz: Gazetteer,
+                    year: int | None = None) -> dict:
+    """사건 = (시군구, 날짜, 유형). 같은 키 기사는 묶고 가장 먼저 난 기사를 대표로.
+    year를 주면 피해일이 그해인 기사만 센다(매년 1월 1일에 새로 센다). 지난해는 12월 31일까지로 확정한다."""
+    year = year or updated.year
+    final = updated.year > year
+    if year != start.year:
+        start = datetime(year, 1, 1, tzinfo=KST)          # 개시 이듬해부터는 1월 1일부터 정기 수집
+    articles = [a for a in articles if a['date'][:4] == str(year)]
     groups: dict[tuple, list[dict]] = defaultdict(list)
     prov: list[dict] = []
     for a in sorted(articles, key=lambda a: a['published_at']):
@@ -141,18 +148,31 @@ def build_site_data(articles: list[dict], start: datetime, updated: datetime, ga
                                      'm': int(x['published'][5:7]), 'd': int(x['published'][8:10])}
                                     for x in [rep] + [y for y in arts if y is not rep]]})
     events.sort(key=lambda e: (e['m'], e['d'], e['code'], e['hz']))
-    through = updated
-    backfill = load_json(STATE.parent / 'backfill.json', {}).get('status')   # 소급 수집 진행 상황
-    return {'start': start.date().isoformat(), 'updated': updated.strftime('%Y-%m-%d %H:%M'), 'backfill': backfill,
+    through = datetime(year, 12, 31) if final else updated
+    # 소급 수집은 개시한 해(2026년)에만 있다.
+    backfill = load_json(STATE.parent / 'backfill.json', {}).get('status') if start.month > 1 or start.day > 1 else None
+    return {'year': year, 'final': final,
+            'start': start.date().isoformat(), 'updated': updated.strftime('%Y-%m-%d %H:%M'), 'backfill': backfill,
             'through': {'m': through.month, 'd': through.day},
             'nArticles': len(articles), 'events': events, 'province': prov}
 
 
-def write_site(site: dict) -> None:
+def build_sites(articles: list[dict], start: datetime, updated: datetime, gaz: Gazetteer) -> dict[int, dict]:
+    """개시한 해부터 올해까지 연도별 화면 데이터."""
+    return {y: build_site_data(articles, start, updated, gaz, y) for y in range(start.year, updated.year + 1)}
+
+
+def write_site(sites: dict[int, dict]) -> None:
+    """연도별 data/news-YYYY.js, 올해 것을 data/news.js로도, 연도 목록 data/years.js.
+    지난해 파일도 매번 다시 쓴다(새해 첫날 보도된 12월 31일 피해 등이 지난해로 들어간다)."""
     DATA.mkdir(parents=True, exist_ok=True)
-    body = json.dumps(site, ensure_ascii=False, separators=(',', ':'))
-    (DATA / 'news.js').write_text(
-        '// 자동 생성(collector/run.py). 직접 고치지 마세요.\nwindow.CLIMATE_NEWS = ' + body + ';\n', encoding='utf-8')
+    head = '// 자동 생성(collector/run.py). 직접 고치지 마세요.\n'
+    for y, site in sites.items():
+        body = json.dumps(site, ensure_ascii=False, separators=(',', ':'))
+        (DATA / f'news-{y}.js').write_text(head + 'window.CLIMATE_NEWS = ' + body + ';\n', encoding='utf-8')
+    cur = max(sites)
+    (DATA / 'news.js').write_text((DATA / f'news-{cur}.js').read_text(encoding='utf-8'), encoding='utf-8')
+    (DATA / 'years.js').write_text(head + f'window.CLIMATE_YEARS = {json.dumps(sorted(sites))};\n', encoding='utf-8')
 
 
 # ── 실행 ──
@@ -233,9 +253,10 @@ def main(argv=None) -> int:
     state['checkpoint'] = max(since, done_until if done_until == until else done_until - timedelta(minutes=1)).isoformat()
     state['last_run'] = now.isoformat(timespec='seconds')
 
-    site = build_site_data(articles, datetime.fromisoformat(state['start']), datetime.fromisoformat(state['checkpoint']), gaz)
+    site = build_sites(articles, datetime.fromisoformat(state['start']), datetime.fromisoformat(state['checkpoint']), gaz)
     if args.dry_run or args.rules_only:
-        log.info('시험 실행: 파일을 쓰지 않음 (사건 %d건, 시도 단위 %d건)', len(site['events']), len(site['province']))
+        cur = site[max(site)]
+        log.info('시험 실행: 파일을 쓰지 않음 (사건 %d건, 시도 단위 %d건)', len(cur['events']), len(cur['province']))
         if args.rules_only and not args.dry_run:
             write_site(site)   # 화면 확인용으로만 news.js를 씀(상태·누적 파일은 안 씀)
         return 0

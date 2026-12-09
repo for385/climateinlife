@@ -2,6 +2,7 @@
 import json
 
 import anthropic
+from datetime import datetime
 
 from collector import backfill, run
 from collector.gazetteer import Gazetteer
@@ -61,3 +62,26 @@ def test_backfill_stops_on_llm_failure(tmp_path, monkeypatch):
     assert backfill.main([]) == 3
     st = json.loads((tmp_path / 'state' / 'backfill.json').read_text(encoding='utf-8'))
     assert st['done'] == [] and st['status']['done'] is False
+
+
+def test_sites_split_by_year(tmp_path, monkeypatch):
+    """1월 1일이 되면 새로 세고, 지난해는 12월 31일까지로 확정해 따로 둔다."""
+    monkeypatch.setattr(run, 'DATA', tmp_path / 'data')
+    monkeypatch.setattr(run, 'STATE', tmp_path / 'state' / 'state.json')
+    gaz = Gazetteer()
+    art = lambda d: {'id': d, 'title': 't', 'link': 'l', 'press': 'p', 'published': d, 'published_at': d + 'T09:00:00+09:00',
+                     'date': d, 'codes': ['37090'], 'sidos': [], 'hazards': ['호우'], 'summary': 's'}
+    arts = [art('2026-07-18'), art('2026-12-31'), art('2027-01-01')]
+    start = datetime.fromisoformat('2026-12-01T00:00:00+09:00')
+    sites = run.build_sites(arts, start, datetime.fromisoformat('2027-01-01T06:00:00+09:00'), gaz)
+    assert sorted(sites) == [2026, 2027]
+    old, new = sites[2026], sites[2027]
+    assert old['final'] and old['through'] == {'m': 12, 'd': 31} and old['start'] == '2026-12-01'
+    assert [(e['m'], e['d']) for e in old['events']] == [(7, 18), (12, 31)]
+    assert not new['final'] and new['start'] == '2027-01-01' and new['backfill'] is None
+    assert [(e['m'], e['d']) for e in new['events']] == [(1, 1)] and new['through'] == {'m': 1, 'd': 1}
+    run.write_site(sites)
+    d = tmp_path / 'data'
+    assert (d / 'years.js').read_text(encoding='utf-8').endswith('window.CLIMATE_YEARS = [2026, 2027];\n')
+    assert '"year":2027' in (d / 'news.js').read_text(encoding='utf-8')
+    assert '"year":2026' in (d / 'news-2026.js').read_text(encoding='utf-8')
