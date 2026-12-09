@@ -106661,5 +106661,6760 @@
   "method": "llm",
   "query": "성주군 산불",
   "backfill": true
+ },
+ {
+  "id": "45f13f2ab20acbdd",
+  "title": "예천군, 폭우·우박 피해 과수농가 긴급 복구…민관 힘 모아 피해 수습",
+  "link": "https://www.kbsm.net/news/view.php?idx=532692",
+  "press": "kbsm.net",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T11:00:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "폭우·우박·강풍으로 사과 재배농가 35곳 약 20ha 피해 발생함",
+  "method": "llm",
+  "query": "예천군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "31fa6c9eda0b817d",
+  "title": "경북도, 안동 등 강풍·우박 피해 사과 긴급 수매",
+  "link": "https://www.nongmin.com/article/20260903500171",
+  "press": "농민신문",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T11:01:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "37040",
+   "37600",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "우박"
+  ],
+  "summary": "강풍 동반 우박으로 사과 낙과와 농경지 128.8㏊ 농작물 피해 발생함",
+  "method": "llm",
+  "query": "예천군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "800dcca8940e1bb2",
+  "title": "예천군, 폭우·우박 피해 과수농가 긴급 복구",
+  "link": "https://daily.hankooki.com/news/articleView.html?idxno=1402351",
+  "press": "daily.hankooki.com",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T11:50:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "과수농가 침수·낙과 피해로 긴급 복구가 진행됨",
+  "method": "llm",
+  "query": "예천군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0c6a5c42e7272f74",
+  "title": "농협 예천군지부, 예천소방서·공군 16전비 장병 합동 일손돕기 나서",
+  "link": "https://www.imaeil.com/page/view/2026090314563039276",
+  "press": "매일신문",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T14:58:00+09:00",
+  "date": "2026-09-01",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍",
+   "우박"
+  ],
+  "summary": "강풍 동반 폭우와 우박으로 사과농가 낙과 및 과수 훼손 발생, 복구 작업 진행",
+  "method": "llm",
+  "query": "예천군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "66eca2840b36327c",
+  "title": "예천군, 산성리 폭우·우박 피해 과수 농가 긴급 복구 나서",
+  "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=310359",
+  "press": "straightnews.co.kr",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T15:32:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "과수 농가 폭우·우박 피해로 긴급 복구 작업 진행됨",
+  "method": "llm",
+  "query": "예천군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "79a2266aaf552eab",
+  "title": "농협 예천군지부, 폭우·우박 피해 사과농가 긴급 복구 지원",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4083062",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T16:42:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "강풍 동반 폭우와 우박에 사과 낙과 및 과수 가지 훼손 발생함",
+  "method": "llm",
+  "query": "예천군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a061f94b1673804f",
+  "title": "폭우·우박에 예천 사과밭 20㏊ 피해…긴급 복구",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4083098",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T17:36:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "폭우와 우박에 사과밭 20㏊ 피해가 나 긴급 복구가 진행됨",
+  "method": "llm",
+  "query": "예천군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "d0fc170ae6bbdf62",
+  "title": "예천군, 폭우·우박 피해 과수농가 긴급 복구…83명 현장 투입",
+  "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202609030719460080491",
+  "press": "dnews.co.kr",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T10:22:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "폭우와 우박으로 사과 과수농가 피해가 나 긴급 복구가 진행됨",
+  "method": "llm",
+  "query": "예천군 우박",
+  "backfill": true
+ },
+ {
+  "id": "7524f137ee3612b9",
+  "title": "기습 우박·강풍에 떨어진 경북 사과…경북도, 300톤 긴급 매입 나선다",
+  "link": "https://www.eroun.net/news/articleView.html?idxno=89121",
+  "press": "eroun.net",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T12:18:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "37040",
+   "37520",
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박",
+   "강풍"
+  ],
+  "summary": "우박과 강풍으로 사과 등 농작물 128.8㏊ 피해 발생함",
+  "method": "llm",
+  "query": "예천군 우박",
+  "backfill": true
+ },
+ {
+  "id": "0743c74aa30cb7f8",
+  "title": "예천군, 폭우·우박 피해 과수농가 긴급 복구 활동",
+  "link": "https://www.kbmaeil.com/article/20260903500297",
+  "press": "kbmaeil.com",
+  "published": "2026-09-03",
+  "published_at": "2026-09-03T13:10:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "폭우와 우박으로 사과 농가가 피해를 입어 긴급 복구가 진행됨",
+  "method": "llm",
+  "query": "예천군 우박",
+  "backfill": true
+ },
+ {
+  "id": "f0aa2ba7e5835a7b",
+  "title": "예천서 실종된 80대 남성, 논둑서 숨진 채 발견",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=716368",
+  "press": "hidomin.com",
+  "published": "2026-08-07",
+  "published_at": "2026-08-07T10:52:00+09:00",
+  "date": "2026-08-07",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 실종 80대 남성이 논둑에서 숨진 채 발견됨",
+  "method": "llm",
+  "query": "예천군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "1a17630d06f2dc18",
+  "title": "예천 청곡리 야산서 산불 34분만에 주불 진화...인명피해 없어",
+  "link": "https://www.newspim.com/news/view/20260102000712",
+  "press": "뉴스핌",
+  "published": "2026-01-02",
+  "published_at": "2026-01-02T14:32:00+09:00",
+  "date": "2026-01-02",
+  "codes": [
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불 발생해 산림 일부 소실됨, 인명 피해는 없음",
+  "method": "llm",
+  "query": "예천군 산불",
+  "backfill": true
+ },
+ {
+  "id": "3acf3629758f5c6b",
+  "title": "봉화군, 거제 찾아 호우피해 복구 나선다",
+  "link": "https://www.kbsm.net/news/view.php?idx=531451",
+  "press": "kbsm.net",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T10:24:00+09:00",
+  "date": "2026-08-22",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수된 가구의 토사 제거와 생활 터전 복구가 진행됨",
+  "method": "llm",
+  "query": "봉화군 호우",
+  "backfill": true
+ },
+ {
+  "id": "6c272d6e76500190",
+  "title": "부산서 20대 남성도 숨졌다…‘사망자 13명’ 재난이 된 폭염",
+  "link": "https://www.joongang.co.kr/article/25450128",
+  "press": "중앙일보",
+  "published": "2026-08-02",
+  "published_at": "2026-08-02T12:36:00+09:00",
+  "date": "2026-08-02",
+  "codes": [
+   "37610"
+  ],
+  "sidos": [
+   "21"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 등산객이 심정지 상태로 병원에 이송됨",
+  "method": "llm",
+  "query": "봉화군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "ed6b70315ccc1ceb",
+  "title": "경북 봉화 야산 2곳서 불…임야 0.6㏊ 태우고 진화",
+  "link": "https://www.yna.co.kr/view/AKR20260218007400053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-02-18",
+  "published_at": "2026-02-18T06:30:00+09:00",
+  "date": "2026-02-18",
+  "codes": [
+   "37610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 2곳 산불로 임야 약 0.6㏊ 소실됨",
+  "method": "llm",
+  "query": "봉화군 산불",
+  "backfill": true
+ },
+ {
+  "id": "ae1adee59cab2822",
+  "title": "경북 봉화 야산 2곳서 불…임야 0.6㏊ 태우고 진화",
+  "link": "https://idsn.co.kr/news/view/1065571965252715",
+  "press": "idsn.co.kr",
+  "published": "2026-02-18",
+  "published_at": "2026-02-18T09:16:00+09:00",
+  "date": "2026-02-18",
+  "codes": [
+   "37610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "봉화 야산 2곳에서 산불이 나 임야 0.6㏊가 불탐",
+  "method": "llm",
+  "query": "봉화군 산불",
+  "backfill": true
+ },
+ {
+  "id": "9bef4458f71451aa",
+  "title": "봉화 산불 잇따라··· 임야 0.6㏊ 태우고 진화",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=534133",
+  "press": "dkilbo.com",
+  "published": "2026-02-18",
+  "published_at": "2026-02-18T11:58:00+09:00",
+  "date": "2026-02-18",
+  "codes": [
+   "37610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 임야 0.6㏊가 불에 타고 진화됨",
+  "method": "llm",
+  "query": "봉화군 산불",
+  "backfill": true
+ },
+ {
+  "id": "6c48437021e63233",
+  "title": "[17일 오늘의 사건사고]제주 조천읍 한 단독주택 1층서 화재 등",
+  "link": "https://idsn.co.kr/news/view/1065573461104820",
+  "press": "idsn.co.kr",
+  "published": "2026-02-19",
+  "published_at": "2026-02-19T09:58:00+09:00",
+  "date": "2026-02-17",
+  "codes": [
+   "37610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 발생해 주민 긴급 대피 문자 발송됨, 인명 피해는 없음",
+  "method": "llm",
+  "query": "봉화군 산불",
+  "backfill": true
+ },
+ {
+  "id": "f72c2f0205c55db6",
+  "title": "경북, 건조한 날씨 속 산불 '비상'… 전년 대비 화재 68.8% 급증",
+  "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4072315",
+  "press": "bbsi.co.kr",
+  "published": "2026-03-16",
+  "published_at": "2026-03-16T14:58:00+09:00",
+  "date": "2026-03-14",
+  "codes": [
+   "37610",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "건조한 날씨 속 산불로 사유림과 임야 일부가 소실됨",
+  "method": "llm",
+  "query": "봉화군 산불",
+  "backfill": true
+ },
+ {
+  "id": "f079b8bbfaffcede",
+  "title": "봉화 물야면 산불 1시간여 만에 진화",
+  "link": "https://www.vegannews.co.kr/news/article.html?no=392007",
+  "press": "vegannews.co.kr",
+  "published": "2026-10-11",
+  "published_at": "2026-10-11T14:18:00+09:00",
+  "date": "2026-10-11",
+  "codes": [
+   "37610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 산림 0.1㏊ 피해 발생, 1시간여 만에 진화됨",
+  "method": "llm",
+  "query": "봉화군 산불",
+  "backfill": true
+ },
+ {
+  "id": "5824fb11e7c94914",
+  "title": "경북 봉화군 물야면 야산서 산불…산림 0.1㏊ 피해",
+  "link": "https://idsn.co.kr/news/view/1065595534661983",
+  "press": "idsn.co.kr",
+  "published": "2026-10-11",
+  "published_at": "2026-10-11T15:48:00+09:00",
+  "date": "2026-10-11",
+  "codes": [
+   "37610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 산림 약 0.1㏊가 불에 탐",
+  "method": "llm",
+  "query": "봉화군 산불",
+  "backfill": true
+ },
+ {
+  "id": "a0adebcf6624836a",
+  "title": "주말 봉화서 잇단 산악사고·산불… 달바위봉 30m 추락 50대 숨져",
+  "link": "https://www.imaeil.com/page/view/2026101209332929935",
+  "press": "매일신문",
+  "published": "2026-10-12",
+  "published_at": "2026-10-12T10:01:00+09:00",
+  "date": "2026-10-12",
+  "codes": [
+   "37610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 산림 약 0.1㏊가 소실됨",
+  "method": "llm",
+  "query": "봉화군 산불",
+  "backfill": true
+ },
+ {
+  "id": "eff3414f659a2d53",
+  "title": "울진 망양 해변 익수 사고…동해해경청, 관할 해역 안전 관리 특별 지시",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=719900",
+  "press": "hidomin.com",
+  "published": "2026-09-05",
+  "published_at": "2026-09-05T18:12:00+09:00",
+  "date": "2026-09-05",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍과 높은 파고 속 해안가 익수로 2명 사망함",
+  "method": "llm",
+  "query": "울진군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "054208aa9cd1da3e",
+  "title": "울진서 온열질환 추정 사망 발생",
+  "link": "https://www.imaeil.com/page/view/2026072918440339310",
+  "press": "매일신문",
+  "published": "2026-07-29",
+  "published_at": "2026-07-29T18:47:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "6aa58a3cce0f88e5",
+  "title": "울진서 첫 온열질환 사망, 밭일 하던 80대…체온은 38도",
+  "link": "https://www.newsis.com/view/NISX20260730_0003730579",
+  "press": "뉴시스",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T18:39:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 밭일하던 80대 열사병 사망",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "a592e886b3c57d62",
+  "title": "울진서 경북 첫 온열 질환 추정 사망자 발생",
+  "link": "https://www.chosun.com/national/incident/2026/07/30/DDC2CU6HZ5ESHBLTRZ5AMQBFBY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T18:44:00+09:00",
+  "date": "2026-07-30",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "밭일 중 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "4d7a1611f1911387",
+  "title": "경북 울진서 80대 노인 2명 온열질환 쓰러져…1명 사망",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6244683",
+  "press": "뉴스1",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T18:50:00+09:00",
+  "date": "2026-07-30",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "울진군 밭에서 일하던 80대 남성이 온열질환으로 쓰러져 사망함",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "023eb9dbe001431b",
+  "title": "경북 울진서 '열사병 추정' 80대 남성 숨진 채 발견",
+  "link": "https://www.newspim.com/news/view/20260730001460",
+  "press": "뉴스핌",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T19:10:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 80대 남성 열사병 추정 사망",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "bedec36580110619",
+  "title": "폭염 덮친 울진…80대 밭일하다 숨져, 산책하던 노인도 탈진",
+  "link": "https://www.kbmaeil.com/article/20260730500716",
+  "press": "kbmaeil.com",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T19:50:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 80대 노인 밭일 중 사망, 산책 중 탈진 등 온열질환 의심 사고 발생함",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "aa131983159e2a16",
+  "title": "경북 울진서 첫 온열질환 80대 환자 발생 사망…체온은 38도",
+  "link": "https://biz.heraldcorp.com/article/10826315?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T22:06:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 밭일 중 80대 남성이 열사병으로 숨짐",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "eee28a9f7513079e",
+  "title": "환자는 작년보다 훨씬 적은데 사망자는 75%…올여름 폭염이 더 위험하다",
+  "link": "https://www.segye.com/newsView/20260731512251?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-31",
+  "published_at": "2026-07-31T13:59:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 밭에서 80대 남성이 쓰러진 채 발견됨",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5a8c1746dff198b7",
+  "title": "한밤중 산책도 생명 위협…'극한 폭염' 온열질환 사망 19명",
+  "link": "https://www.kyeonggi.com/article/20260804580415",
+  "press": "kyeonggi.com",
+  "published": "2026-08-04",
+  "published_at": "2026-08-04T16:16:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "밭에서 작업하던 80대 남성이 열사병으로 쓰러져 숨짐",
+  "method": "llm",
+  "query": "울진군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "d637d512af15977a",
+  "title": "잇단 담뱃불 추정 산불...경기 화성에 이어 경산서도 \"불이야\"",
+  "link": "https://www.kmaeil.com/news/articleView.html?idxno=625426",
+  "press": "kmaeil.com",
+  "published": "2026-01-09",
+  "published_at": "2026-01-09T16:04:00+09:00",
+  "date": "2026-01-09",
+  "codes": [
+   "37100"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "담뱃불 추정 산불이 잇따라 발생해 산림 피해가 생김",
+  "method": "llm",
+  "query": "울진군 산불",
+  "backfill": true
+ },
+ {
+  "id": "deaae790d36d7a7f",
+  "title": "[안전상황실·31일] 폭염 속 밭일 90대 숨져 전북 사망 2명",
+  "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=244457",
+  "press": "safetimes.co.kr",
+  "published": "2026-07-31",
+  "published_at": "2026-07-31T06:16:00+09:00",
+  "date": "2026-07-31",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [
+   "35"
+  ],
+  "hazards": [
+   "폭염",
+   "호우"
+  ],
+  "summary": "폭염 속 밭일 중 90대 사망, 진주 덕천강변 호우 사망자 발생함",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "0b1bd7cef8786a6b",
+  "title": "광복절 연휴 기간 경남에 '물폭탄', 산사태·고립 등 피해 속출",
+  "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=404991",
+  "press": "todaykorea.co.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T11:02:00+09:00",
+  "date": "2026-08-17",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 산사태와 고립 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "af5f9554ad9bd122",
+  "title": "남부권 집중호우 피해 입었지만 가뭄 해소엔 도움…경남 농업용수 저수...",
+  "link": "https://biz.heraldcorp.com/article/10843109?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T14:55:00+09:00",
+  "date": "2026-08-17",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "남부권 집중호우로 피해가 발생했고 경남 저수지 가뭄 단계는 완화됨",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "238564b7032813ad",
+  "title": "조규일 진주시장, 거제·통영 집중호우 피해 현장 찾아 복구 지원",
+  "link": "https://view.asiae.co.kr/article/2026082318052822534",
+  "press": "아시아경제",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T18:05:00+09:00",
+  "date": "2026-08-23",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제·통영 집중호우 피해 복구를 진주시가 지원함",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "962f800ef6a6fbbf",
+  "title": "휴일도 잊은 거제·통영 수해 복구 현장",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=593196",
+  "press": "gnmaeil.com",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T21:42:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 침수 피해가 발생해 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "6bee0b732d6a73ac",
+  "title": "진주시 지역자율방재단, 거제 수해복구 지원",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=569500",
+  "press": "newsgn.com",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T10:12:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 거제 주민 대상 자율방재단 수해복구 지원 이뤄짐",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "aac47b02359db724",
+  "title": "진주시 지역자율방재단, 거제 수해현장 찾아 복구 지원",
+  "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5054466",
+  "press": "shinailbo.co.kr",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T10:16:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 거제 주민 복구 지원 활동 진행 중",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "102ceb2520292679",
+  "title": "진주시, 집중호우 피해 '거제시 수해복구' 지원",
+  "link": "http://www.gndomin.com/news/articleView.html?idxno=487438",
+  "press": "경남도민일보",
+  "published": "2026-08-31",
+  "published_at": "2026-08-31T18:17:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 거제 주민 일상 회복을 위해 진주시 공무원이 복구 지원함",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "66cb26a7b3fce6f5",
+  "title": "진주시 공무원 30여명, 거제 능포동 수해 복구활동",
+  "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=644349",
+  "press": "gnnews.co.kr",
+  "published": "2026-08-31",
+  "published_at": "2026-08-31T18:52:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 침수 피해 복구 지원 활동 진행됨",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "eb93b74fafdfcbb8",
+  "title": "진주시 공무원 '거제시 수해복구' 지원",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=593810",
+  "press": "gnmaeil.com",
+  "published": "2026-08-31",
+  "published_at": "2026-08-31T21:16:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 거제시에 진주시 공무원 30여명이 복구 인력으로 투입됨",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "ec1ccae21b52ef8d",
+  "title": "“어촌마을 일상 회복 앞장”… 국토안전관리원, 통영 수해 복구 지원",
+  "link": "https://www.segye.com/newsView/20260907505812?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T10:32:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 입은 통영 어촌 수해 복구를 지원함",
+  "method": "llm",
+  "query": "진주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "ffa20ec7ddaee574",
+  "title": "담장 무너지고 간판 떨어져… 강풍 피해 잇따라",
+  "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=627915",
+  "press": "gnnews.co.kr",
+  "published": "2026-01-11",
+  "published_at": "2026-01-11T19:10:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 담장 무너지고 간판 떨어져 70대 여성 경상 입음",
+  "method": "llm",
+  "query": "진주시 풍랑",
+  "backfill": true
+ },
+ {
+  "id": "46432f4621c2c228",
+  "title": "강풍에 경남서 피해 잇따라",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=954115",
+  "press": "idomin.com",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T19:00:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 간판·합판 낙하 사고가 잇따라 시민 부상 발생함",
+  "method": "llm",
+  "query": "진주시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "eff2d73be15b56f7",
+  "title": "강민국 국회의원, 산불 현장 찾아 \"강풍 속 산불 '복합재난' 확산 각별히...",
+  "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2385777",
+  "press": "enewstoday.co.kr",
+  "published": "2026-01-25",
+  "published_at": "2026-01-25T09:50:00+09:00",
+  "date": "2026-01-24",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "강풍 속 산불로 피해 점검과 진화 작업이 이어짐",
+  "method": "llm",
+  "query": "진주시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "7a9a8339f088b99b",
+  "title": "기록적 폭염에 양산시 온열환자 급증",
+  "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20260731.99099009437",
+  "press": "국제신문",
+  "published": "2026-07-31",
+  "published_at": "2026-07-31T20:27:00+09:00",
+  "date": "2026-07-31",
+  "codes": [
+   "38090",
+   "38110",
+   "38070",
+   "38030",
+   "38100"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "경남 온열질환자 148명 발생, 추정 사망자 3명 집계됨",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "21c31ca0fb90df1d",
+  "title": "진주시, '축산농가 긴급 급수·살수' 지원…차량 14대 투입",
+  "link": "https://www.newsis.com/view/NISX20260805_0003736926",
+  "press": "뉴시스",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T09:59:00+09:00",
+  "date": "2026-08-05",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 장기화로 일부 가축 집단 폐사 발생, 축산농가 긴급 급수·살수 지원 추진",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5781b0f989d8a9e1",
+  "title": "진주시, 폭염 대응 ‘축산농가 긴급 급수·살수’ 지원",
+  "link": "https://www.viva100.com/article/20260805500517",
+  "press": "viva100.com",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T10:44:00+09:00",
+  "date": "2026-08-05",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 가축 폐사 피해 발생, 축산농가 긴급 급수·살수 지원 시작",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "51f3c7b770b57da0",
+  "title": "진주시, 축산농가 긴급 급수·살수 지원",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=566203",
+  "press": "newsgn.com",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T11:36:00+09:00",
+  "date": "2026-08-05",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 가축 폐사가 발생해 축산농가 긴급 급수·살수 지원이 이뤄짐",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9eabbc1d42d63c09",
+  "title": "진주시, 폭염 대응 축산농가 긴급 급수·살수 지원",
+  "link": "http://www.breaknews.com/1226974",
+  "press": "breaknews.com",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T16:54:00+09:00",
+  "date": "2026-08-05",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 축산 가축 일부 폐사, 농가 긴급 급수·살수 지원 진행",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "d9807a066fbbcc00",
+  "title": "진주시, 폭염 대응 '축산농가 긴급 급수·살수' 지원",
+  "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=642687",
+  "press": "gnnews.co.kr",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T19:46:00+09:00",
+  "date": "2026-08-05",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 장기화로 일부 축종에 폐사 피해 발생함",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f3781c3a8d2155ab",
+  "title": "경남 농경지 1천845㏊ 폭염 가뭄 피해 …햇볕데임·고사·잎마름",
+  "link": "https://www.yna.co.kr/view/AKR20260811058900052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-11",
+  "published_at": "2026-08-11T10:30:00+09:00",
+  "date": "2026-08-11",
+  "codes": [
+   "38110",
+   "38030",
+   "38060",
+   "38070",
+   "38080",
+   "38520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "경남 농경지 1,845㏊ 폭염·가뭄 피해로 단감 등 작물 고사·품질 저하 발생함",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b618bedf12423abb",
+  "title": "경남 농경지 1천955㏊ 폭염 가뭄 피해…도 \"농업용수 확보 총력\"(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260811058951052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-11",
+  "published_at": "2026-08-11T14:38:00+09:00",
+  "date": "2026-08-11",
+  "codes": [
+   "38110",
+   "38030",
+   "38060",
+   "38070",
+   "38080",
+   "38520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "경남 농경지 1,955㏊ 폭염·가뭄 피해, 단감 과수원 피해 큼",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "97ed8b631256459b",
+  "title": "폭염 꺾였지만… 기우제 올려야하나",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=592526",
+  "press": "gnmaeil.com",
+  "published": "2026-08-11",
+  "published_at": "2026-08-11T21:26:00+09:00",
+  "date": "2026-08-11",
+  "codes": [
+   "38110",
+   "38030",
+   "38060",
+   "38070",
+   "38080",
+   "38520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염과 가뭄으로 단감 1225.2㏊, 벼 562.9㏊, 배 40㏊ 피해 발생함",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "96529321ff7aa428",
+  "title": "진주시농민회 \"가뭄·폭염 겪는 경남을 특별재난지역 지정 촉구\"",
+  "link": "https://www.newsis.com/view/NISX20260813_0003747926",
+  "press": "뉴시스",
+  "published": "2026-08-13",
+  "published_at": "2026-08-13T15:10:00+09:00",
+  "date": "2026-08-13",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염과 가뭄으로 농작물이 타고 농민 생계가 무너지는 피해 발생",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e19012c56ae68d38",
+  "title": "가뭄 끝나자 폭우…농촌 덮친 ‘재해 연타’",
+  "link": "https://www.nongmin.com/article/20260828500298",
+  "press": "농민신문",
+  "published": "2026-08-28",
+  "published_at": "2026-08-28T15:00:00+09:00",
+  "date": "2026-08-28",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산사태가 나 축산농가 가축 피해 발생함",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "45500e6a9ceda03e",
+  "title": "가뭄에 말라죽고 폭우에 휩쓸리고…논벼·과수·가축 연쇄 피해 [다중재...",
+  "link": "https://www.nongmin.com/article/20260828500517",
+  "press": "농민신문",
+  "published": "2026-08-31",
+  "published_at": "2026-08-31T05:01:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "폭염"
+  ],
+  "summary": "폭염과 폭우가 이어져 논벼·단감 등 과수와 가축 피해 발생",
+  "method": "llm",
+  "query": "진주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "24e9d89b60bc9ade",
+  "title": "조규일 진주시장, 화재 현장 3곳 방문",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=532716",
+  "press": "newsgn.com",
+  "published": "2026-02-03",
+  "published_at": "2026-02-03T17:20:00+09:00",
+  "date": "2026-02-03",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "화재가 산불로 번져 산림 피해 발생, 주민 대피로 인명피해는 없음",
+  "method": "llm",
+  "query": "진주시 산불",
+  "backfill": true
+ },
+ {
+  "id": "dab7b3482171cd2a",
+  "title": "조규일 진주시장, 미천면·내동면·집현면 화재피해 현장 위문",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3497083",
+  "press": "gukjenews.com",
+  "published": "2026-02-03",
+  "published_at": "2026-02-03T18:30:00+09:00",
+  "date": "2026-02-03",
+  "codes": [
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 확산으로 주택과 산림 피해 발생, 주민 대피 이뤄짐",
+  "method": "llm",
+  "query": "진주시 산불",
+  "backfill": true
+ },
+ {
+  "id": "88ce4c737cf7ab14",
+  "title": "온열질환자 잇단 사망에 박완수 경남지사 현장 방문",
+  "link": "https://daily.hankooki.com/news/articleView.html?idxno=1389728",
+  "press": "daily.hankooki.com",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T14:52:00+09:00",
+  "date": "2026-07-27",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환으로 2명 사망, 도지사 현장 방문함",
+  "method": "llm",
+  "query": "진주시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "27409d2d504eaf33",
+  "title": "포도알마다 진흙 범벅… “상품성 잃어 전량 폐기해야” 울상",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1548966",
+  "press": "경남신문",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T20:20:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38540",
+   "38050",
+   "38030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "포도밭 침수로 상품성 잃어 전량 폐기 위기, 벼·고추 등 농작물 침수 피해 발생함",
+  "method": "llm",
+  "query": "진주시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "e98d35d5be120672",
+  "title": "사흘간 782.5mm…중대본 1단계 가동",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260817082218UXy",
+  "press": "연합뉴스TV",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T08:23:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로와 주택이 침수됨",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "99854d9d38d38912",
+  "title": "밤사이 거제 '폭우'…곳곳 침수·주민 대피",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260817103331BSA",
+  "press": "연합뉴스TV",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T10:34:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 주택과 도로가 침수되고 주민이 대피함",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "a3a8f433fb743a7c",
+  "title": "거제 하루 577㎜ ‘물폭탄’…1명 숨지고 4명 다쳐, 고속도로도 통제",
+  "link": "https://www.joongang.co.kr/article/25453888",
+  "press": "중앙일보",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:06:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 1명 사망, 4명 부상, 고속도로 통제 및 산사태 피해 발생",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "e237bc46d0d86ea3",
+  "title": "남해안 덮친 '역대급 물폭탄'...1명 사망·4명 부상 등 피해 속출",
+  "link": "https://www.joongangenews.com/news/articleView.html?idxno=540473",
+  "press": "joongangenews.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T17:08:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "남해안 물폭탄으로 사망 1명, 부상 4명 발생 및 산사태 주택 매몰",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "2c4cdfea2625e47e",
+  "title": "거제·통영 역대 최고 폭우에 집계도 못할 정도로 피해 커",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2012533",
+  "press": "idomin.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:46:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "역대 최고 폭우로 산사태와 침수 등 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "5c92050c11b08c84",
+  "title": "[거제 상권 덮친 폭우] “밀려드는 물에 어디서부터 정리해야 할지 막막...",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1548762",
+  "press": "경남신문",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T19:54:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제 고현동 상권 침수로 상가 정리 작업이 이어짐",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "79416cfe221e2827",
+  "title": "급류로 변한 통영 봉숫골 도로 아스팔트 걷어내",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2012616",
+  "press": "idomin.com",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T18:46:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "급류로 도로 아스팔트가 떠내려가고 담벼락이 무너짐",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "e262d2e9d70055d3",
+  "title": "섣불리 손 댔다간 '또 무너진다'…처참한 상태로 나흘째",
+  "link": "https://news.jtbc.co.kr/article/NB12314504?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T19:40:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "태풍으로 주택이 무너져 주민들이 복구 걱정을 호소함",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "ad4d46b38800ca6d",
+  "title": "폭우 지나자 늦더위…거제·통영 수해복구에 이어지는 손길",
+  "link": "https://www.hankyung.com/article/2026090804511",
+  "press": "한국경제",
+  "published": "2026-09-08",
+  "published_at": "2026-09-08T15:37:00+09:00",
+  "date": "2026-09-08",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "주택·상가 침수와 산사태로 인명피해 발생, 수해복구 진행 중",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "b68164e1bfef55c2",
+  "title": "태풍 '참피'로 제주에 강풍·폭우 피해 속출...항공편도 결항",
+  "link": "https://www.abcn.kr/news/articleView.html?idxno=93549",
+  "press": "abcn.kr",
+  "published": "2026-10-25",
+  "published_at": "2026-10-25T08:00:00+09:00",
+  "date": "2026-10-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "태풍",
+   "호우",
+   "강풍"
+  ],
+  "summary": "태풍 영향 강풍과 폭우로 시설물 피해가 잇따르고 항공편 결항됨",
+  "method": "llm",
+  "query": "통영시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "f05c797d7f1c5946",
+  "title": "산림청, 거제·통영 집중호우 피해지역 수습복구 마무리",
+  "link": "http://www.newsfarm.co.kr/news/articleView.html?idxno=102185",
+  "press": "newsfarm.co.kr",
+  "published": "2026-09-01",
+  "published_at": "2026-09-01T23:54:00+09:00",
+  "date": "2026-09-01",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해지역 현장 수습과 응급복구 마무리됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "ac3f7d9db638da33",
+  "title": "산림청, 거제·통영 집중호우 피해지역 수습복구 '총력'",
+  "link": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=65644",
+  "press": "wonyesanup.co.kr",
+  "published": "2026-09-02",
+  "published_at": "2026-09-02T11:34:00+09:00",
+  "date": "2026-09-02",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해지역의 현장 수습과 응급복구 진행 중",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "4e52a252830e67dc",
+  "title": "李대통령, '집중호우 피해' 경남 통영 특별재난지역 추가 선포",
+  "link": "https://www.imaeil.com/page/view/2026090418154192681",
+  "press": "매일신문",
+  "published": "2026-09-04",
+  "published_at": "2026-09-04T18:16:00+09:00",
+  "date": "2026-09-04",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해로 특별재난지역 추가 선포됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b9e2e18ac3ec6af9",
+  "title": "행안부, ‘집중호우 피해’ 경남 통영시 전역 특별재난지역 추가 선포",
+  "link": "https://biz.chosun.com/topics/topics_social/2026/09/04/3CVOOQCNLFDORFQB27AWPS2VOA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+  "press": "조선일보",
+  "published": "2026-09-04",
+  "published_at": "2026-09-04T18:28:00+09:00",
+  "date": "2026-09-04",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해로 통영시 전역이 특별재난지역으로 추가 선포됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "06a5fd55156b8432",
+  "title": "국토안전관리원, 통영 집중호우 피해지역 복구 지원",
+  "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=418909",
+  "press": "bizwork.co.kr",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T10:14:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주택가에 토사와 잔해물이 유입돼 복구가 이뤄짐",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "8f54d19b34979f83",
+  "title": "국토안전관리원, 통영 궁항어촌마을 수해복구 지원",
+  "link": "https://www.newsis.com/view/NISX20260907_0003778808",
+  "press": "뉴시스",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T10:56:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 토사 유입과 고목 쓰러짐 피해가 나 마을 복구가 진행됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "66033de4e1ab5b23",
+  "title": "국토안전관리원, 호우 피해 통영 궁항마을서 복구 지원",
+  "link": "https://www.yna.co.kr/view/AKR20260907068000052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T10:57:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 토사 유입과 침수 피해가 생겨 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "6cb6c9a56d184041",
+  "title": "[진주소식]국토안전관리원, 통영시 수해 복구 지원 등",
+  "link": "https://www.newsis.com/view/NISX20260907_0003778885",
+  "press": "뉴시스",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T11:20:00+09:00",
+  "date": "2026-09-07",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 토사 유입과 파손 피해 후 복구 지원 활동 진행됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "f3b0eec8ffe21916",
+  "title": "국토안전관리원, 통영시 수해복구 지원",
+  "link": "https://news.tf.co.kr/read/economy/2362916.htm",
+  "press": "tf.co.kr",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T16:15:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 어촌마을에 주민 일상 회복 지원 활동 이어짐",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "5764d805da1630da",
+  "title": "[사진속이야기]폭우는 그쳤지만 집 안엔 ‘진흙밭’…통영 어촌마을 일...",
+  "link": "https://www.nspna.com/news/?mode=view&newsid=827277",
+  "press": "nspna.com",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T17:28:00+09:00",
+  "date": "2026-09-07",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 토사와 고목이 마을로 밀려들어 주택과 상가가 침수됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "ff494cbaf6dc4317",
+  "title": "거제·통영 극한호우 피해 857억원 집계",
+  "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=644938",
+  "press": "gnnews.co.kr",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T19:52:00+09:00",
+  "date": "2026-09-07",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "공공·사유시설 1만8255건 피해, 피해액 857억여 원 집계됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "19871b80b2959389",
+  "title": "국토안전관리원, 통영서 수해복구 작업",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=594314",
+  "press": "gnmaeil.com",
+  "published": "2026-09-07",
+  "published_at": "2026-09-07T21:06:00+09:00",
+  "date": "2026-09-03",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주택가에 토사가 유입되어 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "8e21f33a932f51bb",
+  "title": "준공 8개월 만에 무너진 통영 마리나 비즈센터 석축…복구비 4억7000만원",
+  "link": "https://www.ppss.kr/news/articleView.html?idxno=313753",
+  "press": "ppss.kr",
+  "published": "2026-10-02",
+  "published_at": "2026-10-02T14:01:00+09:00",
+  "date": "2026-10-02",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 마리나 비즈센터 석축과 옹벽 일부 붕괴됨",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2600f17a3a51eeae",
+  "title": "경남 복합재난 대응은 '느린 걸음'",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=597407",
+  "press": "gnmaeil.com",
+  "published": "2026-10-27",
+  "published_at": "2026-10-27T21:04:00+09:00",
+  "date": "2026-10-27",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "갑작스러운 폭우로 거제·통영 일대 피해 잇따름",
+  "method": "llm",
+  "query": "통영시 호우",
+  "backfill": true
+ },
+ {
+  "id": "d579edcab2b09800",
+  "title": "광복절 연휴 거제 800㎜ 물폭탄…경남 사망 1명·주민 대피 등 피해 속출",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2012429",
+  "press": "idomin.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T09:26:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "풍랑"
+  ],
+  "summary": "폭우로 사망자와 주민 대피 피해가 이어짐",
+  "method": "llm",
+  "query": "통영시 풍랑",
+  "backfill": true
+ },
+ {
+  "id": "3ef2c6dfe564d382",
+  "title": "경남 물폭탄 피해 잇따라...거제 산사태 1명 사망·2명 부상",
+  "link": "https://www.newspim.com/news/view/20260817000033",
+  "press": "뉴스핌",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T10:08:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 1명 사망, 2명 부상 발생함",
+  "method": "llm",
+  "query": "통영시 풍랑",
+  "backfill": true
+ },
+ {
+  "id": "9b0b188bf23c4a45",
+  "title": "[속보] 거제·통영 집중호우에 '국가소방동원령' 발령…1명 사망·136명 ...",
+  "link": "https://www.kado.net/news/articleView.html?idxno=2066926",
+  "press": "강원도민일보",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T13:30:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 토사가 주택을 덮쳐 1명 사망, 2명 부상",
+  "method": "llm",
+  "query": "통영시 풍랑",
+  "backfill": true
+ },
+ {
+  "id": "b7cf7c8d2bf7c74a",
+  "title": "경남에 모처럼 단비…가뭄 해갈 기대 속 호우 피해도 잇따라",
+  "link": "https://www.seoul.co.kr/news/society/enviroment/2026/08/16/20260816500081?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-08-16",
+  "published_at": "2026-08-16T20:48:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우와 강풍으로 침수·고립 신고가 잇따라 소방 출동이 이어짐",
+  "method": "llm",
+  "query": "통영시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "f4291f99e6e70337",
+  "title": "경남 최대 125.5㎜ 장대비…가뭄 숨통 속 비 피해 잇따라(종합2보)",
+  "link": "https://www.yna.co.kr/view/AKR20260816016352052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-16",
+  "published_at": "2026-08-16T20:52:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍"
+  ],
+  "summary": "주택 침수로 거동 불편 주민이 고립돼 구조됨",
+  "method": "llm",
+  "query": "통영시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "232b0e4eddc72d9e",
+  "title": "거제에 800㎜ ‘물폭탄’… 산사태·침수 피해 속출 속 가뭄은 해갈 [날...",
+  "link": "https://www.segye.com/newsView/20260817507885?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T11:28:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산사태와 침수 피해가 잇따르고 통영에서는 1명이 매몰됐다가 구조됨",
+  "method": "llm",
+  "query": "통영시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "2688768144a45988",
+  "title": "경남 호우특보에 비 피해 신고 22건…경남도 '비상 1단계'(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260830062551052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-30",
+  "published_at": "2026-08-30T20:25:00+09:00",
+  "date": "2026-08-30",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "경남 곳곳에서 호우로 비 피해 신고가 22건 접수됨",
+  "method": "llm",
+  "query": "통영시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "21b813f6ec1ddf93",
+  "title": "폭염과 가뭄 극심한 경남, 사람도 가축도 쓰러진다",
+  "link": "https://daily.hankooki.com/news/articleView.html?idxno=1389842",
+  "press": "daily.hankooki.com",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T16:52:00+09:00",
+  "date": "2026-07-27",
+  "codes": [
+   "38070",
+   "38520",
+   "38530",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 김해·함안·창녕·하동 가축 피해 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "7df507fc42ec8493",
+  "title": "[이슈대담] 경남 폭염·가뭄·고수온 ‘삼중고’…행정력 총출동",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8635365&ref=A",
+  "press": "KBS",
+  "published": "2026-08-12",
+  "published_at": "2026-08-12T19:24:00+09:00",
+  "date": "2026-08-10",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "온열질환자와 농수산물 피해가 이어지고 도서 지역 급수가 시작됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "6473e4017a1aed08",
+  "title": "폭염 지나니 폭우⋯행안부, 중대본 1단계 가동",
+  "link": "https://www.etoday.co.kr/news/view/2615086",
+  "press": "etoday.co.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T09:12:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제·통영 등 침수와 고립 피해가 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "467d3c6bcb3f541e",
+  "title": "17일 남해안 ‘물폭탄’ 피해...거제·통영 기록적 호우에 인명·재산피...",
+  "link": "https://www.m-economynews.com/news/article.html?no=69832",
+  "press": "m-economynews.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:36:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 호우로 산사태·침수·정전 피해 잇따르고 165명 대피함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9c0cb5122798a7c4",
+  "title": "그렇게 덥고 가물더니 이번엔 물난리...한국은 ‘빨간불’, 유럽은 ‘경...",
+  "link": "https://www.sedaily.com/article/20080416?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T15:25:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 11곳 통제되고 응급복구 진행 중",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e0b367868332d4f8",
+  "title": "'기후 채찍질' 이제 일상화…박완수 \"재난 대응 체계 과감히 재정비\"",
+  "link": "https://www.nocutnews.co.kr/news/6564288?utm_source=naver&utm_medium=article&utm_campaign=20260818041020",
+  "press": "노컷뉴스",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T16:11:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "남해안 기록적 폭우로 인명피해와 도심 마비 발생",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f34d63e1b2c38108",
+  "title": "경남도, 거제·통영 수해지역 특별재난지역 지정 건의",
+  "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=643513",
+  "press": "gnnews.co.kr",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T19:56:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "광복절 연휴 극한 호우로 큰 피해 발생, 특별재난지역 지정 건의됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9549fbb9bfa5baa7",
+  "title": "집중호우 할퀸 거제·통영...폭염 속 복구작업 총력",
+  "link": "https://idsn.co.kr/news/view/1065592814303608",
+  "press": "idsn.co.kr",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T15:04:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "폭염"
+  ],
+  "summary": "집중호우 피해 복구 작업 중 폭염으로 작업 어려움 겪음",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "874a2a1c148174a9",
+  "title": "\"피해 주민은 얼마나 애타겠나\"…폭염 속 통영 달동네선 '복구전쟁'",
+  "link": "https://www.news1.kr/local/busan-gyeongnam/6264291",
+  "press": "뉴스1",
+  "published": "2026-08-20",
+  "published_at": "2026-08-20T12:48:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": null,
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9b7e650f7301c51c",
+  "title": "경남도의회, 폭우·폭염 피해에 통영·거제·김해 잇단 점검",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3426816",
+  "press": "newscj.com",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T16:18:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 큰 피해가 나 수해복구 작업이 진행됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "18a89a4adf68df9f",
+  "title": "'수해 거제' 피해 농가 찾아 위로한 강호동 농협회장(종합)",
+  "link": "https://www.newsis.com/view/NISX20260820_0003755087",
+  "press": "뉴시스",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T19:13:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 농가 피해가 커서 농협회장이 피해 농가를 방문함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "8b9db1e101ea199a",
+  "title": "거제·통영 특별재난지역 우선 선포…경남도, 복구·주민지원 총력",
+  "link": "https://www.kukinews.com/article/view/kuk202608210150",
+  "press": "kukinews.com",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T23:48:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 집중호우로 큰 피해 발생, 특별재난지역 우선 선포됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b18e6139e32e13f1",
+  "title": "\"작은 힘이지만\" 복구 위해 '구슬땀'…인력·장비 부족에 난항",
+  "link": "https://news.jtbc.co.kr/article/NB12314576?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-08-22",
+  "published_at": "2026-08-22T18:58:00+09:00",
+  "date": "2026-08-22",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한 호우 피해 복구 중 인력·장비 부족으로 난항 겪음",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "84cf3cdb29e7c4dd",
+  "title": "냉수대 소멸 후 경남 양식어류 고수온 폐사…누적 79만8천마리",
+  "link": "https://www.yna.co.kr/view/AKR20260823023600052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T11:22:00+09:00",
+  "date": "2026-08-23",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "양식어류 고수온 폐사로 누적 79만8천마리 피해 발생",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9e4e72887d11d7aa",
+  "title": "처서인데도 '폭염'…경남 고수온 양식어류 폐사 80만 마리 육박",
+  "link": "https://www.nocutnews.co.kr/news/6566545?utm_source=naver&utm_medium=article&utm_campaign=20260823044822",
+  "press": "노컷뉴스",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T16:49:00+09:00",
+  "date": "2026-08-23",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 양식어류 폐사가 80만 마리에 육박함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "a46b3c97a7e2d4bd",
+  "title": "폭염 재엄습에 경남 농작물 피해·양식장 폐사 급증…도, 정부에 농업재...",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2012957",
+  "press": "idomin.com",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T17:06:00+09:00",
+  "date": "2026-08-23",
+  "codes": [
+   "38050",
+   "38550",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 양식장 폐사와 농작물 피해가 이어짐",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "15b041244aacf855",
+  "title": "경남도내 양식 고수온 폐사 누적 79만 8000마리",
+  "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=643767",
+  "press": "gnnews.co.kr",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T19:24:00+09:00",
+  "date": "2026-08-23",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 양식어류 폐사가 누적 79만 마리를 넘어섬",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f9227c3787c4999d",
+  "title": "거제·통영, 산사태 복구 늦고 피해 접수 늘어 ‘난항’",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1549154",
+  "press": "경남신문",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T19:58:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태 피해가 이어져 복구와 피해 접수가 지연됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "ac97647718493d36",
+  "title": "고수온 피해 '눈덩이' 경남 양식어류 폐사 79만 8천마리",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=593190",
+  "press": "gnmaeil.com",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T21:42:00+09:00",
+  "date": "2026-08-23",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 경남 양식장 어류 대량 폐사 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "8758db1921491eff",
+  "title": "'고수온 지속' 경남 양식어류 13만5천마리 폐사…누적 108만마리",
+  "link": "https://www.yna.co.kr/view/AKR20260824034400052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T09:29:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 양식어류 폐사가 이어져 누적 108만 마리 피해 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "0490b7ae2fdf9523",
+  "title": "고수온에 경남 양식어류 누적폐사 108만마리… 재산피해 13억 넘어",
+  "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20260824.99099006459",
+  "press": "국제신문",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T09:43:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "양식어류 고수온 폐사 누적 108만 마리, 재산피해 13억 원 이상 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b78e47de94effdd5",
+  "title": "도로공사, '폭우 피해' 거제·통영에 도로복구 장비·인력 투입",
+  "link": "https://www.news1.kr/realestate/general/6267607",
+  "press": "뉴스1",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T14:29:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로 유실·파손 발생, 복구 장비와 인력 투입됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "520e002d48ea0229",
+  "title": "한국도로공사, 거제‧통영 수해 현장에 복구 장비 긴급 지원",
+  "link": "https://www.wikitree.co.kr/articles/1154505",
+  "press": "위키트리",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T14:44:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 거제·통영에 수해가 발생해 복구 장비가 긴급 투입됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "32f769dd26b3756c",
+  "title": "도로공사, 거제·통영 긴급복구 지원…중장비·전문인력 투입",
+  "link": "https://www.newsis.com/view/NISX20260824_0003760172",
+  "press": "뉴시스",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T14:49:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 훼손된 도로 응급복구에 중장비와 전문인력 투입 중",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "3df97ef1b4ed5772",
+  "title": "경남 전 해역 고수온 특보…양식어류 폐사 누적 108만 마리",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2013025",
+  "press": "idomin.com",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T17:26:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38050",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 통영·남해·하동 양식장 어류 폐사 누적 108만 마리 발생",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "c947b01b10a1676a",
+  "title": "도로공사, 거제·통영 수해 현장에 복구 장비·인력 긴급 투입",
+  "link": "https://www.cnbnews.com/news/articleView.html?idxno=1012595",
+  "press": "cnbnews.com",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T18:00:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 폭우로 거제·통영 일대 도로와 시설이 피해를 입어 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "eea527ac6ea5d361",
+  "title": "'고수온 지속' 경남 양식어류 108만3000마리 폐사",
+  "link": "http://www.gndomin.com/news/articleView.html?idxno=486516",
+  "press": "경남도민일보",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T18:02:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 경남 양식장 어류 108만여 마리 폐사함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e1abb555b67d5885",
+  "title": "경남 양식어류 '고수온' 13만 5천마리 폐사",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=593300",
+  "press": "gnmaeil.com",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T21:26:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 양식어류 13만 5천여 마리가 폐사함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "7d62ed453eb35593",
+  "title": "남해안 우럭 등 110만 마리 떼죽음... 수온 작년보다 6.5도나 올랐다",
+  "link": "https://www.hankookilbo.com/news/article/A2026082510460004873?did=NA",
+  "press": "한국일보",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T11:31:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 남해안 양식장 우럭 등 110만 마리 폐사 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9b10cbd07061dcd8",
+  "title": "한국인들 제일 좋아하는 횟감인데 어쩌나…“이러다 다 죽어” 바다에 ...",
+  "link": "https://www.sedaily.com/article/20083067?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T15:35:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "경남 남해·하동·통영 양식장에 고수온으로 횟감 어류 폐사 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "917e3e31b97e935f",
+  "title": "'국민 횟감' 이 생선 어쩌나…백만마리 떼죽음에 '발칵'",
+  "link": "https://www.hankyung.com/article/2026082519027",
+  "press": "한국경제",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T16:27:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 경남 양식장 수십만 마리 폐사 피해 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "0ecddab5d2c7016e",
+  "title": "경남 고수온 경보 전 해역 확대…피해규모도 눈덩이",
+  "link": "http://www.gndomin.com/news/articleView.html?idxno=486666",
+  "press": "경남도민일보",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T17:59:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "양식장 고수온 폐사 피해 확대됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "3e3939978cb2e6de",
+  "title": "“이러다 회 비싸져서 못 먹는거 아니야?”…올여름 90만마리 폐사한 우...",
+  "link": "https://www.mk.co.kr/article/12136163",
+  "press": "매일경제",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T20:24:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38550",
+   "38560",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 경남 양식장 우럭 약 90만 마리 폐사함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "fd9130b02e5242ee",
+  "title": "피해 큰데 특별재난지역에서 제외...주민들 분통",
+  "link": "https://mbcgn.kr/01_new/new01_view.asp?idx=410548",
+  "press": "mbcgn.kr",
+  "published": "2026-08-26",
+  "published_at": "2026-08-26T10:16:00+09:00",
+  "date": "2026-08-26",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우 피해로 공용 전기가 끊겨 주민 불편 생김, 특별재난지역은 제외됨",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "3603244f4ffc254e",
+  "title": "폭우 뒤 또 폭염…고수온 양식장 ‘비상’",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8646827&ref=A",
+  "press": "KBS",
+  "published": "2026-08-26",
+  "published_at": "2026-08-26T19:15:00+09:00",
+  "date": "2026-08-26",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 남해안 양식장 비상 상황 발생함",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "42f0b45030ce3c68",
+  "title": "폭우 뒤 또 폭염…고수온 양식장 ‘비상’",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8647499&ref=A",
+  "press": "KBS",
+  "published": "2026-08-27",
+  "published_at": "2026-08-27T09:59:00+09:00",
+  "date": "2026-08-27",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고수온으로 남해안 양식장 비상 상황임",
+  "method": "llm",
+  "query": "통영시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "3db535c7f8c3aa0e",
+  "title": "2월 3일 오늘의 안전 상황",
+  "link": "http://fpn119.co.kr/246198",
+  "press": "fpn119.co.kr",
+  "published": "2026-02-03",
+  "published_at": "2026-02-03T09:52:00+09:00",
+  "date": "2026-02-03",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 사망 1명 발생, 실종자 1명 수색 중임",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "4cc5323106f9cf8c",
+  "title": "산림청, 거제·통영에 고성능산불진화차 및 산림재난특수진화대 긴급 투...",
+  "link": "http://news.lghellovision.net/news/articleView.html?idxno=551292",
+  "press": "lghellovision.net",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T17:30:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 수습을 위해 산림청 장비와 인력이 긴급 투입됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "f1b07a848f4f20c4",
+  "title": "산림청, 집중호우 피해 ‘경남지역’ 현장 수습 지원",
+  "link": "https://www.dt.co.kr/article/12078592?ref=naver",
+  "press": "dt.co.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T17:56:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 지역에 장비와 인력 긴급 투입되어 수습 진행 중",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "8f3c0831c45189be",
+  "title": "산림청, 거제·통영 폭우 피해지역에 복구장비 및 인력 긴급 지원",
+  "link": "https://www.mt.co.kr/policy/2026/08/17/2026081717374637102",
+  "press": "mt.co.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:00:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 복구를 위해 장비와 인력이 긴급 투입됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "f92d505aea35d30c",
+  "title": "‘산불진화차, 산사태 현장 투입’… 산림청, 거제·통영에 장비·인력...",
+  "link": "https://www.kukinews.com/article/view/kuk202608170030",
+  "press": "kukinews.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:04:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수·산사태 피해가 나 장비와 인력이 긴급 투입됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "925a3e78009e918f",
+  "title": "산림청, 집중호우 피해 ‘거제·통영’에 복구 장비 등 현장 수습 지원",
+  "link": "https://biz.chosun.com/topics/topics_social/2026/08/17/EC5HX2VJEJCEBH3A7S2RLVLSB4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+  "press": "조선일보",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:09:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수·토사 피해 발생, 복구 장비와 인력 투입됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "a390cdfede918a00",
+  "title": "산림청, 거제·통영에 산림재난특수진화대 긴급 투입",
+  "link": "https://www.sedaily.com/article/20080133?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:58:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수·토사 피해가 생겨 복구 인력이 투입됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "b2e4545e95e8b5da",
+  "title": "산림청, 폭우 피해 거제·통영에 특수진화대 76명·장비 37대 긴급 투입",
+  "link": "https://www.news1.kr/local/daejeon-chungnam/6261086",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T19:23:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 집중호우 피해 수습을 위해 장비와 인력 긴급 투입됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "38f25891d757da67",
+  "title": "산림청, 거제·통영 호우피해 현장에 장비·인력 긴급투입",
+  "link": "http://www.paxetv.com/news/articleView.html?idxno=279580",
+  "press": "paxetv.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T22:24:00+09:00",
+  "date": "2026-08-14",
+  "codes": [
+   "38050",
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 피해 발생, 산림청 장비·인력 긴급 투입해 수습복구 지원 중",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "7b7d74b15066705f",
+  "title": "남부지방 산림청 통영시 호우 피해지역 복구 작업",
+  "link": "https://www.news1.kr/photos/8060316",
+  "press": "뉴스1",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T13:45:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로에 쏟아진 토사를 치우는 복구 작업 진행됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "d3035ad2f6ff7cfa",
+  "title": "경남 호우 피해현장으로 달려간 남부지방산림청",
+  "link": "https://www.news1.kr/photos/8060315",
+  "press": "뉴스1",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T13:45:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로에 토사가 흘러내려 중장비로 복구 작업 진행",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "1bd4c43f609d3ec7",
+  "title": "산림청, 거제·통영 집중호우 피해수습에 산불진화장비 37대 투입",
+  "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=90885",
+  "press": "woodkorea.co.kr",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T01:42:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 현장에 산불진화장비와 진화대가 투입되어 수습 지원 중",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "c01c2c05e32fdf9d",
+  "title": "통영 폭우 긴급 복구 중인 산림재난특수진화대",
+  "link": "https://www.news1.kr/photos/8061663",
+  "press": "뉴스1",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T10:14:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로에 토사가 쏟아져 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "7c403c7e1070a6a9",
+  "title": "통영 폭우 복구 작업 중인 산불재난특수진화대원",
+  "link": "https://www.news1.kr/photos/8061661",
+  "press": "뉴스1",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T10:14:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로에 토사가 쏟아져 복구 작업 진행됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "f33d3b7944643651",
+  "title": "통영 폭우 현장으로 달려간 산림재난특수진화대",
+  "link": "https://www.news1.kr/photos/8061658",
+  "press": "뉴스1",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T10:14:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로에 토사가 쏟아져 응급 복구가 진행됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "2184d78b94c43a31",
+  "title": "폭우 피해 통영시 도로 복구 작업 중인 산불",
+  "link": "https://www.news1.kr/photos/8061659",
+  "press": "뉴스1",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T10:14:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로에 토사가 흘러내려 복구 작업이 이뤄짐",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "db217acd6d9d18f6",
+  "title": "남부지방산림청, 거제·통영 호우피해 지원",
+  "link": "http://www.youngnong.co.kr/news/articleView.html?idxno=61779",
+  "press": "youngnong.co.kr",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T18:10:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 복구를 위해 장비와 진화대가 투입됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "1598ce07384d6fc0",
+  "title": "\"특별재난지역 복구 총력\"…한국지역난방공사, 호우 피해 거제·통영에...",
+  "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=86039",
+  "press": "thefairnews.co.kr",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T10:44:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 집중호우로 피해 발생, 복구와 이재민 지원 진행 중임",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "15f5ceb2c36eb193",
+  "title": "산청군, 통영 수해복구 현장에 공무원 36명 투입…침수 가옥 정비",
+  "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5055994",
+  "press": "shinailbo.co.kr",
+  "published": "2026-08-28",
+  "published_at": "2026-08-28T13:36:00+09:00",
+  "date": "2026-08-28",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "수해로 침수된 가옥의 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "3d2baa7e997c4e9d",
+  "title": "산림청, 거제·통영 집중호우 피해지역 수습복구 총력지원 마무리",
+  "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=87015",
+  "press": "ikoreanspirit.com",
+  "published": "2026-08-28",
+  "published_at": "2026-08-28T15:02:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태 피해가 생겨 산림청이 수습복구를 지원함",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "0763725bb3433ca6",
+  "title": "산림청, 집중호우 피해 명정동에 살수차 6대 투입",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=570345",
+  "press": "newsgn.com",
+  "published": "2026-08-30",
+  "published_at": "2026-08-30T11:06:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 후 살수차 투입돼 주민과 함께 복구작업 진행됨",
+  "method": "llm",
+  "query": "통영시 산불",
+  "backfill": true
+ },
+ {
+  "id": "6d39d2f307071dc9",
+  "title": "하천 범람에 주민대피령‥거제 비 피해 잇따라",
+  "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6845189_37012.html",
+  "press": "MBC",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T07:03:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "새벽 집중호우로 도로와 주택 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "79a9bb6911104516",
+  "title": "가뭄 해갈 ‘단비’가 물폭탄으로…거제 산사태로 20대 1명 숨져",
+  "link": "https://www.seoul.co.kr/news/society/accident/2026/08/17/20260817500021?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T09:19:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 거제에서 산사태가 나 20대 1명이 숨짐",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "92053f4cc40e2598",
+  "title": "[속보]'800㎜ 물폭탄'에 흙더미 쏟아져 1명 사망…피해 속출",
+  "link": "https://www.nocutnews.co.kr/news/6563667?utm_source=naver&utm_medium=article&utm_campaign=20260817093104",
+  "press": "노컷뉴스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T09:32:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 흙더미 붕괴와 산사태가 나 1명이 사망함",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "a27daf0fcd9ebce6",
+  "title": "경남 남해안 '물폭탄'…거제 800㎜ 폭우에 산사태·침수 피해 속출",
+  "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1284311",
+  "press": "jeonmae.co.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T09:50:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 이어져 주택이 토사에 덮임",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "11af676643dd611b",
+  "title": "'800mm 물폭탄' 거제 도심 마비…1명 숨지고 구조 속출(종합)",
+  "link": "https://www.nocutnews.co.kr/news/6563699?utm_source=naver&utm_medium=article&utm_campaign=20260817112805",
+  "press": "노컷뉴스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T11:14:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "단시간 폭우로 도심 침수와 토사 유입이 생겨 사망자와 구조 요청이 이어짐",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "7ce19822052c158f",
+  "title": "韓총리, 남해안 집중호우에 \"선제적 통제·비상근무\" 지시",
+  "link": "http://www.seouleconews.com/news/articleView.html?idxno=93105",
+  "press": "seouleconews.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T13:48:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 토사가 주거시설을 덮쳐 1명 사망, 2명 부상함",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "1947dff7bae4f67d",
+  "title": "가뭄에 이어 물폭탄으로 경남에 국가소방동원령···구조·복구 투입",
+  "link": "https://www.khan.co.kr/article/202608171443001",
+  "press": "경향신문",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T14:43:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 거제 산사태가 주거시설을 덮쳐 1명 사망, 2명 부상함",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "1b9685dce31478d9",
+  "title": "경남에 가뭄 해갈 넘어 물폭탄…광복절 연휴 거제 900㎜ 폭우(종합3보)",
+  "link": "https://www.yna.co.kr/view/AKR20260817009753052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:55:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 산사태와 침수 피해가 속출함",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "ac4e766f77d4fadc",
+  "title": "900㎜ 넘는 물폭탄…거제가 물 속에 잠겼다",
+  "link": "http://www.gndomin.com/news/articleView.html?idxno=485629",
+  "press": "경남도민일보",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T17:46:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 산사태와 침수 피해가 속출함",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "4e67c007e393f000",
+  "title": "거제 907㎜ 물폭탄에 피해 신고 1,900건...4명 사상",
+  "link": "https://www.ikbc.co.kr/article/view/kbc202608170036",
+  "press": "ikbc.co.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T17:58:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 산사태·침수 피해 속출, 피해 신고 1,900여 건 접수됨",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "5c2e97d8d9ccbafe",
+  "title": "‘200년만에 한번 올 수준’ 900㎜ 폭우 쏟아진 거제…도시가 물에 잠겼...",
+  "link": "https://biz.heraldcorp.com/article/10843180?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:20:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도심 침수가 발생함",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "833b1587cfc3aeaa",
+  "title": "경남 극한가뭄 후 극한폭우 곳곳 피해",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=592816",
+  "press": "gnmaeil.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T21:08:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 산사태와 침수 피해가 발생해 소방력이 투입됨",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "810d702034fb29a6",
+  "title": "경남도, 폭우 피해 거제·통영 등 특별재난지역 지정 건의",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1548847",
+  "press": "경남신문",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T13:56:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 집중호우로 막대한 피해 발생, 특별재난지역 지정 건의됨",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "e96baba97094c1ea",
+  "title": "수해복구·급수 지원…군 손길 이어진다",
+  "link": "https://kookbang.dema.mil.kr/newsWeb/20260820/1/ATCE_CTGR_0010030000/view.do",
+  "press": "kookbang.dema.mil.kr",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T16:52:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우 피해 복구를 위해 군 병력이 토사 제거와 배수 작업 지원함",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "3edb6b62462a2f45",
+  "title": "통영 섬마을도 복구 안간힘…갈길 먼 정상화",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260821190716Fni",
+  "press": "연합뉴스TV",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T19:08:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 섬마을 침수·유실 피해가 나 굴삭기로 복구 작업 중임",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "34217ecd853c633a",
+  "title": "통영 섬마을도 복구 안간힘…갈길 먼 정상화",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260822080417fsm",
+  "press": "연합뉴스TV",
+  "published": "2026-08-22",
+  "published_at": "2026-08-22T08:05:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 섬마을 침수·유실 피해가 나 굴삭기 투입 복구가 진행 중임",
+  "method": "llm",
+  "query": "통영시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "48c0ef039625de36",
+  "title": "경남 비 피해 70여 건…거제 주민 30여 명 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8638241&ref=A",
+  "press": "KBS",
+  "published": "2026-08-16",
+  "published_at": "2026-08-16T18:09:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "38060",
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "담벼락 붕괴와 주민 대피 등 호우 피해 잇따라 발생함",
+  "method": "llm",
+  "query": "사천시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a904e1675bcaa64a",
+  "title": "차에서 잠들었다 눈 뜨니 빗물에 잠겨‥ 크레인 동원해 끌어올려",
+  "link": "https://imnews.imbc.com/news/2026/society/article/6845148_36918.html",
+  "press": "MBC",
+  "published": "2026-08-16",
+  "published_at": "2026-08-16T20:21:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 강변도로 차량이 침수돼 60대 남성이 고립됨",
+  "method": "llm",
+  "query": "사천시 호우",
+  "backfill": true
+ },
+ {
+  "id": "f255088b129be012",
+  "title": "영상으로 본 집중호우‥비 피해 대처 요령은?",
+  "link": "https://imnews.imbc.com/news/2026/society/article/6845169_36918.html",
+  "press": "MBC",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:36:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 차량이 침수되고 운전자가 스스로 대피함",
+  "method": "llm",
+  "query": "사천시 호우",
+  "backfill": true
+ },
+ {
+  "id": "651ce557d4936793",
+  "title": "거제 산사태…아파트 덮쳐 1명 사망·2명 구조",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2012430",
+  "press": "idomin.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T09:46:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 산사태가 아파트를 덮쳐 1명 사망, 도로·터미널 침수됨",
+  "method": "llm",
+  "query": "사천시 호우",
+  "backfill": true
+ },
+ {
+  "id": "688d81a12c1a93e5",
+  "title": "사천 458㎜ 폭우 왔지만 인명피해 '0명'",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=592919",
+  "press": "gnmaeil.com",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T21:32:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 사천 도로 붕괴되고 침수 피해 발생함",
+  "method": "llm",
+  "query": "사천시 호우",
+  "backfill": true
+ },
+ {
+  "id": "1bdd2e2c1c6a30a2",
+  "title": "집중호우 피해 거제에 사천시 인력 110여 명 투입",
+  "link": "https://view.asiae.co.kr/article/2026082518533102682",
+  "press": "아시아경제",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T18:53:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수와 시설물 피해가 생겨 사천시 인력이 복구를 지원함",
+  "method": "llm",
+  "query": "사천시 호우",
+  "backfill": true
+ },
+ {
+  "id": "48a3021cc40eedca",
+  "title": "새벽 제주 해상서 뒤집힌 어선, 11명중 9명 구조…한국인 선장 등 실종 ...",
+  "link": "https://www.dt.co.kr/article/12087403?ref=naver",
+  "press": "dt.co.kr",
+  "published": "2026-10-05",
+  "published_at": "2026-10-05T14:02:00+09:00",
+  "date": "2026-10-05",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "풍랑"
+  ],
+  "summary": "풍랑 속 어선 전복으로 9명 구조됨, 선장 등 실종자 수색 중",
+  "method": "llm",
+  "query": "사천시 풍랑",
+  "backfill": true
+ },
+ {
+  "id": "62a7da959963be52",
+  "title": "사천 90대 남성 열사병으로 숨져…경남 온열질환 사망자 2명으로 늘어",
+  "link": "https://www.seoul.co.kr/news/society/accident/2026/07/26/20260726500070?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T15:28:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "90대 남성이 폭염 속 열사병으로 숨짐",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "ce9fc9788f6fd101",
+  "title": "전국 폭염 기승…온열 질환자 속출에 가축 폐사 ‘초비상’ [이슈플러스...",
+  "link": "https://www.segye.com/newsView/20260726507232?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T16:03:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환자와 인명피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "3ab9ed4a0ad8a233",
+  "title": "사천 논 인근에서 발견된 93세 남성...\"열사병으로 숨진 듯\"",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607261610026220",
+  "press": "YTN",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T16:10:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 논 인근에서 고령 남성이 쓰러져 숨짐",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "eccb3305a17762b6",
+  "title": "폭염 속 논일 나가던 90대 열사병으로 숨져",
+  "link": "http://www.knnews.co.kr/news/articleView.php?idxno=1547203",
+  "press": "경남신문",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T16:18:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 논에서 일하던 90대 남성 열사병 사망",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "941686c54a6bd58c",
+  "title": "사천서 90대 남성 열사병으로 숨져…경남 온열질환 추정 사망자 2명으로...",
+  "link": "https://www.segye.com/newsView/20260726507829?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T16:26:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "90대 남성이 폭염 속 열사병으로 사망함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "22901df6e375fca4",
+  "title": "기록적 폭염에 또…경남 온열질환 사망 늘어 ‘2명’",
+  "link": "https://www.busan.com/view/busan/view.php?code=2026072616074985874",
+  "press": "부산일보",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T16:28:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환으로 90대 남성이 숨져 사망자가 늘어남",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "4535ddf594d6cf09",
+  "title": "“나가지 마세요” 경고…39.3도 극한 폭염, 생명까지 위협한다",
+  "link": "https://www.joongang.co.kr/article/25448223",
+  "press": "중앙일보",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T16:44:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "90대 남성이 열사병으로 사망함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "29ee4d9af1e3340c",
+  "title": "사천서 90대 남성 열사병 사망…경남도, 폭염 '심각' 단계 비상 대응",
+  "link": "https://www.newspim.com/news/view/20260726000139",
+  "press": "뉴스핌",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T16:54:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 90대 남성 열사병 사망, 경남도 위기경보 심각 단계 격상",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "21df35ea3b4e9577",
+  "title": "경남 사천 논 인근서 발견된 90대 남성…열사병 등 추정",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008675390&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T16:58:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 논 인근에서 90대 남성이 쓰러져 숨진 온열질환 사망 발생",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "58537b520f80d0ab",
+  "title": "‘살인 폭염’ 덮친 경남… 온열질환 사망자 또 나왔다",
+  "link": "https://www.chosun.com/national/2026/07/26/WI2JNVZ7SRDANCRGIW7F3ECG7Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T17:19:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환 사망자 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f65bebb82c2309e9",
+  "title": "사천서 90대 열사병 추정 사망… 경남 폭염 대응 강화",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3419991",
+  "press": "newscj.com",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T17:56:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "90대 남성 열사병 추정 사망, 폭염 인명피해 발생",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "8e04a8cccd687837",
+  "title": "사천시 논에서 쓰러진 90대 사망…경남도, 비상 1단계 가동",
+  "link": "https://www.news1.kr/local/busan-gyeongnam/6239329",
+  "press": "뉴스1",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T17:57:00+09:00",
+  "date": "2026-07-26",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "논에서 쓰러진 90대 노인이 열사병으로 사망함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "157c8ebe74b34812",
+  "title": "기록적 폭염에 경남 2명 온열질환 사망",
+  "link": "https://www.busan.com/view/busan/view.php?code=2026072618294331438",
+  "press": "부산일보",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T18:32:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "90대 남성 열사병으로 사망, 온열질환 피해 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "887052c17cd60c9b",
+  "title": "[사설] 기후위기 시대, 폭염 재난 대응체계 구축해야",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2010933",
+  "press": "idomin.com",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T19:00:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 추정 사망자 2명 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "a7cc633e47816669",
+  "title": "연일 불볕… 경남, 숨쉬기도 힘들다",
+  "link": "http://www.knnews.co.kr/news/articleView.php?idxno=1547220",
+  "press": "경남신문",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T20:56:00+09:00",
+  "date": "2026-07-23",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고령자 온열질환 사망 잇따라 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e5ab8d7d1412706a",
+  "title": "경남 온열질환자 112명…폭염 속 사망자 2명으로 늘어",
+  "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=243115",
+  "press": "sisunnews.co.kr",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T23:00:00+09:00",
+  "date": "2026-07-26",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환자 증가, 사망자 2명 집계됨",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "25aeb9a325e5ff33",
+  "title": "장마 끝나자마자 40도 덮쳤다…내달 초까지 ‘생명 위협’ 폭염",
+  "link": "https://www.joongang.co.kr/article/25448262",
+  "press": "중앙일보",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T00:01:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "90대 남성이 열사병으로 사망함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b18ebd425b4b9b12",
+  "title": "폭염 위기경보 '심각' 격상…중대본 가동, 전국 폭염 대응 최고 수준 강...",
+  "link": "http://www.newsian.co.kr/news/articleView.html?idxno=92825",
+  "press": "newsian.co.kr",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T15:00:00+09:00",
+  "date": "2026-07-27",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 야외 작업 중 사망자 잇따라 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "3cf1323004e1644e",
+  "title": "경남 온열질환 추정 사망 3명으로 늘어…9곳 폭염중대경보",
+  "link": "https://www.yna.co.kr/view/AKR20260727128400052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T16:04:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "논에서 쓰러진 90대 남성이 숨져 경남 온열질환 사망 3명으로 늘어남",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e38b6fca97cd6b0c",
+  "title": "펄펄 끓는 경남…온열질환 추정 사망자 3명으로 늘어",
+  "link": "https://www.seoul.co.kr/news/society/accident/2026/07/27/20260727500224?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T16:34:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 추정 사망자 3명 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "cc91cd5d43977fe4",
+  "title": "하동서 80대 온열질환 추정 사망… 폭염중대경보 9곳 경남, 3명으로 늘어",
+  "link": "https://www.segye.com/newsView/20260727514254?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T16:58:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38560",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 추정 사망 발생, 도내 누적 사망 3명으로 늘어남",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "393b95a6f3fd97cd",
+  "title": "경남 온열질환 추정 사망 3명으로 늘어···9곳 폭염중대경보",
+  "link": "https://www.khan.co.kr/article/202607271705001",
+  "press": "경향신문",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T17:05:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환 추정 사망 잇따라 3명으로 늘어남",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "efa6d34e33832f2e",
+  "title": "경남 하동서 80대 여성 온열질환 추정 사망…9개 지역 폭염중대경보",
+  "link": "https://www.joongang.co.kr/article/25448526",
+  "press": "중앙일보",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T17:20:00+09:00",
+  "date": "2026-07-26",
+  "codes": [
+   "38560",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "80대 여성 온열질환 추정 사망, 논일 중 90대 남성도 숨져 도내 사망자 3명 집계됨",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "82459adf48a14e06",
+  "title": "‘살인 폭염’에 경남서 세번째 사망자 발생… 가축 피해도 눈덩이",
+  "link": "https://www.chosun.com/national/2026/07/27/ZPMDE5HNNNHH3N3SL5ZHOYJJWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T17:42:00+09:00",
+  "date": "2026-07-27",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환 사망자가 늘고 가축 피해도 커짐",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "993345623575a06b",
+  "title": "경남 온열질환 사망 3명 ‘전국 최다’…道 비상대응 총동원",
+  "link": "https://www.sedaily.com/article/20072441?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T17:45:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "경남 고성·사천에서 폭염 중 온열질환 사망자 발생",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "7798019468560eac",
+  "title": "경남 9곳 폭염중대경보…온열질환 추정 사망 3명 늘어",
+  "link": "http://www.gndomin.com/news/articleView.html?idxno=483544",
+  "press": "경남도민일보",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T18:03:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "논에서 쓰러진 90대 남성이 숨져 온열질환 사망 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "c7cd5791077dfd6e",
+  "title": "경남 폭염 사망자 3명으로 늘어…'폭염중대경보' 9곳 확대",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=564617",
+  "press": "newsgn.com",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T18:36:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "밭일·논일 중 온열질환 추정 사망자 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f370de87bb93c20f",
+  "title": "40도 육박하는 폭염에도 논밭에 나가야 하는 농민들",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2011063",
+  "press": "idomin.com",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T20:52:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "농작업 중 온열질환으로 고령 농민 사망 발생",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "6c6ed6491b8e56e1",
+  "title": "폭염중대경보 이어진 경남, 오전에 양산 36.9도…양식장도 비상",
+  "link": "https://www.yna.co.kr/view/AKR20260728078300052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-28",
+  "published_at": "2026-07-28T11:32:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 논에서 90대 남성 숨진 채 발견, 80대 여성도 사망함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "4d3772db441a80ff",
+  "title": "폭염중대경보 지속 경남, 양산 39도…온열질환·가축 피해 확산(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260728078351052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-28",
+  "published_at": "2026-07-28T17:01:00+09:00",
+  "date": "2026-07-28",
+  "codes": [
+   "38060",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 온열질환 사망과 가축 피해 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "1a427c88f4ac600d",
+  "title": "사설-폭염에 잇따르는 사망자 대책 재점검을",
+  "link": "http://www.gndomin.com/news/articleView.html?idxno=483700",
+  "press": "경남도민일보",
+  "published": "2026-07-28",
+  "published_at": "2026-07-28T18:05:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "극한 폭염 속 온열질환 추정 사망자가 잇따라 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "fc26da46b78f2f77",
+  "title": "양산 '밤 최저 29도·오전 37.6도'…경남 5개 시군 폭염중대경보",
+  "link": "https://www.yna.co.kr/view/AKR20260729081600052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-29",
+  "published_at": "2026-07-29T11:17:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38060",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "논에서 90대 남성 숨진 채 발견, 폭염 속 온열 사망 잇따름",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "0e5e39c6a6b3a15c",
+  "title": "'밤에도 29도' 펄펄 끓는다…사람도 가축도 '헉헉'",
+  "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202607290339&t=NN",
+  "press": "wowtv.co.kr",
+  "published": "2026-07-29",
+  "published_at": "2026-07-29T11:47:00+09:00",
+  "date": "2026-07-26",
+  "codes": [
+   "38060",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "논에서 90대 남성, 주택에서 80대 여성이 폭염 속 숨져 사망자 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "1df8220f776a479a",
+  "title": "경남 불볕더위 계속…양산 오전 체감온도 36도 넘어",
+  "link": "https://www.seoul.co.kr/news/society/enviroment/2026/07/31/20260731500129?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-31",
+  "published_at": "2026-07-31T12:07:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 야외작업 중 노인 사망, 가축 폐사 피해 늘어남",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "7d6098f7aab29637",
+  "title": "41도까지 치솟은 양산시... \"장사는 안되고 전기요금만 늘어요\"",
+  "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003255661&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+  "press": "오마이뉴스",
+  "published": "2026-07-31",
+  "published_at": "2026-07-31T15:51:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 농작업 중 90대 노인 2명 사망함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5bc0746e18349a56",
+  "title": "폭염에 쓰러지는 경남",
+  "link": "http://www.knnews.co.kr/news/articleView.php?idxno=1547781",
+  "press": "경남신문",
+  "published": "2026-08-02",
+  "published_at": "2026-08-02T21:40:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "38540",
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "고령 농업인이 폭염 속 비닐하우스와 논에서 잇따라 숨짐",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9d93ab56cfbf1211",
+  "title": "사천 벼 가뭄피해 현장에 급수차 투입",
+  "link": "https://www.polinews.co.kr/news/articleView.html?idxno=739044",
+  "press": "polinews.co.kr",
+  "published": "2026-08-04",
+  "published_at": "2026-08-04T10:33:00+09:00",
+  "date": "2026-08-04",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염과 가뭄으로 벼 재배지 용수가 부족해 급수차가 투입됨",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "05740a06c55e1326",
+  "title": "사천시, 벼 가뭄피해 확산 방지 '진땀'",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=565945",
+  "press": "newsgn.com",
+  "published": "2026-08-04",
+  "published_at": "2026-08-04T10:44:00+09:00",
+  "date": "2026-08-04",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염과 가뭄으로 벼 재배농지 피해 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "90ac690b19c64d7c",
+  "title": "사천시, 폭염·가뭄에 벼 농지 피해… 급수차 긴급 투입",
+  "link": "http://www.metroseoul.co.kr/article/20260805500167",
+  "press": "metroseoul.co.kr",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T11:20:00+09:00",
+  "date": "2026-08-04",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염과 가뭄으로 벼 재배 농지 피해 발생함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "a689c1f2b5df8e1c",
+  "title": "폭염 속 밭일하던 70대 남성 숨져…경남 온열질환 사망 4명",
+  "link": "https://www.newsis.com/view/NISX20260824_0003760725",
+  "press": "뉴시스",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T21:31:00+09:00",
+  "date": "2026-08-24",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염 속 밭일하던 70대 남성 온열질환으로 사망함",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "9036800628a51b47",
+  "title": "사천시, 거제 수해복구에 힘 보태",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=569708",
+  "press": "newsgn.com",
+  "published": "2026-08-25",
+  "published_at": "2026-08-25T16:32:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 인명·재산 피해 발생, 사천시 복구 인력 투입됨",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "41cc083bf7a13d56",
+  "title": "사천시, 거제 수해 복구에 시청 직원 110여 명 파견",
+  "link": "http://www.metroseoul.co.kr/article/20260825500616",
+  "press": "metroseoul.co.kr",
+  "published": "2026-08-26",
+  "published_at": "2026-08-26T09:14:00+09:00",
+  "date": "2026-08-26",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 수해 복구를 위해 인력 지원이 이뤄지는 중",
+  "method": "llm",
+  "query": "사천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f32734f5c52eb13e",
+  "title": "[사건사고] 선박 충돌에 1명 실종…아파트 화재로 노부부 숨져 外",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261130091028OlC",
+  "press": "연합뉴스TV",
+  "published": "2026-11-30",
+  "published_at": "2026-11-30T09:11:00+09:00",
+  "date": "2026-11-29",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산림 일부가 불에 타 진화 작업이 이뤄짐",
+  "method": "llm",
+  "query": "사천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "daa82601c5848294",
+  "title": "공군 3훈비, 사천 가뭄 농경지에 긴급 급수 지원",
+  "link": "https://view.asiae.co.kr/article/2026081113481346773",
+  "press": "아시아경제",
+  "published": "2026-08-11",
+  "published_at": "2026-08-11T13:48:00+09:00",
+  "date": "2026-08-06",
+  "codes": [
+   "38060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "농업용수 부족으로 농경지 가뭄 피해 발생, 급수 지원 진행 중",
+  "method": "llm",
+  "query": "사천시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "3cf4e63485947594",
+  "title": "물바다 된 경남 남해안, 산사태·침수·정전에 이재민도 속출",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2012536",
+  "press": "idomin.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T19:40:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050",
+   "38060",
+   "38540",
+   "38510",
+   "38550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "남해안 일대 산사태와 도로 침수, 정전으로 이재민 발생함",
+  "method": "llm",
+  "query": "사천시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "17636284d9f5a299",
+  "title": "남부지방 세찬 비 쏟아져… 일부지역 침수 등 피해 잇따라",
+  "link": "https://www.mk.co.kr/article/12128995",
+  "press": "매일경제",
+  "published": "2026-08-16",
+  "published_at": "2026-08-16T16:53:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "38070"
+  ],
+  "sidos": [
+   "36"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "마트 지하 침수 등 호우 피해 신고 잇따름",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e53732f82d6bddf0",
+  "title": "[경남은 오늘] 경상남도교육청·창원시·김해시",
+  "link": "http://www.iminju.net/news/articleView.html?idxno=168174",
+  "press": "iminju.net",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T13:14:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도내 학교 시설 피해가 발생함",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "661f43d65a92f97e",
+  "title": "김해시의회 의원들 거제 고현동 침수현장 복구 지원",
+  "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=643631",
+  "press": "gnnews.co.kr",
+  "published": "2026-08-20",
+  "published_at": "2026-08-20T19:00:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제 고현동 침수로 도로와 상가 지하주차장에 토사·잔해 쌓임",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "311ead98c6759244",
+  "title": "[경남 브리핑 모음(8월21일)] 진주시, ‘한국항공우주학회 무인기 심포...",
+  "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202608202035446880793",
+  "press": "dnews.co.kr",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T08:22:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 집중호우로 침수 피해 발생, 시의원들 복구 지원 나섬",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "9e9476306a28e6f5",
+  "title": "거제시, 집중호우 피해 지역 비상 방역 총력",
+  "link": "https://www.viva100.com/article/20260821500358",
+  "press": "viva100.com",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T11:04:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수 피해 발생, 주민 건강 보호 방역 진행 중",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "0f39e1ae072c1ba8",
+  "title": "수해 뒤 감염병 막는다…김해시, 거제 침수지역 방역 지원",
+  "link": "https://www.mhns.co.kr/news/articleView.html?idxno=757227",
+  "press": "mhns.co.kr",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T16:18:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "침수 피해 지역에 방역 인력과 장비가 투입됨",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "9165587feb029e07",
+  "title": "김해시, 민생회복에 3565억 추가 투입…청년 소통·수해 지원도 강화",
+  "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=84809",
+  "press": "industrynews.co.kr",
+  "published": "2026-08-22",
+  "published_at": "2026-08-22T00:54:00+09:00",
+  "date": "2026-08-20",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제 침수지역에 방역 인력과 장비가 투입되어 감염병 차단 지원이 이뤄짐",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "af79bb80779cf65f",
+  "title": "거제시, 집중호우 피해 지역 비상 방역 총력",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=569062",
+  "press": "newsgn.com",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T12:00:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수 피해 발생, 방역팀 긴급 투입됨",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b4b6b9e247a127f6",
+  "title": "김해시도시개발공사 노사, 거제 수해 현장서 복구 지원",
+  "link": "https://www.mhns.co.kr/news/articleView.html?idxno=757708",
+  "press": "mhns.co.kr",
+  "published": "2026-08-26",
+  "published_at": "2026-08-26T09:40:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수주택과 농지가 피해를 입어 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "c4b8fd2210bc00a0",
+  "title": "김해문화관광재단 임직원, 거제 벽수암 수해복구 힘 보태",
+  "link": "http://www.newstown.co.kr/news/articleView.html?idxno=713726",
+  "press": "newstown.co.kr",
+  "published": "2026-08-26",
+  "published_at": "2026-08-26T15:38:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 창고 무너짐, 봉사단이 잔해 정리 복구 작업 진행",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "9f9655d652bcf140",
+  "title": "김해문화관광재단, 거제 수해 피해 사찰 복구 지원",
+  "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=53964",
+  "press": "gimhaenews.co.kr",
+  "published": "2026-08-26",
+  "published_at": "2026-08-26T22:22:00+09:00",
+  "date": "2026-08-25",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수된 거제 사찰에서 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "김해시 호우",
+  "backfill": true
+ },
+ {
+  "id": "c278c377ccbcfd0b",
+  "title": "강풍·한파에 경남 곳곳 깨지고 날아가고…피해 속출",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=528207",
+  "press": "newsgn.com",
+  "published": "2026-01-11",
+  "published_at": "2026-01-11T14:20:00+09:00",
+  "date": "2026-01-11",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "강풍",
+   "한파"
+  ],
+  "summary": "강풍과 한파로 시설물 파손과 낙하 피해 발생함",
+  "method": "llm",
+  "query": "김해시 대설",
+  "backfill": true
+ },
+ {
+  "id": "60d45ae03f6a9c15",
+  "title": "[경남소식]경남농협, 강풍 피해농가 현장 지원 등",
+  "link": "https://www.newsis.com/view/NISX20260112_0003474222",
+  "press": "뉴시스",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T22:09:00+09:00",
+  "date": "2026-01-10",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설하우스 농가 피해 발생, 농협이 현장 지원 나섬",
+  "method": "llm",
+  "query": "김해시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "1835a910baf3eacf",
+  "title": "논에서 90대 숨져…경남 폭염중대경보 7곳 확대·'심각' 대응",
+  "link": "https://www.nocutnews.co.kr/news/6553386?utm_source=naver&utm_medium=article&utm_campaign=20260726035334",
+  "press": "노컷뉴스",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T15:54:00+09:00",
+  "date": "2026-07-26",
+  "codes": [
+   "38070",
+   "38080",
+   "38520",
+   "38530",
+   "38600",
+   "38100",
+   "38510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "논에서 작업하던 90대 사망, 폭염 중대경보 지역 확대",
+  "method": "llm",
+  "query": "김해시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "f9ccfd4cdf3f329a",
+  "title": "과일, 폭염·가뭄 직격탄... 일소 피해 속출·품질 저하 우려 커져",
+  "link": "http://www.newskr.kr/news/articleView.html?idxno=105399",
+  "press": "newskr.kr",
+  "published": "2026-08-06",
+  "published_at": "2026-08-06T13:50:00+09:00",
+  "date": "2026-08-06",
+  "codes": [
+   "38070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "단감 일소 피해 면적 260㏊로 집계되며 품질 저하 우려 커짐",
+  "method": "llm",
+  "query": "김해시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "472b828cf0ac6419",
+  "title": "경남 단감 햇볕 데임 피해 260ha",
+  "link": "https://news.knn.co.kr/news/article/190971",
+  "press": "knn.co.kr",
+  "published": "2026-08-06",
+  "published_at": "2026-08-06T17:32:00+09:00",
+  "date": "2026-08-06",
+  "codes": [
+   "38070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 단감 과수 일소피해 260ha 발생함",
+  "method": "llm",
+  "query": "김해시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "02853552ad9b3a82",
+  "title": "경남도의회 김호대 의원, 폭염에 따른 단감 일소피해 현장 점검",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=569157",
+  "press": "newsgn.com",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T15:14:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 김해 단감 재배지에 일소 피해가 발생함",
+  "method": "llm",
+  "query": "김해시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "903ad471e134e456",
+  "title": "김호대 경남도의원, 폭염에 따른 단감 일소피해 현장 점검",
+  "link": "http://www.gndomin.com/news/articleView.html?idxno=486315",
+  "press": "경남도민일보",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T17:53:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 단감 일소 피해 발생, 농가 현장 점검 진행",
+  "method": "llm",
+  "query": "김해시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "cbced31b8e4fd875",
+  "title": "김호대 도의원, 김해 단감 농가 현장 점검",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=593244",
+  "press": "gnmaeil.com",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T21:42:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 단감 일소 피해 발생, 농가 현장 점검 진행",
+  "method": "llm",
+  "query": "김해시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "1a624f4921512ebe",
+  "title": "가뭄에 국가소방동원령 발령됐는데…김해시의회 제주 연수 논란",
+  "link": "https://www.yna.co.kr/view/AKR20260813037000052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-13",
+  "published_at": "2026-08-13T09:23:00+09:00",
+  "date": "2026-08-13",
+  "codes": [
+   "38070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "가뭄으로 김해 단감 재배 면적 약 30%에 일소 피해 발생함",
+  "method": "llm",
+  "query": "김해시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "f57433825146727d",
+  "title": "경남 온 전국 소방차, 경남 떠난 시군의원",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=592721",
+  "press": "gnmaeil.com",
+  "published": "2026-08-13",
+  "published_at": "2026-08-13T22:38:00+09:00",
+  "date": "2026-08-13",
+  "codes": [
+   "38070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "단감 재배지 약 30%에 햇볕 데임 피해 발생, 저수지 물 부족 심각",
+  "method": "llm",
+  "query": "김해시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "3f5e565f05c6d0e6",
+  "title": "밀양서 빗물 배수시설 점검 중 참변",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=590132",
+  "press": "gnmaeil.com",
+  "published": "2026-07-06",
+  "published_at": "2026-07-06T21:54:00+09:00",
+  "date": "2026-07-06",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 뒤 배수펌프 수리 중 작업자 감전 사망함",
+  "method": "llm",
+  "query": "밀양시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a007c085c0591263",
+  "title": "경남 최대 125.5㎜ 장대비…가뭄 숨통 속 비 피해 잇따라",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008707824&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T00:50:00+09:00",
+  "date": "2026-08-16",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우와 강풍으로 인명구조·배수·도로 장애 대민지원 잇따라 출동함",
+  "method": "llm",
+  "query": "밀양시 호우",
+  "backfill": true
+ },
+ {
+  "id": "010f21f18090e20b",
+  "title": "권순기 경남교육감, 집중호우 피해 학교 긴급 점검…“개학 전 복구 총...",
+  "link": "https://www.kukinews.com/article/view/kuk202608180001",
+  "press": "kukinews.com",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T00:08:00+09:00",
+  "date": "2026-08-18",
+  "codes": [],
+  "sidos": [
+   "38"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 학교 시설 피해가 발생함",
+  "method": "llm",
+  "query": "밀양시 호우",
+  "backfill": true
+ },
+ {
+  "id": "450443203bcce2d4",
+  "title": "[경남 브리핑 모음(8월19일)] 진주시, ‘2026년 을지연습 최초 상황보고...",
+  "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202608181915302490421",
+  "press": "dnews.co.kr",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T08:42:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 막대한 피해 발생, 특별재난지역 선포 요청함",
+  "method": "llm",
+  "query": "밀양시 호우",
+  "backfill": true
+ },
+ {
+  "id": "109056d616c6b5d3",
+  "title": "밀양시시설관리공단, 거제시 호우 피해 복구에 힘 보태",
+  "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=317702",
+  "press": "pointdaily.co.kr",
+  "published": "2026-09-02",
+  "published_at": "2026-09-02T16:44:00+09:00",
+  "date": "2026-09-02",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제시 능포동 일대 집중호우 피해 복구 지원이 진행 중임",
+  "method": "llm",
+  "query": "밀양시 호우",
+  "backfill": true
+ },
+ {
+  "id": "bb1e4edbfb19cda0",
+  "title": "담장 무너지고 간판 떨어지고…경남서도 강풍 피해 잇따라",
+  "link": "https://www.yna.co.kr/view/AKR20260110048000052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T17:28:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 담장과 간판이 무너지고 등산객이 다치는 피해 발생함",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "63733325f9021a46",
+  "title": "담장 무너지고 간판 떨어지고…경남 강풍 피해 신고 70여건",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008399297&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T17:52:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 담장과 간판이 무너지고 떨어져 부상자 발생함",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "6e656bc11e718801",
+  "title": "담장 무너지고 간판 떨어지고…경남서 강풍 피해 신고 103건(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260110048051052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T21:59:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 담장과 간판이 무너지고 부상자가 발생함",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "5d5d84a744df6f76",
+  "title": "강풍에 담장 무너지고 간판 날아간 경남…부상자 3명",
+  "link": "https://www.busan.com/view/busan/view.php?code=2026011110215557426",
+  "press": "부산일보",
+  "published": "2026-01-11",
+  "published_at": "2026-01-11T10:32:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 주유소 담장이 무너져 관계자가 경상을 입음",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "7ecd6ea68fbf0616",
+  "title": "경남서 강풍 피해 잇따라…간판 무너지고 나뭇가지에 머리 맞아",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1479315",
+  "press": "경남신문",
+  "published": "2026-01-11",
+  "published_at": "2026-01-11T13:00:00+09:00",
+  "date": "2026-01-11",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 담장과 간판이 쓰러져 행인이 다침",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "37a023436fd815bc",
+  "title": "경남에서도 한파 도로 통제·강풍 피해 잇따라",
+  "link": "https://mbcgn.kr/01_new/new01_view.asp?idx=404808",
+  "press": "mbcgn.kr",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T10:18:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "한파"
+  ],
+  "summary": "강풍에 주유소 담장 붕괴, 직원 부상 발생함",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0d34d23e51ac81cb",
+  "title": "밀양시, 삼랑리 일원 강풍 피해 농가 긴급 점검∙신속복구 지원",
+  "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=668761",
+  "press": "newsfreezone.co.kr",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T11:14:00+09:00",
+  "date": "2026-01-12",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 딸기 재배 비닐하우스 15농가 약 70동 피복재 파손됨",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "80b3318e2df37361",
+  "title": "강풍 피해로 밀양 딸기하우스 70동 파손",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3362201",
+  "press": "newscj.com",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T11:56:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "딸기 비닐하우스 70동의 비닐과 피복재가 강풍에 파손됨",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "2242d9bb498a8290",
+  "title": "안병구 밀양시장, ‘강풍 피해 농가 점검 및 신속 복구·지원’ 펼쳐",
+  "link": "http://www.shinailbo.co.kr/news/articleView.html?idxno=2176147",
+  "press": "shinailbo.co.kr",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T12:44:00+09:00",
+  "date": "2026-01-12",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 딸기 비닐하우스 약 70동 파손, 15농가 피해 집계됨",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "943f2d94fd610c68",
+  "title": "안병구 밀양시장, ‘강풍 피해 딸기 농가 방문’ 신속 복구 착수",
+  "link": "https://www.viva100.com/article/20260112500736",
+  "press": "viva100.com",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T13:16:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 딸기 재배 농가 시설 피해 발생, 복구 진행 중",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "20637eb02334dbae",
+  "title": "강풍에 농가도 피해…밀양시, 복구 '총력'",
+  "link": "https://www.newsgn.com/news/articleView.html?idxno=528352",
+  "press": "newsgn.com",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T13:54:00+09:00",
+  "date": "2026-01-11",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 주유소 담장이 무너져 50대 관계자가 다치고 농가 피해도 발생함",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "b07499cff73ba6c7",
+  "title": "밀양시, 10일 강풍 발생 피해 농가... '신속 복구' 나서",
+  "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4016803",
+  "press": "nbntv.co.kr",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T15:44:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "딸기 재배 비닐하우스 약 70동 파손되어 15농가 피해 발생함",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "2379e24ab6064af2",
+  "title": "밀양시 삼랑진읍 강풍 피해… 딸기 비닐하우스 70동 파손",
+  "link": "https://www.kukinews.com/article/view/kuk202601120212",
+  "press": "kukinews.com",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T16:20:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "삼랑진읍 딸기 농가 비닐하우스 70동 파손됨",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "04edc7f8f1175925",
+  "title": "밀양시, 강풍 피해 농가 점검‧신속 복구 지원",
+  "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2380489",
+  "press": "enewstoday.co.kr",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T17:05:00+09:00",
+  "date": "2026-01-12",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 딸기 비닐하우스 약 70동 파손됨",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "3f097386e5df51c5",
+  "title": "밀양시 10일 강풍 피해 농가 점검·신속 복구 지원",
+  "link": "http://www.gndomin.com/news/articleView.html?idxno=461469",
+  "press": "경남도민일보",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T17:41:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "딸기 재배 비닐하우스 약 70동 비닐·피복재 파손됨",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "1bfa1fa91b01f0f4",
+  "title": "\"밀양 강풍 피해 농가 신속 복구 힘쓸 것\"",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=578568",
+  "press": "gnmaeil.com",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T23:26:00+09:00",
+  "date": "2026-01-12",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 딸기 비닐하우스 약 70동 비닐·피복재 파손됨",
+  "method": "llm",
+  "query": "밀양시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "6b419bd98d8e854d",
+  "title": "[밀양소식]아이들 건강교육·농촌일손돕기 '구슬땀' 등",
+  "link": "https://www.newsis.com/view/NISX20261117_0003871746",
+  "press": "뉴시스",
+  "published": "2026-11-17",
+  "published_at": "2026-11-17T15:35:00+09:00",
+  "date": "2026-11-17",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "폭염으로 과실 햇볕 데임 피해를 입은 단감 농가 일손 지원함",
+  "method": "llm",
+  "query": "밀양시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b9c9f415c75cde4c",
+  "title": "밀양 삼랑진 야산서 불…산림청, 산불 대응 1단계 발령",
+  "link": "http://news.lghellovision.net/news/articleView.html?idxno=535533",
+  "press": "lghellovision.net",
+  "published": "2026-02-24",
+  "published_at": "2026-02-24T08:00:00+09:00",
+  "date": "2026-02-24",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "삼랑진 인근 야산에서 산불이 나 주민 대피 문자가 발송됨",
+  "method": "llm",
+  "query": "밀양시 산불",
+  "backfill": true
+ },
+ {
+  "id": "b67a423ceeaebb58",
+  "title": "경남농협, 함양·밀양 산불 피해지역 현장지원",
+  "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4019142",
+  "press": "nbntv.co.kr",
+  "published": "2026-02-24",
+  "published_at": "2026-02-24T15:10:00+09:00",
+  "date": "2026-02-24",
+  "codes": [
+   "38580",
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "경남 산불로 광범위한 산림 피해가 생겨 농협이 피해 농업인을 위로함",
+  "method": "llm",
+  "query": "밀양시 산불",
+  "backfill": true
+ },
+ {
+  "id": "960a117419bde81b",
+  "title": "경남농협, 함양·밀양 산불 피해지역 현장 지원",
+  "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2397883",
+  "press": "enewstoday.co.kr",
+  "published": "2026-02-24",
+  "published_at": "2026-02-24T16:30:00+09:00",
+  "date": "2026-02-23",
+  "codes": [
+   "38580",
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 주민 대피와 광범위한 산림 피해 발생함",
+  "method": "llm",
+  "query": "밀양시 산불",
+  "backfill": true
+ },
+ {
+  "id": "f6cce8f1f9c39e28",
+  "title": "부산진해경제자유구역청, 입주기업 ESG 맞춤 지원 추진",
+  "link": "https://www.kukinews.com/article/view/kuk202602240258",
+  "press": "kukinews.com",
+  "published": "2026-02-24",
+  "published_at": "2026-02-24T16:48:00+09:00",
+  "date": "2026-02-23",
+  "codes": [
+   "38580",
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 산림이 광범위하게 불타고 피해 농업인에게 구호품이 전달됨",
+  "method": "llm",
+  "query": "밀양시 산불",
+  "backfill": true
+ },
+ {
+  "id": "cb525cbfbd74b88f",
+  "title": "[경남농협 소식] 함양·밀양 산불 피해지역 현장지원 등",
+  "link": "https://www.sidae.com/article/2026022509470365517",
+  "press": "sidae.com",
+  "published": "2026-02-25",
+  "published_at": "2026-02-25T09:56:00+09:00",
+  "date": "2026-02-25",
+  "codes": [
+   "38580",
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 광범위한 산림 피해 발생, 피해 농업인 위로와 현장 지원 진행됨",
+  "method": "llm",
+  "query": "밀양시 산불",
+  "backfill": true
+ },
+ {
+  "id": "0b57eecc7e68ce91",
+  "title": "하수처리수까지 활용…“버티기론 한계, 비만 기다려”",
+  "link": "https://www.sedaily.com/article/20078738?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-08-12",
+  "published_at": "2026-08-12T18:41:00+09:00",
+  "date": "2026-08-12",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "벼·과수·밭작물 등 5703농가, 2121㏊ 가뭄 피해 발생",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "48677d7e33fc5942",
+  "title": "가뭄에 타는 農心… 단비 대신 소방차",
+  "link": "https://www.seoul.co.kr/news/society/2026/08/13/20260813001006?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-08-13",
+  "published_at": "2026-08-13T05:01:00+09:00",
+  "date": "2026-08-13",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "벼·과수·밭작물에 가뭄 피해가 누적되어 농가 5703곳 피해 집계됨",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "f7f7923f8ee86f98",
+  "title": "소방차 끌어오고 버리던 물 재활용…'가뭄 총력전'",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260813101015acq",
+  "press": "연합뉴스TV",
+  "published": "2026-08-13",
+  "published_at": "2026-08-13T10:11:00+09:00",
+  "date": "2026-08-13",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "농경지 대규모 피해와 마을·섬 제한급수로 주민 불편 이어짐",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "7596ea087aadb274",
+  "title": "밀양 웅동저수지 찾은 장동혁 대표",
+  "link": "https://www.newsis.com/view/NISI20260814_0021399258",
+  "press": "뉴시스",
+  "published": "2026-08-14",
+  "published_at": "2026-08-14T13:11:00+09:00",
+  "date": "2026-08-14",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "극심한 가뭄으로 농업용수 부족과 농작물 피해가 속출함",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "f5b7dd44a4c5f893",
+  "title": "농업용수 공급 현황 살피는 장동혁 대표",
+  "link": "https://www.newsis.com/view/NISI20260814_0021399256",
+  "press": "뉴시스",
+  "published": "2026-08-14",
+  "published_at": "2026-08-14T13:11:00+09:00",
+  "date": "2026-08-14",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "극심한 가뭄으로 농업용수 부족과 농작물 피해 발생함",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "8ef8f96c40f9fc13",
+  "title": "가뭄으로 말라버린 저수지 찾은 장동혁 대표",
+  "link": "https://www.newsis.com/view/NISI20260814_0021399266",
+  "press": "뉴시스",
+  "published": "2026-08-14",
+  "published_at": "2026-08-14T13:11:00+09:00",
+  "date": "2026-08-14",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "극심한 가뭄으로 저수지가 말라 농업용수 공급 차질과 피해 속출함",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "61274250c04133e3",
+  "title": "밀양 가뭄현장 찾은 장동혁 대표",
+  "link": "https://www.newsis.com/view/NISI20260814_0021399257",
+  "press": "뉴시스",
+  "published": "2026-08-14",
+  "published_at": "2026-08-14T13:11:00+09:00",
+  "date": "2026-08-14",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "극심한 가뭄으로 농업용수 부족과 농작물 피해가 발생함",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "4eebf5c1407a1485",
+  "title": "가뭄 현장에서 농민 만난 장동혁 대표",
+  "link": "https://www.newsis.com/view/NISI20260814_0021399265",
+  "press": "뉴시스",
+  "published": "2026-08-14",
+  "published_at": "2026-08-14T13:11:00+09:00",
+  "date": "2026-08-14",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "극심한 가뭄으로 농작물 피해가 이어지고 있음",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "c81d85dea36e1b23",
+  "title": "장동혁, 밀양 가뭄현장 방문…\"재난사태 선포되도록 정부와 협의\"",
+  "link": "https://news.cpbc.co.kr/article/1175025?division=NAVER",
+  "press": "cpbc.co.kr",
+  "published": "2026-08-14",
+  "published_at": "2026-08-14T14:52:00+09:00",
+  "date": "2026-08-14",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "극심한 가뭄으로 농업용수 부족과 농작물 피해가 속출함",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "55dc81739d417f04",
+  "title": "가뭄 뒤 잦은 비에 쩍쩍 갈라지는 사과 속출…밀양 농민들 울상",
+  "link": "https://www.yna.co.kr/view/AKR20261117100300052?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-11-17",
+  "published_at": "2026-11-17T14:04:00+09:00",
+  "date": "2026-11-17",
+  "codes": [
+   "38080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "가뭄"
+  ],
+  "summary": "가뭄 뒤 잦은 비로 사과 열과 피해가 확산됨",
+  "method": "llm",
+  "query": "밀양시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "de64aa0dd0092e2d",
+  "title": "[영상] 거제 ‘건물 2층 높이’ 물살…“이런 폭우는 70 평생 처음”",
+  "link": "https://www.hani.co.kr/arti/society/society_general/1273196.html",
+  "press": "한겨레",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T09:44:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 1명 사망, 2명 부상 및 마을 침수, 정전 발생",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "3b31d88d7e397c92",
+  "title": "기상청 “거제 일운면 시간당 50㎜ 이상 강한 비…침수 우려”",
+  "link": "https://www.segye.com/newsView/20260817509433?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T13:07:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제 연초면 저지대 침수로 주민 불편 발생",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "919bf021d4db97d0",
+  "title": "'극한가뭄' 겪고나니 '극한호우'...중간이 없는 '극과극' 날씨",
+  "link": "https://www.newstree.kr/newsView/ntr202608170002",
+  "press": "newstree.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T14:08:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 아파트 덮쳐 주민 1명 사망, 2명 부상함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "7cbcbf218321f99b",
+  "title": "남해안 '극한호우'에 1명 사망·4명 부상…인명피해 거제 집중",
+  "link": "https://www.yna.co.kr/view/AKR20260817044000054?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T15:16:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 산사태가 발생해 주민 1명이 숨지고 4명이 다침",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "141d633498c4d89a",
+  "title": "거제 하루 577㎜ '물폭탄'…집중호우에 산사태·인명피해",
+  "link": "https://www.ddaily.co.kr/page/view/2026081716253128170",
+  "press": "ddaily.co.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:37:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태 발생, 아파트 저층 토사 유입 및 인명 피해 발생",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "d70a12b615c51e56",
+  "title": "하루새 577㎜…태풍 '루사' 이후 최다 강수 기록 갈아치웠다",
+  "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202608170194&t=NN",
+  "press": "wowtv.co.kr",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:39:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태 토사가 아파트 저층을 덮쳐 주민 1명 사망함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "839af09dd5213741",
+  "title": "“맨손으로 파묻힌 사람 여럿 구해…아파트 2층까지 산사태, 말도 마소...",
+  "link": "https://www.hani.co.kr/arti/area/yeongnam/1273262.html",
+  "press": "한겨레",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T17:18:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제 시내 침수와 아파트 산사태로 주민 고립·구조 발생",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "08a9442ca5d59cf6",
+  "title": "여름내 올 비 사흘새 쏟아졌다…200년 만에 덮친 ‘괴물 폭우’ 왜",
+  "link": "https://www.joongang.co.kr/article/25453911",
+  "press": "중앙일보",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T17:44:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 산사태와 침수 피해가 속출함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "cd5c5f3fc9f298cb",
+  "title": "거제의 비명 \"태풍 매미보다 심하다\"…'900㎜ 물폭탄' 흙탕물 잠긴 집기...",
+  "link": "https://www.news1.kr/society/incident-accident/6261053",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:00:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 아파트 1층이 매몰되어 1명 사망, 주민 2명 부상 발생",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "d237df619d10d597",
+  "title": "거제 사흘간 910㎜ '물폭탄'…기상청 \"200년에 한번 극한호우\"",
+  "link": "https://www.edaily.co.kr/news/newspath.asp?newsid=01872886645548304",
+  "press": "이데일리",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:02:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 침수되어 차량 잠김",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "ec24ecebd5c68cad",
+  "title": "여름철 비 사흘만에 퍼부어…터미널 잠기고 도로마저 뜯겼다",
+  "link": "https://www.sedaily.com/article/20080125?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T18:35:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 토사가 아파트를 덮쳐 주민 1명 사망, 도로와 터미널 침수 피해 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "9b71a9c58ae52a0d",
+  "title": "'시간당 125mm' 극한호우…도심 잠기고 도로 부서지고",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5212949",
+  "press": "MBN",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T19:11:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "거제 아파트 승강기 침수로 주민 3명 고립 후 구조됨, 1500세대 정전됨",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "bf6b8b101be75bd2",
+  "title": "904㎜ 물폭탄… 거제 덮쳤다",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1548759",
+  "press": "경남신문",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T19:54:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로 일대가 물에 잠겨 통행에 차질이 생김",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "5e6e87b3bd506a39",
+  "title": "고현 시가지 폭우·만조 겹쳐 피해 더욱 키워",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=592826",
+  "press": "gnmaeil.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T21:08:00+09:00",
+  "date": "2026-08-16",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우와 만조가 겹쳐 고현 등 거제 시가지 침수 피해 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "ec3ca6bafc3cf17f",
+  "title": "25년 만의 극한 호우…물벼락에 경남 쑥대밭",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260817211006Fil",
+  "press": "연합뉴스TV",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T21:10:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한 호우로 산사태와 침수가 곳곳에서 발생함, 차량 유실 피해 발생",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "65addfc9c3c5997f",
+  "title": "\"태풍 매미 때도 안 잠겼다\"...마을 주민 새벽 대피 소동",
+  "link": "https://www.ytn.co.kr/_ln/0115_202608172141059259",
+  "press": "YTN",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T21:41:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "마을 곳곳 침수로 주민 새벽 대피 소동이 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "8f4ba57b0243d670",
+  "title": "200년만의 ‘괴물비’…여름내 올 비 사흘새 쏟아졌다",
+  "link": "https://www.joongang.co.kr/article/25453993",
+  "press": "중앙일보",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T00:13:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한 호우로 산사태와 침수 피해가 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "b2358b63add83c10",
+  "title": "“이렇게 심각한 줄 몰랐다”…장성규, 거제 집중호우 피해 언급",
+  "link": "https://www.sportsseoul.com/news/read/1629055?ref=naver",
+  "press": "sportsseoul.com",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T00:13:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수와 산사태가 잇따라 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "983c1fec8a31575b",
+  "title": "\"태풍 매미 때보다 더해\"...매몰·고립 필사의 구조",
+  "link": "https://www.ytn.co.kr/_ln/0115_202608180036471109",
+  "press": "YTN",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T00:36:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "폭우로 마을이 침수되고 주민이 매몰·고립되어 구조 중임",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "54f86ec6942d6442",
+  "title": "“언제 집에 돌아가나”…거제 산사태 이재민 150명, 10년 호우 사망 절...",
+  "link": "https://www.munhwa.com/article/11609970?ref=naver",
+  "press": "문화일보",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T05:36:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 이재민 150명 대피소 생활 중",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "44cfb6b81ba194b6",
+  "title": "955mm '극한호우' 거제 피해 속출…산사태로 1명 사망",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5212989",
+  "press": "MBN",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T07:25:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "태풍"
+  ],
+  "summary": "기록적 폭우로 산사태가 발생해 1명이 사망함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "2625dac97e056caa",
+  "title": "[뉴스초점] 거제·통영 역대급 폭우…곳곳 피해 속출",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260818074448fpQ",
+  "press": "연합뉴스TV",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T07:45:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "시간당 120mm 넘는 폭우로 산사태 발생, 아파트 덮쳐 인명피해 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "28eb927d201f4d08",
+  "title": "“여름 한철 내릴 비가 사흘 만에 쏟아져”…‘역대급 물폭탄’ 거제·...",
+  "link": "https://www.sedaily.com/article/20080183?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T08:12:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 토사가 주거시설을 덮쳐 1명 사망, 2명 부상함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "0eb1cb50cd2469cf",
+  "title": "남해안 '극한호우'에 1명 사망·4명 부상…거제 피해 집중",
+  "link": "https://www.kbsm.net/news/view.php?idx=530603",
+  "press": "kbsm.net",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T09:56:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 토사가 아파트 저층을 덮쳐 1명 사망, 4명 부상함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "add2774678a03733",
+  "title": "[영상]하루에 638.7㎜...역대급 '물폭탄'에 거제 '망연자실'",
+  "link": "https://www.newstree.kr/newsView/ntr202608180005",
+  "press": "newstree.kr",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T10:22:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 주민 1명 사망, 2명 부상 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "2e5348aa2d7bd846",
+  "title": "사흘간 957㎜…극한으로 치닫는 이상기후, 약한 곳 더 때린다",
+  "link": "https://www.dailian.co.kr/news/view/1679334/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T10:57:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 토사가 아파트 1층을 덮쳐 1명 사망, 2명 부상함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "f961f410b91dee1c",
+  "title": "최대 ‘물폭탄’ 맞은 거제·통영…응급복구에 비지땀",
+  "link": "https://biz.heraldcorp.com/article/10844087?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T13:55:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 절개지 붕괴와 산사태가 나고 하천이 범람해 응급복구 중임",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "de54290094cacde7",
+  "title": "'태풍' 때보다 심각한 피해...쑥대밭 된 마을에 '망연자실' [자막뉴스]",
+  "link": "https://www.ytn.co.kr/_ln/0134_202608181450363400",
+  "press": "YTN",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T14:50:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "마을 곳곳 침수로 물이 빠지지 않아 주민 피해 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "b945d67898905edc",
+  "title": "관측 이래 최대 폭우 덮친 거제…변광용 \"특별재난 선포해야\"",
+  "link": "https://www.nocutnews.co.kr/news/6564312?utm_source=naver&utm_medium=article&utm_campaign=20260818043220",
+  "press": "노컷뉴스",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T16:33:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기록적 폭우로 산사태가 나 1명 사망, 2명 부상함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "1757362e6378e790",
+  "title": "최악 수마 덮친 거제시 “특별재난지역 선포해 달라”",
+  "link": "https://www.busan.com/view/busan/view.php?code=2026081816485180849",
+  "press": "부산일보",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T16:56:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "광복절 연휴 집중호우로 침수 등 피해 속출, 특별재난지역 선포 요구됨",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "9573c32627a7eb39",
+  "title": "LG전자, 집중호우 피해 경남서 제조사 무관 수해 복구 지원",
+  "link": "https://www.mhj21.com/news/articleView.html?idxno=253602",
+  "press": "mhj21.com",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T14:36:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "침수 피해 고객 대상 가전 무상 점검과 수해 복구 지원 거점 운영",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "6ee8de286054b70f",
+  "title": "LG전자, 집중 호우 지역에 제조사 구분 없이 서비스 지원",
+  "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=315969",
+  "press": "pointdaily.co.kr",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T14:42:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "침수 피해를 입은 가전제품 무상 점검과 수리 지원이 진행 중임",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "333f29da9450c0c8",
+  "title": "LG전자, 경남 수해 지역서 제조사 관계없이 무상 점검·수리",
+  "link": "https://www.edaily.co.kr/news/newspath.asp?newsid=03942566645548960",
+  "press": "이데일리",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T14:56:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "침수 피해 가전제품을 제조사 관계없이 무상 점검·수리함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "2e547cee6710344c",
+  "title": "삼성·LG, 집중호우 피해 복구 나섰다…거제에 특별 서비스 거점",
+  "link": "http://www.fnnews.com/news/202608191459585417",
+  "press": "파이낸셜뉴스",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T15:11:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 피해를 입은 거제 일대에 삼성전자서비스 수해 복구 특별 서비스팀 운영됨",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "14eb958bb87483a2",
+  "title": "산사태 덮친 거제 아파트…위험도 1급에도 관리지역 빠졌다",
+  "link": "https://www.busan.com/view/busan/view.php?code=2026081910432651870",
+  "press": "부산일보",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T15:34:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태가 아파트를 덮쳐 1명 사망, 2명 부상함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "3f2663a852d6dc86",
+  "title": "LG전자, 집중호우 피해 경남에 특별서비스…제조사 상관없이 무상 점검",
+  "link": "https://www.businessplus.kr/news/articleView.html?idxno=115644",
+  "press": "businessplus.kr",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T15:56:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "침수 피해 가전제품을 대상으로 무상 점검 서비스가 진행됨",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "d91a3e5926365995",
+  "title": "물폭탄이 휩쓸고 간 거제, 한마음 한뜻으로 복구 [사진잇슈]",
+  "link": "https://www.hankookilbo.com/news/article/A2026081915120005123?did=NA",
+  "press": "한국일보",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T17:38:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "거제 장평초등학교 교실까지 침수되는 피해 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "c35edebec6a4b75c",
+  "title": "물에 빠진 거제시 하둔마을…95살 노인은 젖은 살림 앞에 멍하니",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2012735",
+  "press": "idomin.com",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T19:06:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "폭우로 마을 주택 침수되어 주민 가재도구 젖음",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "b0435641e4675629",
+  "title": "빗물 저류시설 짓고도 사용 불가...소송 중 또 침수",
+  "link": "https://www.ytn.co.kr/_ln/0115_202608192041492246",
+  "press": "YTN",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T20:41:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "우수저류시설이 제 역할을 못 해 주택과 농경지가 다시 침수됨",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "f7e20ddaff94e259",
+  "title": "빗물 저류시설 짓고도 사용 불가...소송 중 또 침수",
+  "link": "https://www.ytn.co.kr/_ln/0115_202608192254269744",
+  "press": "YTN",
+  "published": "2026-08-19",
+  "published_at": "2026-08-19T22:54:00+09:00",
+  "date": "2026-08-19",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "우수저류시설이 제 역할을 못 해 주택과 농경지가 다시 침수됨",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "7cb5ee23f9ee8d7e",
+  "title": "폭염→가뭄→폭우 …‘극단적 복합재난’ 대응 체계 마련돼야",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1549052",
+  "press": "경남신문",
+  "published": "2026-08-20",
+  "published_at": "2026-08-20T19:46:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로 일대가 물에 잠김",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "907e885363846101",
+  "title": "수도·전기 끊긴 집…어쩔 수 없어 대피소에",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008714867&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-08-21",
+  "published_at": "2026-08-21T07:39:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "침수로 아파트 단지 정전·단수, 주민 대피소 생활 이어짐",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "04e1b003a61135d5",
+  "title": "42.5도 폭염 뒤 900㎜ 폭우…“다음은 슈퍼태풍” 기후학자의 경고 [29면...",
+  "link": "https://www.segye.com/newsView/20260820520211?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-08-22",
+  "published_at": "2026-08-22T07:32:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 거제 옥포동 아파트에 산사태 피해 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "eb926a8e55b5d6c5",
+  "title": "충남세종농협, ‘기록적 폭우’ 경남 거제 수해 농가 찾아 긴급 복구 지...",
+  "link": "https://www.nongmin.com/article/20260824500026",
+  "press": "농민신문",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T09:07:00+09:00",
+  "date": "2026-08-21",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "둔덕면 포도 재배 농가 침수 피해가 발생해 긴급 복구 지원이 이뤄짐",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "0c2614c21152bc72",
+  "title": "함안군 방재단, 거제 집중호우 피해농가 복구 지원…15명 투입 활동",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3675035",
+  "press": "gukjenews.com",
+  "published": "2026-08-26",
+  "published_at": "2026-08-26T11:20:00+09:00",
+  "date": "2026-08-26",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 농가 피해 발생, 복구 지원 활동 진행 중",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "594b7048661de6fb",
+  "title": "[르포] 물에 잠긴 거제, 일상 회복 위한 전기인들의 땀방울",
+  "link": "https://www.electimes.com/news/articleView.html?idxno=371816",
+  "press": "electimes.com",
+  "published": "2026-08-28",
+  "published_at": "2026-08-28T17:48:00+09:00",
+  "date": "2026-08-24",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "거제 고현동 일대 침수로 흙모래가 쌓이고 복구 작업이 이어짐",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "ec8048f084d10b89",
+  "title": "올해만 200억 증발했는데 “앞으로 더 심해질 것”…비상 걸린 남해안에...",
+  "link": "https://www.sedaily.com/article/20088644?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-09-08",
+  "published_at": "2026-09-08T20:36:00+09:00",
+  "date": "2026-09-08",
+  "codes": [
+   "38550",
+   "38560",
+   "38050",
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "태풍"
+  ],
+  "summary": "고수온으로 남해안 양식장 가두리 폐사 피해 발생함",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "93d28b4a3a95999d",
+  "title": "6년 전 전수 조사했지만…산사태 위험지 점검 구멍",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8658438&ref=A",
+  "press": "KBS",
+  "published": "2026-09-09",
+  "published_at": "2026-09-09T07:29:00+09:00",
+  "date": "2026-09-09",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "아파트 뒤 산비탈 붕괴, 과거 산사태 위험지 점검에서 빠져 있었음",
+  "method": "llm",
+  "query": "거제시 태풍",
+  "backfill": true
+ },
+ {
+  "id": "3d9c686bdf28a992",
+  "title": "\"신생아 안고 숙박업소 전전할 판\"... 추석 앞두고 갈 곳 없는 거제 수재...",
+  "link": "https://www.hankookilbo.com/news/article/A2026092216260003547?did=NA",
+  "press": "한국일보",
+  "published": "2026-09-24",
+  "published_at": "2026-09-24T04:31:00+09:00",
+  "date": "2026-09-24",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 침수로 옥포동 상권이 타격을 받아 영업 재개가 지연됨",
+  "method": "llm",
+  "query": "거제시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b3d68e92130a3b7d",
+  "title": "경남 거제 내간1길 침수… 고립자 구조보트로 구조",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3425668",
+  "press": "newscj.com",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T11:08:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 침수되어 고립자가 구조보트로 구조됨",
+  "method": "llm",
+  "query": "거제시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "06743f47ccb80f60",
+  "title": "산이 아파트 덮쳤다",
+  "link": "https://www.chosun.com/national/national_general/2026/08/18/HH436437SBE3ZM5PHZZ7OWUJEQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-08-18",
+  "published_at": "2026-08-18T00:52:00+09:00",
+  "date": "2026-08-18",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태로 토사가 아파트를 덮쳐 1명 사망, 2명 부상함",
+  "method": "llm",
+  "query": "거제시 강풍",
+  "backfill": true
  }
 ]
