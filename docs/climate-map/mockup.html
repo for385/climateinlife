@@ -42,6 +42,19 @@
   select.ctl { font: inherit; font-size: 14px; color: var(--galaxy); background: var(--white); border: 1.5px solid var(--planetary); border-radius: 8px; padding: 6px 30px 6px 10px; appearance: none;
     background-image: linear-gradient(45deg, transparent 50%, var(--planetary) 50%), linear-gradient(135deg, var(--planetary) 50%, transparent 50%);
     background-position: calc(100% - 15px) 52%, calc(100% - 10px) 52%; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+  .mapflex { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px; align-items: start; }
+  .hzbtns { display: flex; flex-direction: column; gap: 4px; }
+  .hzbtns button { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; min-height: 34px; padding: 5px 8px; border: 1.5px solid var(--venus); border-radius: 8px; background: var(--white); color: var(--galaxy); font-size: 14px; cursor: pointer; text-align: left; }
+  .hzbtns button small { font-size: 11px; color: var(--muted); }
+  .hzbtns button:hover { border-color: var(--planetary); }
+  .hzbtns button[aria-pressed="true"] { background: var(--planetary); border-color: var(--planetary); color: var(--white); font-weight: 700; }
+  .hzbtns button[aria-pressed="true"] small { color: var(--venus); }
+  .hzbtns button:disabled { color: var(--muted); background: var(--meteor); border-color: var(--meteor); cursor: default; }
+  @media (max-width: 600px) {
+    .mapflex { grid-template-columns: 1fr; }
+    .hzbtns { flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
+    .hzbtns button { flex: none; min-height: 40px; }
+  }
   .seg { display: inline-flex; border: 1.5px solid var(--planetary); border-radius: 8px; overflow: hidden; }
   .seg button { border: 0; background: var(--white); padding: 6px 11px; font-size: 14px; cursor: pointer; color: var(--planetary); }
   .seg button + button { border-left: 1.5px solid var(--planetary); }
@@ -386,7 +399,7 @@ function mapHTML(id, values, breaks) {
 function legendHTML(breaks) {
   return `<div class="legend" aria-label="범례"><b>피해 보도일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i ? '' : 'zero'}" style="background:${SHADE[i]}"></span>${t}일</span>`).join('') + `</div>`;
 }
-function wireMap(wrap, values) {
+function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 유형(메인 지도)
   const svg = wrap.querySelector('svg.map'); const vb0 = K.viewBox.split(' ').map(Number); let vb = vb0.slice();
   const setVB = () => svg.setAttribute('viewBox', vb.join(' '));
   let tip = null, drag = null, moved = false;
@@ -409,11 +422,12 @@ function wireMap(wrap, values) {
     p.classList.add('sel'); p.parentNode.insertBefore(p, svg.querySelector('path.mesh'));
     const r = REG_BY[p.dataset.code]; const b = wrap.getBoundingClientRect();
     let x = ev.clientX - b.left + 10, y = ev.clientY - b.top - 20; if (x + 215 > b.width) x = ev.clientX - b.left - 220; if (x < 4) x = 4;
-    const nArt = evs({ code: r.code }).reduce((a, e) => a + e.articles.length, 0);
+    const hz = opt.hz ? opt.hz() : '';
+    const nArt = evs({ code: r.code, hz }).reduce((a, e) => a + e.articles.length, 0);
     const pop = document.createElement('div'); pop.className = 'pop'; pop.style.left = x + 'px'; pop.style.top = Math.max(4, Math.min(y, b.height - 170)) + 'px';
     pop.innerHTML = `<button class="x" aria-label="닫기">×</button><div class="ph">${r.name}<small>${r.sido}</small></div>
-      <div class="pb">피해 보도일 <span class="big">${values[r.code]}</span>일<div class="note" style="margin-top:2px">관련 기사 ${nArt}건</div>
-      <a class="btn full" href="${link('/region/' + r.code)}">자세히 보기 →</a></div>`;
+      <div class="pb">${hz ? hz + ' ' : ''}피해 보도일 <span class="big">${values[r.code]}</span>일<div class="note" style="margin-top:2px">관련 기사 ${nArt}건</div>
+      <a class="btn full" href="${link('/region/' + r.code, { hz })}">자세히 보기 →</a></div>`;
     pop.querySelector('.x').onclick = e => { e.stopPropagation(); closePop(); };
     wrap.appendChild(pop); pop.querySelector('a').focus({ preventScroll: true });
   });
@@ -515,17 +529,24 @@ const V = {};
 const app = document.getElementById('app');
 
 V.main = () => {
-  const list = evs(); const vals = byRegion(list); const br = quantBreaks(Object.values(vals));
+  const list = evs(); const vals = byRegion(list); const br = quantBreaks(Object.values(vals));   // 색 구간은 전체 유형 기준으로 고정
+  let selHz = HAZ.includes(S.q.get('hz')) ? S.q.get('hz') : '';
+  const hzCount = h => list.filter(e => e.hz === h).length;
+  const hzBtns = [['', '전체', list.length], ...HAZ.map(h => [h, h, hzCount(h)])]
+    .map(([k, t, n]) => `<button type="button" data-hz="${k}" aria-pressed="${k === selHz}" ${k && !n ? 'disabled' : ''} title="${k ? `${k}${HAZ_NOTE[k] ? '(' + HAZ_NOTE[k] + ')' : ''}` : '모든 유형'} 피해 보도일 시군구 합계 ${n}일">${t}<small>${n}</small></button>`).join('');
   const prov = SIDO_ORDER.map(s => [s, list.filter(e => REG_BY[e.code].sidoShort === s).length, s]).sort((a, b) => b[1] - a[1]);
   const hz = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).sort((a, b) => b[1] - a[1]);
   app.innerHTML = `
-    <p class="lead"><b>${PERIOD}</b>, 기후 재해 피해가 보도된 날을 시군구별로 세었습니다.</p>
+    <p class="lead"><b>${PERIOD}</b>, <span id="leadHz">${selHz ? `<b>${selHz}</b> ` : '기후 재해 '}</span>피해가 보도된 날을 시군구별로 세었습니다.</p>
     <div class="grid-main">
       <section class="card" aria-label="지도">
         ${searchHTML()}
-        <div class="mapwrap" id="mw">${mapHTML('m1', vals, br)}${MAPBTNS}</div>
+        <div class="mapflex">
+          <div class="hzbtns" role="group" aria-label="재해 유형으로 지도 바꾸기">${hzBtns}</div>
+          <div class="mapwrap" id="mw">${mapHTML('m1', vals, br)}${MAPBTNS}</div>
+        </div>
         ${legendHTML(br)}
-        <p class="note">색 단계는 전국 시군구 분포를 4등분해 정했습니다. 시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.</p>
+        <p class="note">색 단계는 전체 유형 기준으로 전국 시군구 분포를 4등분해 정했고, 유형을 골라도 그대로 씁니다. 시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.</p>
       </section>
       <div class="stack side tabbed" id="side">
         <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">광역별</button><button role="tab" aria-selected="false" data-tab="1">유형별</button></div>
@@ -533,7 +554,22 @@ V.main = () => {
         <section class="card"><h2>재해 유형별</h2><p class="sub">전국 합계 · 누르면 유형 화면</p>${hbars(hz, k => link('/hazard/' + k))}</section>
       </div>
     </div>`;
-  wireMap(document.getElementById('mw'), vals); wireSearch();
+  const shown = { ...vals };   // 지도 색·툴팁·팝업이 읽는 값. 유형을 고르면 바꿔 끼운다
+  const paint = () => {
+    const v = selHz ? byRegion(evs({ hz: selHz })) : vals;
+    Object.assign(shown, v);
+    document.querySelectorAll('#m1 path.rgn').forEach(p => p.setAttribute('fill', SHADE[level(shown[p.dataset.code], br)]));
+    document.querySelectorAll('.hzbtns button').forEach(b => b.setAttribute('aria-pressed', b.dataset.hz === selHz));
+    document.getElementById('leadHz').innerHTML = selHz ? `<b>${esc(selHz)}</b> ` : '기후 재해 ';
+  };
+  document.querySelectorAll('.hzbtns button').forEach(b => b.onclick = () => {
+    selHz = b.dataset.hz === selHz ? '' : b.dataset.hz;
+    history.replaceState(null, '', link('/', { hz: selHz }));   // 새로고침·공유해도 유지(다시 그리지 않아 확대 상태도 유지)
+    document.querySelectorAll('#mw .pop').forEach(p => p.remove());
+    paint();
+  });
+  wireMap(document.getElementById('mw'), shown, { hz: () => selHz }); wireSearch();
+  if (selHz) paint();
   document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => {
     document.querySelectorAll('[data-tab]').forEach(x => x.setAttribute('aria-selected', x === b));
     document.querySelectorAll('#side > .card').forEach((c, i) => c.classList.toggle('show', i === +b.dataset.tab)); });
