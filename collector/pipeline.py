@@ -58,6 +58,15 @@ def _event_date(raw: str | None, published: date) -> str:
     return d.isoformat()
 
 
+def _named(name: str, text: str) -> bool:
+    """원문에 그 시군구 이름이 있나. '강화군'은 '강화'로도 인정한다(규칙에서는 '단속 강화'와 겹쳐 짧은 이름을 안 쓰지만,
+    LLM이 문맥으로 강화군이라고 고른 경우에는 원문에 '강화'가 지명 꼴로 있으면 받아들인다). '남원읍'처럼 뒤에 읍·면이 붙으면 다른 시군의 읍면이라 세지 않는다."""
+    if name in text:
+        return True
+    stem = name[:-1]
+    return name[-1] in '시군' and len(stem) >= 2 and re.search(rf'(?<![가-힣]){re.escape(stem)}(?![읍면])', text) is not None
+
+
 def classify(item: dict, gaz: Gazetteer, client=None, strict: bool = False,
              model: str = llm_judge.DEFAULT_MODEL) -> Judgment:
     """item: 네이버 뉴스 검색 API의 항목 하나(title, description, pubDate, originallink, link).
@@ -93,7 +102,7 @@ def classify(item: dict, gaz: Gazetteer, client=None, strict: bool = False,
         for r in lj.regions:
             if r.get('sigungu'):
                 code = gaz.resolve(r.get('sido'), r['sigungu'])
-                if code and (code in rr.region_codes or gaz.regions[code].name in text):
+                if code and (code in rr.region_codes or _named(gaz.regions[code].name, text)):
                     if code not in codes:
                         codes.append(code)
                 else:

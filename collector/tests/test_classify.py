@@ -165,6 +165,14 @@ def test_llm_region_from_town_name_is_dropped(gaz):
     assert names(gaz, j.region_codes) == ['제주특별자치도 서귀포시']
 
 
+def test_llm_region_from_stopped_stem(gaz):
+    # '강화'는 '단속 강화'와 겹쳐 규칙은 못 찾지만, LLM이 강화군이라고 고르면 원문의 '강화'로 인정한다.
+    item = dict(ITEM, title='강화에 200㎜ 물폭탄…인천 밤새 비상', description='인천 강화에 밤사이 200㎜ 넘는 비가 내려 도로가 침수됐다.')
+    j = classify(item, gaz, client=FakeClient(llm_payload(regions=[{'sido': '인천광역시', 'sigungu': '강화군'}])))
+    assert names(gaz, j.region_codes) == ['인천광역시 강화군']
+    assert gaz.find('강화도 해안도로 침수').codes == ['23510']
+
+
 def test_llm_hazard_must_appear_in_text(gaz):
     item = dict(ITEM, title='서귀포 우박에 차량 2대 도랑에 빠져', description='제주 서귀포시 남원읍 감귤 농가와 차량이 우박 피해를 입었다.')
     j = classify(item, gaz, client=FakeClient(llm_payload(hazard_types=['한파', '우박'],
