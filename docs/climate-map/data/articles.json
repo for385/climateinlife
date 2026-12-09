@@ -100008,5 +100008,6658 @@
   "method": "llm",
   "query": "안동시 산불",
   "backfill": true
+ },
+ {
+  "id": "9e3ba76ae378f108",
+  "title": "대구·경북 100㎜ 넘는 ‘극한 호우’… 주택 침수·고립 속출",
+  "link": "https://biz.chosun.com/topics/topics_social/2026/07/18/7EON3UPDJVHOBJIBXTG72OOLRA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+  "press": "조선일보",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T01:28:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37050"
+  ],
+  "sidos": [
+   "22"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "주택 침수로 일가족 4명이 고립돼 구조됨",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "16e6daab451780d4",
+  "title": "구미 고아읍 괴평리 주택 폭우로 침수…60대 여성 고립됐다가 구조",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6231469",
+  "press": "뉴스1",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T01:35:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "37050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 주택 침수, 일가족 고립 후 구조됨",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "ebd817faf2dd0d18",
+  "title": "대구·경북 밤사이 100㎜ 물폭탄…침수·도로 장애 속출",
+  "link": "https://www.newsis.com/view/NISX20260718_0003713531",
+  "press": "뉴시스",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T08:59:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37050"
+  ],
+  "sidos": [
+   "22"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수와 도로 장애가 잇따르고 일가족 고립됨",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a9cf8eefe499c09e",
+  "title": "대구·경북 덮친 100㎜ 넘는 물폭탄…침수·정전·고립 잇따라(종합)",
+  "link": "https://www.newsis.com/view/NISX20260718_0003713546",
+  "press": "뉴시스",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T09:18:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37050",
+   "37080"
+  ],
+  "sidos": [
+   "22"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주택과 도로 침수, 정전 및 일가족 고립 발생",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "19cd9b739c88e4f6",
+  "title": "제헌절 폭우 쏟아졌는데 성덕댐은 가뭄…'주의' 단계 격상",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=713661",
+  "press": "hidomin.com",
+  "published": "2026-07-18",
+  "published_at": "2026-07-18T14:00:00+09:00",
+  "date": "2026-07-17",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 장애, 주택 피해, 낙석 등 97건 피해 접수됨",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "6cefc437bdaaccec",
+  "title": "경북북부 극한 호우에 366명 대피…주택 24채 침수·도로 유실(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260719005251053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T08:16:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37050",
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "주택 24채 침수와 도로 유실, 주민 고립 및 대피 발생",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "39a47b5df7e7ad2c",
+  "title": "안동·의성 등 경북북부 극한 호우...366명 대피·주택 24채 침수",
+  "link": "https://www.ikbc.co.kr/article/view/kbc202607190006",
+  "press": "ikbc.co.kr",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T08:42:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37040",
+   "37520",
+   "37050",
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "주택 24채 침수, 366명 대피하고 고립 주민 1명 구조됨",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7a7e6a2bf5246155",
+  "title": "폭우 덮친 경북 북부…366명 긴급 대피·산불 이재민 임시주택 침수",
+  "link": "https://www.seoul.co.kr/news/society/2026/07/19/20260719500010?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T08:45:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37050",
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 주민 대피와 침수 주택 고립 구조가 이어짐",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "5a749700a2784ea2",
+  "title": "경북 안동∙의성 하천 범람하고 도로 유실…주민 366명 긴급 대피",
+  "link": "https://www.segye.com/newsView/20260719505146?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T09:51:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37520",
+   "37040",
+   "37050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "하천 범람과 도로 유실로 주민 366명이 긴급 대피함",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "1ea4c064e607f103",
+  "title": "폭우에 경북 곳곳 피해 확산…도로 유실·침수 잇따라",
+  "link": "https://www.pressian.com/pages/articles/2026071913574713211?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T15:00:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "37050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 주택 침수와 도로 유실이 잇따라 주민 구조 및 사전대피 진행됨",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "c3c2e8723b818de5",
+  "title": "강명구 의원, 거제 수해복구 현장 방문…“주민 일상 회복까지 지원”",
+  "link": "http://www.breaknews.com/1232844",
+  "press": "breaknews.com",
+  "published": "2026-08-31",
+  "published_at": "2026-08-31T15:42:00+09:00",
+  "date": "2026-08-30",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 복구 현장 지원 활동 진행 중",
+  "method": "llm",
+  "query": "구미시 호우",
+  "backfill": true
+ },
+ {
+  "id": "72c5bc1d5d492d8f",
+  "title": "폭설에 강풍까지…간판 추락에 1명 사망",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000509313",
+  "press": "채널A",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T18:41:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "강풍에 간판이 떨어져 1명 사망함, 승용차도 파손됨",
+  "method": "llm",
+  "query": "구미시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "f4aa8764509ca3bb",
+  "title": "구미 섬유공장서 철골 구조물 철거하던 60대 감전돼 숨져",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6162483",
+  "press": "뉴스1",
+  "published": "2026-05-11",
+  "published_at": "2026-05-11T10:46:00+09:00",
+  "date": "2026-05-11",
+  "codes": [
+   "37050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 철골 구조물이 흔들려 작업자가 감전돼 숨짐",
+  "method": "llm",
+  "query": "구미시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "5eabdf4c9a12883e",
+  "title": "\"아이 살리고 아빠는 못 나왔다\"…계곡서 아이 구하려던 아빠 등 하루 새...",
+  "link": "https://www.fnnews.com/news/202609060840275167",
+  "press": "파이낸셜뉴스",
+  "published": "2026-09-06",
+  "published_at": "2026-09-06T09:01:00+09:00",
+  "date": "2026-09-06",
+  "codes": [
+   "37050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍과 높은 너울성 파도 속 인명 사고가 잇따라 발생함",
+  "method": "llm",
+  "query": "구미시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "7efb2a711a0b8bb9",
+  "title": "경북권 온열질환자·가축피해 크게 감소…폭염피해 대응 '총력'",
+  "link": "https://www.newspim.com/news/view/20260802000093",
+  "press": "뉴스핌",
+  "published": "2026-08-02",
+  "published_at": "2026-08-02T14:53:00+09:00",
+  "date": "2026-08-02",
+  "codes": [
+   "37010",
+   "37050",
+   "37040",
+   "37030",
+   "37020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "경북 주요 시에서 온열질환자 발생, 폭염중대경보 발령 지역에 집중됨",
+  "method": "llm",
+  "query": "구미시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "696717f831cfec99",
+  "title": "경북 북부 기록적 폭우…산불 이재민 임시주택까지 덮쳤다",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4078565",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T08:52:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37040",
+   "37050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 이재민 임시주택이 침수되고 캠핑카 탑승자 2명이 구조됨",
+  "method": "llm",
+  "query": "구미시 산불",
+  "backfill": true
+ },
+ {
+  "id": "4d2eeb2e1c273ffe",
+  "title": "집은 잠기고 도로는 사라졌다…폭우에 경북북부 366명 대피",
+  "link": "https://biz.heraldcorp.com/article/10812558?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T09:00:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37050",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 주택 침수와 주민 고립, 하천 범람이 발생함",
+  "method": "llm",
+  "query": "구미시 산불",
+  "backfill": true
+ },
+ {
+  "id": "72aae70592fdf40d",
+  "title": "경북 호우 피해 잇따라‥영주서 70대 남성 급류 휩쓸려 구조 작업 중",
+  "link": "https://imnews.imbc.com/news/2026/society/article/6836170_36918.html",
+  "press": "MBC",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T11:36:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천에 70대 남성이 휩쓸려 구조 작업 중임",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "816278594335f30e",
+  "title": "호우특보 영주 풍기읍 남원천서 70대男 실종…소방 수색(상보)",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6222839",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T11:38:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 하천에 빠진 70대 남성 실종, 수색 중임",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "496db5c8492f43b9",
+  "title": "[속보] 경북 영주서 70대 남성 하천변에 휩쓸려 실종",
+  "link": "http://www.inews24.com/view/1983989",
+  "press": "inews24.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T12:13:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천에 70대 남성이 휩쓸려 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "1f3069d7c4adedb9",
+  "title": "영주 80대 급류 휩쓸려 실종…당국 수색",
+  "link": "https://www.slist.kr/news/articleView.html?idxno=750683",
+  "press": "slist.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T13:04:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천에 80대 남성이 휩쓸려 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a4bf956ad7e91ca9",
+  "title": "강한 비에 전국 곳곳에서 피해 속출…경북 영주 70대 실종·주요 철도 운...",
+  "link": "https://www.etoday.co.kr/news/view/2602051",
+  "press": "etoday.co.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T13:26:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "하천 급류에 70대 실종, 주민 423명 대피, 시설 피해 215건 집계됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "1579037889fb7462",
+  "title": "영주서 급류 실종 1명…경북 곳곳 호우 피해 잇따라",
+  "link": "https://www.kbmaeil.com/article/20260709500387",
+  "press": "kbmaeil.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T13:32:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "남원천 급류에 80대 남성 실종되어 수색 중임",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a3e439b499b966ca",
+  "title": "[종합] 경북 북부권 집중호우로 비 피해 속출…영주서 70대 남성 급류에...",
+  "link": "https://www.idaegu.com/news/articleView.html?idxno=664216",
+  "press": "idaegu.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T13:40:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 영주에서 70대 남성이 급류에 휩쓸림",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "270eecb7162bb444",
+  "title": "경북 북부 기습 폭우에 사고·대피 잇따라… 영주서 70대 급류 실종·문...",
+  "link": "https://www.g-enews.com/view.php?ud=20260709125943703892f84f79c2_1",
+  "press": "g-enews.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T13:58:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060",
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 영강 상류 파크골프장 등 침수, 70대 급류 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "db62c29e0b47dc65",
+  "title": "영주 남원천 실종 70대 남성 수색범위 하류로 확대(종합2보)",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6223019",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T14:37:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 속 하천 실종자 수색 진행 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7d4b2ce14ffe7e90",
+  "title": "경북 북서부 집중호우…영강 홍수경보·산사태 특보 잇따라",
+  "link": "https://www.imaeil.com/page/view/2026070914383625335",
+  "press": "매일신문",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T14:39:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산책 중 급류에 휩쓸린 70대 남성 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a27f7480b83932a9",
+  "title": "경북 북부권 집중호우로 비 피해 잇따라… 영주서 70대 남성 급류에 휩...",
+  "link": "https://www.segye.com/newsView/20260709516423?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T14:52:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성이 급류에 휩쓸리는 등 비 피해가 잇따름",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "854ffb50a3d9feed",
+  "title": "전국 집중호우로 피해 속출 … 80대 남성 급류에 휩쓸려",
+  "link": "https://www.newdaily.co.kr/site/data/html/2026/07/09/2026070900238.html",
+  "press": "newdaily.co.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T15:54:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 급류 휩쓸린 80대 남성 실종, 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "4967fac18e7ec1f0",
+  "title": "경북 북부 집중호우 피해 잇따라…영주 70대 하천 급류 실종·문경 186㎜...",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=712627",
+  "press": "hidomin.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T16:14:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060",
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "하천 급류에 70대 남성 실종, 경북 북부 침수·유실 피해 잇따름",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "3d8a46aa6bee8c1a",
+  "title": "전국 곳곳 '물폭탄'…하천 범람하고 급류 휩쓸려 1명 실종(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260709041051064?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T16:31:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 하천이 불어 급류에 휩쓸린 70대 남성이 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7343449b48405ba2",
+  "title": "경북 북부 집중호우…1명 실종·농경지 침수 잇따라",
+  "link": "https://www.kbmaeil.com/article/20260709500765",
+  "press": "kbmaeil.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:08:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "70대 남성 1명 급류 실종, 농경지와 파크골프장 침수됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "d6a8250321d076e3",
+  "title": "경북 최대 180mm 폭우…실종·낙석·침수 피해 잇따라",
+  "link": "https://www.nocutnews.co.kr/news/6545923?utm_source=naver&utm_medium=article&utm_campaign=20260709050823",
+  "press": "노컷뉴스",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:09:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 실종, 낙석, 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a37d863422df3643",
+  "title": "경북 호우특보 해제…영주서 70대 급류 휩쓸려",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8606633&ref=A",
+  "press": "KBS",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:09:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천에서 70대 남성 급류 실종, 소방 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "815e57ed0ba21e5f",
+  "title": "경북 덮친 물폭탄… 70대 남성 급류 휩쓸려 실종",
+  "link": "https://www.bntnews.co.kr/article/view/bnt202607090225",
+  "press": "bntnews.co.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:10:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 하천 급류에 휩쓸린 70대 남성 실종, 주민 대피 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b27fd6ec0007a5fb",
+  "title": "경북 북부 집중호우로 1명 실종, 주민 대피",
+  "link": "https://www.tbc.co.kr/news/view?pno=20260709155957AE02168&id=208245",
+  "press": "tbc.co.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:32:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 급류에 휩쓸린 70대 남성 실종, 주민 대피함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "36fd65c777a29614",
+  "title": "영주 남원천 70대 실종…드론 이용 자정까지 수색(종합3보)",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6223486",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:39:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천에 빠진 70대 남성 실종, 수색 진행 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "0a6f3d3f0b46d66a",
+  "title": "소방청 \"호우 대응태세 강화…실종자 수색 총력\"",
+  "link": "https://www.newsis.com/view/NISX20260709_0003703259",
+  "press": "뉴시스",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:45:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "급류 휩쓸림으로 실종자가 생겨 수색이 진행 중임",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "62084e2411f6475b",
+  "title": "소방청, 집중호우 비상대응 강화…산사태·매몰 등 2차 피해 대비",
+  "link": "https://www.news1.kr/local/moi/6223479",
+  "press": "뉴스1",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T18:00:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "영주 수난사고로 실종자 수색이 진행 중임",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "fc38a8f09c6a7883",
+  "title": "경북 영주서 70대 급류 휩쓸려…폭우에 피해 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8606668&ref=A",
+  "press": "KBS",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T18:02:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 급류에 휩쓸려 70대가 숨지는 등 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "71e804dbccfdc5cd",
+  "title": "\"적외선 드론·구조견 총동원\"…영주 남원천 실종 70대 '야간 수색' 지속...",
+  "link": "https://www.kyeonggi.com/article/20260709580508",
+  "press": "kyeonggi.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T18:23:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천 급류에 70대 남성 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "955560aa42f9e330",
+  "title": "경북 영주서 70대 급류 휩쓸려…폭우에 피해 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8606706&ref=A",
+  "press": "KBS",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T19:00:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 불어난 급류에 70대가 휩쓸림",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "d62b546c69c6d623",
+  "title": "서울 첫 호우경보‥비구름 또 온다 \"오늘 밤 고비\"",
+  "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6836314_37004.html",
+  "press": "MBC",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T19:54:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "전국 시설 피해 256건 발생, 662명 일시 대피, 영주서 실종자 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2cca433664553610",
+  "title": "전국 장맛비로 662명 대피...시설피해 256건",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607092009460274",
+  "press": "YTN",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T20:09:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "급류 실종자 수색 중이고 전국 시설피해와 대피가 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "08564b912d21a996",
+  "title": "산책 중 급류 휩쓸린 70대 실종…빗길 교통사고 잇따라",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008650455&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T20:17:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 급류에 휩쓸린 70대 남성 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2a73050ce1d96801",
+  "title": "전국 호우 피해 256건…실종자 수색 계속",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260709204340CYZ",
+  "press": "연합뉴스TV",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T20:44:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 시설 피해 256건 집계, 급류 실종자 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "45eb0d4d46b5b7c6",
+  "title": "경북 영주서 70대 급류 휩쓸려…폭우에 피해 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8606943&ref=A",
+  "press": "KBS",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T21:38:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 불어난 급류에 70대 주민이 휩쓸림",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "0e0d9f14833653df",
+  "title": "경북 북부 물폭탄, 인명·침수 피해 잇따라",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=553512",
+  "press": "대구신문",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T21:44:00+09:00",
+  "date": "2026-07-09",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 70대 실종, 농경지 침수와 낙석 피해 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "01d2397d96174aef",
+  "title": "\"급류 휩쓸려\" 70대 남성 실종...집중호우에 662명 대피, 시설 피해 256건",
+  "link": "https://www.mt.co.kr/society/2026/07/09/2026070920534595410",
+  "press": "mt.co.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T21:50:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 하천 급류에 70대 남성 실종되고 대피 및 시설 피해 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "fc64d449d4774a71",
+  "title": "충청권 200㎜ 넘는 폭우 시설 피해 256건… 수도권도 비상",
+  "link": "https://www.g-enews.com/view.php?ud=202607092200137483e207547429_1",
+  "press": "g-enews.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T22:04:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [
+   "33",
+   "34"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수와 시설물 피해가 잇따르고 급류 실종 신고가 접수됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "23f75d68d6fb62b7",
+  "title": "전국 장맛비로 662명 임시대피...1명 실종",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607092207153176",
+  "press": "YTN",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T22:07:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "장맛비로 하천 급류에 휩쓸려 70대 남성 실종, 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "64c2032471a54333",
+  "title": "경북 북부 ‘물 폭탄’…70대 실종",
+  "link": "https://www.tbc.co.kr/news/view?pno=20260709164628AE02176&id=208249",
+  "press": "tbc.co.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T23:00:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 급류에 휩쓸린 70대 남성 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "3b9dc6eee68b7f3b",
+  "title": "장맛비 피해 잇따라...1명 실종·6백여 명 대피",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607092357302667",
+  "press": "YTN",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T23:57:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "급류에 휩쓸린 70대 남성 실종, 수색 진행 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2e97b1fa1c61479b",
+  "title": "중부 폭우에 침수·통제 속출…영주서 80대 급류 실종",
+  "link": "https://www.sedaily.com/article/20066041?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T00:02:00+09:00",
+  "date": "2026-07-10",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수와 시설물 피해가 잇따르고 영주에서 80대 급류 실종 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "41cc6e6e2912be42",
+  "title": "장맛비 피해 잇따라...1명 실종·7백여 명 일시 대피",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607100357594837",
+  "press": "YTN",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T03:57:00+09:00",
+  "date": "2026-07-10",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 753명 일시 대피, 1명 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "aa9f6430f31edcd5",
+  "title": "호우로 1명 실종·7백여 명 대피...시설피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607100708257665",
+  "press": "YTN",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T07:08:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 1명 실종, 758명 대피 및 시설 피해 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b401d8123455f4b6",
+  "title": "집중호우 피해 속출...실종 1명·시설피해 453건",
+  "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5205019",
+  "press": "매일경제",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T08:17:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 실종 1명과 시설 피해 453건 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "16b89a29a58e7b51",
+  "title": "이틀간 집중호우로 실종 1명·시설피해 453건…오전에 대부부 비 그쳐",
+  "link": "http://www.tjb.co.kr/sub0301/bodo/view/id/100745",
+  "press": "tjb.co.kr",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T08:32:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 실종 1명과 시설 피해 453건 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "621e5e5ad7e7892b",
+  "title": "이틀간 집중호우로 실종 1명·시설피해 453건",
+  "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5039478",
+  "press": "shinailbo.co.kr",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T08:36:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 실종 1명, 시설피해 453건 집계됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7c68efa0f328d610",
+  "title": "영주 남원천서 실종된 80대男, 수색 이틀째…\"낙동강 합류하는 지점까지...",
+  "link": "https://www.dailian.co.kr/news/view/1665562/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T08:46:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 하천에 빠진 80대 실종, 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e4cb33b085606265",
+  "title": "'집중호우' 영주 남원천서 70대 남성 급류 휩쓸려 실종",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3631923",
+  "press": "gukjenews.com",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T08:46:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천에 70대 남성이 휩쓸려 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "c9200d38d7f59eab",
+  "title": "집중호우에 758명 일시 대피...1명 실종",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607100850439098",
+  "press": "YTN",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T08:50:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 급류 휩쓸림 실종, 전국 750여 명 임시 대피",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2781a73730f74a80",
+  "title": "이틀간 중부지방 집중호우로 실종 1명…시설피해 400여건",
+  "link": "https://www.kado.net/news/articleView.html?idxno=2060587",
+  "press": "강원도민일보",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T08:53:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 실종 1명 발생, 시설 피해 400여 건 집계됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "3254facfe50098cf",
+  "title": "영주서 불어난 하천 휩쓸린 70대...이틀째 수색 작업",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607100930121200",
+  "press": "YTN",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T09:30:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천에 70대 남성 실종됨, 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "487af37b2b64cc2f",
+  "title": "호우로 1명 실종· 대피 758명...시설 피해 453건",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607100938596200",
+  "press": "YTN",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T09:38:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 70대 남성 실종되고 시설 453건 피해 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "1fd90d11be0bdbaa",
+  "title": "이틀간 물폭탄에 실종 1명·시설피해 453건…주말엔 37도 '찜통더위'",
+  "link": "http://weekly.chosun.com/news/articleView.html?idxno=53323",
+  "press": "조선일보",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T09:45:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 실종 1명, 공공·사유시설 453건 피해 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "342e5a1a22117d66",
+  "title": "폭우 지나간 자리 피해 속출…1명 실종·750여명 대피",
+  "link": "http://www.newskr.kr/news/articleView.html?idxno=105066",
+  "press": "newskr.kr",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T09:54:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 실종 1명과 시설 피해 453건 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e1aa644a0c51f403",
+  "title": "영주 남원천 실종 70대 수색 이틀째 …불어난 유속에 난항",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4078001",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T10:28:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "급류에 휩쓸린 70대 실종자 수색 이틀째 진행 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b350a6db63970223",
+  "title": "중대본 1단계 해제‥이틀간 집중호우로 실종 1명·시설피해 453건",
+  "link": "https://imnews.imbc.com/news/2026/society/article/6836466_36918.html",
+  "press": "MBC",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T10:47:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 실종 1명 발생, 시설 피해 453건 잠정 집계됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7e2b365ee63ea8f0",
+  "title": "실종 1명·시설 피해 453건…이재민도 700명",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260710114034wbE",
+  "press": "연합뉴스TV",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T11:41:00+09:00",
+  "date": "2026-07-10",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "급류 실종 1명, 시설 피해 453건, 이재민 700명 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e6f9dab0dc2981fb",
+  "title": "실종 1명·시설 피해 453건‥임진강 수위 상승 대피령",
+  "link": "https://imnews.imbc.com/replay/2026/nw1200/article/6836491_36967.html",
+  "press": "MBC",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T12:11:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "34010",
+   "37060"
+  ],
+  "sidos": [
+   "29"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 실종 1명과 시설 피해 453건 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "cdb6b475ab9963e7",
+  "title": "중부권, 2차 폭우대책 '비상'",
+  "link": "https://www.naeil.com/news/read/594942?ref=naver",
+  "press": "naeil.com",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T13:08:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "31550",
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "남원천 급류에 휩쓸려 70대 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "6eb5cea012b01fa9",
+  "title": "집중호우에 7백여 명 일시 대피…1명 실종",
+  "link": "https://science.ytn.co.kr/program/view.php?mcd=0082&hcd=&key=202607101101246992",
+  "press": "YTN",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T13:22:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 758명 임시 대피, 급류 실종자 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "fa990e2d55e5ce07",
+  "title": "1명 실종·450여 건 피해‥폭염·열대야 시작",
+  "link": "https://imnews.imbc.com/replay/2026/nw1400/article/6836513_36974.html",
+  "press": "MBC",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T14:02:00+09:00",
+  "date": "2026-07-10",
+  "codes": [
+   "34010",
+   "37060"
+  ],
+  "sidos": [
+   "29"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한 호우로 70대 남성 실종되고 전국 450여 건 피해 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "3a32ee76bfa0cf74",
+  "title": "이틀간 충청 중심 물폭탄… 1명 실종·758명 대피·시설 피해 453건",
+  "link": "https://www.hankookilbo.com/news/article/A2026071012480004201?did=NA",
+  "press": "한국일보",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T15:03:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성 실종, 전국 758명 대피 및 시설 피해 453건 발생함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "14bfd5e12e326990",
+  "title": "이틀간 실종 1명·시설피해 453건…장마는 소강, '열돔 폭염' 기승",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5205184",
+  "press": "MBN",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T19:23:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "34010",
+   "37060"
+  ],
+  "sidos": [
+   "29"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한 호우로 실종 1명, 시설 피해 453건, 주민 758명 대피함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "15fff6fab5ebae4c",
+  "title": "영주서 불어난 하천에 휩쓸린 70대...사흘째 수색",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607111043438964",
+  "press": "YTN",
+  "published": "2026-07-11",
+  "published_at": "2026-07-11T10:43:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천에 휩쓸려 70대 남성 실종됨, 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "296ba15ff7100fee",
+  "title": "폭우 속 하천 급류에 휩쓸린 70대 어디에…영주 남원천 수색 사흘째",
+  "link": "https://www.kyeonggi.com/article/20260711580047",
+  "press": "kyeonggi.com",
+  "published": "2026-07-11",
+  "published_at": "2026-07-11T10:58:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 불어난 하천 급류에 70대 남성 휩쓸려 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "dc98bf02635dcdf5",
+  "title": "경북 영주서 급류 휩쓸린 70대 수색 사흘째…374명 투입",
+  "link": "https://www.yna.co.kr/view/AKR20260711026100053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-11",
+  "published_at": "2026-07-11T11:24:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 속 급류에 휩쓸린 70대 남성 실종, 사흘째 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e24515c9a3bee777",
+  "title": "영주 풍기 남원천 실종자 수색 사흘째…첨단 장비 총동원에도 '난항'",
+  "link": "https://news.tf.co.kr/read/national/2342247.htm",
+  "press": "tf.co.kr",
+  "published": "2026-07-11",
+  "published_at": "2026-07-11T11:24:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천에서 실종자 수색이 사흘째 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "13a083151e6ef82c",
+  "title": "경북 영주서 70대 남성 급류에 실종…374명 투입해 사흘째 수색",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/07/11/2026071190022.html",
+  "press": "TV조선",
+  "published": "2026-07-11",
+  "published_at": "2026-07-11T12:09:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 속 급류에 휩쓸려 70대 남성 실종됨, 사흘째 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2ebeebf3e7b86ed7",
+  "title": "경북 영주 급류 실종 70대 수색 사흘째…인력 374명 투입",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=553530",
+  "press": "대구신문",
+  "published": "2026-07-11",
+  "published_at": "2026-07-11T13:12:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 급류에 휩쓸린 70대 실종, 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "419e5fab982c8f5b",
+  "title": "경북 영주서 급류 휩쓸린 70대 수색 사흘째",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8608268&ref=A",
+  "press": "KBS",
+  "published": "2026-07-11",
+  "published_at": "2026-07-11T15:23:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천 급류에 휩쓸려 70대 남성 실종됨, 수색 진행 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "304e884d36fe02c3",
+  "title": "경북 영주서 급류 실종 70대 수색 사흘째…374명 투입",
+  "link": "https://www.sedaily.com/article/20066542?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-07-11",
+  "published_at": "2026-07-11T15:42:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천 급류에 70대 실종, 사흘째 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "189c63c991f4288d",
+  "title": "경북 영주서 폭우로 실종된 70대...수색 나흘째",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607120933021152",
+  "press": "YTN",
+  "published": "2026-07-12",
+  "published_at": "2026-07-12T09:33:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천물에 휩쓸려 70대 남성 실종, 수색 중임",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "9791a63069a3e496",
+  "title": "영주 급류 실종자 수색 나흘째…예천·상주까지 수색 확대",
+  "link": "https://www.yna.co.kr/view/AKR20260712019200053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-12",
+  "published_at": "2026-07-12T10:32:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 속 급류에 휩쓸린 70대 남성 실종, 나흘째 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "eaef220441fe3f36",
+  "title": "경북 영주 급류 실종자 수색 나흘째…수색범위 예천·상주로 확대",
+  "link": "https://www.seoul.co.kr/news/society/accident/2026/07/12/20260712500023?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-12",
+  "published_at": "2026-07-12T10:48:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 속 급류에 휩쓸려 70대 남성 실종, 수색 진행 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "f663cc0ba863bc84",
+  "title": "영주 남원천 실종 70대 수색 나흘째…예천·상주까지 범위 확대",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=712818",
+  "press": "hidomin.com",
+  "published": "2026-07-12",
+  "published_at": "2026-07-12T10:58:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 급류에 휩쓸려 70대 남성 실종, 합동 수색 진행 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "76de4eaac6fd063e",
+  "title": "'영주 남원천 실종' 70대 남성 수색, 나흘째 이어져",
+  "link": "https://www.tbc.co.kr/news/view?pno=20260712094614AE02265&id=208334",
+  "press": "tbc.co.kr",
+  "published": "2026-07-12",
+  "published_at": "2026-07-12T11:20:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 때 하천에 휩쓸려 70대 남성이 실종되어 수색이 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "1e24dac1d1d6a663",
+  "title": "영주 남원천 급류 실종 사고…호우 시 하천 접근 통제 강화해야",
+  "link": "https://idsn.co.kr/news/view/1065586945866295",
+  "press": "idsn.co.kr",
+  "published": "2026-07-12",
+  "published_at": "2026-07-12T13:24:00+09:00",
+  "date": "2026-07-12",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천 급류에 70대 남성 실종됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "bb39a039cc162abb",
+  "title": "영주 남원천 실종 70대 어디에…예천·상주까지 범위 넓혀",
+  "link": "https://www.joongang.co.kr/article/25444376",
+  "press": "중앙일보",
+  "published": "2026-07-12",
+  "published_at": "2026-07-12T13:34:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 속 급류에 휩쓸린 70대 남성 실종되어 수색 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "da242f87df603aa8",
+  "title": "영주 호우 실종자 수색 예천, 상주로 확대",
+  "link": "http://andongmbc.co.kr/adboard/NewsView83603",
+  "press": "andongmbc.co.kr",
+  "published": "2026-07-13",
+  "published_at": "2026-07-13T09:04:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060",
+   "37600"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 급류에 휩쓸린 70대 남성 실종, 하류까지 수색 확대됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "15fba0a6796d1266",
+  "title": "영주 급류 실종자 닷새째 수색.. 항공·수중 수색 계속",
+  "link": "http://andongmbc.co.kr/adboard/NewsView83615",
+  "press": "andongmbc.co.kr",
+  "published": "2026-07-13",
+  "published_at": "2026-07-13T21:26:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 급류에 휩쓸린 70대 실종자 수색 계속 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "13cdfe694d9b5949",
+  "title": "실종자 수색 현장에 이어진 ‘온정’…영주 기업들 생수·간식 지원",
+  "link": "https://www.kukinews.com/article/view/kuk202607140029",
+  "press": "kukinews.com",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T09:48:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성 실종되어 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "15c44289737536bb",
+  "title": "폭우 속 희망 전한 영주 기업들…실종자 수색 현장에 따뜻한 응원",
+  "link": "https://www.imaeil.com/page/view/2026071409521421989",
+  "press": "매일신문",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T10:23:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성 실종됨, 수색 6일째 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a753ff7f932d968d",
+  "title": "영주지역 기업들, 폭우 실종자 수색 현장에 온정 전달",
+  "link": "http://www.newsprime.co.kr/news/article.html?no=740204",
+  "press": "newsprime.co.kr",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T11:08:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성 실종, 연일 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "5a0ce612f071b698",
+  "title": "영주 기업들, 풍기 남원천 실종자 수색 현장에 생수·간식 지원",
+  "link": "https://www.hankookilbo.com/news/article/A2026071410070005107?did=NA",
+  "press": "한국일보",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T11:21:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성 실종, 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "70c868c95a2b94d2",
+  "title": "[경북 브리핑 모음(7월 14일)] 경북도-한국도로학회, 도로교통 안전·기...",
+  "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202607140853129990026",
+  "press": "dnews.co.kr",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T11:22:00+09:00",
+  "date": "2026-07-14",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성 실종, 수색 진행 중",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a8d9aab86384542a",
+  "title": "영주 기업들, 실종자 수색현장에 생수·간식 지원",
+  "link": "https://www.kbsm.net/news/view.php?idx=526713",
+  "press": "kbsm.net",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T12:48:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 실종, 수색 계속 중이며 기업들이 현장 지원함",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e9f4683cb10821af",
+  "title": "영주시 기업들, 폭우 실종자 수색 현장에 온정 이어져...",
+  "link": "https://www.eroun.net/news/articleView.html?idxno=85422",
+  "press": "eroun.net",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T17:38:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성 실종되어 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "08de806eccd944f0",
+  "title": "영주 폭우 실종자 수색 엿새째…지역 기업들도 힘 보탰다",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4078371",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T20:32:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 70대 남성이 실종되어 수색이 이어지고 있음",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2f3952eed9693699",
+  "title": "영주 남원천 실종자 수색 엿새째",
+  "link": "http://andongmbc.co.kr/adboard/NewsView83648",
+  "press": "andongmbc.co.kr",
+  "published": "2026-07-14",
+  "published_at": "2026-07-14T21:24:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 급류에 휩쓸려 70대 남성 실종, 수색 이어짐",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "828f701ee69e7cca",
+  "title": "'집중호우 실종' 70대, 일주일 만에 숨진 채 발견",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607161251326214",
+  "press": "YTN",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T12:51:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천에 휩쓸려 실종된 70대 남성이 숨진 채 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "cd526bd8d0b92486",
+  "title": "영주 급류 실종 70대 추정 시신 발견…수색 8일 만에 종료(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260716099951053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T13:04:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸린 실종자 추정 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "6b596fb457b9d787",
+  "title": "영주 남원천서 실종된 70대…8일 만에 심정지 상태로 발견",
+  "link": "https://www.kyeonggi.com/article/20260716580188",
+  "press": "kyeonggi.com",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T13:06:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천 급류에 휩쓸린 70대 남성 실종 후 심정지 상태로 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "f196922f629adea8",
+  "title": "경북 영주 급류 실종 70대 추정 시신 발견…수색 8일만",
+  "link": "https://www.seoul.co.kr/news/society/accident/2026/07/16/20260716500087?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T13:31:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "불어난 강물에 휩쓸려 70대 실종 후 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "20725d931b9ca9ff",
+  "title": "경북 영주 급류 실종 70대, 사고 8일 만에 숨진 채 발견",
+  "link": "https://www.hankookilbo.com/news/article/A2026071611530001353?did=NA",
+  "press": "한국일보",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T13:46:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 때 급류에 휩쓸린 70대 실종자 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e1be19db14933849",
+  "title": "영주서 급류에 휩쓸린 70대 추정 시신 발견···수색 8일 만",
+  "link": "https://www.khan.co.kr/article/202607161406001",
+  "press": "경향신문",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T14:06:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸린 70대 남성 실종 후 추정 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b6895fc5cadcc597",
+  "title": "수색 8일 만에… 경북 영주서 급류에 실종된 70대 추정 시신 발견",
+  "link": "https://biz.chosun.com/topics/topics_social/2026/07/16/VQDAC5JQFNBFDNLWVK7XIM3ILI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+  "press": "조선일보",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T14:09:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 강물에 휩쓸려 실종된 70대 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "419cb0798e56a7fc",
+  "title": "영주서 급류 휩쓸려 실종됐던 70대 추정 시신 발견",
+  "link": "https://www.dailian.co.kr/news/view/1667941/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T14:26:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 급류에 휩쓸려 70대 실종 후 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "a1f9ec07b46a355d",
+  "title": "영주 남원천 실종 70대 추정 시신 발견…실종 8일 만",
+  "link": "https://www.ppss.kr/news/articleView.html?idxno=302384",
+  "press": "ppss.kr",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T14:30:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천에 휩쓸린 70대 실종자 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e3e551f9ed7605bc",
+  "title": "영주 실종 70대 남성, 일주일 만에 숨진 채 발견",
+  "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=242632",
+  "press": "sisunnews.co.kr",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T14:40:00+09:00",
+  "date": "2026-07-16",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 실종됐던 70대 남성이 하천 인근에서 숨진 채 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "f139c1706a8ddd7b",
+  "title": "영주시 풍기 집중호우 70대 실종자, 사고 발생 7일 만에 숨진 채 발견",
+  "link": "https://www.eroun.net/news/articleView.html?idxno=85642",
+  "press": "eroun.net",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T14:42:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 때 실종된 70대 남성이 숨진 채 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7c9edbaf63e2e69f",
+  "title": "영주서 급류 휩쓸려 실종 70대 추정 시신 발견...수색 8일만",
+  "link": "https://www.newspim.com/news/view/20260716000841",
+  "press": "뉴스핌",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T14:53:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천 급류에 휩쓸려 70대 실종, 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "42a526bca30d2664",
+  "title": "급류에 실종된 70대 추정 시신, 수색 7일 만에 발견",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8612647&ref=A",
+  "press": "KBS",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T14:57:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸려 실종된 남성 시신이 수색 끝에 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7c2e6214b7ac223f",
+  "title": "영주서 급류에 휩쓸린 70대…수색 8일 만에 시신 발견",
+  "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5206338",
+  "press": "매일경제",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T15:01:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸린 70대 실종자 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "975ab1aac0d578cd",
+  "title": "[자막뉴스] \"산책 나왔다 발 헛디뎌\" 8일만에 발견…이번 주말에도 '물폭...",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008661062&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T15:26:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸린 70대 실종자 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "858908c4f060950a",
+  "title": "영주서 급류에 실종된 70대 추정 시신 8일 만에 발견",
+  "link": "https://www.kmib.co.kr/article/view.asp?arcid=0030120468&code=61121211&cp=nv",
+  "press": "국민일보",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T15:39:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸린 70대 남성 실종 후 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7312584e3a46eeba",
+  "title": "영주서 실종된 70대 남성, 8일 만에 숨진 채 발견",
+  "link": "https://www.nocutnews.co.kr/news/6549271?utm_source=naver&utm_medium=article&utm_campaign=20260716034148",
+  "press": "노컷뉴스",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T15:42:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천에 휩쓸렸다가 숨진 채 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "19473a18dea6ad55",
+  "title": "호우특보 때 영주서 실종된 70대 추정 주검 8일 만에 발견",
+  "link": "https://www.hani.co.kr/arti/area/yeongnam/1268564.html",
+  "press": "한겨레",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T15:56:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "급류에 휩쓸려 실종된 70대 주민 주검이 수색 끝에 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "75c952696b377986",
+  "title": "경북소방본부, 영주 급류 실종 70대 추정 시신 수색 8일만에 발견",
+  "link": "https://biz.heraldcorp.com/article/10811719?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T20:01:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 하천에 휩쓸려 실종된 사람의 시신 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "f11098f2f39161aa",
+  "title": "[속보]급류 휩쓸려 실종된 남성 추정 시신 발견…수색 8일 만에 종료",
+  "link": "https://www.munhwa.com/article/11603207?ref=naver",
+  "press": "문화일보",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T20:39:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸린 70대 남성 시신이 수색 끝에 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "3ee890bad2c5c81e",
+  "title": "'집중호우 실종' 70대, 일주일 만에 숨진 채 발견",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607162240259164",
+  "press": "YTN",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T22:40:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 하천에 휩쓸린 70대 남성이 숨진 채 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "44e997bf3147feb7",
+  "title": "[포인트뉴스] 친구 살해하고 거리 활보…24살 정재환 신상 공개 外",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260716231330TIZ",
+  "press": "연합뉴스TV",
+  "published": "2026-07-16",
+  "published_at": "2026-07-16T23:14:00+09:00",
+  "date": "2026-07-16",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 실종됐던 70대 남성 시신이 수색 8일 만에 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "bb6a51991ee83b58",
+  "title": "경북 영주 급류 실종 70대 추정 시신 발견",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260717092751E6w",
+  "press": "연합뉴스TV",
+  "published": "2026-07-17",
+  "published_at": "2026-07-17T09:28:00+09:00",
+  "date": "2026-07-16",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸려 실종된 70대 시신이 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7049c7637e8ca9cc",
+  "title": "영주 급류 실종 70대 추정 시신, 수색 8일 만에 발견",
+  "link": "https://dgmbc.com/NewsArticle/851487",
+  "press": "dgmbc.com",
+  "published": "2026-07-17",
+  "published_at": "2026-07-17T10:48:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 중 급류에 휩쓸린 70대 남성 시신이 수색 끝에 발견됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "11ba2cc980dd3ed1",
+  "title": "[여기는 안동] 의성군, 집중호우 중점 피해지역 특별 방역 외",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8624585&ref=A",
+  "press": "KBS",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T19:17:00+09:00",
+  "date": "2026-07-30",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 하천 범람 피해 발생, 피해 지역 특별 방역 실시",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "c81de424151e5eaa",
+  "title": "영주시 하망동 지역자율방재단, 호우 피해 복구",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=550951",
+  "press": "dkilbo.com",
+  "published": "2026-08-10",
+  "published_at": "2026-08-10T15:50:00+09:00",
+  "date": "2026-08-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수 피해를 입은 마을에서 긴급 복구 작업 진행됨",
+  "method": "llm",
+  "query": "영주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "f41b7b1566644d1e",
+  "title": "서산영덕고속도로 30여 대 추돌에 화물차 추락도...5명 숨져",
+  "link": "https://www.ytn.co.kr/_ln/0115_202601101151589774",
+  "press": "YTN",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T11:51:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37060",
+   "37600",
+   "37530",
+   "37540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 노면이 얼어붙어 고속도로 다중 추돌이 나 5명이 숨짐",
+  "method": "llm",
+  "query": "영주시 대설",
+  "backfill": true
+ },
+ {
+  "id": "bed4914ee5b67a99",
+  "title": "기후부, 서울 도림천 인근 침수주의보 발령…신대방역·보라매역 등 피...",
+  "link": "https://www.ngonews.kr/news/articleView.html?idxno=232547",
+  "press": "ngonews.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T14:00:00+09:00",
+  "date": "2026-07-09",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "도로 침수와 낙석, 주민 대피 등 호우 피해가 이어짐",
+  "method": "llm",
+  "query": "영주시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "f8d8cb7fa8a2e9d3",
+  "title": "[속보] '산책 나섰다가' 영주 남원천서 80대男, 불어난 하천에 빠져 실종",
+  "link": "https://www.dailian.co.kr/news/view/1665292/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T12:58:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "불어난 하천에 빠진 80대 남성 실종됨",
+  "method": "llm",
+  "query": "영주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "0fb1fd3b1b800d44",
+  "title": "전국 곳곳에 '물폭탄'... 폭우가 남긴 피해는 [영상]",
+  "link": "https://www.hankookilbo.com/news/article/A2026071016290002174?did=NA",
+  "press": "한국일보",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T17:51:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "70대 남성 급류 실종, 도로 침수와 수목 전도 발생함",
+  "method": "llm",
+  "query": "영주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "4c4a49d3026bf840",
+  "title": "李대통령, 전국 폭우 피해에 “가용 자원 총동원해 달라”",
+  "link": "https://www.donga.com/news/Politics/article/all/20260710/134277078/2",
+  "press": "동아일보",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T20:18:00+09:00",
+  "date": "2026-07-05",
+  "codes": [
+   "37060",
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "70대 남성 급류 실종, 하천 수위 상승으로 주민 대피 우려",
+  "method": "llm",
+  "query": "영주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "2ae75b1a72ce0db3",
+  "title": "김원태 경북경찰청장, 영주 남원천 실종자 수색 현장 긴급 점검…\"마지...",
+  "link": "https://news.tf.co.kr/read/national/2343844.htm",
+  "press": "tf.co.kr",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T17:24:00+09:00",
+  "date": "2026-07-15",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": null,
+  "method": "llm",
+  "query": "영주시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "61422153754b7f1f",
+  "title": "[종합] 영주 남원천서 70대 남성 실종 '수색 중'...세월교 124곳 통제",
+  "link": "https://www.newspim.com/news/view/20260709001338",
+  "press": "뉴스핌",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T19:56:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 남원천 급류에 70대 남성 실종, 세월교 124곳 통제됨",
+  "method": "llm",
+  "query": "영주시 산불",
+  "backfill": true
+ },
+ {
+  "id": "3480929884de998f",
+  "title": "[여기는 안동] 영주 수난 실종자 수색 일주일째 이어져 외",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8611710&ref=A",
+  "press": "KBS",
+  "published": "2026-07-15",
+  "published_at": "2026-07-15T19:23:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37060"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "급류에 휩쓸려 70대 남성 실종됨, 수색이 일주일째 이어짐",
+  "method": "llm",
+  "query": "영주시 산불",
+  "backfill": true
+ },
+ {
+  "id": "a6ac6d99e395da9b",
+  "title": "[패트롤] 안동시-영주시-예천군-의성군-봉화군-군위군-영양군",
+  "link": "https://www.ekn.kr/web/view.php?key=20260721022194281",
+  "press": "ekn.kr",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T14:26:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산불 이재민 임시주택이 침수되어 주민 6세대 7명이 임시 거처를 찾아야 함",
+  "method": "llm",
+  "query": "영주시 산불",
+  "backfill": true
+ },
+ {
+  "id": "d8b0ee8baae4dd8f",
+  "title": "맹추위 속 경북 곳곳 화재 잇따라",
+  "link": "http://www.hidomin.com/news/articleView.html?idxno=606137",
+  "press": "hidomin.com",
+  "published": "2026-01-22",
+  "published_at": "2026-01-22T18:54:00+09:00",
+  "date": "2026-01-22",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "주택 화재가 강풍을 타고 인근 야산으로 번져 재산피해 발생",
+  "method": "llm",
+  "query": "영천시 한파",
+  "backfill": true
+ },
+ {
+  "id": "3babe1befed638b3",
+  "title": "전국 연일 극한폭염…인명·가축 피해에 가뭄까지 확산",
+  "link": "https://www.yna.co.kr/view/AKR20260803120900054?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-08-03",
+  "published_at": "2026-08-03T16:23:00+09:00",
+  "date": "2026-08-03",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염으로 온열질환 인명 피해와 가축 피해 발생, 저수율 하락으로 가뭄 확산",
+  "method": "llm",
+  "query": "영천시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "016954a46db539b1",
+  "title": "[AI 사건 리포트] 인천 '무단 결근 중 흉기 피습' 경찰관",
+  "link": "https://www.newspim.com/news/view/20260115001105",
+  "press": "뉴스핌",
+  "published": "2026-01-15",
+  "published_at": "2026-01-15T17:14:00+09:00",
+  "date": "2026-01-15",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "주택 화재가 인근 야산으로 번져 산림 약 0.5ha 소실됨",
+  "method": "llm",
+  "query": "영천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "33425b1e6529b62d",
+  "title": "경북 영천서 성묘객 실화 추정 산불 발생…0.05㏊ 태워(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260912031451053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-09-12",
+  "published_at": "2026-09-12T15:07:00+09:00",
+  "date": "2026-09-12",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "성묘객 실화 추정 산불로 산림 약 0.05㏊ 소실됨",
+  "method": "llm",
+  "query": "영천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "c90d6f49aac16699",
+  "title": "(종합)영천 산불 1시간 만에 진화…벌초 나선 성묘객 실화 추정",
+  "link": "https://www.kbmaeil.com/article/20260912500091",
+  "press": "kbmaeil.com",
+  "published": "2026-09-12",
+  "published_at": "2026-09-12T15:18:00+09:00",
+  "date": "2026-09-12",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "벌초 성묘객 실화 추정 산불로 산림 약 0.05㏊ 소실됨",
+  "method": "llm",
+  "query": "영천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "344c1da642daa74c",
+  "title": "추석 앞두고 산불 비상…영천 야산서 불, 헬기 투입 진화",
+  "link": "https://www.hankyung.com/article/2026091202987",
+  "press": "한국경제",
+  "published": "2026-09-12",
+  "published_at": "2026-09-12T15:21:00+09:00",
+  "date": "2026-09-12",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 산림 일부가 불에 타고 헬기로 진화됨",
+  "method": "llm",
+  "query": "영천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "c7aa570d42816225",
+  "title": "영천 청통면 야산서 산불…1시간여 만에 진화",
+  "link": "https://www.asiatoday.co.kr/kn/view.php?key=20260912010004591",
+  "press": "asiatoday.co.kr",
+  "published": "2026-09-12",
+  "published_at": "2026-09-12T15:26:00+09:00",
+  "date": "2026-09-12",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "청통면 야산 산불로 산림 약 0.05㏊ 소실됨",
+  "method": "llm",
+  "query": "영천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "339fc3df190b3101",
+  "title": "영천 야산서 산불 발생...\"성묘객 실화 원인 추정\"",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3693096",
+  "press": "gukjenews.com",
+  "published": "2026-09-12",
+  "published_at": "2026-09-12T16:24:00+09:00",
+  "date": "2026-09-12",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "성묘객 실화로 산불 발생, 60대 화상과 산림 0.05ha 피해",
+  "method": "llm",
+  "query": "영천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "a66d5a45d3239912",
+  "title": "경북 영천서 산불 0.05㏊ 태우고 1시간 만에 진화",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/09/12/2026091290079.html",
+  "press": "TV조선",
+  "published": "2026-09-12",
+  "published_at": "2026-09-12T17:39:00+09:00",
+  "date": "2026-09-12",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산림 약 0.05㏊가 불에 타 1시간 만에 진화됨",
+  "method": "llm",
+  "query": "영천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "f6a60d55665b3be4",
+  "title": "성묘객 불씨가 야산으로…영천 산불 이어 교통사고까지",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4083931",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-09-12",
+  "published_at": "2026-09-12T21:46:00+09:00",
+  "date": "2026-09-12",
+  "codes": [
+   "37070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "성묘객 벌초 잔여물 소각 중 산불 번져 산림 피해 및 인명피해 발생함",
+  "method": "llm",
+  "query": "영천시 산불",
+  "backfill": true
+ },
+ {
+  "id": "1e9925f26cc2040d",
+  "title": "'호우' 경북북·서부내륙 주택침수 등 피해 잇따라...인명피해 없어",
+  "link": "https://www.newspim.com/news/view/20260709000099",
+  "press": "뉴스핌",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T08:29:00+09:00",
+  "date": "2026-07-08",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "주택 침수와 통신선 위 나무 쓰러짐 등 피해 발생",
+  "method": "llm",
+  "query": "상주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e89e654ecae9a357",
+  "title": "경북 최대 124mm 비에 호우 피해 잇따라",
+  "link": "https://www.nocutnews.co.kr/news/6545419?utm_source=naver&utm_medium=article&utm_campaign=20260709091920",
+  "press": "노컷뉴스",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T09:20:00+09:00",
+  "date": "2026-07-08",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "경북 곳곳에서 나무 쓰러짐과 배수구 막힘 등 호우 피해 신고가 잇따라 접수됨",
+  "method": "llm",
+  "query": "상주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "6fef3e90a12aff54",
+  "title": "상주 배 농가 강풍·호우 피해…안재민 시장 현장 점검",
+  "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5049797",
+  "press": "shinailbo.co.kr",
+  "published": "2026-08-10",
+  "published_at": "2026-08-10T13:36:00+09:00",
+  "date": "2026-08-08",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "호우"
+  ],
+  "summary": "강풍과 호우로 배 재배농가 낙과 피해 발생",
+  "method": "llm",
+  "query": "상주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b0c9cb07a7924fd8",
+  "title": "안재민 상주시장, 함창읍 호우 피해 현장 점검",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=719327",
+  "press": "hidomin.com",
+  "published": "2026-09-01",
+  "published_at": "2026-09-01T08:46:00+09:00",
+  "date": "2026-09-01",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "함창읍 일대 호우 피해 확인 및 응급복구 진행 중",
+  "method": "llm",
+  "query": "상주시 호우",
+  "backfill": true
+ },
+ {
+  "id": "40b8cc58fd8063f6",
+  "title": "새벽 한파에 얼어붙은 도로…경북서 블랙아이스 추정 다중추돌 5명 사망",
+  "link": "https://www.kukinews.com/article/view/kuk202601100032",
+  "press": "kukinews.com",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T14:42:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "새벽 블랙아이스로 고속도로 연쇄 추돌, 5명 사망",
+  "method": "llm",
+  "query": "상주시 대설",
+  "backfill": true
+ },
+ {
+  "id": "95e2748f7041cc02",
+  "title": "의성 산불 완진..서산영덕고속 사고 국토부 감사",
+  "link": "http://andongmbc.co.kr/adboard/NewsView80127",
+  "press": "andongmbc.co.kr",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T09:06:00+09:00",
+  "date": "2026-01-12",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설·강풍으로 정자 붕괴, 1명 경상 및 피해 신고 120건 접수됨",
+  "method": "llm",
+  "query": "상주시 대설",
+  "backfill": true
+ },
+ {
+  "id": "568acb1a5244d2dd",
+  "title": "강풍·폭설에 전국 곳곳서 교통·추락사고 속출",
+  "link": "https://www.kmib.co.kr/article/view.asp?arcid=1768122129&code=11131100&cp=nv",
+  "press": "국민일보",
+  "published": "2026-01-12",
+  "published_at": "2026-01-12T00:26:00+09:00",
+  "date": "2026-01-11",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "블랙아이스로 고속도로 차량 16대 다중 추돌, 5명 사망 8명 부상",
+  "method": "llm",
+  "query": "상주시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "84de60fe0a208652",
+  "title": "상주시, 낙동면 비룡리 강풍 피해에 이웃 주민 한마음으로 복구",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3479286",
+  "press": "gukjenews.com",
+  "published": "2026-01-13",
+  "published_at": "2026-01-13T10:42:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 가구 지붕이 파손되어 긴급 복구가 진행됨",
+  "method": "llm",
+  "query": "상주시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "466334227045b39d",
+  "title": "강풍 피해에 하나 된 이웃사랑… 상주 낙동면 비룡리 주민들 응급복구 ...",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=535657",
+  "press": "대구신문",
+  "published": "2026-01-13",
+  "published_at": "2026-01-13T14:44:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 지붕 파손 등 피해가 나 주민들이 응급복구함",
+  "method": "llm",
+  "query": "상주시 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a976f66ca76769c1",
+  "title": "경북 상주서 한랭질환으로 60대 남성 숨져",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6049585",
+  "press": "뉴스1",
+  "published": "2026-01-24",
+  "published_at": "2026-01-24T08:09:00+09:00",
+  "date": "2026-01-24",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한랭질환으로 60대 남성이 숨진 채 발견됨",
+  "method": "llm",
+  "query": "상주시 한파",
+  "backfill": true
+ },
+ {
+  "id": "a27ee90b11b1b116",
+  "title": "서울 구로구 오피스텔, 17시간째 정전 복구 지연…한파 속 밤새 ‘덜덜...",
+  "link": "https://www.dailian.co.kr/news/view/1602125/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-01-24",
+  "published_at": "2026-01-24T14:53:00+09:00",
+  "date": "2026-01-24",
+  "codes": [
+   "11170"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 오피스텔 정전이 17시간째 이어져 주민 불편이 큼",
+  "method": "llm",
+  "query": "상주시 한파",
+  "backfill": true
+ },
+ {
+  "id": "ad4bad89a86dfc2d",
+  "title": "상주서 강추위 속 60대 숨져…한랭질환 추정 사망",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4062549",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-01-24",
+  "published_at": "2026-01-24T16:06:00+09:00",
+  "date": "2026-01-22",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "강추위 속 주택에서 60대 남성이 숨져 한랭질환 추정됨",
+  "method": "llm",
+  "query": "상주시 한파",
+  "backfill": true
+ },
+ {
+  "id": "855ef3e225e9eb8b",
+  "title": "한파가 집 안까지 파고들었다…\"상주서 60대 한랭질환 추정 사망”",
+  "link": "https://news.tf.co.kr/read/national/2285631.htm",
+  "press": "tf.co.kr",
+  "published": "2026-01-24",
+  "published_at": "2026-01-24T18:14:00+09:00",
+  "date": "2026-01-22",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파 속 주택에서 60대 주민이 한랭질환 추정 사망함",
+  "method": "llm",
+  "query": "상주시 한파",
+  "backfill": true
+ },
+ {
+  "id": "c9794a977770dd9b",
+  "title": "건조한 날씨 속 주말 사이 경북 곳곳 화재·사고 잇따라",
+  "link": "https://news.tf.co.kr/read/national/2285728.htm",
+  "press": "tf.co.kr",
+  "published": "2026-01-25",
+  "published_at": "2026-01-25T17:06:00+09:00",
+  "date": "2026-01-25",
+  "codes": [
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "건조한 날씨 속 산불과 가스 폭발로 산림 훼손과 인명 피해 발생함",
+  "method": "llm",
+  "query": "상주시 산불",
+  "backfill": true
+ },
+ {
+  "id": "4c9729bfd3c8f444",
+  "title": "마실 물도 없다… 목 타는 논밭에 속 타는 농심",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=550631",
+  "press": "dkilbo.com",
+  "published": "2026-08-05",
+  "published_at": "2026-08-05T17:50:00+09:00",
+  "date": "2026-08-05",
+  "codes": [
+   "37020",
+   "37080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염과 가뭄으로 콩밭 생육 피해 및 축산농가 가축 폐사 발생함",
+  "method": "llm",
+  "query": "상주시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "a25ea107b332cecd",
+  "title": "청주 수석천 일부 범람…16개 읍면동 산사태 우려 대피명령",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008649012&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T09:27:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "주택 마당 침수로 소방 배수 작업이 이뤄짐",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e0c8f397c8b7e7d5",
+  "title": "문경시 집중호우 피해 속출…20세대 26명 대피·10곳 통제",
+  "link": "https://www.newsis.com/view/NISX20260709_0003702312",
+  "press": "뉴시스",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T10:55:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주민 26명 대피, 도로 10곳 통제됨",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "27b869d3aa2b3b21",
+  "title": "경북 영주서 급류 휩쓸린 1명 실종…수색 난항",
+  "link": "https://daily.hankooki.com/news/articleView.html?idxno=1384610",
+  "press": "daily.hankooki.com",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T17:12:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "급류 휩쓸린 1명 실종, 논밭 침수됨",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2450c8a07acbf17f",
+  "title": "하천변 산책하다 물살에 휩쓸려‥실종자 수색도 난항",
+  "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6836318_37004.html",
+  "press": "MBC",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T20:01:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 하천이 범람해 논밭이 침수되고 실종자 수색이 난항을 겪음",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "3ddc53b743331fa7",
+  "title": "골프장·농경지 잠겼다…문경 영강 홍수 위험 '심각'",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=553495",
+  "press": "대구신문",
+  "published": "2026-07-09",
+  "published_at": "2026-07-09T21:24:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 영강 수위 급상승, 파크골프장·농경지 일부 침수 및 주민 대피",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "27315921b9911639",
+  "title": "120㎜ 폭우가 하루에…곳곳 무너지고 잠기고",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008650674&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-07-10",
+  "published_at": "2026-07-10T00:06:00+09:00",
+  "date": "2026-07-09",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로 침수와 열차 운행 차질이 생김",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b82fbc8ac019398c",
+  "title": "문경 선유동 계곡에 발 담그던 60대, 불어난 급류에 휩쓸려 숨져",
+  "link": "https://www.hankookilbo.com/news/article/A2026071918020001306?did=NA",
+  "press": "한국일보",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T18:44:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 계곡 급류에 60대 남성이 휩쓸려 숨짐",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b5aea15e5e7d6506",
+  "title": "경북 문경서 계곡에 발 담그던 60대 참변…급류에 휩쓸려 숨져",
+  "link": "https://www.seoul.co.kr/news/society/2026/07/19/20260719500087?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T19:35:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 불어난 계곡 급류에 휩쓸려 60대 1명 숨짐",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "ebbd04529c13e8af",
+  "title": "중대본 2단계 가동 속 전국 비바람...경북 중심 농경지 피해 속출",
+  "link": "https://www.pointe.co.kr/news/articleView.html?idxno=81964",
+  "press": "pointe.co.kr",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T09:22:00+09:00",
+  "date": "2026-07-20",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 농경지 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "2eb4f8306412808f",
+  "title": "\"경북 곳곳 집중호우 피해 확산\"…김학홍 문경시장, 산북면 수해 현장 ...",
+  "link": "https://www.news2day.co.kr/article/20260720500039",
+  "press": "news2day.co.kr",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T09:30:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산북면 소하천 일대 피해 발생, 응급복구 진행",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "d69242d3acbb311a",
+  "title": "산행 후 계곡에 발 담그다 그만…60대 물살에 휩쓸려 숨져",
+  "link": "https://biz.heraldcorp.com/article/10813618?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T11:46:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 계곡 물살에 60대 휩쓸려 사망함",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "17daf438337500a4",
+  "title": "문경 선유동계곡서 60대 급류 휩쓸려 숨져…소방당국 총력 수색에도 끝...",
+  "link": "https://www.kbmaeil.com/article/20260720500294",
+  "press": "kbmaeil.com",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T12:50:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 계곡 급류에 60대 남성 사망함",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "019335b8ecbbeee0",
+  "title": "김학홍 문경시장, 집중호우 피해 현장 잇단 점검",
+  "link": "https://www.kbmaeil.com/article/20260720500317",
+  "press": "kbmaeil.com",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T13:00:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 소하천 유실 등 수해 발생, 시장 현장 점검 진행",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "20fad4d575c0b50d",
+  "title": "김학홍 문경시장, 집중호우 피해 현장 긴급 점검…응급복구 총력 지시",
+  "link": "https://www.asiatoday.co.kr/kn/view.php?key=20260720010006754",
+  "press": "asiatoday.co.kr",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T13:50:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산북면 일대 피해 발생, 응급복구 진행 중",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e3aeeb3c84224b20",
+  "title": "현직 소방관 폭발 “한번이라도 유가족 절규 들었다면 그런 헛소리 못할...",
+  "link": "https://www.wikitree.co.kr/articles/1147392",
+  "press": "위키트리",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T15:48:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 불어난 계곡물에 60대 남성 숨짐",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "c7b33918e94c56f5",
+  "title": "김학홍 문경시장, 집중호우 피해 현장 긴급 점검…응급복구 총력",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4078791",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T18:18:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산북면 종곡리 수해 피해 발생, 응급복구 진행 중",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "d072b1b85abd9a8b",
+  "title": "문경소방서, 계곡 급류 실종자 신속 구조…“호우 때 하천·계곡 접근 삼...",
+  "link": "http://www.breaknews.com/1222933",
+  "press": "breaknews.com",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T19:26:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 계곡물이 불어 급류에 휩쓸린 실종자가 구조됨",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "9241913eb97c41cd",
+  "title": "김학홍 문경시장, 산북면 종곡리 수해현장 점검",
+  "link": "https://www.sidae.com/article/2026072107390281722",
+  "press": "sidae.com",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T08:36:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 소하천과 농로가 유실되어 긴급 점검함",
+  "method": "llm",
+  "query": "문경시 호우",
+  "backfill": true
+ },
+ {
+  "id": "b8ec294062a6eece",
+  "title": "7월 20일 오늘의 안전 상황",
+  "link": "http://fpn119.co.kr/254028",
+  "press": "fpn119.co.kr",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T09:04:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "계곡물 사고로 사망 1명 발생함",
+  "method": "llm",
+  "query": "문경시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "e74c12384d1406cc",
+  "title": "설날 건조주의보 속 경북·대구 산불 잇따라 발생",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4064697",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-02-18",
+  "published_at": "2026-02-18T09:26:00+09:00",
+  "date": "2026-02-18",
+  "codes": [
+   "37090",
+   "37610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "경북 봉화·문경 야산에서 산불 발생, 산림 소실 피해 발생함",
+  "method": "llm",
+  "query": "문경시 산불",
+  "backfill": true
+ },
+ {
+  "id": "997b5ae5c06504b6",
+  "title": "[R데스크]경북 북부 230mm 폭우..산불 이재민 또 수해",
+  "link": "http://andongmbc.co.kr/adboard/NewsView83754",
+  "press": "andongmbc.co.kr",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T21:14:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "경북 북부 폭우로 불어난 물에 60대 남성 숨짐, 산불 이재민 수해 겪음",
+  "method": "llm",
+  "query": "문경시 산불",
+  "backfill": true
+ },
+ {
+  "id": "4f99b5090bc00804",
+  "title": "[R투데이]경북 북부 230mm 폭우..산불 이재민 또 수해",
+  "link": "http://andongmbc.co.kr/adboard/NewsView83755",
+  "press": "andongmbc.co.kr",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T09:06:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "37090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "경북 북부 폭우로 문경 선유동계곡에서 60대 남성이 물살에 휩쓸려 숨짐",
+  "method": "llm",
+  "query": "문경시 산불",
+  "backfill": true
+ },
+ {
+  "id": "027bdee8bf93579d",
+  "title": "단비 내려 바쁜 농부",
+  "link": "https://www.news1.kr/photos/8058995",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:04:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "7248893cd5dc0de0",
+  "title": "경남 폭우, 경북 여전히 가뭄",
+  "link": "https://www.news1.kr/photos/8058996",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:04:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e5cdbfe1e5a01ba9",
+  "title": "'단비' 가뭄 일부 해갈",
+  "link": "https://www.news1.kr/photos/8058992",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:04:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "9180386053b74c1f",
+  "title": "단비 반가운 농부",
+  "link": "https://www.news1.kr/photos/8058990",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:04:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "6d8c302a4c5ea142",
+  "title": "단비 반가운 농부",
+  "link": "https://www.news1.kr/photos/8058994",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:04:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해 잇따름",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "08e296e8a7fc7766",
+  "title": "'단비' 적당량",
+  "link": "https://www.news1.kr/photos/8058991",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:04:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "20c7a4f635f4ec94",
+  "title": "경남 폭우…경북 아직 가뭄",
+  "link": "https://www.news1.kr/photos/8059007",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:10:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "ff1c2b6130b403cf",
+  "title": "경남 폭우…경북 아직 가뭄",
+  "link": "https://www.news1.kr/photos/8059006",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:10:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 잇따름",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "e8d67dcef7ecc0c9",
+  "title": "경산시, 자율방재단 거제 수해현장에 희망 손길 보태",
+  "link": "https://www.thepowernews.co.kr/view.php?ud=202608311457294192c923548bdf_7",
+  "press": "thepowernews.co.kr",
+  "published": "2026-08-31",
+  "published_at": "2026-08-31T15:28:00+09:00",
+  "date": "2026-08-31",
+  "codes": [
+   "38090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 복구를 위해 타 지역 자율방재단이 현장 지원에 나섬",
+  "method": "llm",
+  "query": "경산시 호우",
+  "backfill": true
+ },
+ {
+  "id": "8ed63e9b4cb78224",
+  "title": "경산시, 호우 피해 신속 복구와 무더위 총력 대응",
+  "link": "https://www.kbmaeil.com/article/20260719500455",
+  "press": "kbmaeil.com",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T14:16:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37100"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 피해 복구가 진행 중임",
+  "method": "llm",
+  "query": "경산시 폭염",
+  "backfill": true
+ },
+ {
+  "id": "5a172b2b0d6f7419",
+  "title": "폭염 장기화…농촌은 지금 ‘폭염과의 전쟁’",
+  "link": "https://www.nongmin.com/article/20260730500378",
+  "press": "농민신문",
+  "published": "2026-07-30",
+  "published_at": "2026-07-30T17:26:00+09:00",
+  "date": "2026-07-30",
+  "codes": [
+   "37100"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "가뭄과 폭염으로 농작물 작황이 떨어지고 영농비 부담이 커짐",
+  "method": "llm",
+  "query": "경산시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "6bf6b1ec9fc431a2",
+  "title": "단비 내려 바쁜 농부",
+  "link": "https://www.news1.kr/photos/8058993",
+  "press": "뉴스1",
+  "published": "2026-08-17",
+  "published_at": "2026-08-17T16:04:00+09:00",
+  "date": "2026-08-17",
+  "codes": [
+   "38090",
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산사태와 침수 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "경산시 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "007ce3b8cf5104d8",
+  "title": "의성·안동 주민들 긴급 대피...전국 비 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607190454597926",
+  "press": "YTN",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T04:54:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "임시주택 단지 인근 주민과 야영객이 긴급 대피함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "1e723684bd53408c",
+  "title": "의성·안동 주민들 긴급 대피...전국 비 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607190603505586",
+  "press": "YTN",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T06:03:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "의성 구계리 임시주택 단지 일대 호우 침수로 주민 대피함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "64fe360e3a042a1d",
+  "title": "의성·안동 주민들 긴급 대피...전국 비 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0103_202607190655410741",
+  "press": "YTN",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T06:55:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "의성 구계리 임시주택 단지에 호우 피해가 생기고 주민 150여 명이 대피함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "cc4e05e1ad96e6d5",
+  "title": "“산불 이재민도 덮쳤다” 경북 극한 호우에 산사태 ‘경계’ 상향",
+  "link": "https://www.joongang.co.kr/article/25446149",
+  "press": "중앙일보",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T11:15:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산사태 경계 상향, 주민 대피 명령과 도로 일부 통제 발생, 산불 이재민 피해 가중",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "d3efe071a70073c5",
+  "title": "폭우로 잠기고, 쓰러지고...제보로 본 경북 피해 상황",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607191313590942",
+  "press": "YTN",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T13:13:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로가 유실되고 주민 수백 명이 대피함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "8146be95e9bb2781",
+  "title": "폭우에 길 끊기고 마을 잠겼다…의성 주민·야영객 156명 긴급 대피",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4078567",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T14:52:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 길이 끊기고 마을이 잠겨 주민과 야영객 156명이 긴급 대피함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "b5b62bab0117efb9",
+  "title": "집중호우에 의성군 점곡·단촌면 침수피해 속출",
+  "link": "https://www.sidae.com/article/2026071913385929086",
+  "press": "sidae.com",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T14:57:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 하천 범람, 도로 유실, 농경지 침수 피해 발생함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "037883830a7032e2",
+  "title": "사흘간 폭우에 시설피해 827건…경북 또 비상, 산사태 경보 ‘경계’ 격...",
+  "link": "https://www.segye.com/newsView/20260719513934?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T19:41:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 시설 827건 피해와 주민 대피가 발생함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "294b666beacbecd7",
+  "title": "경북 북부 집중호우에 420명 긴급 대피…산불 이재민 임시주택도 침수",
+  "link": "https://idsn.co.kr/news/view/1065619313378666",
+  "press": "idsn.co.kr",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T22:26:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주민 420명이 긴급 대피하고 도로 유실 등 피해 잇따름",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "0ba5997eb4e2a155",
+  "title": "폭우로 잠기고, 쓰러지고...제보로 본 경북 피해 상황",
+  "link": "https://www.ytn.co.kr/_ln/0115_202607192257007673",
+  "press": "YTN",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T22:57:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로 유실과 단수가 생기고 주민 수백 명이 대피함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "2c9781db9df3eeca",
+  "title": "경북적십자사, 집중호우 피해지역 긴급구호 총력…의성·안동 대피소 지...",
+  "link": "https://www.viva100.com/article/20260720500259",
+  "press": "viva100.com",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T09:52:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주민 대피가 이어져 적십자사가 응급구호 지원에 나섬",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "2f73a6e8b043eefd",
+  "title": "산불 상흔 덮친 폭우…박형수 의원·최유철 의성군수, 의성 수해현장 긴...",
+  "link": "https://www.news2day.co.kr/article/20260720500056",
+  "press": "news2day.co.kr",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T10:00:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 하천 범람, 제방 유실, 도로 붕괴와 농경지 침수 발생함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "c78b7a9305914d15",
+  "title": "경북적십자사, 집중호우 피해지역 긴급구호 총력…대피소 지원·복구·심...",
+  "link": "https://www.imaeil.com/page/view/2026072014413825366",
+  "press": "매일신문",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T14:42:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주민 대피와 수해 지역 긴급구호가 이어짐",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "6d3cf57668c8c182",
+  "title": "안동·의성 할퀸 水魔, 이재민 가슴에 또 대못질",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=549077",
+  "press": "dkilbo.com",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T17:20:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 마늘 창고가 침수되고 산불 이재민 임시주택도 침수됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "fc1dc24f6dab3c80",
+  "title": "의성군 점곡·단촌 집중호우…산불 피해지 토사 유출",
+  "link": "http://news.lghellovision.net/news/articleView.html?idxno=548804",
+  "press": "lghellovision.net",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T17:50:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "하천 범람과 농경지 침수로 피해 잇따름, 산불 피해지 토사 유출 우려 확산",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "539a4587aa58ef21",
+  "title": "산불 이재민 덮친 폭우···임시주택 141동이 ‘산사태 영향권’",
+  "link": "https://www.khan.co.kr/article/202607210600081",
+  "press": "경향신문",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T06:00:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산불 임시주택 거주 가구가 폭우 피해를 입고 산사태 위험에 노출됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "b7eacce4564cbde0",
+  "title": "산불에 전소 천년고찰 의성 고운사, 복구 전 이번엔 폭우 피해",
+  "link": "https://www.yna.co.kr/view/AKR20260721070100053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T10:45:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 고운사 진입로 일부 유실되고 숲길 훼손됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "c1bdc31508a4a11a",
+  "title": "산불에 전소 천년고찰 의성 고운사, 복구 전 이번엔 폭우 피해(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260721070151053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T11:43:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산불 피해지 고운사에 집중호우로 낙석이 밀려와 진입로가 일부 막힘",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "5597fe48f162acad",
+  "title": "산불 딛기도 전인데… 의성 고운사 이번엔 폭우 상처",
+  "link": "https://www.seoul.co.kr/news/society/2026/07/21/20260721500150?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T13:19:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산불 전소 후 복구 전인 고운사에 폭우 피해가 생김",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "0d3c260d86e61977",
+  "title": "침수 피해 입은 ‘산불 임시주택 이재민’, 다른 거처로 옮긴다",
+  "link": "https://www.sedaily.com/article/20070024?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T15:29:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산불 임시주택 침수로 이재민 대피소 생활 시작됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "ec4d05a5181986b1",
+  "title": "경북도의회, 신속한 복구·지원 강조",
+  "link": "http://news.lghellovision.net/news/articleView.html?idxno=548935",
+  "press": "lghellovision.net",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T16:40:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로가 유실되어 응급복구가 진행됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "9add621f5731d9d8",
+  "title": "산불로 소실된 의성 고운사, 이번엔 폭우 피해",
+  "link": "https://www.tbc.co.kr/news/view?pno=20260722090529AE02703&id=208718",
+  "press": "tbc.co.kr",
+  "published": "2026-07-22",
+  "published_at": "2026-07-22T10:54:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 고운사 진입로 약 70m 유실됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "c3e153763f12e53c",
+  "title": "의성소방서·의용소방대, 집중호우 피해 복구 총력…주민 일상 회복 지...",
+  "link": "https://www.kbmaeil.com/article/20260722500268",
+  "press": "kbmaeil.com",
+  "published": "2026-07-22",
+  "published_at": "2026-07-22T13:12:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수·파손 피해를 입은 주택 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "9a363d3c296697b9",
+  "title": "의성소방서·의용소방대, 집중호우 피해지역 복구 총력",
+  "link": "https://www.kbsm.net/news/view.php?idx=527591",
+  "press": "kbsm.net",
+  "published": "2026-07-22",
+  "published_at": "2026-07-22T13:42:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주택 침수와 토사 유출이 생겨 복구 활동이 진행됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "47ffce2f3e7b21ac",
+  "title": "안동 임시주택 641동 전부 앵커볼트 미설치 논란… 폭우에 20채 떠내려가",
+  "link": "https://www.segye.com/newsView/20260722515466?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-07-22",
+  "published_at": "2026-07-22T15:14:00+09:00",
+  "date": "2026-07-22",
+  "codes": [
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한호우로 임시주택 20채가 떠내려감",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "a75008cc909431bd",
+  "title": "의성소방서 수해복구작업 도와",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=714294",
+  "press": "hidomin.com",
+  "published": "2026-07-22",
+  "published_at": "2026-07-22T17:02:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주택 침수와 토사 유출이 생겨 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "7118a3f795e31c73",
+  "title": "의성소방서, 집중호우 피해 단촌면 구계리 복구 지원",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=549349",
+  "press": "dkilbo.com",
+  "published": "2026-07-22",
+  "published_at": "2026-07-22T17:56:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 주택 침수와 토사 유출 피해 발생, 복구 활동 진행 중",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "1acf5ee126cdb0fa",
+  "title": "떠내려간 안동 산불 이재민 주택…641개동 전부 ‘고정 장치’ 없었다",
+  "link": "https://www.seoul.co.kr/news/society/accident/2026/07/23/20260723010011?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-07-23",
+  "published_at": "2026-07-23T05:02:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 임시주택 20개 동이 침수·파손되거나 떠내려감",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "2109b886ca5afffb",
+  "title": "경북농협, 집중호우 피해 농가 복구 총력",
+  "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=851992",
+  "press": "hansbiz.co.kr",
+  "published": "2026-07-23",
+  "published_at": "2026-07-23T12:18:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 농경지 침수 피해 발생, 농가 긴급 복구 진행 중",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "75912675c8993a5e",
+  "title": "“폭우에 이재민 주택 둥둥”…지반 고정 장치 전무",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8618451&ref=A",
+  "press": "KBS",
+  "published": "2026-07-23",
+  "published_at": "2026-07-23T19:01:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산불 이재민 임시주택 십여 동이 떠내려감",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "55d818d2204770f3",
+  "title": "“폭우에 이재민 주택 둥둥”…지반 고정 장치 전무",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8618704&ref=A",
+  "press": "KBS",
+  "published": "2026-07-23",
+  "published_at": "2026-07-23T21:41:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산불 이재민 임시주택이 떠내려가거나 밀려남",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "a23325f432ee9e85",
+  "title": "“폭우에 이재민 주택 둥둥”…지반 고정 장치 전무",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8619071&ref=A",
+  "press": "KBS",
+  "published": "2026-07-24",
+  "published_at": "2026-07-24T09:04:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산불 이재민 임시주택이 떠내려감",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "6ff156300edb1c88",
+  "title": "행안부·복지부, 호우 이재민 심리지원 강화…전문 상담·트라우마 치료...",
+  "link": "https://www.etoday.co.kr/news/view/2607792",
+  "press": "etoday.co.kr",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T13:20:00+09:00",
+  "date": "2026-07-27",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 침수 피해를 본 이재민 심리 지원이 강화됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "fa9922722da7ddb6",
+  "title": "산불 이어 집중호우 피해까지…의성, 이재민 마음건강 돌본다",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=554993",
+  "press": "대구신문",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T21:04:00+09:00",
+  "date": "2026-07-27",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 주민 대상 찾아가는 재난심리지원 실시됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "f962a241e6f476b5",
+  "title": "경북지역 산불·호우 피해 이재민 심리 집중 지원",
+  "link": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=67878",
+  "press": "akomnews.com",
+  "published": "2026-07-28",
+  "published_at": "2026-07-28T11:20:00+09:00",
+  "date": "2026-07-28",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 침수 피해 이재민 대상 심리 지원 강화 계획",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "0f17f0d67ac5efc1",
+  "title": "의성군, 집중호우 침수지역 특별방역···감염병 예방 총력",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=555223",
+  "press": "대구신문",
+  "published": "2026-07-29",
+  "published_at": "2026-07-29T15:04:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 하천 범람 피해 발생, 침수 지역에 특별방역 실시됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "3cff36859d227a55",
+  "title": "의성군, 집중호우 피해 입은 산불 이재민 거주지역 특별방역",
+  "link": "https://www.hankookilbo.com/news/article/A2026072920230005950?did=NA",
+  "press": "한국일보",
+  "published": "2026-07-29",
+  "published_at": "2026-07-29T20:47:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 하천이 범람해 침수된 지역에 특별방역 실시함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "b93bbfc05fa38452",
+  "title": "李대통령 '호우 피해' 경북 안동·의성 특별재난지역 선포",
+  "link": "https://www.news1.kr/politics/president/6252809",
+  "press": "뉴스1",
+  "published": "2026-08-07",
+  "published_at": "2026-08-07T17:55:00+09:00",
+  "date": "2026-08-07",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 큰 피해가 나 특별재난지역으로 선포됨",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "5c994a8b97542ea3",
+  "title": "산불 이재민 임시주택마저 침수…안전관리 전면 손본다",
+  "link": "https://www.dailian.co.kr/news/view/1676852/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-08-10",
+  "published_at": "2026-08-10T17:37:00+09:00",
+  "date": "2026-08-10",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산불 이재민 임시주택이 집중호우로 침수되고 일부는 기초부에서 이탈함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "e7da0400d112bb6b",
+  "title": "\"산에서 흙탕물이 또…\" 의성 구계밀리 한 달 만에 침수 피해 반복",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4081901",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-08-24",
+  "published_at": "2026-08-24T15:58:00+09:00",
+  "date": "2026-08-22",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산사태성 흙탕물이 건물에 다시 유입돼 침수 피해 발생함",
+  "method": "llm",
+  "query": "의성군 호우",
+  "backfill": true
+ },
+ {
+  "id": "4b94b0b122eb229b",
+  "title": "[위클리오늘] 대구·경북 대설주의보…영천 전봇대 부러져 인근 상가 10...",
+  "link": "http://www.weeklytoday.com/news/articleView.html?idxno=761115",
+  "press": "weeklytoday.com",
+  "published": "2026-02-24",
+  "published_at": "2026-02-24T19:08:00+09:00",
+  "date": "2026-02-24",
+  "codes": [
+   "37070",
+   "37600",
+   "37040",
+   "37590",
+   "37530",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 경북 곳곳에서 눈길 사고와 전봇대 파손 등 시설물 피해 발생함",
+  "method": "llm",
+  "query": "의성군 대설",
+  "backfill": true
+ },
+ {
+  "id": "b39e26455a2ad76c",
+  "title": "[속보] 경북 의성서 산불, 대응 2단계 발령…주민 대피명령 발령",
+  "link": "https://www.mk.co.kr/article/11928976",
+  "press": "매일경제",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:21:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불이 번져 주민 대피명령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a9f75f0d297ebaca",
+  "title": "경북 의성 산불…일대 주민에 대피 명령",
+  "link": "https://biz.sbs.co.kr/article_hub/20000283961?division=NAVER",
+  "press": "SBS",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:23:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 발생으로 일대 주민에 대피 명령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "89ca27a698e3be3d",
+  "title": "강풍주의보 의성에 산불 확산…일대 주민에 대피 명령",
+  "link": "https://biz.heraldcorp.com/article/10652798?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:36:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "산불"
+  ],
+  "summary": "강풍 속 산불이 번져 일대 주민에게 대피 명령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0e040c0ad8dbea7e",
+  "title": "경북 의성서 산불, 대응 2단계 발령…주민 대피령",
+  "link": "https://www.busan.com/view/busan/view.php?code=2026011016364224910",
+  "press": "부산일보",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:37:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 발생으로 대응 2단계가 발령되고 주민 대피령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "700cea0435c5bda1",
+  "title": "경북 의성서 산불, 대응 2단계 발령…주민 대피령(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20260110041051053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:38:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불이 번져 주민 대피령이 내려지고 대응 2단계가 발령됨",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "6b1d5a96882c2ca2",
+  "title": "[속보] 의성군서 산불 발생… 인근 주민 대피 명령",
+  "link": "https://www.hankookilbo.com/News/Read/A2026011016350004964?did=NA",
+  "press": "한국일보",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:39:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불이 발생해 인근 주민에게 대피 명령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "cc696dd0ff5123b3",
+  "title": "경북 의성서 또 대형 산불, 강풍 타고 확산…주민 대피령 [종합]",
+  "link": "https://www.hankyung.com/article/2026011027547",
+  "press": "한국경제",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:44:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "강풍 타고 산불 확산되어 주민 대피령 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0c7fc26e80226b63",
+  "title": "경북 의성에서 또 대형산불...주민 대피령",
+  "link": "http://www.fnnews.com/news/202601101640114603",
+  "press": "파이낸셜뉴스",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:46:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불이 발생해 주민 대피령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "33be9b40d65d580f",
+  "title": "경북 의성서 또 대형 산불...마을 턱밑까지 확산",
+  "link": "https://www.kyeonggi.com/article/20260110580055",
+  "press": "kyeonggi.com",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:47:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불이 확산해 마을 인근까지 번짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "c291c706f490d9c5",
+  "title": "경북 의성 1년도 안돼 또 산불, 주민 대피령···당국 “헬기 13대 동원...",
+  "link": "https://www.khan.co.kr/article/202601101647001",
+  "press": "경향신문",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:47:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 발생으로 주민 대피령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "1a82f31068c39003",
+  "title": "경북 의성 비봉리 야산에 대형 산불...주민 대피령",
+  "link": "http://www.fnnews.com/news/202601101644274332",
+  "press": "파이낸셜뉴스",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:49:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "의성군 야산에 대형 산불이 나 주민 대피령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "7ccb012ac8743e56",
+  "title": "경북 의성 산불에 '대응 2단계' 발령…주민 대피",
+  "link": "https://www.ajunews.com/view/20260110164551253",
+  "press": "ajunews.com",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:50:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불이 번져 주민이 대피함",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "1df6dca049afa9b8",
+  "title": "'강풍주의보' 경북 의성서 산불…주민 대피령",
+  "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202601100310&t=NN",
+  "press": "wowtv.co.kr",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:50:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "강풍 속 산불 발생으로 주민 대피령 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "b644bd00da014111",
+  "title": "[경북 의성 산불] 산림당국 대응 2단계 발령…주민 대피령 발동",
+  "link": "https://www.g-enews.com/view.php?ud=202601101646095299bb91c46fcd_1",
+  "press": "g-enews.com",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:50:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 확산으로 주민 대피령이 발동됨",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "b2065016015ab690",
+  "title": "경북 의성서 또 산불…주민 대피령",
+  "link": "https://www.dt.co.kr/article/12039801?ref=naver",
+  "press": "dt.co.kr",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:51:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "산불이 발생해 주민 대피령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "af697703a187df71",
+  "title": "경북 의성서 대형 산불…대응 2단계·주민 대피령",
+  "link": "https://view.asiae.co.kr/article/2026011016524360554",
+  "press": "아시아경제",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:52:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불이 번져 대응 2단계가 발령되고 주민 대피령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "d5b37df5c1a26838",
+  "title": "경북 의성서 산불, 대응 2단계 발령…주민 대피령",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/01/10/2026011090097.html",
+  "press": "TV조선",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:55:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 발생으로 대응 2단계가 발령되고 주민 대피가 이뤄짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "90da2488320e8e4d",
+  "title": "경북 의성서 또 대형 산불, 대응 2단계 발령…주민 대피령",
+  "link": "http://www.segyebiz.com/newsView/20260110505529?OutUrl=naver",
+  "press": "segyebiz.com",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T16:56:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "대형 산불이 발생해 대응 2단계가 발령되고 주민 대피령이 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "578f331a59426e28",
+  "title": "의성군 야산서 산불…강풍주의보 속 주민 대피명령",
+  "link": "https://www.segye.com/newsView/20260110505580?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T17:13:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "의성군 야산 산불 발생, 주민 대피명령 내려짐",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "5db90378d394bd5a",
+  "title": "지난해 악몽 되풀이? 의성 또 산불 비상",
+  "link": "https://news.tf.co.kr/read/national/2280901.htm",
+  "press": "tf.co.kr",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T18:33:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "강풍에 불길이 번져 산림 피해가 커지고 있음",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "cefbe2bfe02ffa93",
+  "title": "전국 강풍에 피해 잇따라…의성군서 산불, 주민 대피령",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/01/10/2026011090125.html",
+  "press": "TV조선",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T19:20:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "31030",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "산불"
+  ],
+  "summary": "강풍에 떨어진 간판에 20대 남성 사망, 의성군 야산 산불로 주민 대피령 발령됨",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a7ee53cb531c98a1",
+  "title": "340여 명 긴급 대피…눈 내리며 참사 피했다",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008399317&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-01-10",
+  "published_at": "2026-01-10T20:03:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "산불이 번져 주민 340여 명이 긴급 대피함",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "c60a9c77d55b7126",
+  "title": "340여 명 긴급 대피...눈 덕분에 참사 피했다 [앵커리포트]",
+  "link": "https://www.ytn.co.kr/_ln/0103_202601110411592116",
+  "press": "YTN",
+  "published": "2026-01-11",
+  "published_at": "2026-01-11T04:11:00+09:00",
+  "date": "2026-01-11",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 번져 주민 340여 명 긴급 대피함",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "64537218f9d2a959",
+  "title": "340여 명 긴급 대피...눈 덕분에 참사 피했다 [앵커리포트]",
+  "link": "https://www.ytn.co.kr/_ln/0103_202601111512399512",
+  "press": "YTN",
+  "published": "2026-01-11",
+  "published_at": "2026-01-11T15:12:00+09:00",
+  "date": "2026-01-11",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "산불 발생으로 주민 340여 명이 긴급 대피함",
+  "method": "llm",
+  "query": "의성군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "550dddab37a0cea3",
+  "title": "수마까지 할퀸 경북, 폭염 속 복구…비 올까 걱정",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5207005",
+  "press": "MBN",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T19:25:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 하천 범람과 정전·단수 피해가 나 응급복구 진행 중",
+  "method": "llm",
+  "query": "의성군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "b1e36ad80edb6e18",
+  "title": "수마까지 할퀸 경북, 폭염 속 복구…비 올까 걱정",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5207070",
+  "press": "MBN",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T08:23:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "폭염"
+  ],
+  "summary": "주말 폭우로 하천 범람, 정전과 단수가 생겨 응급복구 진행 중",
+  "method": "llm",
+  "query": "의성군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "ae2fc84f3bb68429",
+  "title": "경북도, 호우 피해 현장에 총력… 황명석 부지사 안동·의성 점검",
+  "link": "https://www.getnews.co.kr/news/articleView.html?idxno=876089",
+  "press": "getnews.co.kr",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T23:00:00+09:00",
+  "date": "2026-07-26",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "경북 호우 피해 복구 현장 점검과 응급 정비가 이어짐",
+  "method": "llm",
+  "query": "의성군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "4e0166d12b6b31d6",
+  "title": "경북 북부 200㎜ 물폭탄…하천 범람·임시주택 침수(종합)",
+  "link": "https://www.newsis.com/view/NISX20260719_0003713973",
+  "press": "뉴시스",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T10:16:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 도로 일부가 유실되고 주민 150여명이 대피함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "e7344917031bb461",
+  "title": "경북 북부 폭우에 366명 대피… 산사태 위기 경보 ‘경계’로 상향",
+  "link": "https://www.chosun.com/national/2026/07/19/2HUQMTGXUVAVTMZKLDI5YLZLV4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T10:44:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 주민과 야영객 500명 넘게 대피하고 임시주택 일부 침수됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "6914d2b64ea5ec10",
+  "title": "경북 북부 폭우에 피해 속출…산불 피해 의성·안동, 임시주택도 침수",
+  "link": "https://www.munhwa.com/article/11603441?ref=naver",
+  "press": "문화일보",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T12:51:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 주민 155명 대피, 임시주택 침수됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "1d7a43468aeb3e83",
+  "title": "산불 아픔 위에 덮친 폭우…최유철 의성군수, 단촌면 구계리 긴급 현장...",
+  "link": "https://www.kbmaeil.com/article/20260719500316",
+  "press": "kbmaeil.com",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T13:00:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 단촌면 구계리 일대 피해가 발생해 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "e930b73157bf7dc5",
+  "title": "폭우에 경북서 420명 대피…산불 이재민 이중고 겪어",
+  "link": "https://www.nocutnews.co.kr/news/6549858?utm_source=naver&utm_medium=article&utm_campaign=20260719014924",
+  "press": "노컷뉴스",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T13:50:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산불 이재민 임시주택 21동 침수, 도로 유실로 이재민 고립됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "ae4f09f647d57216",
+  "title": "[뉴스1 PICK]경북 극한호우에 420명 대피, 산사태 위기 경보 '경계'",
+  "link": "https://www.news1.kr/society/general-society/6232020",
+  "press": "뉴스1",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T14:31:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 420명 대피, 이재민 임시주택 침수 및 도로 유실 발생함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "be765a13b2a83a9d",
+  "title": "의성군 단촌면 구계리 농어촌도로 일부 유실, 산불 이재민도 긴급 대피",
+  "link": "https://www.imaeil.com/page/view/2026071910171139342",
+  "press": "매일신문",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T15:36:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "기습 폭우로 농어촌도로 일부 유실되고 주민 대피 발생함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "5fce2480531ac98f",
+  "title": "안동 일직면 임시주택단지, 폭우로 심각한 피해...주민들 피해 복구 비...",
+  "link": "https://www.gokorea.kr/news/articleView.html?idxno=872410",
+  "press": "gokorea.kr",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T16:14:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "지난밤 폭우로 산불 이재민 임시주택단지 피해 발생함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "69bda7b3e11cd6d4",
+  "title": "시간당 65㎜ 폭우에 침수 잇따라…500명 긴급 대피",
+  "link": "https://www.sedaily.com/article/20069185?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T18:11:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 도로 유실과 주택 침수가 잇따르고 주민 대피가 이어짐",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "917ce5ccc0e534b6",
+  "title": "폭우에 떠내려간 산불 임시주택…400여 명 긴급 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8614318&ref=A",
+  "press": "KBS",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T21:01:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산불 임시주택 침수, 주민 400여 명 긴급 대피",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "c09d5c170eea1825",
+  "title": "주민 4백여 명 대피…산불 이재민 주택도 침수",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8614386&ref=A",
+  "press": "KBS",
+  "published": "2026-07-19",
+  "published_at": "2026-07-19T21:57:00+09:00",
+  "date": "2026-07-19",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산불 이재민 임시주택 침수, 주민 대피 이어짐",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "01b268adb87bb033",
+  "title": "폭우에 떠내려간 산불 임시주택…400여 명 긴급 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8614433&ref=A",
+  "press": "KBS",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T06:10:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산불 피해 주민 임시주택 침수 및 400여 명 긴급 대피 발생함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "c591f87b3080afc6",
+  "title": "주민 4백여 명 대피…산불 이재민 주택도 침수",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8614500&ref=A",
+  "press": "KBS",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T07:37:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산불 이재민 임시주택이 침수되고 주민 400여 명이 대피함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "96172df64697995c",
+  "title": "경북 폭우 피해 복구 작업…추가 피해 우려",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260720083020Ibu",
+  "press": "연합뉴스TV",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T08:31:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 임시주택 20동 침수, 주택 18채 토사 피해 발생함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "98936a4c3eeb42ba",
+  "title": "경북 폭우 피해 복구 작업…산사태·침수 피해 우려",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20260720094208fzV",
+  "press": "연합뉴스TV",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T09:42:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "임시주택 20동 침수, 일반주택 18채 토사 피해 발생함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "62b1f5e2e3ab39a8",
+  "title": "폭우에 떠내려간 산불 임시주택…400여 명 긴급 대피",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8614850&ref=A",
+  "press": "KBS",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T12:06:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 임시주택 침수되고 주민 400여 명이 긴급 대피함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "a95dfa8b366bfd3c",
+  "title": "산불 1년 만에 또 물난리… 안동·의성 이재민, 임시주택마저 잃었다",
+  "link": "https://www.hankookilbo.com/news/article/A2026072017000004984?did=NA",
+  "press": "한국일보",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T17:55:00+09:00",
+  "date": "2026-07-20",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "산불 이재민 임시주택이 침수되고 마을 진입 도로가 유실됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "4e8b353b045f59b8",
+  "title": "행안부, 침수된 경북 산불 이재민 임시주택 긴급 지원…2084동 전수점검",
+  "link": "https://www.newspim.com/news/view/20260721000372",
+  "press": "뉴스핌",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T10:17:00+09:00",
+  "date": "2026-07-18",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산불 이재민 임시조립주택이 침수됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "bb426a2385ec923c",
+  "title": "집중호우 휩쓸고 간 경북…오락가락 날씨속 힘겨운 복구작업",
+  "link": "https://www.joongang.co.kr/article/25446706",
+  "press": "중앙일보",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T10:38:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 산불 이재민 임시조립주택 9동이 침수됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "6224b62584b616cb",
+  "title": "경북도, 호우피해 안전조치 신속 추진…산사태 방지 현장점검",
+  "link": "https://www.yna.co.kr/view/AKR20260721129400053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T15:08:00+09:00",
+  "date": "2026-07-17",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 침수·피해 발생, 복구와 산사태 예방 점검 진행됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "47bcc7cdd03da7df",
+  "title": "경북도, 집중호우 피해 복구 총력…이재민 지원·응급복구 속도",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4078927",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-07-21",
+  "published_at": "2026-07-21T20:16:00+09:00",
+  "date": "2026-07-21",
+  "codes": [
+   "37520",
+   "37040"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 이재민 지원과 응급복구 추진 중",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "cc162ed33354b98d",
+  "title": "1년 새 화마에 수마까지… 솥단지와 함께 떠도는 경북 ‘기후 난민’",
+  "link": "https://h21.hani.co.kr/arti/photo/oneshot/59663.html",
+  "press": "한겨레",
+  "published": "2026-07-26",
+  "published_at": "2026-07-26T09:52:00+09:00",
+  "date": "2026-07-25",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "주말 폭우로 이재민 임시주택 주택 12동이 침수됨",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "5f365ecbee65211d",
+  "title": "정부, 안동·의성 등 호우 이재민 심리 지원 강화",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8620898&ref=A",
+  "press": "KBS",
+  "published": "2026-07-27",
+  "published_at": "2026-07-27T12:01:00+09:00",
+  "date": "2026-07-27",
+  "codes": [
+   "37040",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 침수로 산불 이재민 임시주택 거주자 피해 다시 발생함",
+  "method": "llm",
+  "query": "의성군 산불",
+  "backfill": true
+ },
+ {
+  "id": "1872b65ed6ee6888",
+  "title": "“봄 날씨 너무 좋다했더니” 역대 최고 지독한 날씨 온다…올 여름, 단...",
+  "link": "https://biz.heraldcorp.com/article/10715046?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-04-11",
+  "published_at": "2026-04-11T19:41:00+09:00",
+  "date": "2026-04-10",
+  "codes": [
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "고운사 건물 여러 채가 산불로 불에 타 소실됨",
+  "method": "llm",
+  "query": "의성군 가뭄",
+  "backfill": true
+ },
+ {
+  "id": "e453bce3f37030c0",
+  "title": "5월 12일 오늘의 안전 상황",
+  "link": "http://fpn119.co.kr/250930",
+  "press": "fpn119.co.kr",
+  "published": "2026-05-12",
+  "published_at": "2026-05-12T09:06:00+09:00",
+  "date": "2026-05-12",
+  "codes": [
+   "21100"
+  ],
+  "sidos": [
+   "22",
+   "34"
+  ],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 4건이 완진됐고 산림 약 1ha가 소실됨, 인명피해는 없음",
+  "method": "llm",
+  "query": "청송군 산불",
+  "backfill": true
+ },
+ {
+  "id": "565505c540d2d973",
+  "title": "경북에 쏟아진 폭우, 산불 피해 주민 '임시주택'까지 덮쳐...420명 대피",
+  "link": "https://www.pn.or.kr/news/articleView.html?idxno=33894",
+  "press": "pn.or.kr",
+  "published": "2026-07-20",
+  "published_at": "2026-07-20T17:58:00+09:00",
+  "date": "2026-07-20",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산불 피해 주민 임시주택단지 침수, 420명 대피함",
+  "method": "llm",
+  "query": "청송군 산불",
+  "backfill": true
+ },
+ {
+  "id": "26a897b5815ef1fd",
+  "title": "대구·경북 온열질환자 238명…경북 전국 두 번째로 많아",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4079985",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-08-02",
+  "published_at": "2026-08-02T17:44:00+09:00",
+  "date": "2026-07-29",
+  "codes": [
+   "37620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염"
+  ],
+  "summary": "온열질환자 238명 누적, 첫 온열질환 추정 사망자 발생",
+  "method": "llm",
+  "query": "영양군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "cbf357551e38db11",
+  "title": "폭염.가뭄에 농작물 피해 속출...속타는 '농심'",
+  "link": "https://www.tbc.co.kr/news/view?pno=20260812140403AE03823&id=209663",
+  "press": "tbc.co.kr",
+  "published": "2026-08-12",
+  "published_at": "2026-08-12T21:12:00+09:00",
+  "date": "2026-08-12",
+  "codes": [
+   "37540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염과 가뭄으로 고추·사과·포도 등 농작물이 누렇게 말라 피해 속출함",
+  "method": "llm",
+  "query": "영양군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "de9a9dee9fc10fc8",
+  "title": "설 앞둔 '경북 산불' 이재민 4000여명…\"이젠 고향 떠날까 생각\"",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6069729",
+  "press": "뉴스1",
+  "published": "2026-02-12",
+  "published_at": "2026-02-12T06:30:00+09:00",
+  "date": "2026-02-12",
+  "codes": [
+   "37040",
+   "37550",
+   "37530",
+   "37520",
+   "37540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 피해로 이재민 4075명이 임시 주거시설에 머무름",
+  "method": "llm",
+  "query": "영양군 산불",
+  "backfill": true
+ },
+ {
+  "id": "80606590ddc35c14",
+  "title": "경북에서 잇따라 산불…익산서는 주택 불로 50대 숨져",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5189068",
+  "press": "MBN",
+  "published": "2026-04-19",
+  "published_at": "2026-04-19T20:34:00+09:00",
+  "date": "2026-04-19",
+  "codes": [
+   "37540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산에서 산불 발생, 1시간 10분 만에 진화됨",
+  "method": "llm",
+  "query": "영양군 산불",
+  "backfill": true
+ },
+ {
+  "id": "3104104e0bedb2fe",
+  "title": "경북에서 잇따라 산불…익산서는 주택 불로 50대 숨져",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5189112",
+  "press": "MBN",
+  "published": "2026-04-20",
+  "published_at": "2026-04-20T08:46:00+09:00",
+  "date": "2026-04-20",
+  "codes": [
+   "37540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "영양군 야산 산불이 헬기와 인력 투입으로 1시간 10분 만에 진화됨",
+  "method": "llm",
+  "query": "영양군 산불",
+  "backfill": true
+ },
+ {
+  "id": "ace298b0a216cb23",
+  "title": "영양 산불, 3시간여 만에 진화…국유림 0.4㏊ 소실",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8589165&ref=A",
+  "press": "KBS",
+  "published": "2026-06-18",
+  "published_at": "2026-06-18T05:49:00+09:00",
+  "date": "2026-06-17",
+  "codes": [
+   "37540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산림 0.4㏊가 소실되고 3시간여 만에 주불이 진화됨",
+  "method": "llm",
+  "query": "영양군 산불",
+  "backfill": true
+ },
+ {
+  "id": "f8ea8c495ed8092e",
+  "title": "영양 산불, 3시간여 만에 진화…국유림 0.4㏊ 소실",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8589490&ref=A",
+  "press": "KBS",
+  "published": "2026-06-18",
+  "published_at": "2026-06-18T10:39:00+09:00",
+  "date": "2026-06-17",
+  "codes": [
+   "37540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 불로 산림 0.4㏊가 소실됨",
+  "method": "llm",
+  "query": "영양군 산불",
+  "backfill": true
+ },
+ {
+  "id": "1d5371595ac822c2",
+  "title": "강풍이라지만 무너진 풍력발전기…잇단 사고에 원인 파악 절실",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8476517&ref=A",
+  "press": "KBS",
+  "published": "2026-02-03",
+  "published_at": "2026-02-03T21:14:00+09:00",
+  "date": "2026-02-03",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 풍력발전기가 무너짐, 원인 조사 중",
+  "method": "llm",
+  "query": "영덕군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a5f75daf00945d21",
+  "title": "강풍이라지만 무너진 풍력발전기…잇단 사고에 원인 파악 절실",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8476711&ref=A",
+  "press": "KBS",
+  "published": "2026-02-03",
+  "published_at": "2026-02-03T23:38:00+09:00",
+  "date": "2026-02-03",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 풍력발전기 붕괴됨, 원인 조사 진행 중",
+  "method": "llm",
+  "query": "영덕군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "4dd07cd6afc3a9a4",
+  "title": "강풍이라지만 무너진 풍력발전기…잇단 사고에 원인 파악 절실",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8476859&ref=A",
+  "press": "KBS",
+  "published": "2026-02-04",
+  "published_at": "2026-02-04T07:41:00+09:00",
+  "date": "2026-02-04",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 풍력발전기가 무너져 원인 조사가 진행됨",
+  "method": "llm",
+  "query": "영덕군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "1f9d7f7e246003ec",
+  "title": "[속보] 영덕 풍력발전기 화재 참사…1명 사망·2명 연락두절",
+  "link": "https://www.g-enews.com/view.php?ud=202603231543357595de70f162d1_1",
+  "press": "g-enews.com",
+  "published": "2026-03-23",
+  "published_at": "2026-03-23T16:04:00+09:00",
+  "date": "2026-03-23",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불",
+   "강풍"
+  ],
+  "summary": "풍력발전기 화재가 강풍 타고 인근 야산 산불로 번져 1명 사망, 2명 연락두절 발생",
+  "method": "llm",
+  "query": "영덕군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "a87878d934877c4d",
+  "title": "영덕 풍력발전기 화재…강풍에 인접 야산 2곳으로 확산",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6110897",
+  "press": "뉴스1",
+  "published": "2026-03-23",
+  "published_at": "2026-03-23T16:27:00+09:00",
+  "date": "2026-03-23",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "풍력발전기 화재가 인접 야산으로 번져 산림이 불타고 근로자 1명이 숨짐",
+  "method": "llm",
+  "query": "영덕군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0165241b837bca94",
+  "title": "영덕 풍력발전기 화재, 안전점검 근로자 3명 모두 숨진 채 발견",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6110940",
+  "press": "뉴스1",
+  "published": "2026-03-23",
+  "published_at": "2026-03-23T16:58:00+09:00",
+  "date": "2026-03-23",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "풍력발전기 화재로 안전점검 근로자 3명이 숨짐",
+  "method": "llm",
+  "query": "영덕군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "b44add9832fa035d",
+  "title": "폭우 왔는데 댐은 '바닥'…'재난 양극화'",
+  "link": "https://www.tbc.co.kr/news/view?pno=20260723170702AE02829&id=208805",
+  "press": "tbc.co.kr",
+  "published": "2026-07-23",
+  "published_at": "2026-07-23T21:04:00+09:00",
+  "date": "2026-07-23",
+  "codes": [],
+  "sidos": [
+   "22",
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "극한 호우로 대구·경북 곳곳에 피해 잇따름. 주요 댐은 저수율 바닥 수준",
+  "method": "llm",
+  "query": "청도군 호우",
+  "backfill": true
+ },
+ {
+  "id": "2a107d1a78db2905",
+  "title": "폭염 특보로 뒤덮인 ‘불가마 한반도’… 온열질환 2000명 넘어 [날씨]",
+  "link": "https://www.segye.com/newsView/20260804518638?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-08-04",
+  "published_at": "2026-08-04T18:32:00+09:00",
+  "date": "2026-08-04",
+  "codes": [
+   "37560",
+   "34080"
+  ],
+  "sidos": [],
+  "hazards": [
+   "폭염",
+   "가뭄"
+  ],
+  "summary": "폭염 속 온열질환자 발생과 저수지 고갈로 피해 이어짐",
+  "method": "llm",
+  "query": "청도군 폭염",
+  "backfill": true
+ },
+ {
+  "id": "94a2ceec1adeded1",
+  "title": "정희용 의원, 통영 수해 복구 지원",
+  "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=858792",
+  "press": "hansbiz.co.kr",
+  "published": "2026-08-23",
+  "published_at": "2026-08-23T19:16:00+09:00",
+  "date": "2026-08-15",
+  "codes": [
+   "38050"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우 피해 현장에서 주민 일상 회복을 돕는 복구 지원 활동 진행됨",
+  "method": "llm",
+  "query": "고령군 호우",
+  "backfill": true
+ },
+ {
+  "id": "bb479736cfe7c6f5",
+  "title": "김주원 경북농협 본부장, 강풍피해 농가 현장점검 나서",
+  "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=669263",
+  "press": "newsfreezone.co.kr",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T14:08:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 고령 일대 시설하우스 39농가 피해 발생함",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "400552747b234afb",
+  "title": "경북농협, 강풍 피해 농가 '맞춤형 복구 지원' 추진",
+  "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=353629",
+  "press": "sisafocus.co.kr",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T15:00:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 농가 39곳 시설하우스 약 2만 4730평 피해 발생함",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "d50b21aea55ed48e",
+  "title": "김주원 경북농협 본부장, 강풍피해 농가 현장점검",
+  "link": "https://www.kbsm.net/news/view.php?idx=504800",
+  "press": "kbsm.net",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T15:20:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 고령군 시설하우스 39농가 피해 발생함",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0703a70d6b02abca",
+  "title": "김주원 경북농협 본부장, 고령 강풍 피해 현장 점검",
+  "link": "https://www.nongmin.com/article/20260114500223",
+  "press": "농민신문",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T15:36:00+09:00",
+  "date": "2026-01-10",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 시설하우스 비닐이 찢어지고 딸기 농가 피해가 발생함",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "5451c900600fde87",
+  "title": "경북 농협, 강풍 피해 고령 농가 방문…\"신속한 복구 지원 총력\"",
+  "link": "https://news.tf.co.kr/read/national/2282251.htm",
+  "press": "tf.co.kr",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T15:57:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설하우스 39개 농가 피해 발생, 복구 진행 중",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "512e4bc1620102db",
+  "title": "경북농협, 고령군 강풍 피해 농가 현장 점검하며 복구 지원 나서",
+  "link": "http://www.hidomin.com/news/articleView.html?idxno=605137",
+  "press": "hidomin.com",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T17:46:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 39농가 시설하우스 약 2만4730평 피해 발생, 복구 진행 중",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "0960631eacd5cb9f",
+  "title": "김주원 경북농협 본부장, 강풍 피해 현장 방문…신속 복구 지원 약속",
+  "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=292113",
+  "press": "straightnews.co.kr",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T19:12:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 고령군 농가 39곳의 시설하우스 파손됨",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "38dc640f04db0d2a",
+  "title": "김주원 경북농협 본부장, 강풍피해 농가 점검",
+  "link": "https://www.ksmnews.co.kr/news/view.php?idx=585719",
+  "press": "ksmnews.co.kr",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T20:36:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설하우스 39농가 피해 발생함",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "6599a504d42c7928",
+  "title": "김주원 경북농협 본부장, 강풍 피해 농가 현장점검",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=535882",
+  "press": "대구신문",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T21:34:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "고령군 일대 39농가 시설하우스 파손됨",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "e0fe2c8c0f7edb50",
+  "title": "김주원 경북농협 본부장, 강풍 피해 농가 찾아 현장 점검",
+  "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=808669",
+  "press": "hansbiz.co.kr",
+  "published": "2026-01-14",
+  "published_at": "2026-01-14T21:38:00+09:00",
+  "date": "2026-01-14",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "시설하우스 39농가 파손되어 복구 진행 중임",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "d82078fd122cd6c8",
+  "title": "김주원 경북농협 본부장, 강풍피해 농가 현장점검",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=530290",
+  "press": "dkilbo.com",
+  "published": "2026-01-15",
+  "published_at": "2026-01-15T11:26:00+09:00",
+  "date": "2026-01-15",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "시설하우스 39농가 강풍 피해 발생, 일부 복구 진행 중",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "6678a158309ebf9f",
+  "title": "김주원 농협경북본부 본부장, 강풍피해 농가 현장점검",
+  "link": "http://www.aflnews.co.kr/news/articleView.html?idxno=312865",
+  "press": "aflnews.co.kr",
+  "published": "2026-01-26",
+  "published_at": "2026-01-26T07:00:00+09:00",
+  "date": "2026-01-26",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설하우스 39농가 피해 발생, 일부 복구 진행 중",
+  "method": "llm",
+  "query": "고령군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "82b33f457b4dd7c4",
+  "title": "고속도로서 화물차 추돌 후 승용차 불길...가족 4명 숨져",
+  "link": "https://www.ytn.co.kr/_ln/0115_202605191857023649",
+  "press": "YTN",
+  "published": "2026-05-19",
+  "published_at": "2026-05-19T18:57:00+09:00",
+  "date": "2026-05-19",
+  "codes": [
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산에서 불이 나 산림 피해가 생기고 헬기 15대가 투입되어 진화 중",
+  "method": "llm",
+  "query": "고령군 산불",
+  "backfill": true
+ },
+ {
+  "id": "4f9ba370290a7ede",
+  "title": "[종합] 겨울철 도로 위 '저승사자' '블랙아이스', 운전자 무방비…귀중...",
+  "link": "https://www.idaegu.com/news/articleView.html?idxno=655245",
+  "press": "idaegu.com",
+  "published": "2026-01-11",
+  "published_at": "2026-01-11T14:40:00+09:00",
+  "date": "2026-01-11",
+  "codes": [
+   "37580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "블랙아이스 추정 교통사고로 2명 숨지고 강풍 피해도 속출함",
+  "method": "llm",
+  "query": "성주군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "5f5177a7fed82757",
+  "title": "성주군 수륜면, 강풍 피해 포도농가 복구 지원",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=539705",
+  "press": "대구신문",
+  "published": "2026-02-24",
+  "published_at": "2026-02-24T15:14:00+09:00",
+  "date": "2026-02-21",
+  "codes": [
+   "37580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 비닐하우스가 파손돼 포도농가 영농에 차질이 생김",
+  "method": "llm",
+  "query": "성주군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "791a579052c91a6d",
+  "title": "성주 수륜면, 강풍 피해 농가 찾아 복구 지원",
+  "link": "https://www.ksmnews.co.kr/news/view.php?idx=591962",
+  "press": "ksmnews.co.kr",
+  "published": "2026-02-24",
+  "published_at": "2026-02-24T20:46:00+09:00",
+  "date": "2026-02-22",
+  "codes": [
+   "37580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "비닐하우스 붕괴로 포도 농가 피해 발생, 복구 지원 진행 중",
+  "method": "llm",
+  "query": "성주군 강풍",
+  "backfill": true
+ },
+ {
+  "id": "7868d2de7b7ae644",
+  "title": "경북에서 산불 잇따라 …큰 피해 없이 1시간만에 진화",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/01/09/2026010990081.html",
+  "press": "TV조선",
+  "published": "2026-01-09",
+  "published_at": "2026-01-09T10:10:00+09:00",
+  "date": "2026-01-09",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산림 0.02㏊ 피해 발생, 1시간 만에 진화됨",
+  "method": "llm",
+  "query": "성주군 산불",
+  "backfill": true
+ },
+ {
+  "id": "2349a0004179fce9",
+  "title": "경북 성주 야산서 산불 2시간여만에 진화…0.5㏊ 피해(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20261128009451053?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-11-28",
+  "published_at": "2026-11-28T07:47:00+09:00",
+  "date": "2026-11-28",
+  "codes": [
+   "37580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "성주 야산 산불로 산림 0.5㏊ 소실됨",
+  "method": "llm",
+  "query": "성주군 산불",
+  "backfill": true
+ },
+ {
+  "id": "d66cb963fd54c2a7",
+  "title": "성주 용암면 산불 2시간여 만에 주불 진화…0.5㏊ 피해",
+  "link": "https://www.kbmaeil.com/article/20261128500026",
+  "press": "kbmaeil.com",
+  "published": "2026-11-28",
+  "published_at": "2026-11-28T08:26:00+09:00",
+  "date": "2026-11-28",
+  "codes": [
+   "37580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산림 0.5㏊가 불에 타 피해 발생함",
+  "method": "llm",
+  "query": "성주군 산불",
+  "backfill": true
+ },
+ {
+  "id": "51b709abf9793740",
+  "title": "경북 성주 야산서 산불 2시간여만에 진화…0.5㏊ 피해",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566686",
+  "press": "대구신문",
+  "published": "2026-11-28",
+  "published_at": "2026-11-28T10:50:00+09:00",
+  "date": "2026-11-28",
+  "codes": [
+   "37580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 산림 0.5㏊가 피해를 입음",
+  "method": "llm",
+  "query": "성주군 산불",
+  "backfill": true
+ },
+ {
+  "id": "282c74a4f44e3a5b",
+  "title": "경주 양남면 산불, 7시간여 만에 주불 진화…영흥도 산불도 초진",
+  "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631679",
+  "press": "cbci.co.kr",
+  "published": "2026-11-29",
+  "published_at": "2026-11-29T10:32:00+09:00",
+  "date": "2026-11-28",
+  "codes": [
+   "37580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산림 0.5ha 소실, 주불 진화 완료됨",
+  "method": "llm",
+  "query": "성주군 산불",
+  "backfill": true
  }
 ]
