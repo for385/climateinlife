@@ -127478,5 +127478,1020 @@
   "summary": "갑작스러운 우박으로 농작물 피해가 발생해 농협 회장이 현장을 찾음",
   "method": "llm",
   "query": "호우 피해"
+ },
+ {
+  "id": "13a108bfdffcca2f",
+  "title": "'대설특보' 강원 산지 70cm 폭설‥이 시각 대관령",
+  "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872271_37012.html",
+  "press": "MBC",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T07:11:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 나무 전도와 낙석 등 피해가 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c0888e6f8989c615",
+  "title": "민형배 전남광주특별시장, 함평 양파 우박 피해 현장 점검…“신속 복구...",
+  "link": "http://www.breaknews.com/1258420",
+  "press": "breaknews.com",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T08:36:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "36630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해를 입은 양파 재배 농가의 복구 지원 약속 및 현장 점검 진행",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "e384bb927b8c7e88",
+  "title": "쏘카, 제주 여행객 부담 줄였다…‘스트레스 프리’ 3000여명 혜택",
+  "link": "https://www.sentv.co.kr/article/view/sentv202612100028",
+  "press": "sentv.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T09:10:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": null,
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "1ee9b7da784c4ccd",
+  "title": "귤·딸기값 떨어져 웃는 소비자, 농가는 울상...  겨울 과일시장 '엇갈린...",
+  "link": "http://www.newskr.kr/news/articleView.html?idxno=108730",
+  "press": "newskr.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T09:12:00+09:00",
+  "date": "2026-12-05",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24",
+   "38",
+   "37",
+   "39"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "12월 호우와 우박으로 양파·마늘·양배추·노지감귤 등 농작물 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "88ce2f35f58bc648",
+  "title": "강호동 농협중앙회장, 제주 우박 피해현장 찾아 복구대책 마련",
+  "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=333485",
+  "press": "aflnews.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T09:34:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "우박과 호우로 농작물 및 농업시설 피해가 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "70ba10cff84f7a25",
+  "title": "강원 산지 밤사이 눈폭탄‥대설특보 확대",
+  "link": "https://imnews.imbc.com/replay/2026/nw930/article/6872313_36996.html",
+  "press": "MBC",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T09:35:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 나무 전도와 낙석 피해가 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "87f8505de04980c3",
+  "title": "향로봉 78.4㎝…강원 사흘간 폭설에 나무 쓰러짐 등 피해 이어져",
+  "link": "https://www.news1.kr/local/kangwon/6382143",
+  "press": "뉴스1",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T09:36:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "32540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "강원 산지에 사흘째 폭설이 내려 나무가 쓰러지고 소방출동이 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "3667ec7637bbb18a",
+  "title": "쏘카, 제주 우박 피해 고객 수리비 '0원'…올해 3000명 혜택",
+  "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093454",
+  "press": "shinailbo.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T09:42:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "렌터카 차량 139대 파손, 약 5억원 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "6de3eab2cd94de3c",
+  "title": "고성 향로봉 78㎝ 폭설...강원도, 대설 비상 1단계 가동",
+  "link": "https://www.fnnews.com/news/202612100955483285",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T10:00:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "32600",
+   "32590",
+   "32510",
+   "32540",
+   "32070"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "산지에 폭설이 쌓여 나무가 쓰러지고 낙석이 떨어지는 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "f39bfda1230e718e",
+  "title": "'제방 유실' 영덕 회동저수지 응급 복구 '중단'…비 계속 내려",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6382236",
+  "press": "뉴스1",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T10:21:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "저수지 제방 7m 유실로 배추밭 침수, 주민 대피함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "e134a87ac072a7d1",
+  "title": "강원 산지 80cm 가까운 폭설…고갯길서 불편 겪은 운전자들",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886243&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T10:23:00+09:00",
+  "date": "2026-12-09",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "산지 폭설로 고갯길 운전자들이 통행 불편을 겪음",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "d0041e352ac5f528",
+  "title": "쏘카, 제주 여행객 3000여명에 항공편 지연·차량 파손 보상",
+  "link": "https://www.ziksir.com/news/articleView.html?idxno=156479",
+  "press": "ziksir.com",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T10:28:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "렌터카 업체 차량 139대 파손, 약 5억원 피해 집계됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "7cfcff8ae4533872",
+  "title": "강원 70cm 폭설에 나무 쓰러지고·낙석…10건 피해",
+  "link": "https://www.newsis.com/view/NISX20261210_0003903305",
+  "press": "뉴시스",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T10:56:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 나무 쓰러짐과 낙석 등 피해 10건 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "78dbad25740fd81f",
+  "title": "강원 산지 사흘째 폭설… 향로봉 80㎝ 육박, 내일까지 최대 20㎝ 더",
+  "link": "https://www.hankookilbo.com/news/article/A2026121010360003302?did=NA",
+  "press": "한국일보",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T11:06:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 나무 쓰러짐과 낙석 등 10건의 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "6a06d31dd2edf912",
+  "title": "제주 우박에 렌터카 파손…자연재해인데, 수리비 책임져야 할까",
+  "link": "https://lawtalknews.co.kr/article/WLMTPXL3J63L",
+  "press": "lawtalknews.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T11:22:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 렌터카 10여 대가 파손됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "907cef6f27469c06",
+  "title": "강호동 농협 회장, 제주 우박 피해 복구 총력",
+  "link": "https://www.farmnmarket.com/news/article.html?no=29025",
+  "press": "farmnmarket.com",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T11:32:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "우박·호우로 농경지 피해 집계되어 복구 작업 진행 중",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "6103988da108fa9d",
+  "title": "\"한해 농사 물거품\"…제주농민들, 특별재난지역 선포 촉구",
+  "link": "https://www.newsis.com/view/NISX20261210_0003903505",
+  "press": "뉴시스",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T11:37:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물과 시설하우스 피해 발생함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "e67c09cb73a964f5",
+  "title": "한농연 제주도연합회 \"정부, 우박 피해 특별재난지역 선포하고 실질적 ...",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603600",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T11:44:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "기습 우박으로 제주 농축산업 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "479a50dd27a9289f",
+  "title": "강원 폭설에 곳곳 통제‥내일까지 15cm 더 온다",
+  "link": "https://imnews.imbc.com/replay/2026/nw1200/article/6872369_36967.html",
+  "press": "MBC",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T12:10:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 나무 전도 9건, 낙석 1건 등 피해 발생함, 인명피해는 없음",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "ac89594675914185",
+  "title": "\"우박에 내년 농사까지 걱정\"…제주 농민들, 특별재난지역 선포 촉구",
+  "link": "https://www.jejusori.net/news/articleView.html?idxno=509162",
+  "press": "jejusori.net",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T12:10:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물 피해 발생, 농민들이 특별재난지역 선포 요구함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "dda0694865b9f493",
+  "title": "난데없는 '우박 세례'에 쑥대밭…\"75년 사는 동안 처음 느껴\"",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886700&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T12:33:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "36630",
+   "36620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박",
+   "강풍"
+  ],
+  "summary": "우박과 강풍으로 무·배추 등 농작물이 수확 불가 피해를 입음",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "9584ff05a1ccb0c0",
+  "title": "\"제주 우박 재해, 조속한 특별재난지역 선포해야\"",
+  "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407612",
+  "press": "jejumaeil.net",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T12:50:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "제주 월동무·감귤 등 농작물 5740ha에 우박 피해 생김",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "553559e62fe0a388",
+  "title": "잦은비에 전남 양파 아주심기 82%",
+  "link": "https://www.naeil.com/news/read/611885?ref=naver",
+  "press": "naeil.com",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T13:02:00+09:00",
+  "date": "2026-12-05",
+  "codes": [],
+  "sidos": [
+   "36"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 양파 재배지 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "43e2fb9b591263e7",
+  "title": "강호동 농협중앙회장, 제주 우박 피해 현장 점검…새마을금고중앙회, 사...",
+  "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=206827",
+  "press": "sisaon.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T13:20:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39",
+   "24",
+   "36",
+   "38",
+   "37"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "우박과 호우로 양파·양배추 등 농작물 침수·파손 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "7d379c5a5867d0f8",
+  "title": "손으론 어림없어 결국 눈삽까지 들었다...강원 폭설 현장 [자막뉴스]",
+  "link": "https://www.ytn.co.kr/_ln/0134_202612101357036996",
+  "press": "YTN",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T13:57:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "강원 곳곳에 폭설이 내려 제설 작업이 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "5c16dd27efc48bec",
+  "title": "'향로봉 84.5㎝' 폭설…제설 장비 1147대·인력 1484명 투입",
+  "link": "https://www.news1.kr/local/kangwon/6382708",
+  "press": "뉴스1",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T14:29:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 나무 쓰러짐 등 잇따른 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "e8a54419ffdfd0ae",
+  "title": "강원 산지 최고 83cm 폭설…대설경보 5곳, 재대본 1단계 가동",
+  "link": "https://www.newspim.com/news/view/20261210000864",
+  "press": "뉴스핌",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T14:30:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "나무 전도 19건과 낙석, 정전 등 잠정 피해 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "a80a98cd01d8aa15",
+  "title": "폭설에 쓰러진 나무가 전선 덮쳐…평창 대관령 994세대 정전",
+  "link": "https://www.news1.kr/local/kangwon/6382737",
+  "press": "뉴스1",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T14:42:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "32540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 쓰러진 나무가 전선을 덮쳐 정전이 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "707fbab51c37ea70",
+  "title": "'우박 피해' 제주감귤, 긴급 판촉행사…전국 하나로마트, 경남 탑마트 등",
+  "link": "https://www.news1.kr/local/jeju/6382783",
+  "press": "뉴스1",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T15:02:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 일대 우박으로 노지감귤 밭 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "68ce01a7ee10921e",
+  "title": "비에 무르고 우박에 찍히고… 제주 감귤 살리기, 전국 유통망 총동원",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68498?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T15:12:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박과 잦은 비로 감귤 상품성 저하됨, 농가 손실 우려 커짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "c6d5359eccf70789",
+  "title": "쏘카, 제주 우박 피해 차량 수리비 고객 부담 없이 처리",
+  "link": "https://www.lawissue.co.kr/view.php?ud=202612101511378874204ead0791_12",
+  "press": "lawissue.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T15:14:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박에 쏘카 차량 10여 대 유리 등이 파손됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "abe74f05ec226082",
+  "title": "농업인단체, 제주 전역 특별재난지역 선포 촉구",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68502?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T15:20:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "강풍"
+  ],
+  "summary": "우박·강풍으로 농작물 피해 잇따라 특별재난지역 선포 촉구 나섬",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "ecd7bbc4a9a52967",
+  "title": "제주 우박 피해 응급 복구…재난특교세 5억원 투입",
+  "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407632",
+  "press": "jejumaeil.net",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T16:08:00+09:00",
+  "date": "2026-12-05",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "우박"
+  ],
+  "summary": "강풍과 우박으로 주택 지붕 파손과 농축산시설 피해가 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "c6cb069a7afd3fab",
+  "title": "우박 '폭탄'에 렌터카 161대 '와장창'",
+  "link": "http://www.jejunews.com/news/articleView.html?idxno=2229375",
+  "press": "제주일보",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T16:40:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 렌터카 161대 파손되어 공업사 수리 대기 늘어남",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "899540e24a77330c",
+  "title": "제주 농축산업 덮친 우박…한농연 \"특별재난지역 선포하라\"",
+  "link": "https://www.newsjeju.net/news/articleView.html?idxno=429672",
+  "press": "newsjeju.net",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T17:10:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물 수확 피해가 발생해 특별재난지역 선포 요구가 나옴",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "fe5efbf9f64de391",
+  "title": "감귤 수확기 연일 비...농가들 '한숨'",
+  "link": "http://www.jejunews.com/news/articleView.html?idxno=2229379",
+  "press": "제주일보",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T17:30:00+09:00",
+  "date": "2026-12-07",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤원에 우박이 내려 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "f7f82820e7545ed1",
+  "title": "\"여름장마보다 무서워\"…'겨울비' 잠시 그쳤다가 또 내린다",
+  "link": "https://www.hankyung.com/article/2026121027221",
+  "press": "한국경제",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T17:48:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "습설로 나무 쓰러짐과 정전 등 피해 잇달음",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "95d1a64d6e655ec5",
+  "title": "강원 산지 폭설에 정전·차량 고립 속출.. 제설 총력",
+  "link": "https://chmbc.co.kr/article/14181323",
+  "press": "chmbc.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T17:50:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 정전과 차량 고립, 나무 쓰러짐 피해 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "b6bec9bfecd25d43",
+  "title": "'향로봉 86.8㎝' 강원 사흘째 폭설…나무 쓰러지고 36세대 정전(종합)",
+  "link": "https://www.news1.kr/local/kangwon/6383120",
+  "press": "뉴스1",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T17:52:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 수목 전도 19건, 낙석 등 총 21건 피해 잠정 집계됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "07d96f35ed045963",
+  "title": "강원 산지 사흘간 80cm 넘게 폭설…정전 등 피해도",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735512&ref=A",
+  "press": "KBS",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T19:00:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "32540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "강원 산지 폭설로 정전 등 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "532ac22606adf861",
+  "title": "강원도 고성 86.8㎝·인제 78.9㎝ 폭설…도, 초기 대응체제로 전환",
+  "link": "https://news.tf.co.kr/read/national/2399770.htm",
+  "press": "tf.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T19:13:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "32600",
+   "32590"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "나무 전도 19건, 낙석 1건, 정전 1건 등 폭설 피해 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "ae3f7d92fc47af53",
+  "title": "강원 산간 80cm 눈폭탄…낙석에 정전까지",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563958",
+  "press": "채널A",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T19:59:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "나무 쓰러짐, 낙석, 정전 등 대설 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "32c0611b187ff549",
+  "title": "보리는 심지도 못하고…때아닌 ‘겨울 장마’에 허탈한 농심",
+  "link": "https://www.khan.co.kr/article/202612102102015",
+  "press": "경향신문",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T21:02:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "24"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 밭작물 피해가 커지고 김 수확을 포기하는 어민도 나옴",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "a297684ee3787221",
+  "title": "도내 곳곳 대설 피해 잇따라",
+  "link": "https://www.g1tv.co.kr/news?mid=1_207_6&newsid=352238",
+  "press": "g1tv.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T21:10:00+09:00",
+  "date": "2026-12-08",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 나무 전도 19건, 낙석, 정전 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "6412ad384e02042e",
+  "title": "제주도의회 \"정부, '우박 피해' 특별재난지역 지정하라\"",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603648",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T21:16:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤과 월동무 등 월동채소 농가에 우박 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "e10801102babcdbe",
+  "title": "사흘간 향로봉 적설 90㎝ 육박…강원 곳곳에 폭설 피해",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887574&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T21:20:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 나무가 쓰러지고 도로 통행이 막힘",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "1170bb37c3f62a81",
+  "title": "강원 산지 사흘간 80cm 넘게 폭설…정전 등 피해도",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735766&ref=A",
+  "press": "KBS",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T21:24:00+09:00",
+  "date": "2026-12-10",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "사흘간 폭설로 정전 등 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "ce8bcce1a75063a3",
+  "title": "강원 산간 사흘째 폭설…정전 등 잇단 피해",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735785&ref=A",
+  "press": "KBS",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T21:35:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "32540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 쓰러진 나무가 전선을 건드려 36가구 정전됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "afd8002a67dd9dae",
+  "title": "우박에 차량 파손돼도 수리비 0원…쏘카, 제주서 '스트레스 프리' 운영",
+  "link": "https://zdnet.co.kr/view/?no=20261210234020",
+  "press": "zdnet.co.kr",
+  "published": "2026-12-10",
+  "published_at": "2026-12-10T23:41:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 기습 우박으로 렌터카 유리·차체 파손이 잇따름",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "9320e715dd653941",
+  "title": "180㎜ 겨울장마에 80㎝ 폭설⋯지역경제도 직격탄",
+  "link": "https://www.kwnews.co.kr/article/20261210500915",
+  "press": "강원일보",
+  "published": "2026-12-11",
+  "published_at": "2026-12-11T00:22:00+09:00",
+  "date": "2026-12-11",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "호우",
+   "대설",
+   "풍랑"
+  ],
+  "summary": "정전과 낙석 피해가 속출하고 스키장 휴장, 동해안 어업 피해 발생함",
+  "method": "llm",
+  "query": "풍랑 피해"
+ },
+ {
+  "id": "43b31c8fd3b80626",
+  "title": "\"비싸서 손 안 갔는데\"…올겨울 귤·딸기 가격 보니",
+  "link": "https://www.ajunews.com/view/20261210162259860",
+  "press": "ajunews.com",
+  "published": "2026-12-11",
+  "published_at": "2026-12-11T01:02:00+09:00",
+  "date": "2026-12-05",
+  "codes": [],
+  "sidos": [
+   "39",
+   "36",
+   "38",
+   "37"
+  ],
+  "hazards": [
+   "호우",
+   "우박"
+  ],
+  "summary": "호우와 우박으로 제주·전남·경남·경북에서 농작물 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "870bb4f83d0057f1",
+  "title": "겨울장마에 우박까지…기후재난에 치명타 입은 제주 농민들",
+  "link": "http://www.ikpnews.net/news/articleView.html?idxno=72242",
+  "press": "ikpnews.net",
+  "published": "2026-12-11",
+  "published_at": "2026-12-11T05:54:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 농작물에 우박 피해가 발생해 농민들이 특별재난지역 선포를 촉구함",
+  "method": "llm",
+  "query": "우박 피해"
  }
 ]
