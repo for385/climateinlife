@@ -130226,5 +130226,81 @@
   "summary": "우박으로 농작물과 차량이 피해를 입음",
   "method": "llm",
   "query": "우박 피해"
+ },
+ {
+  "id": "80a184b034960e0d",
+  "title": "경남농협, 연합판매 5000억 눈앞…농가 피해 대응도 총력",
+  "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91377",
+  "press": "industrynews.co.kr",
+  "published": "2026-12-12",
+  "published_at": "2026-12-12T09:48:00+09:00",
+  "date": "2026-12-12",
+  "codes": [
+   "38580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "잦은 강우로 양파 재배지가 침수되어 피해 점검과 영농 정상화 지원이 이뤄짐",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "820b6a99d476cec1",
+  "title": "'기습 우박'…제주 겨울무 생산 9만톤 감소 우려",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH2026121209565411m",
+  "press": "연합뉴스TV",
+  "published": "2026-12-12",
+  "published_at": "2026-12-12T09:57:00+09:00",
+  "date": "2026-12-12",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "겨울무 997㏊ 출하 곤란, 생산량 감소 우려 커짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "956249c98bc2af32",
+  "title": "제주 20분 우박에 농작물 5740㏊ 피해, 정부·제주도·농협 지원 나서",
+  "link": "https://www.sentv.co.kr/article/view/sentv202612120017",
+  "press": "sentv.co.kr",
+  "published": "2026-12-12",
+  "published_at": "2026-12-12T11:26:00+09:00",
+  "date": "2026-12-12",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물 5740㏊ 피해 발생, 정부·도·농협 지원 나섬",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "82d2784bc7977e28",
+  "title": "제주 우박 피해 현장 찾은 송미령 장관…신속한 복구 약속",
+  "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407662",
+  "press": "jejumaeil.net",
+  "published": "2026-12-12",
+  "published_at": "2026-12-12T12:32:00+09:00",
+  "date": "2026-12-11",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 노지감귤·월동무 등 농작물과 농업시설이 피해를 입음",
+  "method": "llm",
+  "query": "우박 피해"
  }
 ]
