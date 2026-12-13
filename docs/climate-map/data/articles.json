@@ -130302,5 +130302,670 @@
   "summary": "우박으로 노지감귤·월동무 등 농작물과 농업시설이 피해를 입음",
   "method": "llm",
   "query": "우박 피해"
+ },
+ {
+  "id": "55b63f2ca54b6e8f",
+  "title": "[유통소식] BBQ, 57개국에 K-치킨 알린 공로로 대통령 표창",
+  "link": "http://www.4th.kr/news/articleView.html?idxno=2124019",
+  "press": "4th.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T06:00:00+09:00",
+  "date": "2026-12-11",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤 농장 우박 피해로 낙과가 생겨 범농협 임직원이 수거 작업 진행",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "f19e77677a34cbdf",
+  "title": "농협, 제주 우박 피해 복구에 인력·자금 지원…영농 정상화 총력",
+  "link": "https://www.apnews.kr/news/articleView.html?idxno=3054119",
+  "press": "apnews.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T08:36:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤 농장 우박 피해로 낙과 수거와 복구가 진행 중임",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "cce3483b8fabdaf5",
+  "title": "“우박 맞아 수확 포기”…이상 기후에 시름하는 제주",
+  "link": "https://www.mk.co.kr/article/12232773",
+  "press": "매일경제",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T09:17:00+09:00",
+  "date": "2026-12-11",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "남원읍 감귤 농가에 우박 피해로 수확 포기 상황 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "f509bcd5b0885cde",
+  "title": "서귀포시, 우박 피해 농가 현장 조사·복구 집중 지원한다",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603686",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T10:02:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물 피해가 발생해 현장 조사와 복구 지원이 이뤄짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "fe1d2a2f81f07753",
+  "title": "농협, 우박 맞은 제주 감귤농가에 100여 명 투입",
+  "link": "https://www.joongangenews.com/news/articleView.html?idxno=570715",
+  "press": "joongangenews.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T10:12:00+09:00",
+  "date": "2026-12-11",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 감귤농장 우박 피해로 낙과 수거 작업 진행됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "5f55d5c09b8d65c2",
+  "title": "농협, 제주 우박 피해 복구 지원…임직원 등 100여명 투입",
+  "link": "https://www.ajunews.com/view/20261213094622048",
+  "press": "ajunews.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T10:16:00+09:00",
+  "date": "2026-12-11",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤 낙과 수거와 과수원 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "2a415a067ac6a6ea",
+  "title": "제주 우박·강원 폭설…대학가 '曺 탄핵반대' 시국선언[주간리뷰]",
+  "link": "https://www.newsis.com/view/NISX20261213_0003906661",
+  "press": "뉴시스",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T10:27:00+09:00",
+  "date": "2026-12-13",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해 발생으로 특별재난지역 선포 요구됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "3ebc7ab8e3672366",
+  "title": "우박 피해 현장조사·복구 인력 집중 지원",
+  "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407688",
+  "press": "jejumaeil.net",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T10:34:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박에 농가 피해 발생, 피해조사 인력 투입됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "28408c657f4e7d6e",
+  "title": "제주, 우박 피해 감귤 시장 격리…농가에 ㎏당 210원 지원",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603766",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T10:40:00+09:00",
+  "date": "2026-12-13",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "노지감귤 우박 피해로 시장 격리와 농가 지원이 추진됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "4c0b2464ebb9f08d",
+  "title": "경남농협, 함양 양파 재배지 침수 피해 현장 점검",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2022049",
+  "press": "idomin.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T11:22:00+09:00",
+  "date": "2026-12-10",
+  "codes": [
+   "38580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "논 양파 재배지 침수로 정식 작업이 지연됨",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "2a135463bf7d9fcd",
+  "title": "잦은 비에 웃자란 마늘·양파… 서천군, 월동작물 100㏊ 방제 지원",
+  "link": "http://www.cctimes.kr/news/articleView.html?idxno=941940",
+  "press": "cctimes.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T11:46:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "34540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "잦은 비로 일부 마늘·양파밭 침수와 웃자람 피해 발생함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "2af2b18238450702",
+  "title": "농협중앙회, 제주 우박 피해농가에 복구인력 100여명 투입",
+  "link": "http://www.press9.kr/news/articleView.html?idxno=88251",
+  "press": "press9.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T12:28:00+09:00",
+  "date": "2026-12-11",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "제주 서귀포 감귤농가 우박 피해 복구 작업이 진행됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "821f4138c05daaaa",
+  "title": "부산 청사포 앞바다서 낚시어선 침수…승선원 7명 전원 구조",
+  "link": "https://www.news1.kr/local/busan-gyeongnam/6385063",
+  "press": "뉴스1",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T13:23:00+09:00",
+  "date": "2026-12-12",
+  "codes": [
+   "21090"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "낚시어선 침수로 승선원 7명 전원 구조됨",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "0bc34e18bc11751e",
+  "title": "서귀포시, 우박 피해 농가 현장조사·복구 인력 집중 지원",
+  "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403351",
+  "press": "jejudomin.co.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T13:40:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 일대 농가에 우박 피해가 발생해 현장조사 인력이 지원됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "7e68ec0896cb58ca",
+  "title": "농협, 제주 우박 피해 복구에 범농협·농업단체 100여명 현장 투입",
+  "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329747",
+  "press": "pointdaily.co.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T13:58:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤 낙과와 과수원 피해가 생겨 범농협 인력이 복구 작업 진행함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "a22a593a94ebcded",
+  "title": "서귀포시, 우박 피해 복구 인력 집중 지원",
+  "link": "http://www.samdailbo.com/news/articleView.html?idxno=273819",
+  "press": "samdailbo.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T14:00:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농가 피해가 발생해 복구와 피해 조사 인력이 투입됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "5d9611eea0244756",
+  "title": "제주 우박 피해 농가 찾은 국민의힘 \"농작물재해보험 손질해야\"",
+  "link": "https://www.jejusori.net/news/articleView.html?idxno=509243",
+  "press": "jejusori.net",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T14:46:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 남원읍 감귤 농가에 우박 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "8dffb90095b402e4",
+  "title": "[사설] 감귤, 잦은 비로 수확 지연…품질·가격↓'걱정'",
+  "link": "http://www.jejunews.com/news/articleView.html?idxno=2229400",
+  "press": "제주일보",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T14:52:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박이 쏟아져 노지감귤과 감귤하우스에 큰 피해 발생",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "f5e3560f005f3f99",
+  "title": "“노지 시금치 100% 전멸” 12월 ‘겨울장마’에 녹아내린 포항초 밭",
+  "link": "https://www.kbmaeil.com/article/20261213500338",
+  "press": "kbmaeil.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T15:16:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "12월 기습 폭우로 노지 시금치 밭이 전멸함",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "beb436ce2856402e",
+  "title": "제주도의회 우박 피해 감귤농가 복구 일손 지원",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=851606",
+  "press": "jemin.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T15:28:00+09:00",
+  "date": "2026-12-11",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "남원읍 감귤농가에 우박 피해가 나 복구 일손이 필요함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "98ce3b935929982c",
+  "title": "잦은 비에 병든 마늘·양파밭… 서천군, 선제 방제",
+  "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878148",
+  "press": "dynews.co.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T15:33:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "34540"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "잦은 비로 마늘·양파밭 일부 침수 및 생육 부진 발생함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "acf917c032d8f222",
+  "title": "울릉도 9일째 이어진 겨울비에 대규모 낙석 발생…울릉군일주도로 선창...",
+  "link": "https://www.imaeil.com/page/view/2026121316203663884",
+  "press": "매일신문",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T16:23:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "장기간 겨울비로 일주도로에 대규모 낙석이 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "fbd498532d1ef80d",
+  "title": "신속 피해조사 위해 현장조사·복구 인력 집중 지원",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=851646",
+  "press": "jemin.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T17:12:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "굵은 우박으로 하우스 농가 피해가 잇따라 피해조사 진행 중",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "eeed097f057c0208",
+  "title": "신동욱 국민의힘 수석최고위원, 서귀포 우박 피해 감귤원 현장 방문",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603779",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T17:24:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "남원읍 일대 감귤 농가에 우박 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "7fe5a44dabfbd534",
+  "title": "제주도·농식품부, 우박 피해 농가 지원 협력",
+  "link": "http://www.samdailbo.com/news/articleView.html?idxno=273851",
+  "press": "samdailbo.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T17:26:00+09:00",
+  "date": "2026-12-11",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "월동무 농가에 우박 피해가 생겨 현장 점검과 농가 지원 협의가 진행됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "c3a3576867d064b7",
+  "title": "[사설] 정부 특별재난지역 선포는 당연하다",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=851666",
+  "press": "jemin.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T18:30:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 남원·성산·표선 농가에 우박으로 감귤·월동무 등 농작물 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "8edae53117deb847",
+  "title": "[속보] 울릉도 또 83.2㎜ 겨울 폭우…일주도로 통제·산사태주의보 발령",
+  "link": "https://www.yeongnam.com/web/view.php?key=20261213029516496",
+  "press": "yeongnam.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T19:12:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "울릉군 일주도로에 암석·토사가 쏟아져 도로 통제됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ed7620d8fc97e75c",
+  "title": "[사설] 겨울장마 덮친 농촌, 선제 대책 서둘러야",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557371",
+  "press": "경남신문",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T19:22:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "38580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "양파 주산지 62.5㏊ 침수, 모종 정식률 60%대로 떨어짐",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "7089819acccd7cbe",
+  "title": "농협중앙회, 제주 우박 피해 감귤농가 복구 지원에 총력",
+  "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55868",
+  "press": "koreareport.co.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T19:28:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤농가에 우박 피해 발생, 농협 피해 과실 수거 등 복구 작업 진행",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "33b61ed1de78e7d8",
+  "title": "때아닌 봄꽃 '활짝'...이상 기후에 농어촌은 '신음'",
+  "link": "https://news.knn.co.kr/news/article/195715",
+  "press": "knn.co.kr",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T20:40:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "38530"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울 장마로 양파 등 농작물 침수 피해 발생함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "83ab05555271e236",
+  "title": "12월 평년 2.6배 쏟아진 비… 울릉도 낙석·통제 비상",
+  "link": "https://www.chosun.com/national/2026/12/13/7GKSVGYT6RGQLOP44LQHVCOLTI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T20:53:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "일주도로 낙석 등 호우 피해 속출, 도로 통제 필요함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "f641010ed1114eae",
+  "title": "농작물도, 농민 속도 썩는다… 야속한 ‘이상기후’",
+  "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557376",
+  "press": "경남신문",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T21:02:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "38580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "양파 재배지 62.5㏊ 침수되고 모종 심기 지연됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "6a5cc17cd35da9bc",
+  "title": "울릉도 집중호우에 낙석·토사 유출…일주도로 5.8㎞ 전면 통제",
+  "link": "https://www.newsis.com/view/NISX20261213_0003906995",
+  "press": "뉴시스",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T21:20:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "집중호우로 낙석·토사 유출이 생겨 일주도로 5.8㎞ 전면 통제됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "9fb8cecb522bb339",
+  "title": "겨울 폭우 덮친 울릉도… 올겨울 전국 첫 산사태주의보",
+  "link": "https://www.dkilbo.com/news/articleView.html?idxno=564325",
+  "press": "dkilbo.com",
+  "published": "2026-12-13",
+  "published_at": "2026-12-13T22:08:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "폭우로 산사태 낙석이 떨어져 도로 통행이 전면 통제됨",
+  "method": "llm",
+  "query": "폭우 피해"
+ },
+ {
+  "id": "f91f8c4e6dc5b4ba",
+  "title": "강릉서 30년 일군 화훼농가 잿더미… 피해 확산",
+  "link": "https://www.kado.net/news/articleView.html?idxno=2091082",
+  "press": "강원도민일보",
+  "published": "2026-12-14",
+  "published_at": "2026-12-14T00:06:00+09:00",
+  "date": "2026-11-30",
+  "codes": [
+   "32030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 강릉 화훼농가 유리온실 약 1만㎡ 소실됨",
+  "method": "llm",
+  "query": "강풍 피해"
  }
 ]
