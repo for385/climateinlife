@@ -644,7 +644,7 @@ V.province = ([sido]) => {
 
 V.hazard = ([hz]) => {
   if (!HAZ.includes(hz)) hz = '호우';
-  const list = evs({ hz }); const vals = byRegion(list); const br = quantBreaks(Object.values(vals));
+  const list = evs({ hz }); const vals = byRegion(list); const br = quantBreaks(Object.values(byRegion(evs())));   // 메인 지도와 같은 색 구간(전체 유형 기준)
   const fS = S.q.get('sido') || ''; const mon = byMonth(list);
   const draw = (page = 20) => { const l = list.filter(e => !fS || REG_BY[e.code].sidoShort === fS);
     document.getElementById('tbl').innerHTML = l.length ? evTable(l, ['sido', 'region', 'date', 'sum', 'src'], { page }) : `<div class="empty">조건에 맞는 사건이 없습니다.</div>`;
@@ -653,7 +653,7 @@ V.hazard = ([hz]) => {
     <div class="crumb"><a href="${link('/')}">← 지도로</a><label class="filters" style="margin:0">유형 <select class="ctl" id="hSel">${HAZ.map(h => `<option ${h === hz ? 'selected' : ''}>${h}</option>`).join('')}</select></label></div>
     <h1 class="title">${hz}${HAZ_NOTE[hz] ? ` <span style="font-size:16px;font-weight:700">(${HAZ_NOTE[hz]})</span>` : ''}<span class="cap">${PERIOD} · 피해 보도일 시군구 합계 <b>${list.length}</b>일</span></h1>
     <div class="grid-main" style="margin-bottom:16px">
-      <section class="card"><h2>${hz}만 본 지도</h2><p class="sub">색 단계는 ${hz} 기준으로 다시 나눴습니다</p>
+      <section class="card"><h2>${hz}만 본 지도</h2><p class="sub">색 단계는 메인 지도와 같습니다(전체 유형 기준)</p>
         <div class="mapwrap" id="mw">${mapHTML('m2', vals, br)}${MAPBTNS}</div>${legendHTML(br)}</section>
       <section class="card"><h2>월별 분포</h2><p class="sub">${PERIOD} · 피해 보도일</p>
         <div class="chart">${colChart({ cats: MONTHS, vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 440, h: 250, tipFn: i => `${i + 1}월: ${mon[i]}일` })}</div></section>
