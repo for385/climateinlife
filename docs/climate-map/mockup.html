@@ -120,6 +120,7 @@
   .hbar .track { display: flex; align-items: center; gap: 6px; min-width: 0; }
   .hbar .fill { height: 14px; background: var(--planetary); border-radius: 0 4px 4px 0; min-width: 2px; }
   .hbar .v { font-size: 13px; font-variant-numeric: tabular-nums; }
+  .hbar .new { font-size: 10px; font-weight: 700; line-height: 1; color: #fff; background: #D9480F; border-radius: 3px; padding: 2px 4px; align-self: flex-start; letter-spacing: .02em; }
   .tabs { display: none; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
   .tabs button { flex: 1; border: 0; background: none; padding: 8px; font-size: 15px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; }
   .tabs button[aria-selected="true"] { color: var(--galaxy); font-weight: 800; border-bottom-color: var(--planetary); }
@@ -459,9 +460,10 @@ function wireSearch() {
 }
 
 // ════════════════ 막대 · 차트 ════════════════
-function hbars(rows, href, { wide, onCls } = {}) {
+function hbars(rows, href, { wide, onCls, isNew } = {}) {
   const max = Math.max(1, ...rows.map(r => r[1]));
-  return `<div class="hbars">` + rows.map(([label, v, key]) => `<a class="hbar ${wide ? 'wide' : ''} ${onCls === key ? 'on' : ''}" href="${href(key)}" title="${label} ${v}일"><span>${label}</span><span class="track"><span class="fill" style="width:calc(${(v / max * 100).toFixed(1)}% - 34px)"></span><span class="v">${v}</span></span></a>`).join('') + `</div>`;
+  const room = isNew && rows.some(r => isNew(r[2])) ? 68 : 34;   // 숫자(+new 표시) 자리
+  return `<div class="hbars">` + rows.map(([label, v, key]) => `<a class="hbar ${wide ? 'wide' : ''} ${onCls === key ? 'on' : ''}" href="${href(key)}" title="${label} ${v}일"><span>${label}</span><span class="track"><span class="fill" style="width:calc(${(v / max * 100).toFixed(1)}% - ${room}px)"></span><span class="v">${v}</span>${isNew && isNew(key) ? '<span class="new" title="마지막 수집에서 새 피해 사건 추가">new</span>' : ''}</span></a>`).join('') + `</div>`;
 }
 // 세로 막대. partialIdx = 진행 중인 달, bracket = [시작, 끝, 라벨] 소급 구간
 function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false, yMax, tipFn, bracket, showLabels = true }) {
@@ -551,8 +553,8 @@ V.main = () => {
       </section>
       <div class="stack side tabbed" id="side">
         <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">광역별</button><button role="tab" aria-selected="false" data-tab="1">유형별</button></div>
-        <section class="card show"><h2>광역지자체별</h2><p class="sub">시군구별 피해 보도일 합계 · 누르면 광역 화면</p>${hbars(prov, k => link('/province/' + k))}</section>
-        <section class="card"><h2>재해 유형별</h2><p class="sub">전국 합계 · 누르면 유형 화면</p>${hbars(hz, k => link('/hazard/' + k))}</section>
+        <section class="card show"><h2>광역지자체별</h2><p class="sub">시군구별 피해 보도일 합계 · 누르면 광역 화면</p>${hbars(prov, k => link('/province/' + k), { isNew: k => list.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</section>
+        <section class="card"><h2>재해 유형별</h2><p class="sub">전국 합계 · 누르면 유형 화면</p>${hbars(hz, k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</section>
       </div>
     </div>`;
   const shown = { ...vals };   // 지도 색·툴팁·팝업이 읽는 값. 유형을 고르면 바꿔 끼운다

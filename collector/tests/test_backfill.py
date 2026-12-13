@@ -85,3 +85,17 @@ def test_sites_split_by_year(tmp_path, monkeypatch):
     assert (d / 'years.js').read_text(encoding='utf-8').endswith('window.CLIMATE_YEARS = [2026, 2027];\n')
     assert '"year":2027' in (d / 'news.js').read_text(encoding='utf-8')
     assert '"year":2026' in (d / 'news-2026.js').read_text(encoding='utf-8')
+
+
+def test_new_flag_marks_events_first_reported_in_last_window(monkeypatch, tmp_path):
+    """마지막 수집 창(직전 24시간)에 처음 보도된 사건만 new. 이전에 보도된 사건에 기사가 더 붙어도 new가 아니다."""
+    monkeypatch.setattr(run, 'STATE', tmp_path / 'state' / 'state.json')
+    gaz = Gazetteer()
+    art = lambda d, pub, hz='호우': {'id': d + pub + hz, 'title': 't', 'link': 'l', 'press': 'p', 'published': pub[:10],
+                                    'published_at': pub, 'date': d, 'codes': ['37090'], 'sidos': [], 'hazards': [hz], 'summary': 's'}
+    arts = [art('2026-12-12', '2026-12-13T05:00:00+09:00'),                          # 어제 수집분
+            art('2026-12-12', '2026-12-14T01:00:00+09:00'),                          # 같은 사건, 오늘 기사 추가
+            art('2026-12-13', '2026-12-13T21:00:00+09:00', '강풍')]                   # 오늘 처음 보도
+    site = run.build_site_data(arts, datetime.fromisoformat('2026-12-01T00:00:00+09:00'),
+                               datetime.fromisoformat('2026-12-14T06:00:00+09:00'), gaz)
+    assert {(e['hz'], e.get('new', False)) for e in site['events']} == {('호우', False), ('강풍', True)}
