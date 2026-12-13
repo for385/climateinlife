@@ -139,14 +139,19 @@ def build_site_data(articles: list[dict], start: datetime, updated: datetime, ga
                     prov.append({'sido': short, 'm': d.month, 'd': d.day, 'hz': hz, 'title': a['title'],
                                  'press': a['press'], 'link': a['link']})
     events = []
+    new_since = updated - timedelta(days=1)
     for (code, date, hz), arts in groups.items():
         d = datetime.fromisoformat(date)
         rep = next((x for x in arts if x.get('summary')), arts[0])
-        events.append({'code': code, 'm': d.month, 'd': d.day, 'hz': hz,
+        ev = {'code': code, 'm': d.month, 'd': d.day, 'hz': hz,
                        'summary': rep.get('summary') or rep['title'],
                        'articles': [{'title': x['title'], 'press': x['press'], 'link': x['link'],
                                      'm': int(x['published'][5:7]), 'd': int(x['published'][8:10])}
-                                    for x in [rep] + [y for y in arts if y is not rep]]})
+                                    for x in [rep] + [y for y in arts if y is not rep]]}
+        # 마지막 수집 창(갱신 시각 직전 24시간)에 처음 보도된 사건 → 화면 막대에 new 표시
+        if not final and min(datetime.fromisoformat(x['published_at']) for x in arts) >= new_since:
+            ev['new'] = True
+        events.append(ev)
     events.sort(key=lambda e: (e['m'], e['d'], e['code'], e['hz']))
     through = datetime(year, 12, 31) if final else updated
     # 소급 수집은 개시한 해(2026년)에만 있다.
