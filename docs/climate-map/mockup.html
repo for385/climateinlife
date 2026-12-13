@@ -624,8 +624,8 @@ V.province = ([sido]) => {
     <h1 class="title">${SIDO_FULL[sido]}<span class="cap">${PERIOD} · 피해 보도일 시군구 합계 <b>${list.length}</b>일</span></h1>
     ${sido === '세종' ? `<p class="note box">세종특별자치시는 시 전체가 한 구역입니다. <a href="${link('/region/29010')}">세종시 상세 보기 →</a></p><br>` : ''}
     <div class="two">
-      ${sido === '세종' ? '' : `<section class="card"><h2>시군구별</h2><p class="sub">누르면 시군구 상세</p>${hbars(regRows, k => link('/region/' + k), { wide: true })}</section>`}
-      <section class="card"><h2>재해 유형별</h2><p class="sub">누르면 아래 목록을 그 유형으로 좁힘</p>${hbars(hzRows, k => link('/province/' + sido, { hz: k === fHz ? '' : k }), { onCls: fHz })}</section>
+      ${sido === '세종' ? '' : `<section class="card"><h2>시군구별</h2><p class="sub">누르면 시군구 상세</p>${hbars(regRows, k => link('/region/' + k), { wide: true, isNew: k => list.some(e => e.new && e.code === k) })}</section>`}
+      <section class="card"><h2>재해 유형별</h2><p class="sub">누르면 아래 목록을 그 유형으로 좁힘</p>${hbars(hzRows, k => link('/province/' + sido, { hz: k === fHz ? '' : k }), { onCls: fHz, isNew: k => list.some(e => e.new && e.hz === k) })}</section>
     </div>
     <details class="prov card" open><summary>시도 단위 보도 ${reps.length}건</summary>
       <p class="note">특정 시군구를 지목하지 않은 피해 보도입니다. 엉뚱한 동네에 찍히지 않도록 지도와 시군구 집계에는 넣지 않았습니다. <a href="${link('/about')}#province">자세히</a></p>
