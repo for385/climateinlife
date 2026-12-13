@@ -118,15 +118,7 @@
   .hbar.wide { grid-template-columns: 76px 1fr; }
   .hbar:hover, .hbar:focus-visible, .hbar.on { background: var(--sky); }
   .hbar .track { display: flex; align-items: center; gap: 6px; min-width: 0; }
-  /* 길이 연동 유광 그라데이션: 색 띠는 가장 긴 막대 길이에 맞춰 연한 색 → 진한 색으로 깔리고, 막대는 제 길이만큼만 보여 준다.
-     그래서 가장 긴 막대 끝만 진한 색(--planetary)에 닿고, 짧은 막대는 연한 쪽에서 끝난다. 위쪽 흰 빛 띠로 광택. */
-  .hbar .fill { height: 14px; border-radius: 0 5px 5px 0; min-width: 2px;
-    background:
-      linear-gradient(180deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,.18) 42%, rgba(255,255,255,0) 50%, rgba(8,31,92,.10) 100%),
-      linear-gradient(90deg, #A9C4E8 0%, #7096D1 45%, var(--planetary) 100%);
-    background-size: 100% 100%, var(--gs, 100%) 100%; background-repeat: no-repeat; background-position: left top;
-    box-shadow: inset 0 -1px 0 rgba(8,31,92,.12), 0 1px 2px rgba(8,31,92,.12); }
-  .hbar:hover .fill, .hbar.on .fill { filter: saturate(1.15) brightness(1.03); }
+  .hbar .fill { height: 14px; background: var(--planetary); border-radius: 0 4px 4px 0; min-width: 2px; }
   .hbar .v { font-size: 13px; font-variant-numeric: tabular-nums; }
   .tabs { display: none; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
   .tabs button { flex: 1; border: 0; background: none; padding: 8px; font-size: 15px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; }
@@ -469,7 +461,7 @@ function wireSearch() {
 // ════════════════ 막대 · 차트 ════════════════
 function hbars(rows, href, { wide, onCls } = {}) {
   const max = Math.max(1, ...rows.map(r => r[1]));
-  return `<div class="hbars">` + rows.map(([label, v, key]) => `<a class="hbar ${wide ? 'wide' : ''} ${onCls === key ? 'on' : ''}" href="${href(key)}" title="${label} ${v}일"><span>${label}</span><span class="track"><span class="fill" style="width:calc((100% - 40px) * ${(v / max).toFixed(4)});--gs:${(max / Math.max(v, 1e-9) * 100).toFixed(1)}%"></span><span class="v">${v}</span></span></a>`).join('') + `</div>`;
+  return `<div class="hbars">` + rows.map(([label, v, key]) => `<a class="hbar ${wide ? 'wide' : ''} ${onCls === key ? 'on' : ''}" href="${href(key)}" title="${label} ${v}일"><span>${label}</span><span class="track"><span class="fill" style="width:calc(${(v / max * 100).toFixed(1)}% - 34px)"></span><span class="v">${v}</span></span></a>`).join('') + `</div>`;
 }
 // 세로 막대. partialIdx = 진행 중인 달, bracket = [시작, 끝, 라벨] 소급 구간
 function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false, yMax, tipFn, bracket, showLabels = true }) {
