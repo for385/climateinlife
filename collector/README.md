@@ -54,7 +54,7 @@ python3 -m collector.classify 응답.json --rules-only --strict    # 소급 수�
 - 실행당 LLM 호출 상한은 1,000회(`MAX_LLM_CALLS`)입니다. 넘거나 LLM 호출이 실패하면 그 기사부터 다음 실행으로 미룹니다.
 - 진행 위치와 이미 본 기사 목록은 `collector/state/state.json`에 있습니다.
 - 저장소 Settings → Secrets and variables → Actions에 `NAVER_HUB_CLIENT_ID`, `NAVER_HUB_CLIENT_SECRET`, `ANTHROPIC_API_KEY`가 있어야 합니다.
-- 시안(`mockup.html`)은 `data/news.js`가 있으면 실데이터를, 없으면 가짜 데이터를 보여줍니다.
+- 시안(`main.html`)은 `data/news.js`가 있으면 실데이터를, 없으면 가짜 데이터를 보여줍니다.
 
 ## 소급 수집(2026년 1~11월, 1회성)
 
