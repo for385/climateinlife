@@ -1,6 +1,6 @@
 # 1시간마다 행정안전부 긴급재난문자 중 기후 관련 문자를 받아 화면 데이터(docs/climate-map/data/alerts.js)를 커밋한다.
 # 바뀐 문자가 없으면 커밋하지 않는다. main에 커밋되면 Vercel이 화면을 다시 배포한다.
-# 필요한 저장소 Secret: SAFETYDATA_SERVICE_KEY
+# 필요한 저장소 Secrets: SAFETYDATA_SERVICE_KEY, SAFETYDATA_PROXY(고정 IP 중계 서버 주소 — API가 등록한 IP에서만 받음)
 name: 재난문자 수집
 
 on:
@@ -27,6 +27,7 @@ jobs:
       - name: 재난문자 수집
         env:
           SAFETYDATA_SERVICE_KEY: ${{ secrets.SAFETYDATA_SERVICE_KEY }}
+          SAFETYDATA_PROXY: ${{ secrets.SAFETYDATA_PROXY }}
         run: python -m collector.alerts
       - name: 결과 커밋
         run: |
