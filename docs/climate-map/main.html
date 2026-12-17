@@ -73,6 +73,19 @@
   .card .sub { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
   .grid-main { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr); gap: 16px; align-items: start; }
   .stack { display: grid; gap: 16px; }
+  .grid-main > .alerts { grid-column: 1; }          /* 데스크톱: 지도 바로 아래, 지도와 같은 폭 */
+  .grid-main > .side.with-alerts { grid-column: 2; grid-row: 1 / span 2; }
+  .alerts h2 .hl { color: var(--planetary); }
+  .alerts ul { list-style: none; margin: 8px 0 0; padding: 0; }
+  .alerts li { padding: 10px 0; border-top: 1px solid var(--line); }
+  .alerts li:first-child { border-top: 0; }
+  .alerts .msg { color: var(--galaxy); font-size: 14px; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; white-space: pre-line; word-break: keep-all; overflow-wrap: anywhere; }
+  .alerts .msg.open { display: block; }
+  .alerts .meta { margin-top: 4px; font-size: 12.5px; display: flex; flex-wrap: wrap; gap: 2px 10px; }
+  .alerts .when { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .alerts .rg { color: var(--planetary); }
+  .alerts .more { margin-top: 8px; width: 100%; padding: 8px; border: 1.5px solid var(--venus); border-radius: 8px; background: var(--white); color: var(--planetary); font-size: 14px; cursor: pointer; }
+  .alerts .src { margin-top: 8px; font-size: 12px; color: var(--muted); }
   footer .contact { margin: 0 0 6px; text-align: left; color: var(--galaxy); }
   footer { max-width: 1280px; margin: 0 auto; padding: 18px 24px 40px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 
@@ -221,6 +234,7 @@
   /* ── 반응형 ── */
   @media (max-width: 1023px) {
     .grid-main { grid-template-columns: 1fr; }
+    .grid-main > .alerts, .grid-main > .side.with-alerts { grid-column: auto; grid-row: auto; }   /* 한 줄: 지도 → 광역·유형 → 재난문자 */
     .stack.side { grid-template-columns: 1fr 1fr; }
     .kpis { grid-template-columns: 1fr 1fr; }
     .kpis .trendkpi { grid-column: 1 / -1; }
@@ -260,6 +274,7 @@
 
 <script src="korea-sigungu.js"></script>
 <script src="data/years.js"></script><!-- 수집기가 만드는 연도 목록 -->
+<script src="data/alerts.js"></script><!-- 1시간마다 받는 기후 관련 재난문자(collector/alerts.py) -->
 <script>
 // 주소의 year(없으면 가장 최근 해)에 맞는 연도 파일을 읽는다. 연도 목록이 없으면 data/news.js. 없으면 가짜 데이터로 동작.
 (function () {
@@ -377,6 +392,20 @@ function legendRanges(b) { return ['0', b[0] > 1 ? `1–${b[0]}` : '1', b[1] > b
 const PERIOD = `${YEAR}년 1월 1일 ~ ${NOW.m}월 ${NOW.d}일`;
 const MONTHS = Array.from({ length: 12 }, (_, i) => `${i + 1}월`);
 const fmtDate = e => `${e.m}월 ${e.d}일`;
+// 기후 관련 재난문자: 올해 화면에서만(지난해 확정 화면에는 없음)
+const ALERTS = window.CLIMATE_ALERTS && window.CLIMATE_ALERTS.items && window.CLIMATE_ALERTS.items.length && !FINAL ? window.CLIMATE_ALERTS : null;
+function wireAlerts(step = 10) {
+  const ul = document.getElementById('alertList'), more = document.getElementById('alertMore'); let n = 0;
+  const fmt = t => { const [d, hm] = t.split(' '); const [, m, dd] = d.split('-'); return `${+m}월 ${+dd}일 ${hm}`; };
+  const add = () => {
+    ul.insertAdjacentHTML('beforeend', ALERTS.items.slice(n, n + step).map(a =>
+      `<li><div class="msg" title="눌러서 전체 보기">${esc(a.msg)}</div><div class="meta"><span class="when">${fmt(a.t)}</span><span class="rg">${esc(a.rg)}</span></div></li>`).join(''));
+    n = Math.min(n + step, ALERTS.items.length);
+    more.hidden = n >= ALERTS.items.length; more.textContent = `더 보기 (${n}/${ALERTS.items.length})`;
+  };
+  ul.onclick = e => { const m = e.target.closest('.msg'); if (m) m.classList.toggle('open'); };
+  more.onclick = add; add();
+}
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800); }
 
@@ -551,12 +580,14 @@ V.main = () => {
         ${legendHTML(br)}
         <p class="note">색 단계는 전체 유형 기준으로 전국 시군구 분포를 4등분해 정했고, 유형을 골라도 그대로 씁니다. 시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.</p>
       </section>
-      <div class="stack side tabbed" id="side">
+      <div class="stack side tabbed ${ALERTS ? 'with-alerts' : ''}" id="side">
         <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">광역별</button><button role="tab" aria-selected="false" data-tab="1">유형별</button></div>
         <section class="card show"><h2>광역지자체별</h2><p class="sub">시군구별 피해 보도일 합계 · 누르면 광역 화면</p>${hbars(prov, k => link('/province/' + k), { isNew: k => list.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</section>
         <section class="card"><h2>재해 유형별</h2><p class="sub">전국 합계 · 누르면 유형 화면</p>${hbars(hz, k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</section>
       </div>
+      ${ALERTS ? `<section class="card alerts" aria-label="재난문자"><h2>기후 <span class="hl">재난문자</span></h2><p class="sub">호우·대설·한파·폭염·강풍·산불 등 기후 관련 긴급재난문자 · 1시간마다 갱신</p><ul id="alertList"></ul><button type="button" class="more" id="alertMore" hidden>더 보기</button><p class="src">출처: 행정안전부 긴급재난문자(재난안전데이터공유플랫폼) · 마지막 갱신 ${esc(ALERTS.updated)}</p></section>` : ''}
     </div>`;
+  if (ALERTS) wireAlerts();
   const shown = { ...vals };   // 지도 색·툴팁·팝업이 읽는 값. 유형을 고르면 바꿔 끼운다
   const paint = () => {
     const v = selHz ? byRegion(evs({ hz: selHz })) : vals;
