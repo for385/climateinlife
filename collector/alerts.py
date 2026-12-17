@@ -5,7 +5,9 @@
 화면용 data/alerts.js에 쌓는다(최근 30일, 최대 500건).
 공공누리 제3유형(출처표시·변경금지): 문자 내용은 고치지 않고 그대로 저장·표시하며 출처를 밝힌다.
 
-    SAFETYDATA_SERVICE_KEY=... python3 -m collector.alerts
+API는 미리 등록한 IP에서만 받으므로, GitHub Actions에서는 고정 IP 중계 서버(collector/proxy/setup-squid.sh)를 거친다.
+
+    SAFETYDATA_SERVICE_KEY=... SAFETYDATA_PROXY=http://climate:비밀번호@중계IP:3128 python3 -m collector.alerts
 """
 from __future__ import annotations
 
@@ -76,12 +78,18 @@ def rows_of(payload: dict) -> list[dict]:
     return body or []
 
 
+def opener() -> urllib.request.OpenerDirector:
+    """SAFETYDATA_PROXY가 있으면 그 중계 서버를 거친다(이 API 호출에만 적용)."""
+    proxy = os.environ.get('SAFETYDATA_PROXY')
+    return urllib.request.build_opener(urllib.request.ProxyHandler({'https': proxy, 'http': proxy} if proxy else {}))
+
+
 def fetch_day(day: str, key: str) -> list[dict]:
     """조회 날짜(YYYYMMDD) 하나의 문자를 쪽을 넘기며 모두 받는다."""
     rows: list[dict] = []
     for page in range(1, 21):
         qs = urllib.parse.urlencode({'serviceKey': key, 'returnType': 'json', 'numOfRows': 1000, 'pageNo': page, 'crtDt': day})
-        with urllib.request.urlopen(f'{API}?{qs}', timeout=30) as r:
+        with opener().open(f'{API}?{qs}', timeout=30) as r:
             payload = json.load(r)
         head = payload.get('header') or {}
         if str(head.get('resultCode', '00')) not in ('00', '0'):
