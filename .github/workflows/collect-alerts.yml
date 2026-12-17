@@ -1,0 +1,42 @@
+# 1시간마다 행정안전부 긴급재난문자 중 기후 관련 문자를 받아 화면 데이터(docs/climate-map/data/alerts.js)를 커밋한다.
+# 바뀐 문자가 없으면 커밋하지 않는다. main에 커밋되면 Vercel이 화면을 다시 배포한다.
+# 필요한 저장소 Secret: SAFETYDATA_SERVICE_KEY
+name: 재난문자 수집
+
+on:
+  schedule:
+    - cron: '23 * * * *'   # 매시 23분(정각은 GitHub 대기열이 몰림)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-alerts
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 재난문자 수집
+        env:
+          SAFETYDATA_SERVICE_KEY: ${{ secrets.SAFETYDATA_SERVICE_KEY }}
+        run: python -m collector.alerts
+      - name: 결과 커밋
+        run: |
+          git config user.name "climate-collector[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/climate-map/data/alerts.js
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "재난문자 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
