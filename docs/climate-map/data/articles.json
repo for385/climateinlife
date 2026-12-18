@@ -133421,5 +133421,331 @@
   "summary": "잦은 비와 우박으로 월동채소 836ha 피해 예상됨",
   "method": "llm",
   "query": "우박 피해"
+ },
+ {
+  "id": "228ff6cb4d646998",
+  "title": "'겨울장마'로 경북 농작물 피해↑…경주·포항·고령 집중",
+  "link": "https://www.newsis.com/view/NISX20261217_0003913801",
+  "press": "뉴시스",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T08:03:00+09:00",
+  "date": "2026-12-17",
+  "codes": [
+   "37020",
+   "37570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울장마로 경주·고령 농가 53곳 침수, 작물재배지 28.8㏊ 피해",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "a6c273df685320e8",
+  "title": "고기철·신동욱 서귀포 특별재난지역 선포 촉구",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=852728",
+  "press": "jemin.com",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T08:40:00+09:00",
+  "date": "2026-12-13",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포시 남원읍 농가에 우박 피해가 발생해 특별재난지역 선포가 요구됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "ba07d99e8a90dbc0",
+  "title": "강호동 농협 회장, 제주 우박 피해 현장 찾아 신속한 지원 대책 강구",
+  "link": "https://www.econotelling.com/news/articleView.html?idxno=21858",
+  "press": "econotelling.com",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T09:50:00+09:00",
+  "date": "2026-12-09",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "농작물과 농업시설에 우박 피해가 생겨 농협 차원의 지원 대책 논의됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "02c21c637a8da5f7",
+  "title": "경북 덮친 '겨울장마'…농작물 침수에 내년 농사까지 '비상'",
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6391376",
+  "press": "뉴스1",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T10:52:00+09:00",
+  "date": "2026-12-18",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울철 집중호우로 농작물 침수 피해 발생, 내년 농사 우려 커짐",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "b5fe9fb15449ea4b",
+  "title": "농식품부, 이상기상 대응 TF 가동…농축산물 수급안정 총력",
+  "link": "https://www.news1.kr/economy/agri-food/6391621",
+  "press": "뉴스1",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T14:21:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤·과수·밭작물 우박 피해 신고액 약 104억 원 집계됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "3412723eab9aa538",
+  "title": "제주 우박에 축사 파손·사료 오염 피해",
+  "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84361",
+  "press": "chukkyung.co.kr",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T15:24:00+09:00",
+  "date": "2026-12-18",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 축사 파손과 사료 오염 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "1624bc55dd170246",
+  "title": "우박 피해로 떨어져 썩어가는 감귤",
+  "link": "https://www.yna.co.kr/view/PYH20261218146600056?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T16:08:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박에 떨어진 감귤이 과수원 바닥에서 썩어가는 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "4086050e2f3718ed",
+  "title": "우박 피해 감귤 전량 폐기",
+  "link": "https://www.yna.co.kr/view/PYH20261218146800056?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T16:08:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤 과수원에 우박 피해가 발생해 남은 감귤 전량을 폐기함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "02574c914b326a71",
+  "title": "우박 피해 감귤 전량 폐기하는 양정용 씨",
+  "link": "https://www.yna.co.kr/view/PYH20261218146500056?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T16:08:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤 과수원에 우박 피해가 生겨 감귤을 전량 폐기할 처지임",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "cf236904b06366e2",
+  "title": "곰팡내 진동하는 우박 피해 감귤 농장…무너지는 농심",
+  "link": "https://www.yna.co.kr/view/AKR20261218135700056?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T16:24:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤 대부분이 낙과되고 썩어가는 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "84aa76289b147516",
+  "title": "[안전 현장 팩트체크] 울릉도 대체 여객선 하루 만에 운항 중단돼…250여...",
+  "link": "https://www.nspna.com/news/?mode=view&newsid=841306",
+  "press": "nspna.com",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T17:12:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "대체 여객선이 강풍과 높은 파도에 선체 일부가 파손돼 운항 중단됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "67bf1fc12e05193a",
+  "title": "서귀포 감귤 우박 피해 심각, \"95% 이상 땅에 떨어져 썩어\"",
+  "link": "https://www.gokorea.kr/news/articleView.html?idxno=889781",
+  "press": "gokorea.kr",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T17:14:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤 과수원에 골프공 크기 우박이 내려 과실 대부분이 떨어져 썩음",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "f2d04c074a668eab",
+  "title": "진병영 함양군수, 양파·곶감 피해 현장 살펴",
+  "link": "https://view.asiae.co.kr/article/2026121818211080330",
+  "press": "아시아경제",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T18:21:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "38580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "양파 재배지 침수와 곶감 건조 지연으로 농가 피해 발생함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "8cb6e8d4a79eb2fa",
+  "title": "\"우박·겨울장마 피해 공동 대응\"...당정 협력 확대 주목",
+  "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026121818445365876?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T20:57:00+09:00",
+  "date": "2026-12-18",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "우박으로 농가 피해가 늘고 겨울 장마성 비로 제주 전역 피해가 이어짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "baace4d71d7cb907",
+  "title": "경북농협, 겨울철 이상기후 농작물 피해 현장점검",
+  "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568839",
+  "press": "대구신문",
+  "published": "2026-12-18",
+  "published_at": "2026-12-18T21:04:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "37070",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "영천·의성 마늘 주산지 호우 피해 현장 점검 및 농가 애로사항 청취됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "c2aa6647f462d85a",
+  "title": "우박 이어 비까지...감귤 껍질 들뜨는 '부피과' 비상",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612190225167003",
+  "press": "YTN",
+  "published": "2026-12-19",
+  "published_at": "2026-12-19T02:25:00+09:00",
+  "date": "2026-12-19",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해 감귤원에 강우 영향으로 감귤 껍질 들뜸 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "a07fd837674f6084",
+  "title": "\"밭만 봐도 속상해 눈물 날 지경\"…'겨울장마'에 쑥대밭 된 신안 섬초",
+  "link": "https://www.pressian.com/pages/articles/2026121815045856718?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2026-12-19",
+  "published_at": "2026-12-19T05:53:00+09:00",
+  "date": "2026-12-19",
+  "codes": [
+   "36680"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울철 집중호우로 신안 섬초 밭이 썩어 농작물 피해 발생함",
+  "method": "llm",
+  "query": "가뭄 피해"
  }
 ]
