@@ -133747,5 +133747,82 @@
   "summary": "겨울철 집중호우로 신안 섬초 밭이 썩어 농작물 피해 발생함",
   "method": "llm",
   "query": "가뭄 피해"
+ },
+ {
+  "id": "4e32d5d1fe4ad89f",
+  "title": "경북농협, 겨울철 이례적 호우에 마늘 재배농가 피해 현장점검",
+  "link": "https://biz.heraldcorp.com/article/10974638?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-12-19",
+  "published_at": "2026-12-19T10:43:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "37070",
+   "37520"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울철 호우로 마늘 재배농가 농작물 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ae284109431aad0c",
+  "title": "\"불타는 배가 밀려온다\"…강풍 속 완도항 어선 전소",
+  "link": "https://view.asiae.co.kr/article/2026121916283793515",
+  "press": "아시아경제",
+  "published": "2026-12-19",
+  "published_at": "2026-12-19T20:04:00+09:00",
+  "date": "2026-12-19",
+  "codes": [
+   "36660"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "완도항 어판장 인근에서 어선이 불에 타 전소됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "cf1e6f35cd3e5da4",
+  "title": "썩어가는 제주 감귤…농민들 망연자실",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743343&ref=A",
+  "press": "KBS",
+  "published": "2026-12-19",
+  "published_at": "2026-12-19T21:15:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해로 노지감귤 약 1,650헥타르가 썩어 농가 피해 커짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "18e2cf87bc5b7c58",
+  "title": "제주 덮친 이상기후…당정협의회, 피해 농가 지원방안 모색",
+  "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407924",
+  "press": "jejumaeil.net",
+  "published": "2026-12-19",
+  "published_at": "2026-12-19T23:40:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박과 이상고온으로 제주 월동채소 농가 피해가 커짐",
+  "method": "llm",
+  "query": "우박 피해"
  }
 ]
