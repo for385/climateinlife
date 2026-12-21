@@ -134283,5 +134283,545 @@
   "summary": "폭설로 차량 고립과 나무 쓰러짐 등 10건의 피해 발생함",
   "method": "llm",
   "query": "대설 피해"
+ },
+ {
+  "id": "eb38c0ff36a635a7",
+  "title": "'토함산 15.1㎝' 대구경북 눈·비 그쳤다…대설특보 해제",
+  "link": "https://www.newsis.com/view/NISX20261221_0003916710",
+  "press": "뉴시스",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T07:45:00+09:00",
+  "date": "2026-12-20",
+  "codes": [
+   "37010",
+   "37020",
+   "37590"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 도로 19곳이 통제됐으나 대부분 해제됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "47800004345ae3d3",
+  "title": "보성 오봉산 산불 2시간 만에 진화",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743830&ref=A",
+  "press": "KBS",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T08:34:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "36560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "회천면 오봉산 산불이 약 2시간 만에 주불 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "04092a6e8d32e50e",
+  "title": "R] 우박·장마에 감귤 산지폐기‥만감류도 '비상'",
+  "link": "http://andongmbc.co.kr/adboard/NewsView86352",
+  "press": "andongmbc.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T09:04:00+09:00",
+  "date": "2026-12-21",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "우박 피해로 감귤이 상품성을 잃어 산지폐기됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "2571a4b83bab564d",
+  "title": "보성 오봉산서 야간 산불…2시간여 만에 진화",
+  "link": "https://news.tf.co.kr/read/national/2403379.htm",
+  "press": "tf.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T09:21:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "36560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야간 산불로 임야 일부가 불에 탐",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "fff4e7283184c9d8",
+  "title": "보성 오봉산 인근 산불…4개 기관 인력 34명 투입",
+  "link": "https://www.thepowernews.co.kr/view.php?ud=202612202122485886caa2b7671d_7",
+  "press": "thepowernews.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T09:56:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "36560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "오봉산 인근 산불 발생, 진화 대응 중임",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "cbd0bdd1873da463",
+  "title": "경주 토함산 15.1cm 눈…경북서 차량 고립·도로 장애 신고 잇따라",
+  "link": "https://www.nocutnews.co.kr/news/6624647?utm_source=naver&utm_medium=article&utm_campaign=20261221095836",
+  "press": "노컷뉴스",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T09:59:00+09:00",
+  "date": "2026-12-20",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 고립 3건, 도로 장애 7건 등 피해 신고 10건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "9a776d0d83bd8166",
+  "title": "보성 오봉산서 야간 산불 발생…2시간여 만에 진화",
+  "link": "https://idsn.co.kr/news/view/1065574430805025",
+  "press": "idsn.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T10:00:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "36560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야간 산불이 발생해 약 2시간 만에 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "f801a5601c9455ac",
+  "title": "경북 대설특보 모두 해제…통제 도로 대부분 정상화",
+  "link": "https://www.nocutnews.co.kr/news/6624651?utm_source=naver&utm_medium=article&utm_campaign=20261221100036",
+  "press": "노컷뉴스",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T10:01:00+09:00",
+  "date": "2026-12-20",
+  "codes": [
+   "37010",
+   "37020",
+   "37560",
+   "37100"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 도로가 통제됐다가 대부분 정상화됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "70752321f93a28b4",
+  "title": "경주 토함산 15.1㎝·팔공산 11.8㎝…대구·경북 폭설에 차량 고립 잇따...",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=734708",
+  "press": "hidomin.com",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T10:32:00+09:00",
+  "date": "2026-12-21",
+  "codes": [],
+  "sidos": [
+   "37",
+   "22"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 고립과 나무 쓰러짐 등 피해 신고가 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "35ad153ac1304d2e",
+  "title": "전남광주 보성 오봉산서 산불 2시간 만에 완진",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190099.html",
+  "press": "TV조선",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T10:34:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "36560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "보성 오봉산 산불이 발생 2시간 만에 완전히 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "114a736719f2a8cc",
+  "title": "제2공항 도민 결정권부터 탁구공만 한 우박까지.. 제주 10대 환경뉴스 선...",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68939?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T10:47:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "지름 3~4cm 우박이 쏟아져 농작물과 시설물 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "e833d399336e6a18",
+  "title": "제주, '우박 폭탄' 농업 피해 눈덩이...피해 면적만 5740만㎡",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604170",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T12:34:00+09:00",
+  "date": "2026-12-19",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤원 등 농작물 피해가 넓은 면적에서 확인됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "a9ff62beeea33def",
+  "title": "30분 우박 폭탄에 쑥대밭된 서귀포… 재난지원금·지방비 등 긴급 투입",
+  "link": "https://www.kmib.co.kr/article/20261221500805",
+  "press": "국민일보",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T14:07:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "서귀포 일대 우박으로 농경지 5740㏊ 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "610183b86100b4fb",
+  "title": "겨울철 이상기후 전남광주 농작물 피해 2008㏊…무안 콩·양파 등 피해 ...",
+  "link": "https://www.pressian.com/pages/articles/2026122114010456212?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T14:23:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "36620"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 콩·양파·양배추 등 농작물 291㏊ 피해, 콩 꼬투리 싹 틈·곰팡이 발생",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "c3434b6921198f10",
+  "title": "우박 후폭풍에 가을장마 피해까지…제주 농산물 피해 ‘일파만파’",
+  "link": "https://www.nongmin.com/article/20261221500232",
+  "press": "농민신문",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T16:16:00+09:00",
+  "date": "2026-12-21",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "우박 이후 만감류 대량 낙과 등 농작물 2차 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "ae608719e98ced39",
+  "title": "서귀포 우박 피해 5740㏊…제주도, 긴급 지원 가동",
+  "link": "https://view.asiae.co.kr/article/2026122116392142839",
+  "press": "아시아경제",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T16:47:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "노지감귤 농작물에 우박 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "477cb4e8e5a224c6",
+  "title": "금산군 제원면 야산서 산불…21분 만에 주불 진화",
+  "link": "https://www.news1.kr/local/daejeon-chungnam/6394174",
+  "press": "뉴스1",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T17:03:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "34510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산에 산불이 나 21분 만에 주불이 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "82036c9130a9715e",
+  "title": "금산 제원면서 산불...21분 만에 주불 진화",
+  "link": "https://www.newspim.com/news/view/20261221001097",
+  "press": "뉴스핌",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T17:06:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "34510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "제원면 신안리 일원 산불 발생, 21분 만에 주불 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "181225994d4ea192",
+  "title": "충남 금산 야산서 불…21분 만에 주불 진화",
+  "link": "https://www.yna.co.kr/view/AKR20261221150200063?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T17:34:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "34510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불이 발생해 주불이 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "40d91511f00b8de9",
+  "title": "반도막 난 배춧값…겨울 채소 농가 '울상'",
+  "link": "https://news.mtn.co.kr/article/2026122116221669576",
+  "press": "mtn.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T17:38:00+09:00",
+  "date": "2026-12-21",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해로 겨울 채소 공급 차질 우려 커짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "53854578c0ab081e",
+  "title": "보성 오봉산서 산불…2시간여 만에 완진",
+  "link": "http://www.kjdaily.com/article.php?aid=1797845031696024005",
+  "press": "kjdaily.com",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T18:26:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "36560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "오봉산 산불로 임야 일부가 타거나 그을림",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "e88fe92d228f2cc4",
+  "title": "‘30분 우박 폭탄’ 맞은 서귀포… 제주도, 63억 긴급 지원",
+  "link": "https://www.kmib.co.kr/article/20261221502086",
+  "press": "국민일보",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T19:09:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "대형 우박으로 농경지 5740㏊ 피해 발생, 복구 지원 착수",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "41ad7296cf4da1f2",
+  "title": "충남 금산서 산불… 21분 만에 주불 진화",
+  "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322303",
+  "press": "daejonilbo.com",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T19:26:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "34510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산림 일부가 불에 타 진화 작업이 이뤄짐",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "ae436df6d00f8bc9",
+  "title": "잦은 비에 햇빛 부족··'겨울 장마'로 농작물 피해 확산",
+  "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206001&mode=view",
+  "press": "phmbc.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T20:42:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "포항초 재배지 약 100ha 침수·고사, 마늘 생육 이상 발생",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "b193331265782f60",
+  "title": "잦은 비에 햇빛 부족···'겨울 장마'로 농작물 피해 확산",
+  "link": "https://dgmbc.com/NewsArticle/880120",
+  "press": "dgmbc.com",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T20:56:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "37010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "잦은 겨울 비로 포항초 재배지 침수·고사 피해 확산됨",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "fdeebe3e0c756173",
+  "title": "수확 앞둔 한라봉 무더기 낙과...2차 피해 확산",
+  "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122117285494919?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T21:03:00+09:00",
+  "date": "2026-12-21",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해 이후 비가 겹쳐 한라봉 낙과와 만감류 피해가 번짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "7762990d666081cd",
+  "title": "R]유례없는 겨울장마..성한 월동작물 없고 조업도 부진",
+  "link": "http://andongmbc.co.kr/adboard/NewsView86366",
+  "press": "andongmbc.co.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T21:30:00+09:00",
+  "date": "2026-12-21",
+  "codes": [],
+  "sidos": [
+   "37"
+  ],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "겨울장마로 월동작물 침수·생육부진 피해 발생, 어업 조업도 부진",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "281021bb47e1c58b",
+  "title": "경주시, 토함산 적설 14.3㎝에 제설 인력 63명·장비 31대 투입",
+  "link": "https://www.m-i.kr/news/articleView.html?idxno=2033746",
+  "press": "m-i.kr",
+  "published": "2026-12-21",
+  "published_at": "2026-12-21T21:46:00+09:00",
+  "date": "2026-12-21",
+  "codes": [
+   "37020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "토함산 일대 폭설로 버스 우회와 도로 통제 혼란 발생함",
+  "method": "llm",
+  "query": "대설 피해"
  }
 ]
