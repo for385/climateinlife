@@ -134823,5 +134823,197 @@
   "summary": "토함산 일대 폭설로 버스 우회와 도로 통제 혼란 발생함",
   "method": "llm",
   "query": "대설 피해"
+ },
+ {
+  "id": "de1ebc2c4b00e5fc",
+  "title": "금산 천태산서 불...1시간여 만에 진화",
+  "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725503",
+  "press": "newsfreezone.co.kr",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T06:18:00+09:00",
+  "date": "2026-12-22",
+  "codes": [
+   "34510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "천태산 산불로 산림 66㎡가 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "11ce207956acdf66",
+  "title": "“야구공만 한 크기” 유리창도 박살냈다…30분 만에 제주 초토화시킨 ...",
+  "link": "https://www.sedaily.com/article/20129529?ref=naver",
+  "press": "sedaily.com",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T09:13:00+09:00",
+  "date": "2026-12-22",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박에 감귤 낙과와 비닐하우스 파손 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "4e21c6266fd7ab3a",
+  "title": "충남소방, 드론 활용해 천태산 산불 조기 진화…산림 약 66㎡ 소실",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789620",
+  "press": "gukjenews.com",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T12:02:00+09:00",
+  "date": "2026-12-22",
+  "codes": [],
+  "sidos": [
+   "34"
+  ],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "천태산 산불로 산림 약 66㎡ 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "318a0cc08366e9bc",
+  "title": "우박 감귤 피해 복구 일손 부족 '헉헉', 제주 공직자 대민지원",
+  "link": "https://www.jejusori.net/news/articleView.html?idxno=509549",
+  "press": "jejusori.net",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T14:40:00+09:00",
+  "date": "2026-12-22",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤 농가 피해가 발생해 복구 일손이 부족함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "d86239219d5890b7",
+  "title": "제주 공직자들, 우박 피해 감귤원 복구 일손돕기 나선다",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604247",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T14:54:00+09:00",
+  "date": "2026-12-22",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": null,
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "292acb7a6e6fc48f",
+  "title": "우박에 '겨울 장마'까지.. 제주도청 앞에 쌓인 썩은 감귤·양배추",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69020?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T15:18:00+09:00",
+  "date": "2026-12-22",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "우박과 겨울 장마로 감귤·양배추 등 농작물 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "7d47ec4b1b24c61a",
+  "title": "우박 맞고 나무에 달린 채 썩는 감귤… 제주, 연말까지 집중 수거",
+  "link": "https://www.fnnews.com/news/202612221552172343",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T15:56:00+09:00",
+  "date": "2026-12-22",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해 감귤 썩어 제거 작업 집중 투입됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "c51f5a8b11b77cbc",
+  "title": "무안·함평 양파·마늘밭 우박 피해…농진청, 주산지 현장 점검",
+  "link": "https://www.dailian.co.kr/news/view/1730734/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T17:46:00+09:00",
+  "date": "2026-12-22",
+  "codes": [
+   "36620",
+   "36630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "마늘·양파 재배지 잎 꺾임과 잘림 피해 확인됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "62f44f21a3b13bda",
+  "title": "제주 우박 피해 특별재난지역 선포, 이르면 이번 주 결정",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745757&ref=A",
+  "press": "KBS",
+  "published": "2026-12-22",
+  "published_at": "2026-12-22T21:52:00+09:00",
+  "date": "2026-12-06",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물 등 피해 발생, 특별재난지역 선포 검토 중",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "f015770e36b20ab6",
+  "title": "황태 덕장 덮친 '엘니뇨'‥타들어 가는 농심",
+  "link": "https://imnews.imbc.com/replay/2026/nw2500/article/10002484_36989.html",
+  "press": "MBC",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T01:32:00+09:00",
+  "date": "2026-12-23",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 감귤·양배추 등 농작물 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
  }
 ]
