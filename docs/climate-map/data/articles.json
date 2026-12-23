@@ -135015,5 +135015,517 @@
   "summary": "우박으로 감귤·양배추 등 농작물 피해가 발생함",
   "method": "llm",
   "query": "우박 피해"
+ },
+ {
+  "id": "c697e4f63d6ac1fb",
+  "title": "[속보] 李대통령, 호우피해 제주 서귀포 3개 읍·면 특별재난지역 선포",
+  "link": "https://www.yna.co.kr/view/AKR20261223131600001?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:33:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 피해로 서귀포 3개 읍·면이 특별재난지역으로 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "a1996226f43d21b5",
+  "title": "[속보] 李대통령, 호우피해 제주 서귀포 3개 읍·면 특별재난지역 선포",
+  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097051",
+  "press": "전남일보",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:41:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우 피해로 서귀포 3개 읍·면 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "4b54a3c950243a11",
+  "title": "李대통령, '우박·강풍 피해' 제주 서귀포 3개 읍·면 특별재난지역 선...",
+  "link": "https://www.news1.kr/politics/president/6396806",
+  "press": "뉴스1",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:42:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "우박·강풍·호우로 농작물 피해가 커 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "3d01bc6f1586fc8e",
+  "title": "李대통령, ‘우박·강풍 피해’ 제주 서귀포 3개 읍·면 특별재난지역 ...",
+  "link": "https://www.joongang.co.kr/article/25490226",
+  "press": "중앙일보",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:51:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "우박·강풍으로 농작물 피해가 커 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ad968f82fb9de8d7",
+  "title": "이 대통령, '호우·우박 피해' 제주 서귀포시 3개 읍·면 특별재난지역...",
+  "link": "https://www.newsis.com/view/NISX20261223_0003921546",
+  "press": "뉴시스",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:51:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍으로 농작물 피해가 커서 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "b78c631360ad75cd",
+  "title": "제주 덮친 '골프공 우박' 사태, 재난지원금 언제 받나",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791233",
+  "press": "gukjenews.com",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:52:00+09:00",
+  "date": "2026-12-23",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "골프공 크기 우박과 호우로 농지·농업시설 피해가 발생해 면적 집계 중",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "c33991f727b2c457",
+  "title": "제주 서귀포 남원·성산·표선 특별재난지역 선포",
+  "link": "https://view.asiae.co.kr/article/2026122315554201356",
+  "press": "아시아경제",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:55:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍으로 농작물 대규모 피해 발생, 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ed9002f76e148872",
+  "title": "정부, 제주 서귀포 남원읍·성산읍·표선면 특별재난지역 선포",
+  "link": "https://www.news1.kr/local/moi/6396831",
+  "press": "뉴스1",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:55:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박",
+   "호우",
+   "강풍"
+  ],
+  "summary": "우박과 호우, 강풍으로 감귤과 겨울무 등 농작물 피해 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ff076b0af188e6be",
+  "title": "李대통령, '우박 피해' 제주 서귀포 3개 지역에 특별재난지역 선포",
+  "link": "https://www.fnnews.com/news/202612231553094288",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T15:56:00+09:00",
+  "date": "2026-12-17",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우와 우박, 강풍으로 서귀포 3개 지역 피해 발생, 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "e174814ebc7dc241",
+  "title": "'우박 피해' 제주 남원·성산·표선 특별재난지역 선포…전국 최초",
+  "link": "https://www.news1.kr/local/jeju/6396829",
+  "press": "뉴스1",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:06:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해로 농작물과 시설 피해가 발생해 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "c655606e355aec29",
+  "title": "李 대통령, '호우·우박 피해' 제주 서귀포 3개 읍·면 특별재난지역 선...",
+  "link": "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350270.html",
+  "press": "newdaily.co.kr",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:08:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍으로 농작물 피해 발생해 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ee90a82c8f0eb045",
+  "title": "李, '호우·우박 피해' 제주 서귀포 3개 읍·면 특별재난지역 선포",
+  "link": "http://www.inews24.com/view/9991466",
+  "press": "inews24.com",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:15:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍 피해로 서귀포 3개 읍·면 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "fa9411d47a2d882b",
+  "title": "‘골프공 우박’ 제주…李대통령, 서귀포 3곳 특별재난지역 선포",
+  "link": "https://www.kukinews.com/article/view/kuk202612230147?mtm_campaign=naver",
+  "press": "kukinews.com",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:24:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍으로 농작물 피해가 발생해 특별재난지역으로 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "1ee6acd13f1282d8",
+  "title": "우박 피해 남원읍·성산읍·표선면, 특별재난지역 선포",
+  "link": "https://www.newsjeju.net/news/articleView.html?idxno=430251",
+  "press": "newsjeju.net",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:24:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해로 남원·성산·표선 3개 읍·면이 특별재난지역으로 선포됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "b58216e16c92d8d0",
+  "title": "李대통령, 호우·우박·강풍 피해 특별재난지역 선포",
+  "link": "https://www.public25.com/news/articleView.html?idxno=60792",
+  "press": "public25.com",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:34:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍으로 농작물 피해가 발생해 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "d47e4319a5b97900",
+  "title": "수확기 감귤·월동무 덮친 우박… 서귀포 3개 읍·면 특별재난지역 선포",
+  "link": "https://www.fnnews.com/news/202612231630369603",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:37:00+09:00",
+  "date": "2026-12-18",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박",
+   "호우",
+   "강풍"
+  ],
+  "summary": "감귤·월동무 등 농작물 대규모 피해 발생, 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "6ad016e09c9bc2c6",
+  "title": "'우박·호우 피해' 제주 서귀포 3개 읍·면 특별재난지역 선포",
+  "link": "https://news.tf.co.kr/read/life/2404976.htm",
+  "press": "tf.co.kr",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:40:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍",
+   "우박"
+  ],
+  "summary": "호우·우박·강풍으로 농작물과 시설 피해 발생, 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "d3d52c935de7f5ac",
+  "title": "우박 피해 제주 서귀포시 3개 읍·면 특별재난지역 선포",
+  "link": "https://www.kukinews.com/article/view/kuk202612230158?mtm_campaign=naver",
+  "press": "kukinews.com",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:40:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍 피해로 서귀포 3개 읍면 특별재난지역 선포됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "a349153f8d269cc5",
+  "title": "제주 서귀포 남원·성산·표선, 우박 피해 특별재난지역 선포…전국 첫...",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=854574",
+  "press": "jemin.com",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T16:46:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박",
+   "호우",
+   "강풍"
+  ],
+  "summary": "우박과 호우, 강풍으로 농작물과 시설 피해가 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "5965c3a63d450262",
+  "title": "제주 남원·성산·표선 ‘특별재난지역’ 선포···우박 피해로는 전국...",
+  "link": "https://www.khan.co.kr/article/202612231709001",
+  "press": "경향신문",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T17:09:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해로 남원·성산·표선 일대가 특별재난지역으로 선포됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "0932e8143ec99903",
+  "title": "'우박 피해' 제주 남원·성산·표선 특별재난지역 선포(종합)",
+  "link": "https://www.newsis.com/view/NISX20261223_0003921717",
+  "press": "뉴시스",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T17:15:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍으로 농작물 피해가 크게 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "5552ccaf85d6afb4",
+  "title": "이 대통령, 호우·우박 피해 서귀포 3개 읍·면 특별재난지역 선포",
+  "link": "https://www.viva100.com/article/20261223501251",
+  "press": "viva100.com",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T18:02:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍으로 농작물 피해 발생, 특별재난지역 지정됨",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "3805a945ae6586c3",
+  "title": "감귤밭 덮친 우박에…李대통령, 서귀포 3곳 특별재난지역 선포",
+  "link": "https://biz.sbs.co.kr/article_hub/20000354737?division=NAVER",
+  "press": "SBS",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T19:10:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "강풍",
+   "우박"
+  ],
+  "summary": "감귤·월동무 농작물 피해 면적 2천567㏊, 피해액 114억원 규모 발생",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "43ac6c6257c305af",
+  "title": "서귀포시 특별재난지역 선포...전국 첫 사례",
+  "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122318204689930?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-23",
+  "published_at": "2026-12-23T21:04:00+09:00",
+  "date": "2026-12-23",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "대규모 우박 피해로 서귀포시 3개 읍면이 특별재난지역으로 선포됨",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "1536fe0d2cafaa6d",
+  "title": "떨어지고 병들고…제주 겨울장마·우박 ‘2차피해’ 현실화",
+  "link": "https://www.nongmin.com/article/20261223500482",
+  "press": "농민신문",
+  "published": "2026-12-24",
+  "published_at": "2026-12-24T05:01:00+09:00",
+  "date": "2026-12-16",
+  "codes": [
+   "39020",
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "겨울장마와 우박 뒤 만감류 대량 낙과와 노지감귤 피해가 확산됨",
+  "method": "llm",
+  "query": "우박 피해"
  }
 ]
