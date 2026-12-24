@@ -135527,5 +135527,81 @@
   "summary": "겨울장마와 우박 뒤 만감류 대량 낙과와 노지감귤 피해가 확산됨",
   "method": "llm",
   "query": "우박 피해"
+ },
+ {
+  "id": "db13969a2e6ada60",
+  "title": "기습폭설에 따른 수원시민들 안전 위해 적극 대처한다",
+  "link": "http://www.bulkyo21.com/news/articleView.html?idxno=66011",
+  "press": "bulkyo21.com",
+  "published": "2026-12-24",
+  "published_at": "2026-12-24T13:52:00+09:00",
+  "date": "2026-12-24",
+  "codes": [
+   "31010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "기습 폭설로 도로 마비와 교통사고 인명·재산피해 속출함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "36d32b97607c0aff",
+  "title": "제주 우박 피해현장 방문한 강호동 농협중앙회장",
+  "link": "https://www.yna.co.kr/view/PYH20261224121800013?input=1196m",
+  "press": "연합뉴스",
+  "published": "2026-12-24",
+  "published_at": "2026-12-24T15:07:00+09:00",
+  "date": "2026-12-09",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "월동무 농가에 우박 피해가 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "60e705da437a56b5",
+  "title": "서귀포시 간부공무원, 우박피해 감귤원 일손돕기 나서",
+  "link": "https://www.newsjeju.net/news/articleView.html?idxno=430305",
+  "press": "newsjeju.net",
+  "published": "2026-12-24",
+  "published_at": "2026-12-24T15:08:00+09:00",
+  "date": "2026-12-24",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "감귤원 우박 피해로 농가 복구 일손이 부족함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "e2e0e8b92052d953",
+  "title": "“우박 피해 농심 달랩니다”…일손돕기 나선 제주경찰",
+  "link": "https://www.mk.co.kr/article/12242551",
+  "press": "매일경제",
+  "published": "2026-12-24",
+  "published_at": "2026-12-24T17:45:00+09:00",
+  "date": "2026-12-24",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 농작물 피해를 입은 농가에 경찰이 일손 돕기 지원함",
+  "method": "llm",
+  "query": "우박 피해"
  }
 ]
