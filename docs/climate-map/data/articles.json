@@ -135603,5 +135603,827 @@
   "summary": "우박으로 농작물 피해를 입은 농가에 경찰이 일손 돕기 지원함",
   "method": "llm",
   "query": "우박 피해"
+ },
+ {
+  "id": "094868074b378c6e",
+  "title": "진도 해상 화물선 충돌…벙커C유 유출",
+  "link": "https://www.newspim.com/news/view/20261225000034",
+  "press": "뉴스핌",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T11:17:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "36670"
+  ],
+  "sidos": [],
+  "hazards": [
+   "풍랑"
+  ],
+  "summary": "진도 해상 선박 충돌로 벙커C유가 유출되어 방제작업이 진행 중임",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "2d8fcd61c49bd306",
+  "title": "진도 해상 선박 충돌로 벙커C유 유출… 악천후 속 방제 난항",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3460636",
+  "press": "newscj.com",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T13:32:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "36670"
+  ],
+  "sidos": [],
+  "hazards": [
+   "풍랑"
+  ],
+  "summary": "선박 충돌로 벙커C유 유출, 방제 작업 진행 중",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "75f7865a95f785e9",
+  "title": "제주 강풍에 시설물 피해.. 항공편도 차질",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69150?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T16:51:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 가로수와 나무가 쓰러져 교통 장애 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "712dd990c12fa4a6",
+  "title": "제주 강풍특보→경보…항공기 39편 결항, 시설물 피해도",
+  "link": "https://www.newsis.com/view/NISX20261225_0003924055",
+  "press": "뉴시스",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:02:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 중앙분리대 전도와 가로수 쓰러짐 등 시설물 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c20c66ff078b9264",
+  "title": "항공기 131대 결항·지연…악천후 제주 곳곳 '생채기'",
+  "link": "https://www.jejusori.net/news/articleView.html?idxno=509674",
+  "press": "jejusori.net",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:14:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍",
+   "한파",
+   "풍랑"
+  ],
+  "summary": "대설·강풍 속 제주 피해 신고 8건 접수, 항공기 131대 결항·지연",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "eb6b8c5e5bc4d3dc",
+  "title": "성탄절 제주 강풍에 항공편 39편 결항·59편 지연…피해 신고 잇따라",
+  "link": "https://www.news1.kr/local/jeju/6398820",
+  "press": "뉴스1",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:18:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 항공편 결항·지연 및 나무 쓰러짐 피해 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "b8e9bf94564fa8a3",
+  "title": "제주에 또 강풍 '부러지고 떨어지고'…항공편 무더기 결항",
+  "link": "https://www.yna.co.kr/view/AKR20261225049000056?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:19:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 간판·나무 파손 등 피해 8건 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "9b42005161de2be5",
+  "title": "제주, 강풍에 항공기 무더기 결항···제주도 비상 1단계 가동",
+  "link": "https://www.khan.co.kr/article/202612251725001",
+  "press": "경향신문",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:25:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 항공기 무더기 결항과 시설물 피해 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "11b35915d21caf6a",
+  "title": "제주도, 강풍 피해 속출…항공기 67편 결항",
+  "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326159",
+  "press": "jeonmae.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:26:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 제주 북부 중심 피해 신고 8건 접수, 현장 안전조치 진행 중",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "9385f2cd0cae3b0b",
+  "title": "성탄절 '태풍급' 강풍에 제주 피해 잇따라.. 제주공항 186편 결항·지연...",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69152?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:32:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 항공기 결항·지연이 이어지고 가로수·펜스가 쓰러짐",
+  "method": "llm",
+  "query": "태풍 피해"
+ },
+ {
+  "id": "a19a3faacf870b07",
+  "title": "성탄절 제주 강풍에 항공기 39편 결항…산지 30㎝ 폭설 예보",
+  "link": "https://www.edaily.co.kr/News/Read?newsId=01679366645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+  "press": "이데일리",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:36:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 항공기 39편 결항과 시설물 파손이 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "6f3c87afd37d205c",
+  "title": "제주 강풍에 항공편 131편 결항…산지·중산간 대설주의보",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748529&ref=A",
+  "press": "KBS",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:40:00+09:00",
+  "date": "2026-12-24",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 항공편 131편 결항 및 시설물 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "b7963fa834b5ef04",
+  "title": "성탄절 제주 덮친 강풍…항공기 67편 무더기 결항",
+  "link": "https://www.fnnews.com/news/202612251731077658",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:43:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 도내 곳곳 시설물 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "57289784ad1d197c",
+  "title": "‘제주 하늘길 막혔다’ 항공편 67편 결항, 강풍 피해 속출",
+  "link": "https://www.dailian.co.kr/news/view/1732108/?sc=Naver",
+  "press": "dailian.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:45:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "제주 강풍으로 가로수 쓰러짐, 중앙분리대·건물 난간 파손 등 피해 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "1787cf663c46ad74",
+  "title": "성탄절 제주 강풍에 항공편 결항·나무 전도 등 피해 잇따라",
+  "link": "https://www.hankookilbo.com/news/article/A2026122517380004750?did=NA",
+  "press": "한국일보",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:49:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 항공편 결항·지연과 나무 전도 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "0070702ea70eba55",
+  "title": "진도 해상 화물선 충돌로 벙커C유 유출…기상 악화에 방제 난항",
+  "link": "https://www.ziksir.com/news/articleView.html?idxno=158514",
+  "press": "ziksir.com",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:52:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "36670"
+  ],
+  "sidos": [],
+  "hazards": [
+   "풍랑"
+  ],
+  "summary": "화물선 충돌로 기름이 유출되어 기상 악화 속 방제가 어려움",
+  "method": "llm",
+  "query": "풍랑 피해"
+ },
+ {
+  "id": "b4ee6ff493f93f40",
+  "title": "제주에 또 강풍 피해…항공편 무더기 결항",
+  "link": "https://www.slist.kr/news/articleView.html?idxno=792577",
+  "press": "slist.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T17:56:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 간판·시설물 피해 8건 접수, 소방 안전 조치 진행",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "6f0be2fcf56b4563",
+  "title": "가로수 쓰러지고 난간 떨어지고…제주 강풍에 '발 묶였다'",
+  "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250066&t=NN",
+  "press": "wowtv.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T18:04:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "가로수 쓰러지고 난간 떨어져 강풍 피해 신고 8건 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "f809308a3a796982",
+  "title": "성탄절 제주 강풍에 항공편 잇따라 결항…여행객들 '발 동동'",
+  "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238316",
+  "press": "매일경제",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T18:16:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 간판·구조물 피해 8건 접수, 소방 안전 조치 중",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "94d1921cfcee8ab8",
+  "title": "제주에 시속 100㎞ 강풍…항공기 39편 결항·시설물 피해 잇따라",
+  "link": "https://news.tf.co.kr/read/life/2405653.htm",
+  "press": "tf.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T18:35:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 항공기 39편 결항과 시설물 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c833ee99eae6b922",
+  "title": "제주 강풍경보에 제주공항 67편 결항…대한항공도 오후 4시 45분 이후 운...",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=855175",
+  "press": "jemin.com",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T18:50:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010",
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 제주공항 항공편 67편 결항 및 도내 시설물 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "57d03d403976ca4f",
+  "title": "성탄절 제주 하늘길 비상…항공편 100편 결항·86편 지연(종합)",
+  "link": "https://www.news1.kr/local/jeju/6398861",
+  "press": "뉴스1",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T19:26:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍 피해 신고 18건 접수되고 항공편 100편 결항됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "7810a3399e3ce6e7",
+  "title": "제주, 강풍 피해 속출...'간판 떨어지고, 중앙분리대 쓰러지고'",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604442",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T19:48:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 간판·중앙분리대·가로수 쓰러짐, 119 신고 18건 접수",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "21d3349bc161b739",
+  "title": "성탄절 덮친 북극 한파… 제주엔 시속 118㎞ 강풍, 서울 체감 영하 20도...",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69155?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T19:50:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "한파"
+  ],
+  "summary": "강풍으로 항공편 무더기 결항과 공항 혼란 발생함",
+  "method": "llm",
+  "query": "태풍 피해"
+ },
+ {
+  "id": "647310abdb3f9980",
+  "title": "진도해상 강풍 속 대형 화물선 충돌로 벙커C유 유출…40만매 흡착포 긴...",
+  "link": "https://www.hankookilbo.com/news/article/A2026122519380001439?did=NA",
+  "press": "한국일보",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T20:05:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "36670"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍 속 화물선 충돌로 벙커C유가 유출되어 방제 작업이 진행됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "06f6fe6a1425d146",
+  "title": "제주공항 강풍에 항공편 무더기 결항…대한항공 운항 중단, 내일도 비상",
+  "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309435",
+  "press": "topstarnews.net",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T20:06:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 가로수 부러지고 건물 난간 떨어져 시설물 피해 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "ba3ca695177b8350",
+  "title": "성탄절 강풍에 제주도 항공편 126편 결항… 여행객들 ‘발 동동’",
+  "link": "https://www.chosun.com/national/regional/jeju/2026/12/25/4ZHBRCRAA5CF5N6OBLUF6HKHXQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+  "press": "조선일보",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T20:39:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 항공편 126편 결항, 가로수 부러짐 등 피해 18건 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "ec7d5b645760b35e",
+  "title": "제주 강풍에 항공기 운항 차질‥비상 1단계 가동",
+  "link": "https://jejumbc.com/NewsArticle/881024",
+  "press": "jejumbc.com",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T20:50:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 항공기 운항 차질과 강풍 피해 18건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "0bef5b26daf0bd97",
+  "title": "올겨울 최강 한파…체감온도 -18도",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909925&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T21:01:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 2층 난간 낙하와 나무 쓰러짐 등 사고 잇따름",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "abda27cf819abba5",
+  "title": "제주 강풍에 시설물 피해 잇따라…항공편 차질도 속출",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748573&ref=A",
+  "press": "KBS",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T21:18:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설물 피해 잇따르고 항공편 결항 속출함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "cb5db23369add034",
+  "title": "강풍 몰아친 제주 항공편 126편 결항…지붕 날아가고 차량 파손(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20261225049051056?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T21:23:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 지붕 날아가고 차량 파손 등 피해 18건 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "4e2fe72e05b7ab17",
+  "title": "강풍 몰아친 제주 항공편 126편 결항…창고 지붕 날아가고 차량 파손",
+  "link": "https://biz.heraldcorp.com/article/10980444?ref=naver",
+  "press": "헤럴드경제",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T21:46:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 창고 지붕과 차량이 파손되고 항공편이 결항됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "cae5e1fff0fbbb87",
+  "title": "[전화연결] 태풍급 강풍에 항공기 무더기 결항",
+  "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122518203036234?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T21:54:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 공사장 펜스와 나무가 쓰러지고 항공기 결항이 잇따름",
+  "method": "llm",
+  "query": "태풍 피해"
+ },
+ {
+  "id": "716568bb9fac59a1",
+  "title": "성탄절 제주 여행객들 날벼락…강풍에 항공편 126편 결항",
+  "link": "https://www.kukinews.com/article/view/kuk202612250015?mtm_campaign=naver",
+  "press": "kukinews.com",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T21:58:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 간판·구조물 피해 18건 접수, 현장 안전조치 진행",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "56a0ded74406b838",
+  "title": "제주 강풍에 항공편 무더기 결항…여행객들 ‘발동동’",
+  "link": "https://www.mk.co.kr/article/12243075",
+  "press": "매일경제",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T22:05:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 항공편 126편 결항, 창고 지붕 날아가고 차량 파손됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "aa9c5caba1ee4680",
+  "title": "제주 강풍 비상…항공기 126편 결항·시설물 피해 속출(종합)",
+  "link": "https://www.newsis.com/view/NISX20261225_0003924146",
+  "press": "뉴시스",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T22:12:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 항공기 126편 결항·회항, 시설물 피해 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "bdf749ff80d94221",
+  "title": "강풍 몰아친 제주, 항공편 무더기 결항…지붕 날아가고 간판 추락",
+  "link": "https://www.hankyung.com/article/2026122526237",
+  "press": "한국경제",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T22:25:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 지붕과 간판이 날아가고 가로수가 쓰러져 피해 18건이 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "171b7b9ab68916a7",
+  "title": "제주 강풍에 항공편 126편 결항… 시설물 피해 속출 [종합]",
+  "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326167",
+  "press": "jeonmae.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T22:46:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설물 피해 18건이 접수되고 항공편이 결항됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "1f81f14e12567288",
+  "title": "지붕 날아가고 항공편 무더기 결항…강풍에 제주 비상",
+  "link": "https://news.jtbc.co.kr/article/NB12334886?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T22:50:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 지붕·간판·가로수 피해가 잇따라 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "9eb6c5ff3c8cedb3",
+  "title": "\"초속 33m 태풍급 돌풍\"...제주도, 강풍.풍랑특보 확대",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604444",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T23:20:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 시설물 파손 등 피해가 잇따름",
+  "method": "llm",
+  "query": "태풍 피해"
+ },
+ {
+  "id": "76842fb9b8c2b499",
+  "title": "제주 강풍에 항공기 126편 결항… 시설물 피해 잇따라",
+  "link": "https://www.newscj.com/news/articleView.html?idxno=3460730",
+  "press": "newscj.com",
+  "published": "2026-12-25",
+  "published_at": "2026-12-25T23:42:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설물 피해 18건 접수되고 항공기 126편 결항됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "b2e6699ccb675a42",
+  "title": "제주 강풍에 항공편 131편 결항…대설특보 해안까지 확대",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748701&ref=A",
+  "press": "KBS",
+  "published": "2026-12-26",
+  "published_at": "2026-12-26T04:34:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 항공편 대거 결항, 시설물 피해 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "eb5e9b236607724c",
+  "title": "강풍에 제주 항공편 무더기 결항…지붕 날아가고 시설물 피해 속출",
+  "link": "https://www.segye.com/newsView/20261226500335?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-12-26",
+  "published_at": "2026-12-26T04:59:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 지붕 날아가고 시설물 피해 18건 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
  }
 ]
