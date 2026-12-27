@@ -287,7 +287,7 @@
 "use strict";
 // ════════════════ 기본값 ════════════════
 const K = window.KOREA_SGG;
-const LIVE = window.CLIMATE_NEWS && window.CLIMATE_NEWS.nArticles > 0 ? window.CLIMATE_NEWS : null;    // collector/run.py가 만든 실데이터(아직 0건이면 시안 데이터)
+const LIVE = window.CLIMATE_NEWS && window.CLIMATE_NEWS.year ? window.CLIMATE_NEWS : null;    // collector/run.py가 만든 실데이터(아직 0건이면 시안 데이터)
 const YEAR = LIVE && LIVE.year || 2026;           // 매년 1월 1일에 새로 센다. 지난해는 연도별 파일로 남는다
 const YEARS = (window.CLIMATE_YEARS || [YEAR]).slice().sort();
 const FINAL = !!(LIVE && LIVE.final);              // 지난해: 12월 31일까지로 확정
