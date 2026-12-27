@@ -73,11 +73,11 @@
   .card .sub { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
   .grid-main { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr); gap: 16px; align-items: start; }
   .stack { display: grid; gap: 16px; }
-  .grid-main > .today { grid-column: 1; }          /* 데스크톱: 지도 바로 아래. 높이는 오른쪽 '재해 유형별' 상자와 같게(fitToday) */
+  .grid-main > .today { grid-column: 1; }          /* 데스크톱: 지도 바로 아래. 내용만큼 높이, 오른쪽 '재해 유형별' 상자보다 길면 안에서 스크롤(fitToday) */
   .grid-main > .side.with-today { grid-column: 2; grid-row: 1 / span 2; }
-  .today { display: flex; flex-direction: column; min-height: 240px; overflow: hidden; }
+  .today { display: flex; flex-direction: column; overflow: hidden; }
   .today h2 .hl { color: var(--planetary); }
-  .today ol { list-style: none; margin: 6px 0 0; padding: 0; flex: 1; overflow: auto; }
+  .today ol { list-style: none; margin: 6px 0 0; padding: 0; flex: 1 1 auto; min-height: 0; overflow: auto; }
   .today li { padding: 11px 0; border-top: 1px solid var(--line); }
   .today li:first-child { border-top: 0; padding-top: 4px; }
   .today .hd { display: flex; align-items: baseline; gap: 8px; font-size: 15.5px; font-weight: 800; color: var(--galaxy); line-height: 1.4; }
@@ -85,6 +85,9 @@
   .today .bd { margin: 4px 0 0; font-size: 14px; line-height: 1.6; color: var(--galaxy); opacity: .86; }
   .today .empty1 { padding: 18px 0; color: var(--muted); }
   .today .foot1 { margin-top: 8px; font-size: 12px; color: var(--muted); }
+  .today .rg { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .today .rg a { font-size: 12.5px; color: var(--planetary); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; text-decoration: none; background: #fff; }
+  .today .rg a:hover { border-color: var(--planetary); }
   footer .contact { margin: 0 0 6px; text-align: left; color: var(--galaxy); }
   footer { max-width: 1280px; margin: 0 auto; padding: 18px 24px 40px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 
@@ -237,7 +240,7 @@
   @media (max-width: 1023px) {
     .grid-main { grid-template-columns: 1fr; }
     .grid-main > .today, .grid-main > .side.with-today { grid-column: auto; grid-row: auto; }   /* 한 줄: 지도 → 오늘의 피해 → 광역·유형 */
-    .grid-main > .today { order: 1; height: auto !important; }
+    .grid-main > .today { order: 1; max-height: none !important; }
     .grid-main > .side { order: 2; }
     .stack.side { grid-template-columns: 1fr 1fr; }
     .kpis { grid-template-columns: 1fr 1fr; }
@@ -413,24 +416,28 @@ const MONTHS = Array.from({ length: 12 }, (_, i) => `${i + 1}월`);
 const fmtDate = e => `${e.m}월 ${e.d}일`;
 // 오늘 우리동네 기후 재해 피해는?: 올해 화면에서만, 지도 데이터와 같은 시각에 만든 요약일 때만
 const TODAY = window.CLIMATE_TODAY && LIVE && !FINAL && window.CLIMATE_TODAY.updated === LIVE.updated ? window.CLIMATE_TODAY : null;
+function regLinks(codes) {   // 근거 시군구로 가는 단추(그 화면에 기사 원문 링크가 있다). 많으면 5곳까지
+  const rs = (codes || []).map(c => REG_BY[c]).filter(Boolean); if (!rs.length) return '';
+  const multi = new Set(rs.map(r => r.sidoShort)).size > 1;
+  return `<div class="rg">${rs.slice(0, 5).map(r => `<a href="${link('/region/' + r.code)}">${multi ? r.sidoShort + ' ' : ''}${r.name} →</a>`).join('')}${rs.length > 5 ? `<span class="note">외 ${rs.length - 5}곳</span>` : ''}</div>`;
+}
 function todayHTML() {
   const [d, hm] = TODAY.updated.split(' '); const [, mo, dd] = d.split('-');
   const when = `${+mo}월 ${+dd}일 ${+hm.slice(0, 2)}시 기준`;
   const body = TODAY.items.length
-    ? `<ol>${TODAY.items.map(i => `<li><div class="hd">${i.hz ? `<span class="tag">${esc(i.hz)}</span>` : ''}<span>${esc(i.title)}</span></div><p class="bd">${esc(i.body)}</p></li>`).join('')}</ol>`
+    ? `<ol>${TODAY.items.map(i => `<li><div class="hd">${i.hz ? `<span class="tag">${esc(i.hz)}</span>` : ''}<span>${esc(i.title)}</span></div><p class="bd">${esc(i.body)}</p>${regLinks(i.codes)}</li>`).join('')}</ol>`
     : `<p class="empty1">지난 24시간 동안 새로 확인된 기후 재해 피해 보도는 없습니다.</p>`;
-  const foot = TODAY.method === 'llm' ? '새로 들어온 기사를 자동으로 요약했습니다. 숫자는 기사 제목과 대조해 맞는 것만 실었습니다.'
-    : TODAY.method === 'data' ? '오늘은 요약문을 만들지 못해 지역과 유형만 정리했습니다.' : '';
+  const foot = TODAY.method === 'data' ? '오늘은 요약문을 만들지 못해 지역과 유형만 정리했습니다.' : '';
   return `<section class="card today" id="today" aria-label="오늘의 피해 요약"><h2>오늘 우리동네 <span class="hl">기후 재해 피해</span>는?</h2>
     <p class="sub">${when} · 지난 24시간 동안 새로 확인된 피해${TODAY.nEvents ? ` ${TODAY.nEvents}건` : ''}</p>${body}${foot ? `<p class="foot1">${foot}</p>` : ''}</section>`;
 }
-function fitToday() {   // 데스크톱: 상자 높이를 오른쪽 '재해 유형별' 상자와 같게(내용이 넘치면 안에서 스크롤)
+function fitToday() {   // 데스크톱: 내용만큼 높이. 오른쪽 '재해 유형별' 상자보다 길어지면 그 높이에서 멈추고 안에서 스크롤
   const t = document.getElementById('today'), side = document.getElementById('side');
   if (!t || !side) return;
-  t.style.height = '';
+  t.style.maxHeight = '';
   if (innerWidth < 1024) return;
   const hz = [...side.querySelectorAll(':scope > .card')].pop();
-  if (hz) t.style.height = Math.max(240, hz.getBoundingClientRect().height) + 'px';
+  if (hz) t.style.maxHeight = Math.max(240, hz.getBoundingClientRect().height) + 'px';
 }
 addEventListener('resize', () => fitToday());
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
