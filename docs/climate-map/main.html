@@ -73,6 +73,15 @@
   .card .sub { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
   .grid-main { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr); gap: 16px; align-items: start; }
   .stack { display: grid; gap: 16px; }
+  .kpis.cmpk { grid-template-columns: repeat(3, 1fr) !important; }
+  .kpi .n small { font-size: 15px; font-weight: 700; margin-left: 2px; }
+  .up { color: #C2410C; } .down { color: var(--planetary); }
+  table.cmp { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 6px; }
+  table.cmp th, table.cmp td { padding: 6px 8px; border-top: 1px solid var(--line); text-align: left; }
+  table.cmp th { font-size: 12.5px; color: var(--muted); font-weight: 600; border-top: 0; }
+  table.cmp .n { text-align: right; font-variant-numeric: tabular-nums; }
+  table.cmp .b { font-weight: 700; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 4px 0 8px; vertical-align: -1px; }
   .grid-main > .alerts { grid-column: 1; }          /* 데스크톱: 지도 바로 아래, 지도와 같은 폭 */
   .grid-main > .side.with-alerts { grid-column: 2; grid-row: 1 / span 2; }
   .alerts h2 .hl { color: var(--planetary); }
@@ -287,7 +296,7 @@
 "use strict";
 // ════════════════ 기본값 ════════════════
 const K = window.KOREA_SGG;
-const LIVE = window.CLIMATE_NEWS && window.CLIMATE_NEWS.nArticles > 0 ? window.CLIMATE_NEWS : null;    // collector/run.py가 만든 실데이터(아직 0건이면 시안 데이터)
+const LIVE = window.CLIMATE_NEWS && window.CLIMATE_NEWS.year ? window.CLIMATE_NEWS : null;    // collector/run.py가 만든 실데이터(아직 0건이면 시안 데이터)
 const YEAR = LIVE && LIVE.year || 2026;           // 매년 1월 1일에 새로 센다. 지난해는 연도별 파일로 남는다
 const YEARS = (window.CLIMATE_YEARS || [YEAR]).slice().sort();
 const FINAL = !!(LIVE && LIVE.final);              // 지난해: 12월 31일까지로 확정
@@ -410,11 +419,43 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800); }
 
 // ════════════════ 상단 · 하단 ════════════════
+// ════════════════ 작년과 비교 ════════════════
+const HAS_PREV = !!LIVE && YEARS.includes(YEAR - 1);
+let PREV = null;   // 지난해 화면 데이터(비교 화면에서만 따로 읽는다)
+function loadPrev(cb) {
+  if (PREV) return cb(PREV);
+  const keep = window.CLIMATE_NEWS, sc = document.createElement('script');
+  sc.src = `data/news-${YEAR - 1}.js`;
+  sc.onload = () => { PREV = window.CLIMATE_NEWS; window.CLIMATE_NEWS = keep; cb(PREV); };
+  sc.onerror = () => cb(null);
+  document.head.appendChild(sc);
+}
+// 두 해를 나란히 놓는 막대(지난해 연한 색, 올해 진한 색)
+function pairChart({ cats, a, b, w = 760, h = 300, labels = ['', ''], cut = 99 }) {
+  const padL = 34, padR = 8, padT = 22, padB = 30, nice = niceMax(Math.max(4, ...a, ...b));
+  const ph = h - padT - padB, pw = w - padL - padR, band = pw / cats.length, bw = Math.min(24, band * 0.32), Y = v => padT + ph - v / nice * ph;
+  let s = `<svg viewBox="0 0 ${w} ${h}" role="img" style="max-width:${w}px;display:block;margin:0 auto">`;   // 달이 적어도 글씨가 커지지 않게
+  for (const t of ticks(nice)) s += `<line class="grid" x1="${padL}" x2="${w - padR}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${padL - 6}" y="${Y(t) + 4}" font-size="11" text-anchor="end" fill-opacity=".72">${t}</text>`;
+  s += `<line class="axis" x1="${padL}" x2="${w - padR}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+  cats.forEach((c, i) => {
+    const cx = padL + band * i + band / 2;
+    s += `<g class="col"><rect class="hl" x="${padL + band * i + 1}" y="${padT - 4}" width="${band - 2}" height="${ph + 4}" rx="6" fill="transparent"/>`;
+    [[a[i], cx - bw - 1, '#BAD6EB'], [i <= cut ? b[i] : null, cx + 1, '#334EAC']].forEach(([v, x, col]) => {
+      if (v == null) return; const y = Y(v), bh = Y(0) - y;
+      if (bh > 0) s += `<path d="${barPath(x, y, bw, bh)}" fill="${col}"/>`;
+      s += `<text x="${x + bw / 2}" y="${y - 5}" font-size="10.5" text-anchor="middle" ${col === '#BAD6EB' ? 'fill-opacity=".72"' : 'font-weight="700"'}>${v}</text>`;
+    });
+    s += `<text x="${cx}" y="${h - 10}" font-size="12" text-anchor="middle">${c}</text>`;
+    s += `<rect class="hit" fill="transparent" x="${padL + band * i}" y="0" width="${band}" height="${h}"><title>${c} · ${labels[0]} ${a[i]}일${i <= cut ? ` · ${labels[1]} ${b[i]}일` : ''}</title></rect></g>`;
+  });
+  return s + `</svg>`;
+}
+
 function renderTop(route) {
   document.getElementById('top').innerHTML = `
     <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z" fill="#334EAC"/><circle cx="12" cy="10" r="3.2" fill="#FFF9F0"/></svg>우리동네 기후위험 지도</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="links" id="menuBtn">메뉴</button>
-    <nav class="links" id="links">${YEARS.length > 1 ? YEARS.map(y => `<a href="#/?year=${y}" ${y === YEAR ? 'aria-current="true"' : ''}>${y}년</a>`).join('') : ''}<a href="${link('/trend')}" ${route === 'trend' ? 'aria-current="page"' : ''}>추이</a><a href="${link('/about')}" ${route === 'about' ? 'aria-current="page"' : ''}>집계 기준 안내</a></nav>`;
+    <nav class="links" id="links">${YEARS.length > 1 ? YEARS.map(y => `<a href="#/?year=${y}" ${y === YEAR ? 'aria-current="true"' : ''}>${y}년</a>`).join('') : ''}<a href="${link('/trend')}" ${route === 'trend' ? 'aria-current="page"' : ''}>추이</a>${HAS_PREV ? `<a href="${link('/compare')}" ${route === 'compare' ? 'aria-current="page"' : ''}>작년과 비교</a>` : ''}<a href="${link('/about')}" ${route === 'about' ? 'aria-current="page"' : ''}>집계 기준 안내</a></nav>`;
   const mb = document.getElementById('menuBtn'); mb.onclick = () => { const l = document.getElementById('links'); const o = l.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
 }
 document.getElementById('foot').innerHTML = `<p class="contact">문의 : <a href="mailto:climateinlife@gmail.com">climateinlife@gmail.com</a></p>` + (LIVE
@@ -719,6 +760,44 @@ V.trend = () => {
   document.getElementById('tHz').onchange = e => go('/trend', { hazard: e.target.value, province: pv });
   document.getElementById('tPv').onchange = e => go('/trend', { hazard: hz, province: e.target.value });
   document.querySelectorAll('[data-hz]').forEach(b => b.onclick = () => go('/trend', { hazard: b.dataset.hz === hz ? '' : b.dataset.hz, province: pv }));
+};
+
+V.compare = () => {
+  if (!HAS_PREV) { app.innerHTML = `<p class="lead">비교할 지난해 자료가 아직 없습니다.</p><p><a href="${link('/')}">← 지도로</a></p>`; return; }
+  app.innerHTML = `<p class="lead">${YEAR - 1}년 자료를 불러오는 중…</p>`;
+  loadPrev(P => {
+    if (parse()[0] !== 'compare') return;   // 그사이 다른 화면으로 갔으면 그리지 않음
+    if (!P) { app.innerHTML = `<p class="lead">${YEAR - 1}년 자료를 불러오지 못했습니다.</p>`; return; }
+    const A = YEAR - 1, B = YEAR, md = e => e.m * 100 + e.d, upto = NOW.m * 100 + NOW.d;
+    const pe = P.events.filter(e => md(e) <= upto), ce = evs();    // 같은 기간(1월 1일 ~ 오늘 날짜)
+    const full = FINAL;                                             // 올해가 확정이면 1년 전체 비교
+    const sum = (l, f) => l.filter(f).length;
+    const nA = pe.length, nB = ce.length, d = nB - nA;
+    const pct = nA ? Math.round(d / nA * 100) : null;
+    const sign = v => v > 0 ? `+${v}` : `${v}`;
+    const diffTxt = (x, y) => { const v = y - x; return `<span class="${v > 0 ? 'up' : v < 0 ? 'down' : ''}">${v === 0 ? '같음' : sign(v)}</span>`; };
+    const monAcut = byMonth(pe), monB = byMonth(ce);
+    const rows = (keys, fA, fB) => keys.map(k => [k, sum(pe, fA(k)), sum(ce, fB(k))]).filter(r => r[1] || r[2]).sort((x, y) => (y[2] - x[2]) || (y[1] - x[1]));
+    const hzRows = rows(HAZ, k => e => e.hz === k, k => e => e.hz === k);
+    const pvRows = rows(SIDO_ORDER, k => e => REG_BY[e.code].sidoShort === k, k => e => REG_BY[e.code].sidoShort === k);
+    const tbl = (title, rs, href) => `<section class="card"><h2>${title}</h2><p class="sub">같은 기간 피해 보도일 · 올해 많은 순</p>
+      <table class="cmp"><thead><tr><th></th><th class="n">${A}년</th><th class="n">${B}년</th><th class="n">차이</th></tr></thead><tbody>${rs.map(([k, x, y]) =>
+        `<tr><td><a href="${href(k)}">${k}</a></td><td class="n">${x}</td><td class="n b">${y}</td><td class="n">${diffTxt(x, y)}</td></tr>`).join('') || `<tr><td colspan="4" class="empty">아직 없습니다.</td></tr>`}</tbody></table></section>`;
+    const period = full ? `1월 1일 ~ 12월 31일` : `1월 1일 ~ ${NOW.m}월 ${NOW.d}일`;
+    app.innerHTML = `
+      <h1 class="title">${B}년과 ${A}년 비교<span class="cap">두 해 모두 ${period} · 피해 보도일 시군구 합계</span></h1>
+      <div class="kpis cmpk">
+        <div class="kpi"><div class="k">${A}년 같은 기간</div><div class="n">${nA}<small>일</small></div></div>
+        <div class="kpi"><div class="k">${B}년</div><div class="n">${nB}<small>일</small></div></div>
+        <div class="kpi"><div class="k">차이</div><div class="n">${nB === nA ? '0' : diffTxt(nA, nB)}<small>일</small></div><div class="k">${pct === null ? '' : `${sign(pct)}%`}</div></div>
+      </div>
+      <section class="card" style="margin:16px 0">
+        <h2>월별</h2><p class="sub"><span class="sw" style="background:#BAD6EB"></span>${A}년 <span class="sw" style="background:#334EAC"></span>${B}년${full ? '' : ` · ${NOW.m}월은 두 해 모두 ${NOW.d}일까지만 셌습니다`}</p>
+        <div class="chart">${(k => pairChart({ cats: MONTHS.slice(0, k), a: monAcut.slice(0, k), b: monB.slice(0, k), labels: [`${A}년`, `${B}년`], w: Math.max(420, 64 * k + 60), h: 280 }))(full ? 12 : NOW.m)}</div>
+      </section>
+      <div class="two">${tbl('재해 유형별', hzRows, k => link('/hazard/' + k))}${tbl('광역지자체별', pvRows, k => link('/province/' + k))}</div>
+      <p class="note box" style="margin-top:16px">ⓘ ${A === 2026 ? `2026년 1~11월은 12월에 서비스를 시작하면서 지난 기사를 모아 넣은 것이라, 매일 수집한 ${B}년보다 덜 잡혔을 수 있습니다. 차이를 그대로 피해 증감으로 읽지 마세요. ` : ''}보도된 피해를 센 값이라 실제 피해의 증감과 다를 수 있습니다.</p>`;
+  });
 };
 
 V.about = () => {
