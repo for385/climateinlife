@@ -380,6 +380,7 @@ function link(path, extra = {}) {
   for (const [k, v] of [...q]) if (v === '' || v == null) q.delete(k);
   return '#' + path + '?' + q.toString();
 }
+const pick = (v, ok) => ok.includes(v) ? v : '';   // 주소창 값은 정해진 목록에 있는 것만 쓴다(HTML이 끼어드는 것 방지)
 function go(path, extra) { location.hash = link(path, extra).slice(1); }
 
 // ════════════════ 집계 ════════════════
@@ -571,7 +572,7 @@ function niceMax(v) {
 function ticks(max) { const st = max / 4; return [0, 1, 2, 3, 4].map(i => Math.round(st * i)); }
 const BACKFILL = LAUNCH.m > 1 ? [0, LAUNCH.m - 2, `${BEFORE} (1~${LAUNCH.m - 1}월)`] : null;
 // 기사 링크: 실데이터면 원문으로, 가짜면 동작하지 않음
-const artA = (a, cls, text) => a && a.link ? `<a class="${cls}" href="${esc(a.link)}" target="_blank" rel="noopener">${text}</a>` : `<a class="${cls}" href="#" onclick="return false" title="시안에서는 동작하지 않음">${text}</a>`;
+const artA = (a, cls, text) => a && /^https?:\/\//i.test(a.link || '') ? `<a class="${cls}" href="${esc(a.link)}" target="_blank" rel="noopener">${text}</a>` : `<a class="${cls}" href="#" onclick="return false" title="시안에서는 동작하지 않음">${text}</a>`;
 
 // ════════════════ 사건 표 ════════════════
 function newsCell(e) {
@@ -664,7 +665,7 @@ V.region = ([code]) => {
   const r = REG_BY[code];
   if (!r) { app.innerHTML = `<div class="empty"><h2>찾을 수 없는 지역입니다</h2><p class="note">주소를 확인하거나 <a href="${link('/')}">지도에서 찾아 주세요</a>.</p></div>`; return; }
   const all = evs({ code }); const nArt = all.reduce((a, e) => a + e.articles.length, 0); const mon = byMonth(all);
-  const fHz = S.q.get('hz') || ''; const hzs = HAZ.filter(h => all.some(e => e.hz === h));
+  const fHz = pick(S.q.get('hz'), HAZ); const hzs = HAZ.filter(h => all.some(e => e.hz === h));
   const incheon = { '23010': '2026년 7월 행정구역 개편으로 중구는 제물포구·영종구로 바뀌었습니다. 개편 전 기사는 기사에 나온 지명(영종도·운서동 등)으로 새 구를 가려 세고, 가릴 수 없으면 세지 않습니다.', '23020': '2026년 7월 개편으로 동구는 제물포구에 합쳐졌습니다.', '23080': '2026년 7월 개편으로 서구에서 검단구가 나뉘었습니다. 개편 전 기사는 검단 지명이 나오면 검단구로 셉니다.' }[code];
   const draw = (page = 20) => {
     const list = all.filter(e => !fHz || e.hz === fHz);
@@ -702,7 +703,7 @@ V.region = ([code]) => {
 V.province = ([sido]) => {
   if (!SIDO_ORDER.includes(sido)) sido = '충남';
   const list = evs({ sido }); const regs = REG.filter(r => r.sidoShort === sido);
-  const fHz = S.q.get('hz') || '', fReg = S.q.get('r') || '';
+  const fHz = pick(S.q.get('hz'), HAZ), fReg = pick(S.q.get('r'), REG.map(r => r.code));
   const reps = PROV_REPORTS.filter(p => p.sido === sido);
   const regRows = regs.map(r => [r.name, nDays(list.filter(e => e.code === r.code)), r.code]).sort((a, b) => b[1] - a[1]);
   const hzRows = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
@@ -735,7 +736,7 @@ V.province = ([sido]) => {
 V.hazard = ([hz]) => {
   if (!HAZ.includes(hz)) hz = '호우';
   const list = evs({ hz }); const vals = byRegion(list); const br = quantBreaks(Object.values(byRegion(evs())));   // 메인 지도와 같은 색 구간(전체 유형 기준)
-  const fS = S.q.get('sido') || ''; const mon = byMonth(list);
+  const fS = pick(S.q.get('sido'), SIDO_ORDER); const mon = byMonth(list);
   const draw = (page = 20) => { const l = list.filter(e => !fS || REG_BY[e.code].sidoShort === fS);
     document.getElementById('tbl').innerHTML = l.length ? evTable(l, ['sido', 'region', 'date', 'sum', 'src'], { page }) : `<div class="empty">조건에 맞는 사건이 없습니다.</div>`;
     document.getElementById('cnt').textContent = `${l.length}건`; wireTable(document.getElementById('tbl'), draw); };
@@ -756,7 +757,7 @@ V.hazard = ([hz]) => {
 };
 
 V.trend = () => {
-  const hz = S.q.get('hazard') || '', pv = S.q.get('province') || '';
+  const hz = pick(S.q.get('hazard'), HAZ), pv = pick(S.q.get('province'), SIDO_ORDER);
   const mon = byMonth(evs({ hz: hz || undefined, sido: pv || undefined }));
   const per = HAZ.map(h => byMonth(evs({ hz: h, sido: pv || undefined })));
   const perP = HAZ.map(h => prevMon({ hz: h, sido: pv || undefined }));   // 지난해(없으면 null)
