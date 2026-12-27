@@ -175,7 +175,7 @@ def write_site(sites: dict[int, dict]) -> None:
     for y, site in sites.items():
         body = json.dumps(site, ensure_ascii=False, separators=(',', ':'))
         (DATA / f'news-{y}.js').write_text(head + 'window.CLIMATE_NEWS = ' + body + ';\n', encoding='utf-8')
-        # 이듬해 화면에서 '지난해 선 그래프'로 쓰는 월별 요약(시군구·유형·월별 피해 보도일 수). 연도 파일보다 훨씬 작다.
+        # 이듬해 화면에서 '지난해 선 그래프'로 쓰는 월별 요약(시군구·유형·월별 피해 발생일 수). 연도 파일보다 훨씬 작다.
         cnt = Counter((e['code'], e['hz'], e['m']) for e in site['events'])
         monthly = {'through': site['through'], 'rows': [[c, h, m, n] for (c, h, m), n in sorted(cnt.items())]}
         (DATA / f'monthly-{y}.js').write_text(
