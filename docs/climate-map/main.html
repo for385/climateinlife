@@ -634,7 +634,7 @@ V.main = () => {
       <div class="stack side tabbed ${TODAY ? 'with-today' : ''}" id="side">
         <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">광역별</button><button role="tab" aria-selected="false" data-tab="1">유형별</button></div>
         <section class="card show"><h2>광역지자체별</h2><p class="sub">시군구별 피해 발생일 합계 · 누르면 광역 화면</p>${hbars(prov, k => link('/province/' + k), { isNew: k => list.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</section>
-        <section class="card"><h2>재해 유형별</h2><p class="sub">전국 합계 · 누르면 유형 화면</p>${hbars(hz, k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</section>
+        <section class="card"><h2>재해 유형별</h2><p class="sub">전국 합계 · 유형이 겹친 날은 유형마다 셉니다 · 누르면 유형 화면</p>${hbars(hz, k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</section>
       </div>
       ${TODAY ? todayHTML() : ''}
     </div>`;
