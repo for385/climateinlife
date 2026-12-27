@@ -178,6 +178,8 @@ def write_site(sites: dict[int, dict]) -> None:
         (DATA / f'news-{y}.js').write_text(head + 'window.CLIMATE_NEWS = ' + body + ';\n', encoding='utf-8')
         # 이듬해 화면에서 '지난해 선 그래프'로 쓰는 월별 요약(시군구·유형·월별 피해 발생일 수). 연도 파일보다 훨씬 작다.
         cnt = Counter((e['code'], e['hz'], e['m']) for e in site['events'])
+        # 유형 ''행은 유형 구분 없이 센 날짜 수('전체' 선 그래프용: 같은 날 대설·강풍이 겹쳐도 하루)
+        cnt.update(Counter((c, '', m) for c, m, _ in {(e['code'], e['m'], e['d']) for e in site['events']}))
         monthly = {'through': site['through'], 'rows': [[c, h, m, n] for (c, h, m), n in sorted(cnt.items())]}
         (DATA / f'monthly-{y}.js').write_text(
             head + 'window.CLIMATE_MONTHLY = window.CLIMATE_MONTHLY || {};\n'
