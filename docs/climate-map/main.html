@@ -204,6 +204,9 @@
   .chart .ddot { fill: var(--galaxy); stroke: var(--white); stroke-width: 2; }
   .chart-legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; margin: 2px 0 6px; align-items: center; }
   .chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .lgyy { font-size: 12.5px; color: var(--muted); margin: 2px 0 6px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+  .lgyy .b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #334EAC; }
+  .lgyy .l { display: inline-block; width: 16px; height: 2px; background: #8C95A8; margin-left: 10px; position: relative; }
   .sm-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   .sm { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px 6px; cursor: pointer; text-align: left; font: inherit; color: inherit; }
   .sm:hover, .sm.on { background: var(--sky); }
@@ -281,6 +284,7 @@
   var ys = window.CLIMATE_YEARS || [], m = /[?&]year=(\d{4})/.exec(location.hash);
   var y = m && ys.indexOf(+m[1]) >= 0 ? +m[1] : ys[ys.length - 1];
   document.write('<script src="data/' + (y ? 'news-' + y : 'news') + '.js"><\/script>');
+  if (y && ys.indexOf(y - 1) >= 0) document.write('<script src="data/monthly-' + (y - 1) + '.js"><\/script>');   // 지난해 월별 요약(선 그래프용)
 })();
 </script>
 <script>
@@ -380,6 +384,20 @@ function evs({ code, sido, hz } = {}) {
 }
 function byRegion(list) { const c = {}; REG.forEach(r => c[r.code] = 0); list.forEach(e => c[e.code]++); return c; }
 const byMonth = list => Array.from({ length: 12 }, (_, i) => list.filter(e => e.m === i + 1).length);
+// 지난해(선 그래프): 지난해 월별 요약이 있을 때만. 올해는 막대, 지난해는 선으로 겹쳐 그린다.
+const PY = YEAR - 1;
+const PREVM = LIVE && window.CLIMATE_MONTHLY && window.CLIMATE_MONTHLY[PY] || null;
+function prevMon({ code, sido, hz } = {}) {
+  if (!PREVM) return null;
+  const a = Array(12).fill(0);
+  for (const [c, h, m, n] of PREVM.rows) {
+    if ((code && c !== code) || (hz && h !== hz) || (sido && (REG_BY[c] || {}).sidoShort !== sido)) continue;
+    a[m - 1] += n;
+  }
+  return a;
+}
+const LINE = '#8C95A8';   // 지난해 선: 막대(파랑)보다 한발 물러난 회청색
+const legendYY = () => PREVM ? `<p class="lgyy"><span class="b"></span>${YEAR}년(막대) <span class="l"></span>${PY}년(선)</p>` : '';
 function quantBreaks(vals) {
   const nz = vals.filter(v => v > 0).sort((a, b) => a - b); if (!nz.length) return [1, 2, 3];
   const q = p => nz[Math.min(nz.length - 1, Math.floor(p * nz.length))];
@@ -495,12 +513,12 @@ function hbars(rows, href, { wide, onCls, isNew } = {}) {
   return `<div class="hbars">` + rows.map(([label, v, key]) => `<a class="hbar ${wide ? 'wide' : ''} ${onCls === key ? 'on' : ''}" href="${href(key)}" title="${label} ${v}일"><span>${label}</span><span class="track"><span class="fill" style="width:calc(${(v / max * 100).toFixed(1)}% - ${room}px)"></span><span class="v">${v}</span>${isNew && isNew(key) ? '<span class="new" title="마지막 수집에서 새 피해 사건 추가">new</span>' : ''}</span></a>`).join('') + `</div>`;
 }
 // 세로 막대. partialIdx = 진행 중인 달, bracket = [시작, 끝, 라벨] 소급 구간
-function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false, yMax, tipFn, bracket, showLabels = true }) {
+function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false, yMax, tipFn, bracket, showLabels = true, line = null }) {
   const padL = small ? 4 : 34, padR = 8, padT = small ? 8 : (bracket ? 44 : 22), padB = small ? 18 : 30;
-  const max = yMax || Math.max(1, ...vals); const nice = small ? max : niceMax(max);
+  const max = yMax || Math.max(1, ...vals, ...(line || [])); const nice = small ? max : niceMax(max);
   const ph = h - padT - padB, pw = w - padL - padR, band = pw / cats.length;
   const bw = Math.min(small ? 10 : 24, band * 0.6); const Y = v => padT + ph - v / nice * ph;
-  let s = `<svg viewBox="0 0 ${w} ${h}" role="img">`;
+  let s = `<svg viewBox="0 0 ${w} ${h}" role="img">`, lab = '';   // lab: 막대 숫자(지난해 선 위에 그림)
   if (!small) for (const t of ticks(nice)) s += `<line class="grid" x1="${padL}" x2="${w - padR}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${padL - 6}" y="${Y(t) + 4}" font-size="11" text-anchor="end" fill-opacity=".72">${t}</text>`;
   s += `<line class="axis" x1="${padL}" x2="${w - padR}" y1="${Y(0)}" y2="${Y(0)}"/>`;
   if (bracket) { const [a, b, lab] = bracket; const x1 = padL + band * a + 4, x2 = padL + band * (b + 1) - 4, yb = 16;
@@ -508,16 +526,28 @@ function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false
   cats.forEach((c, i) => {
     const cx = padL + band * i + band / 2, v = vals[i], y = Y(v), bh = Y(0) - y;
     s += `<g class="col"><rect class="hl" x="${padL + band * i + 1}" y="${padT - 4}" width="${band - 2}" height="${ph + 4}" rx="6" fill="transparent"/>`;
-    if (bh > 0) s += `<path d="${barPath(cx - bw / 2, y, bw, bh)}" fill="${i === partialIdx ? '#7096D1' : '#334EAC'}"/>`;
-    if (!small && showLabels) s += `<text x="${cx}" y="${y - 6}" font-size="12" font-weight="700" text-anchor="middle">${v}</text>`;
+    const future = partialIdx >= 0 && i > partialIdx;   // 올해 아직 오지 않은 달: 막대·숫자 없음
+    if (bh > 0 && !future) s += `<path d="${barPath(cx - bw / 2, y, bw, bh)}" fill="${i === partialIdx ? '#7096D1' : '#334EAC'}"/>`;
+    if (!small && showLabels && !future) lab += `<text x="${cx}" y="${y - 6}" font-size="12" font-weight="700" text-anchor="middle" pointer-events="none"${line ? ' stroke="#fff" stroke-width="3" paint-order="stroke"' : ''}>${v}</text>`;
     if (c) s += `<text x="${cx}" y="${h - (small ? 4 : 10)}" font-size="${small ? 10 : 12}" text-anchor="middle" ${small ? 'fill-opacity=".72"' : ''}>${c}</text>`;
-    s += `<rect class="hit" fill="transparent" x="${padL + band * i}" y="0" width="${band}" height="${h}"><title>${tipFn ? tipFn(i) : `${c}: ${v}일`}</title></rect></g>`;
+    s += `<rect class="hit" fill="transparent" x="${padL + band * i}" y="0" width="${band}" height="${h}"><title>${tipFn ? tipFn(i) : `${c}: ${v}일`}${line ? ` · ${PY}년 ${line[i]}일` : ''}</title></rect></g>`;
   });
-  return s + `</svg>`;
+  if (line) {   // 지난해: 선 + 점(마우스 이벤트는 막대 칸이 받도록)
+    const pts = line.map((v, i) => [padL + band * i + band / 2, Y(v)]);
+    s += `<g pointer-events="none"><polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="${LINE}" stroke-width="${small ? 1.2 : 1.6}" stroke-linejoin="round"/>`
+      + pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${small ? 1.5 : 2.5}" fill="#fff" stroke="${LINE}" stroke-width="${small ? 1 : 1.4}"/>`).join('') + `</g>`;
+    const pk = Math.max(...line);   // 지난해 가장 높은 달: 숫자 표시
+    if (pk > 0) { const [x, y] = pts[line.indexOf(pk)];
+      lab += `<text x="${Math.min(Math.max(x, padL + 8), w - padR - 8)}" y="${Math.max(y - (small ? 4 : 7), small ? 8 : 12)}" font-size="${small ? 9 : 11.5}" font-weight="700" text-anchor="middle" fill="#5F687C" stroke="#fff" stroke-width="3" paint-order="stroke" pointer-events="none">${pk}</text>`; }
+  }
+  return s + lab + `</svg>`;
 }
 function barPath(x, y, w, h) { const r = Math.min(4, h, w / 2); return `M${x} ${y + h}V${y + r}Q${x} ${y} ${x + r} ${y}H${x + w - r}Q${x + w} ${y} ${x + w} ${y + r}V${y + h}Z`; }
-function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= v) return m * p; return v; }
-function ticks(max) { const st = max / 4; return [0, 1, 2, 3, 4].map(i => +(st * i).toFixed(1)); }
+// 세로축 최댓값: 눈금 4칸이 모두 정수(건수)가 되도록 칸 크기를 1·2·2.5·5 × 10ⁿ 중 정수에서 고른다
+function niceMax(v) {
+  for (let p = 1; ; p *= 10) for (const m of [1, 1.5, 2, 2.5, 3, 4, 5, 7.5]) { const st = m * p; if (Number.isInteger(st) && st * 4 >= v) return st * 4; }
+}
+function ticks(max) { const st = max / 4; return [0, 1, 2, 3, 4].map(i => Math.round(st * i)); }
 const BACKFILL = LAUNCH.m > 1 ? [0, LAUNCH.m - 2, `${BEFORE} (1~${LAUNCH.m - 1}월)`] : null;
 // 기사 링크: 실데이터면 원문으로, 가짜면 동작하지 않음
 const artA = (a, cls, text) => a && a.link ? `<a class="${cls}" href="${esc(a.link)}" target="_blank" rel="noopener">${text}</a>` : `<a class="${cls}" href="#" onclick="return false" title="시안에서는 동작하지 않음">${text}</a>`;
@@ -626,9 +656,16 @@ V.region = ([code]) => {
     <div class="kpis two-col">
       <div class="kpi"><div class="k">피해 보도일</div><div class="n">${all.length}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 실제 피해 기사가 1건 이상 있는 날 × 유형</div></div>
       <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">월별 피해 보도일 · ${r.sidoShort} 추이 보기 →</div>
-        <div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 360, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일` })}</div>
-        <div class="d">12월은 ${NOW.d}일까지</div></a>
+        <div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 360, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일`, line: prevMon({ code }) })}</div>
+        <div class="d">${FINAL ? `${YEAR}년 전체` : `${NOW.m}월은 ${NOW.d}일까지`}${PREVM ? ` · <span style="color:${LINE}">●─</span> ${PY}년` : ''}</div></a>
     </div>
+    ${(() => {   // 유형별로 나눠 보기(올해나 지난해에 한 번이라도 있던 유형)
+      const rows = HAZ.map(h => [h, byMonth(all.filter(e => e.hz === h)), prevMon({ code, hz: h })]).filter(([, a, b]) => a.some(v => v) || (b && b.some(v => v)));
+      if (!rows.length) return '';
+      const mx = Math.max(1, ...rows.flatMap(([, a, b]) => [...a, ...(b || [])]));
+      return `<h2 style="font-size:18px;margin:4px 0 2px">유형별로 나눠 보기</h2><p class="note" style="margin-bottom:6px">월별 피해 보도일 · 같은 세로 눈금(최대 ${mx}일) · 누르면 아래 목록을 그 유형으로 좁힘</p>${legendYY()}
+        <div class="sm-grid" style="margin-bottom:16px">${rows.map(([h, a, b]) => `<button class="sm ${h === fHz ? 'on' : ''}" data-rhz="${h}"><h3>${h}<span>합계 ${a.reduce((x, y) => x + y, 0)}일</span></h3>${colChart({ cats: MONTHS.map((m, j) => [0, 5, 11].includes(j) ? m : ''), vals: a, partialIdx: FINAL ? -1 : NOW.m - 1, w: 220, h: 80, small: true, yMax: mx, line: b })}</button>`).join('')}</div>`;
+    })()}
     ${incheon ? `<p class="note box">ⓘ ${incheon} 지도 경계는 개편 전 기준입니다. <a href="${link('/about')}#reassign">자세히</a></p><br>` : ''}
     <div class="filters">
       <label>유형 <select class="ctl" id="fHz"><option value="">전체</option>${hzs.map(h => `<option ${h === fHz ? 'selected' : ''}>${h}</option>`).join('')}</select></label>
@@ -637,6 +674,7 @@ V.region = ([code]) => {
     <div id="tbl"></div>`;
   draw();
   document.getElementById('fHz').onchange = e => go('/region/' + code, { hz: e.target.value });
+  document.querySelectorAll('[data-rhz]').forEach(b => b.onclick = () => go('/region/' + code, { hz: b.dataset.rhz === fHz ? '' : b.dataset.rhz }));
   document.getElementById('copy').onclick = () => { try { navigator.clipboard.writeText(location.href).catch(() => {}); } catch (_) {} toast('링크를 복사했습니다'); };
 };
 
@@ -687,7 +725,7 @@ V.hazard = ([hz]) => {
       <section class="card"><h2>${hz}만 본 지도</h2><p class="sub">색 단계는 메인 지도와 같습니다(전체 유형 기준)</p>
         <div class="mapwrap" id="mw">${mapHTML('m2', vals, br)}${MAPBTNS}</div>${legendHTML(br)}</section>
       <section class="card"><h2>월별 분포</h2><p class="sub">${PERIOD} · 피해 보도일</p>
-        <div class="chart">${colChart({ cats: MONTHS, vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 440, h: 250, tipFn: i => `${i + 1}월: ${mon[i]}일` })}</div></section>
+        ${legendYY()}<div class="chart">${colChart({ cats: MONTHS, vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 440, h: 250, tipFn: i => `${i + 1}월: ${mon[i]}일`, line: prevMon({ hz }) })}</div></section>
     </div>
     <div class="filters"><label>광역 <select class="ctl" id="fS"><option value="">전체</option>${SIDO_ORDER.map(s => `<option ${s === fS ? 'selected' : ''}>${s}</option>`).join('')}</select></label><span class="count">최신순 · <span id="cnt"></span></span></div>
     <div id="tbl"></div>`;
@@ -700,7 +738,8 @@ V.trend = () => {
   const hz = S.q.get('hazard') || '', pv = S.q.get('province') || '';
   const mon = byMonth(evs({ hz: hz || undefined, sido: pv || undefined }));
   const per = HAZ.map(h => byMonth(evs({ hz: h, sido: pv || undefined })));
-  const smMax = Math.max(1, ...per.flat());
+  const perP = HAZ.map(h => prevMon({ hz: h, sido: pv || undefined }));   // 지난해(없으면 null)
+  const smMax = Math.max(1, ...per.flat(), ...perP.flat().filter(v => v != null));
   const cats = MONTHS.map((m, i) => i === NOW.m - 1 ? `${m}(~${NOW.d}일)` : m);
   app.innerHTML = `
     <h1 class="title">${YEAR}년 월별 추이<span class="cap">${pv ? SIDO_FULL[pv] : '전국'} · ${hz || '전체 유형'} · 피해 보도일 시군구 합계</span></h1>
@@ -709,13 +748,13 @@ V.trend = () => {
       <label>광역 <select class="ctl" id="tPv"><option value="">전국</option>${SIDO_ORDER.map(s => `<option ${s === pv ? 'selected' : ''}>${s}</option>`).join('')}</select></label>
     </div>
     <section class="card" style="margin-bottom:16px">
-      <div class="chart">${colChart({ cats, vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 760, h: 320, bracket: BACKFILL, tipFn: i => `${i + 1}월: ${mon[i]}일${i < LAUNCH.m - 1 ? ` (${BEFORE})` : ''}` })}</div>
+      ${legendYY()}<div class="chart">${colChart({ cats, vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 760, h: 320, bracket: BACKFILL, line: prevMon({ hz: hz || undefined, sido: pv || undefined }), tipFn: i => `${i + 1}월: ${mon[i]}일${i < LAUNCH.m - 1 ? ` (${BEFORE})` : ''}` })}</div>
       <p class="note">${NOW.m}월은 ${NOW.d}일까지 센 값이라 연한 막대로 표시했습니다.</p>
-      <p class="note box" style="margin-top:8px">ⓘ ${!PRE ? `${YEAR}년 1월 1일부터 매일 수집한 기사입니다.` : !BF_DONE ? `${LAUNCH.m}월 ${LAUNCH.d}일 수집 시작 전(1~${LAUNCH.m - 1}월)은 ${BF ? '지난 기사를 모으는 중이라 덜 채워져' : '아직 비어'} 있습니다.` : `${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전(1~${LAUNCH.m - 1}월)은 나중에 모아 넣은 기사라 일부 빠졌을 수 있습니다. 개시 후와 같은 무게로 비교하지 마세요.`} <a href="${link('/about')}#period">자세히</a><br>ⓘ 연도별 비교는 2027년부터 제공합니다.</p>
+      <p class="note box" style="margin-top:8px">ⓘ ${!PRE ? `${YEAR}년 1월 1일부터 매일 수집한 기사입니다.` : !BF_DONE ? `${LAUNCH.m}월 ${LAUNCH.d}일 수집 시작 전(1~${LAUNCH.m - 1}월)은 ${BF ? '지난 기사를 모으는 중이라 덜 채워져' : '아직 비어'} 있습니다.` : `${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전(1~${LAUNCH.m - 1}월)은 나중에 모아 넣은 기사라 일부 빠졌을 수 있습니다. 개시 후와 같은 무게로 비교하지 마세요.`} <a href="${link('/about')}#period">자세히</a><br>ⓘ ${PREVM ? `회색 선은 ${PY}년 같은 달입니다(달 전체 값).${PY === 2026 ? ' 2026년 1~11월은 나중에 모아 넣은 기사라 덜 잡혔을 수 있습니다.' : ''}` : '연도별 비교는 2027년부터 제공합니다.'}</p>
     </section>
     <h2 style="font-size:18px;margin-bottom:2px">유형별로 나눠 보기</h2>
-    <p class="note" style="margin-bottom:10px">월별 피해 보도일 · 모든 칸이 같은 세로 눈금(최대 ${smMax}일)이라 유형끼리 크기를 비교할 수 있습니다. 누르면 위 그래프가 그 유형으로 바뀝니다.</p>
-    <div class="sm-grid">${HAZ.map((h, i) => `<button class="sm ${h === hz ? 'on' : ''}" data-hz="${h}" aria-label="${h}: ${per[i].map((v, j) => `${j + 1}월 ${v}일`).join(', ')}"><h3>${h}<span>합계 ${per[i].reduce((a, b) => a + b, 0)}일</span></h3>${colChart({ cats: MONTHS.map((m, j) => [0, 5, 11].includes(j) ? m : ''), vals: per[i], partialIdx: FINAL ? -1 : NOW.m - 1, w: 220, h: 80, small: true, yMax: smMax })}</button>`).join('')}</div>`;
+    <p class="note" style="margin-bottom:10px">월별 피해 보도일 · 모든 칸이 같은 세로 눈금(최대 ${smMax}일)이라 유형끼리 크기를 비교할 수 있습니다. 누르면 위 그래프가 그 유형으로 바뀝니다.</p>${legendYY()}
+    <div class="sm-grid">${HAZ.map((h, i) => `<button class="sm ${h === hz ? 'on' : ''}" data-hz="${h}" aria-label="${h}: ${per[i].map((v, j) => `${j + 1}월 ${v}일`).join(', ')}"><h3>${h}<span>합계 ${per[i].reduce((a, b) => a + b, 0)}일</span></h3>${colChart({ cats: MONTHS.map((m, j) => [0, 5, 11].includes(j) ? m : ''), vals: per[i], partialIdx: FINAL ? -1 : NOW.m - 1, w: 220, h: 80, small: true, yMax: smMax, line: perP[i] })}</button>`).join('')}</div>`;
   document.getElementById('tHz').onchange = e => go('/trend', { hazard: e.target.value, province: pv });
   document.getElementById('tPv').onchange = e => go('/trend', { hazard: hz, province: e.target.value });
   document.querySelectorAll('[data-hz]').forEach(b => b.onclick = () => go('/trend', { hazard: b.dataset.hz === hz ? '' : b.dataset.hz, province: pv }));

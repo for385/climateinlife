@@ -20,7 +20,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -175,6 +175,12 @@ def write_site(sites: dict[int, dict]) -> None:
     for y, site in sites.items():
         body = json.dumps(site, ensure_ascii=False, separators=(',', ':'))
         (DATA / f'news-{y}.js').write_text(head + 'window.CLIMATE_NEWS = ' + body + ';\n', encoding='utf-8')
+        # 이듬해 화면에서 '지난해 선 그래프'로 쓰는 월별 요약(시군구·유형·월별 피해 보도일 수). 연도 파일보다 훨씬 작다.
+        cnt = Counter((e['code'], e['hz'], e['m']) for e in site['events'])
+        monthly = {'through': site['through'], 'rows': [[c, h, m, n] for (c, h, m), n in sorted(cnt.items())]}
+        (DATA / f'monthly-{y}.js').write_text(
+            head + 'window.CLIMATE_MONTHLY = window.CLIMATE_MONTHLY || {};\n'
+            + f'window.CLIMATE_MONTHLY[{y}] = ' + json.dumps(monthly, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
     cur = max(sites)
     (DATA / 'news.js').write_text((DATA / f'news-{cur}.js').read_text(encoding='utf-8'), encoding='utf-8')
     (DATA / 'years.js').write_text(head + f'window.CLIMATE_YEARS = {json.dumps(sorted(sites))};\n', encoding='utf-8')
