@@ -85,6 +85,8 @@ def test_sites_split_by_year(tmp_path, monkeypatch):
     assert (d / 'years.js').read_text(encoding='utf-8').endswith('window.CLIMATE_YEARS = [2026, 2027];\n')
     assert '"year":2027' in (d / 'news.js').read_text(encoding='utf-8')
     assert '"year":2026' in (d / 'news-2026.js').read_text(encoding='utf-8')
+    m26 = (d / 'monthly-2026.js').read_text(encoding='utf-8')
+    assert 'window.CLIMATE_MONTHLY[2026] = {"through":{"m":12,"d":31},"rows":[["37090","호우",7,1],["37090","호우",12,1]]}' in m26
 
 
 def test_new_flag_marks_events_first_reported_in_last_window(monkeypatch, tmp_path):
