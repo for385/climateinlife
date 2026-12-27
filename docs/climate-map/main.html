@@ -386,16 +386,21 @@ function go(path, extra) { location.hash = link(path, extra).slice(1); }
 function evs({ code, sido, hz } = {}) {
   return EVENTS.filter(e => (!code || e.code === code) && (!sido || REG_BY[e.code].sidoShort === sido) && (!hz || e.hz === hz));
 }
-function byRegion(list) { const c = {}; REG.forEach(r => c[r.code] = 0); list.forEach(e => c[e.code]++); return c; }
-const byMonth = list => Array.from({ length: 12 }, (_, i) => list.filter(e => e.m === i + 1).length);
+// 피해 발생일 = 서로 다른 (시군구, 날짜)의 수. 같은 날 대설·강풍이 함께 잡혀도 '전체'에서는 하루로 센다(유형 하나만 고르면 원래 1일씩이라 같다).
+const dayKey = e => e.code + '|' + e.m + '|' + e.d;
+const nDays = list => new Set(list.map(dayKey)).size;
+function byRegion(list) { const c = {}; REG.forEach(r => c[r.code] = new Set()); list.forEach(e => c[e.code].add(dayKey(e))); for (const k in c) c[k] = c[k].size; return c; }
+const byMonth = list => Array.from({ length: 12 }, (_, i) => nDays(list.filter(e => e.m === i + 1)));
 // 지난해(선 그래프): 지난해 월별 요약이 있을 때만. 올해는 막대, 지난해는 선으로 겹쳐 그린다.
 const PY = YEAR - 1;
 const PREVM = LIVE && window.CLIMATE_MONTHLY && window.CLIMATE_MONTHLY[PY] || null;
 function prevMon({ code, sido, hz } = {}) {
   if (!PREVM) return null;
   const a = Array(12).fill(0);
+  const any = PREVM.rows.some(r => r[1] === '');   // ''행 = 유형 구분 없이 센 날짜 수(전체용). 없는 옛 파일이면 유형별을 더한다
   for (const [c, h, m, n] of PREVM.rows) {
-    if ((code && c !== code) || (hz && h !== hz) || (sido && (REG_BY[c] || {}).sidoShort !== sido)) continue;
+    if (hz ? h !== hz : (any && h !== '')) continue;
+    if ((code && c !== code) || (sido && (REG_BY[c] || {}).sidoShort !== sido)) continue;
     a[m - 1] += n;
   }
   return a;
@@ -610,9 +615,9 @@ V.main = () => {
   const list = evs(); const vals = byRegion(list); const br = quantBreaks(Object.values(vals));   // 색 구간은 전체 유형 기준으로 고정
   let selHz = HAZ.includes(S.q.get('hz')) ? S.q.get('hz') : '';
   const hzCount = h => list.filter(e => e.hz === h).length;
-  const hzBtns = [['', '전체', list.length], ...HAZ.map(h => [h, h, hzCount(h)])]
+  const hzBtns = [['', '전체', nDays(list)], ...HAZ.map(h => [h, h, hzCount(h)])]
     .map(([k, t, n]) => `<button type="button" data-hz="${k}" aria-pressed="${k === selHz}" ${k && !n ? 'disabled' : ''} title="${k ? `${k}${HAZ_NOTE[k] ? '(' + HAZ_NOTE[k] + ')' : ''}` : '모든 유형'} 피해 발생일 시군구 합계 ${n}일">${t}<small>${n}</small></button>`).join('');
-  const prov = SIDO_ORDER.map(s => [s, list.filter(e => REG_BY[e.code].sidoShort === s).length, s]).sort((a, b) => b[1] - a[1]);
+  const prov = SIDO_ORDER.map(s => [s, nDays(list.filter(e => REG_BY[e.code].sidoShort === s)), s]).sort((a, b) => b[1] - a[1]);
   const hz = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).sort((a, b) => b[1] - a[1]);
   app.innerHTML = `
     <p class="lead"><b>${PERIOD}</b>, <span id="leadHz">${selHz ? `<b>${selHz}</b> ` : '기후 재해 '}</span>피해가 일어난 날을 시군구별로 세었습니다. <span class="note">뉴스로 확인된 피해만 셉니다.</span></p>
@@ -670,7 +675,7 @@ V.region = ([code]) => {
     <div class="crumb"><a href="${link('/')}">← 지도로</a><button class="btn ghost" id="copy">링크 복사</button></div>
     <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}<span class="cap">${PERIOD}</span></h1>
     <div class="kpis two-col">
-      <div class="kpi"><div class="k">피해 발생일</div><div class="n">${all.length}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날 × 유형</div></div>
+      <div class="kpi"><div class="k">피해 발생일</div><div class="n">${nDays(all)}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날(유형이 겹쳐도 하루)</div></div>
       <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">월별 피해 발생일 · ${r.sidoShort} 추이 보기 →</div>
         <div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 360, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일`, line: prevMon({ code }) })}</div>
         <div class="d">${FINAL ? `${YEAR}년 전체` : `${NOW.m}월은 ${NOW.d}일까지`}${PREVM ? ` · <span style="color:${LINE}">●─</span> ${PY}년` : ''}</div></a>
@@ -699,14 +704,14 @@ V.province = ([sido]) => {
   const list = evs({ sido }); const regs = REG.filter(r => r.sidoShort === sido);
   const fHz = S.q.get('hz') || '', fReg = S.q.get('r') || '';
   const reps = PROV_REPORTS.filter(p => p.sido === sido);
-  const regRows = regs.map(r => [r.name, list.filter(e => e.code === r.code).length, r.code]).sort((a, b) => b[1] - a[1]);
+  const regRows = regs.map(r => [r.name, nDays(list.filter(e => e.code === r.code)), r.code]).sort((a, b) => b[1] - a[1]);
   const hzRows = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
   const draw = (page = 20) => { const l = list.filter(e => (!fHz || e.hz === fHz) && (!fReg || e.code === fReg));
     document.getElementById('tbl').innerHTML = l.length ? evTable(l, ['region', 'hz', 'date', 'sum', 'src'], { page }) : `<div class="empty">조건에 맞는 사건이 없습니다.</div>`;
     document.getElementById('cnt').textContent = `${l.length}건`; wireTable(document.getElementById('tbl'), draw); };
   app.innerHTML = `
     <div class="crumb"><a href="${link('/')}">← 지도로</a><label class="filters" style="margin:0">광역 <select class="ctl" id="pSel">${SIDO_ORDER.map(s => `<option ${s === sido ? 'selected' : ''}>${s}</option>`).join('')}</select></label></div>
-    <h1 class="title">${SIDO_FULL[sido]}<span class="cap">${PERIOD} · 피해 발생일 시군구 합계 <b>${list.length}</b>일</span></h1>
+    <h1 class="title">${SIDO_FULL[sido]}<span class="cap">${PERIOD} · 피해 발생일 시군구 합계 <b>${nDays(list)}</b>일</span></h1>
     ${sido === '세종' ? `<p class="note box">세종특별자치시는 시 전체가 한 구역입니다. <a href="${link('/region/29010')}">세종시 상세 보기 →</a></p><br>` : ''}
     <div class="two">
       ${sido === '세종' ? '' : `<section class="card"><h2>시군구별</h2><p class="sub">누르면 시군구 상세</p>${hbars(regRows, k => link('/region/' + k), { wide: true, isNew: k => list.some(e => e.new && e.code === k) })}</section>`}
@@ -736,7 +741,7 @@ V.hazard = ([hz]) => {
     document.getElementById('cnt').textContent = `${l.length}건`; wireTable(document.getElementById('tbl'), draw); };
   app.innerHTML = `
     <div class="crumb"><a href="${link('/')}">← 지도로</a><label class="filters" style="margin:0">유형 <select class="ctl" id="hSel">${HAZ.map(h => `<option ${h === hz ? 'selected' : ''}>${h}</option>`).join('')}</select></label></div>
-    <h1 class="title">${hz}${HAZ_NOTE[hz] ? ` <span style="font-size:16px;font-weight:700">(${HAZ_NOTE[hz]})</span>` : ''}<span class="cap">${PERIOD} · 피해 발생일 시군구 합계 <b>${list.length}</b>일</span></h1>
+    <h1 class="title">${hz}${HAZ_NOTE[hz] ? ` <span style="font-size:16px;font-weight:700">(${HAZ_NOTE[hz]})</span>` : ''}<span class="cap">${PERIOD} · 피해 발생일 시군구 합계 <b>${nDays(list)}</b>일</span></h1>
     <div class="grid-main" style="margin-bottom:16px">
       <section class="card"><h2>${hz}만 본 지도</h2><p class="sub">색 단계는 메인 지도와 같습니다(전체 유형 기준)</p>
         <div class="mapwrap" id="mw">${mapHTML('m2', vals, br)}${MAPBTNS}</div>${legendHTML(br)}</section>
@@ -785,7 +790,7 @@ V.about = () => {
       <li><a href="${L('multi')}">여러 시군구를 다룬 기사 세는 법</a></li><li><a href="${L('province')}">시도 단위 보도를 지도에 넣지 않는 이유</a></li>
       <li><a href="${L('reassign')}">행정구역 변경</a></li><li><a href="${L('limits')}">한계와 오류 제보</a></li><li><a href="${L('source')}">데이터 출처와 이용 조건</a></li></ol></nav>
     <h2 id="count">1. 이 지도가 세는 것</h2>
-    <p>사건 하나는 <b>(시군구, 피해가 일어난 날, 재해 유형)</b>입니다. 그 시군구에서 그 유형의 <b>실제 피해</b>가 그날 일어났다고 전한 기사가 1건 이상 있으면 '피해 발생일' 1일로 셉니다. 날짜는 기사가 나온 날이 아니라 기사 내용 속 피해가 일어난 날입니다("지난 5일", "어젯밤" 등을 기사 발행일 기준으로 계산). 같은 날의 피해를 다룬 기사가 10건이어도 1일입니다. 여러 날 이어진 재해는 날짜별 피해가 기사로 확인된 날만큼 셉니다.</p>
+    <p>사건 하나는 <b>(시군구, 피해가 일어난 날, 재해 유형)</b>입니다. 그 시군구에서 그 유형의 <b>실제 피해</b>가 그날 일어났다고 전한 기사가 1건 이상 있으면 '피해 발생일' 1일로 셉니다. 날짜는 기사가 나온 날이 아니라 기사 내용 속 피해가 일어난 날입니다("지난 5일", "어젯밤" 등을 기사 발행일 기준으로 계산). 같은 날의 피해를 다룬 기사가 10건이어도 1일입니다. <b>같은 날 여러 재해가 겹치면</b>(예: 눈보라로 대설·강풍 피해가 함께 보도) 유형별로는 대설 1일, 강풍 1일로 각각 세고, '전체'에서는 하루로 셉니다. 그래서 유형별 숫자를 모두 더하면 '전체'보다 클 수 있습니다. 여러 날 이어진 재해는 날짜별 피해가 기사로 확인된 날만큼 셉니다.</p>
     <h2 id="which">2. 어떤 기사를 세고 어떤 기사를 빼나</h2>
     <table><tr><th>셉니다</th><th>빼는 기사</th></tr><tr><td>침수·붕괴·대피·온열질환·농작물 피해 등 실제로 일어난 피해를 전한 기사</td><td>예보·특보 발령·대비 요령 기사, 지난 통계를 돌아보는 기사, 다른 지역 이야기</td></tr></table>
     <p>기사 제목과 요약문을 보고 자동으로 판정합니다. 날짜는 기사에 나온 피해 발생일을, 없으면 기사 발행일을 씁니다.</p>
