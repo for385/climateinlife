@@ -138197,5 +138197,2175 @@
   "summary": "수도 계량기 동파 15건이 발생해 모두 복구됨",
   "method": "llm",
   "query": "한파 동파"
+ },
+ {
+  "id": "be39b4a01524ba9b",
+  "title": "전북 '폭설·강풍' 피해 '비상'...하늘·바다·도로 곳곳 '통제', 시설물...",
+  "link": "http://www.jbsori.com/news/articleView.html?idxno=18425",
+  "press": "jbsori.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T06:24:00+09:00",
+  "date": "2026-12-26",
+  "codes": [],
+  "sidos": [
+   "35"
+  ],
+  "hazards": [
+   "대설",
+   "강풍",
+   "한파"
+  ],
+  "summary": "폭설과 강풍으로 도로와 뱃길이 통제되고 시설물 피해가 이어짐",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "0437f9c774d2b86f",
+  "title": "부산 강풍 피해 속출 ...나무·가림벽 쓰러져",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612270726223822",
+  "press": "YTN",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T07:26:00+09:00",
+  "date": "2026-12-26",
+  "codes": [],
+  "sidos": [
+   "21"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 나무와 가림벽이 쓰러지고 아파트 난간이 파손됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "c1383aa138faf066",
+  "title": "성탄절 연휴 전남광주에 31㎝ 폭설…대설 피해 신고 80건",
+  "link": "https://www.fnnews.com/news/202612270833379336",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T08:40:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 대설 관련 피해 신고 80건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "45580de8c7bd8c56",
+  "title": "밤사이 서해안 폭설…눈길 고립·교통사고 잇따라",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261227084125U1M",
+  "press": "연합뉴스TV",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T08:42:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "밤사이 폭설로 눈길 고립과 교통사고 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "851e28e87fef2972",
+  "title": "고창 41.5㎝ 폭설···전북 교통사고·차량 고립 잇따라",
+  "link": "https://www.khan.co.kr/article/202612270856001",
+  "press": "경향신문",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T08:56:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 교통사고, 차량 고립, 나무 쓰러짐 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "dab4e60641b6c102",
+  "title": "성탄절 연휴 전남광주 최대 31.2㎝ 폭설…대설 사고·피해 신고 80건",
+  "link": "https://www.pressian.com/pages/articles/2026122708461903186?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:07:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 광주·전남에서 대설 사고와 피해 신고 80건이 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "370914108fe39f99",
+  "title": "제주에 강풍 동반 많은 눈…미끄러짐 등 각종 사고 속출",
+  "link": "https://www.newsis.com/view/NISX20261227_0003924574",
+  "press": "뉴시스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:14:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "강풍·대설로 미끄러짐 등 구조·안전조치 60건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "6ef6c7f6147fe265",
+  "title": "제주 사흘째 강풍·폭설···교통사고·낙상 잇따라 13명 이송",
+  "link": "https://www.khan.co.kr/article/202612270920001",
+  "press": "경향신문",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:20:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 시설물 파손과 낙상·교통사고 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "b53e6e63b9ec5325",
+  "title": "제주 빙판길 사고 속출.. 교통사고·낙상에 13명 병원행",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69175?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:25:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "빙판길 교통사고와 낙상으로 13명이 병원에 이송됨",
+  "method": "llm",
+  "query": "태풍 피해"
+ },
+ {
+  "id": "e5293be67fcf5329",
+  "title": "최대 41㎝ 폭설 전북 119신고 12건…눈길 교통사고·차량 고립 속출",
+  "link": "https://www.news1.kr/local/jeonbuk/6399269",
+  "press": "뉴스1",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:33:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고와 차량 고립이 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "83b75cf130e2886a",
+  "title": "전북, 폭설에 교통사고·차량 고립 발생…40㎝ 안팎 눈 내려",
+  "link": "https://www.sidae.com/article/2026122709420974107",
+  "press": "sidae.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:47:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 고립과 눈길 교통사고, 나무 쓰러짐 신고 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "0cbff1f59fce0c58",
+  "title": "고창 41㎝ 등 전북에 폭설…차량 고립·교통사고 잇따라",
+  "link": "https://www.hani.co.kr/arti/area/honam/1293783.html",
+  "press": "한겨레",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:54:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "눈길 교통사고, 차량 고립, 나무 쓰러짐 등 피해 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "0707105274a34e93",
+  "title": "전남광주 눈 사흘째…교통사고·나무 쓰러짐 81건 신고",
+  "link": "https://www.newsis.com/view/NISX20261227_0003924620",
+  "press": "뉴시스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:57:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "눈으로 교통사고와 나무 쓰러짐 등 피해 신고 81건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "58d3b4e1866a0cb5",
+  "title": "성탄절 30㎝ 폭설 쌓인 광주·전남… 57건 피해, 6명 사고 이송",
+  "link": "https://www.hankookilbo.com/news/article/A2026122709320005926?did=NA",
+  "press": "한국일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T09:57:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍으로 피해 신고 57건 접수, 6명 부상",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "f6299272991889a6",
+  "title": "고창 46.8㎝·울릉도 43.8㎝ '눈폭탄'…충청권 영하 14.9도",
+  "link": "https://www.bzeronews.com/news/articleView.html?idxno=827273",
+  "press": "bzeronews.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:00:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설 관련 신고 80건 접수되어 소방당국이 대응함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "4ee22991b13de10e",
+  "title": "성탄절 연휴 서해안에 눈 폭탄…전북 고창 46.8㎝·전남광주 함평 31.2㎝",
+  "link": "https://www.namdonews.com/news/articleView.html?idxno=933208",
+  "press": "namdonews.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:00:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570",
+   "36630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고와 시설물 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "85ef8b6d3ed1c186",
+  "title": "제주 성탄절부터 강풍·폭설…13명 병원행·시설물 피해",
+  "link": "https://www.yna.co.kr/view/AKR20261227019400056?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:03:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍에 전신주·신호등·간판 파손, 대설 피해 잇따라 집계됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "da2d780106e12151",
+  "title": "사흘째 하늘길 차질… 제주공항 기상악화로 항공편 결항·지연",
+  "link": "https://www.seoul.co.kr/news/society/accident/2026/12/27/20261227500013?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:12:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "제주에 폭설과 강풍으로 항공편 결항·지연이 이어지고 시설물 피해 47건이 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "881c01beaae23df9",
+  "title": "급격한 추위와 눈 폭탄에 전북지역 곳곳 피해…화재, 교통사고 잇따라",
+  "link": "https://www.seoul.co.kr/news/society/2026/12/27/20261227500014?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:18:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "35"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 차량 고립과 눈길 교통사고, 나무 쓰러짐이 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "96d4ca0f185e40fa",
+  "title": "고창 눈 40.6㎝…전북서 빙판길 사고·차량 갇힘 잇따라",
+  "link": "https://www.newsis.com/view/NISX20261227_0003924652",
+  "press": "뉴시스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:26:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "35"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 빙판길 사고와 차량 고립이 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "d95742a757ce29d4",
+  "title": "제주 한라산 30㎝ 폭설… 항공기 결항·여객선 통제",
+  "link": "https://www.hankookilbo.com/news/article/A2026122709460001774?did=NA",
+  "press": "한국일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:34:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "강풍·대설로 60건 피해 접수, 구조·안전조치 이뤄짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "85c86f47b5a87d00",
+  "title": "오늘 오후 서울·수도권 최대 7㎝ 눈…강추위 속 '월요일 출근길 빙판' ...",
+  "link": "https://www.ngonews.kr/news/articleView.html?idxno=247192",
+  "press": "ngonews.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:34:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "34030"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 47건의 피해 신고가 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "85aa2f8a0e055c1a",
+  "title": "고창 47cm 등 폭설...차량 고립·강풍 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612271041327455",
+  "press": "YTN",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:41:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설로 차량 고립, 강풍 피해가 잇따라 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "8608d10075b23693",
+  "title": "성탄연휴 덮친 40㎝ 넘는 폭설…전국 곳곳 눈길 사고·차량 고립(종합)",
+  "link": "https://www.news1.kr/local/jeonbuk/6399316",
+  "press": "뉴스1",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:45:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 사고와 차량 고립이 발생하고 도로 통제가 이뤄짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "5cf90b23df87ef55",
+  "title": "전남광주 최대 31㎝ 폭설…여객선·도로 곳곳 통제, 눈길 사고 잇따라",
+  "link": "https://news.jtbc.co.kr/article/NB12334959?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:45:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고와 나무 쓰러짐 등 신고 81건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "93e123c404331b15",
+  "title": "전라·제주 덮친 폭설…고창 46.8㎝, 눈길 추돌·고립 잇따라[종합]",
+  "link": "https://www.fnnews.com/news/202612271040502764",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:45:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 추돌과 고립 신고가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "63d98afe8c875843",
+  "title": "서울시, 강설 대응 1단계 발령…오후부터 최대 7㎝ 눈",
+  "link": "https://biz.chosun.com/topics/topics_social/2026/12/27/SDEVXDQS2JAMPJWLRLKK3XVUAU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+  "press": "조선일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:48:00+09:00",
+  "date": "2026-12-26",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파 21건이 발생했다가 모두 복구됨",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "2f95eabb16c31b4d",
+  "title": "‘한라산 설경’ 인증샷 찍겠다던 친구…등산은커녕 공항서 노숙했다네...",
+  "link": "https://www.mk.co.kr/article/12243480",
+  "press": "매일경제",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:50:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍·폭설로 항공편 157편 결항, 13명 병원 이송됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "f2fa174d5350206b",
+  "title": "전남광주 최대 27.2㎝ 폭설…교통사고·차량 고립 등 피해 잇따라",
+  "link": "https://www.ikbc.co.kr/article/view/kbc202612270010",
+  "press": "ikbc.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:51:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 교통사고와 차량 고립, 항공기·여객선 결항이 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "e689a7bc9d0f881e",
+  "title": "제주 성탄절 연휴 강풍·폭설…13명 부상·시설물 피해 속출",
+  "link": "http://www.yonhapnewstv.co.kr/news/AKR20261227105458a2X",
+  "press": "연합뉴스TV",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T10:55:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 부상자와 시설물 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "7aed67f64ac4b4c0",
+  "title": "[프리존TV] 우리동네 제주사람들이야기... 우박피해 농작품 축사 차량까...",
+  "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726106",
+  "press": "newsfreezone.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:00:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "제주 우박으로 감귤·겨울무 등 농작물과 축사, 차량 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "1b3c911653d930be",
+  "title": "서울 오늘 오후부터 최대 7㎝ 눈… 제설인력 6000명 비상근무",
+  "link": "https://www.munhwa.com/article/11641410?ref=naver",
+  "press": "문화일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:12:00+09:00",
+  "date": "2026-12-26",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "계량기 동파 21건이 발생해 모두 복구됨",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "3042adae525a430c",
+  "title": "고창 46.8cm 폭설에 차량 고립·눈길 사고 잇따라",
+  "link": "http://www.jmbc.co.kr/news/view/70936",
+  "press": "jmbc.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:19:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 고립과 눈길 교통사고가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c1c4636dc30826bd",
+  "title": "전남 대설·강풍에 소방활동 57건…6명 부상",
+  "link": "https://www.ikbc.co.kr/article/view/kbc202612270013",
+  "press": "ikbc.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:21:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "36"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설과 강풍으로 나무 쓰러짐과 시설물 피해가 잇따르고 6명이 다침",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "e5287e9d7d4bb8b9",
+  "title": "제주 성탄절부터 강풍·폭설…교통사고·시설물 피해 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748988&ref=A",
+  "press": "KBS",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:21:00+09:00",
+  "date": "2026-12-26",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍·폭설로 시설물 파손과 교통사고 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "5cbf93cb461af35c",
+  "title": "전북 서해안 최대 46.8cm 폭설, 서울도 강설 대응 1단계",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793564",
+  "press": "gukjenews.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:24:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "35"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 차량 고립과 눈길 교통사고 등 119 신고 12건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "db4e9a25f5c03db8",
+  "title": "크리스마스 연휴 제주 강풍·폭설… 항공기 157편 결항·한라산 25㎝ 적...",
+  "link": "https://www.kmib.co.kr/article/20261227500157",
+  "press": "국민일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:29:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "중산간·산지 폭설로 차량 수십 대 고립, 피해 신고 62건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "cdf30c85a0de0efb",
+  "title": "제주 사흘째 강풍·폭설 피해 62건…빙판길 사고로 14명 병원 이송",
+  "link": "https://www.news1.kr/local/jeju/6399347",
+  "press": "뉴스1",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:29:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍·폭설로 피해 62건 접수, 빙판길 사고 부상자 14명 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "2afb76c79efcdf0b",
+  "title": "눈길 사고 등 각종 피해 속출",
+  "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820914",
+  "press": "jeollailbo.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:32:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570",
+   "35580",
+   "35020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고 등 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "6e3833d030ca64e6",
+  "title": "폭설 속 4세 손녀 태우고 음주 역주행한 60대…마주 오던 SUV와 충돌",
+  "link": "https://www.busan.com/view/busan/view.php?code=2026122710550124727",
+  "press": "부산일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:33:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "40㎝ 넘는 폭설로 차량 고립과 눈길 교통사고 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "7c519787cf636370",
+  "title": "남해·하동서 계류 어선 전복·침수·침몰 사고 잇따라",
+  "link": "https://www.news1.kr/local/busan-gyeongnam/6399367",
+  "press": "뉴스1",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:49:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "38560",
+   "38550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "계류 중이던 어선 3척이 전복·침수·침몰됨",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "25fac70130cfedac",
+  "title": "제주 최대 25cm 폭설…도로 곳곳 통제, 항공기 운항 정상화",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604460",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T11:50:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 도로 곳곳이 통제되고 항공기 운항에 차질이 생김",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "939c9a9139a8cd9a",
+  "title": "광주·전남 폭설에 항공편 결항·지연…여객선 18척 운항 중단",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793577",
+  "press": "gukjenews.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T12:40:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "24050"
+  ],
+  "sidos": [
+   "36"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍으로 피해 신고 57건 접수, 안전조치 진행 중",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "dea858af821bf4c2",
+  "title": "전남광주 폭설에 귀성·나들이길 비상…뱃길 끊기고 도로 곳곳 통제",
+  "link": "https://news.tf.co.kr/read/national/2405775.htm",
+  "press": "tf.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T12:43:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "최대 31㎝ 폭설로 뱃길과 도로가 끊기고 인명 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "3f75dbf20894fac6",
+  "title": "전북 고창에 41.5cm 폭설…눈길 교통사고·고립 등 피해 잇따라",
+  "link": "https://www.nocutnews.co.kr/news/6627435?utm_source=naver&utm_medium=article&utm_campaign=20261227124350",
+  "press": "노컷뉴스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T12:44:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 고립과 눈길 교통사고 등 피해 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "be33462f32a4f6b4",
+  "title": "강풍에 떠내려간 울릉 저동항 어선…해경, 7분 만에 출동해 추가 피해 ...",
+  "link": "https://news.tf.co.kr/read/national/2405779.htm",
+  "press": "tf.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T12:44:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 어선 계류줄이 손상되어 항구에서 떠내려감",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "c07f2a33e601284b",
+  "title": "전북 서해안 폭설에 차량 고립·교통사고 잇따라…고창에 피해 집중",
+  "link": "https://www.pressian.com/pages/articles/2026122712460775131?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T12:54:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 고립과 교통사고가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "02f5ca7f8263a1c7",
+  "title": "고창 42.5㎝ 폭설에 차량 고립·교통사고 잇따라…전북 한파까지 겹쳐",
+  "link": "https://www.segye.com/newsView/20261227503987?OutUrl=naver",
+  "press": "세계일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T13:06:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설로 차량 고립과 교통사고가 잇따르고 시설 피해도 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "578dc75c79404731",
+  "title": "주말 남해·하동 항포구서 계류 어선 3척 사고",
+  "link": "https://www.idomin.com/news/articleView.html?idxno=2023154",
+  "press": "idomin.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T13:12:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "38550",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "계류 중이던 어선 3척이 전복되거나 침수·침몰함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "9dae261fad8eb723",
+  "title": "고창·부안 눈길 사고 잇따라⋯눈 그쳐도 도로 결빙 주의",
+  "link": "https://www.domin.co.kr/news/articleView.html?idxno=1580004",
+  "press": "전북도민일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T13:34:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설과 결빙으로 고창·부안 일대 교통사고와 인명피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "142527b25fcfac6a",
+  "title": "강추위에 탄핵 집회·광안리 6만 인파까지…해맞이 명소 죽성 드라마세...",
+  "link": "https://www.munhwa.com/article/11641438?ref=naver",
+  "press": "문화일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T13:45:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "21120"
+  ],
+  "sidos": [],
+  "hazards": [
+   "한파",
+   "강풍"
+  ],
+  "summary": "한파와 강풍으로 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "01510ef311e92e5f",
+  "title": "46㎝ 폭설에 마을도 눈밭…차량 고립·주민 대피",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20261227134539NGZ",
+  "press": "연합뉴스TV",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T13:46:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "46㎝ 넘는 폭설로 차량 고립과 주민 대피가 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "d11c262dc6bdf6ae",
+  "title": "성탄절부터 제주 강풍·폭설 피해 60여 건‥연휴 사이 14명 이송",
+  "link": "https://imnews.imbc.com/news/2026/society/article/10003386_36918.html",
+  "press": "MBC",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T13:47:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 대설로 전신주 쓰러짐, 간판 낙하 등 피해 62건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "abd337ce9799882a",
+  "title": "전남지역 대설·강풍 피해 50여 건‥6명 부상",
+  "link": "https://imnews.imbc.com/news/2026/society/article/10003387_36918.html",
+  "press": "MBC",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T13:50:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "36"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설과 강풍으로 피해 57건 발생, 6명 부상",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "fc108b82d230a472",
+  "title": "울릉도 43.8㎝ 폭설…대설특보 해제에도 주민 불편 여전",
+  "link": "https://www.imaeil.com/page/view/2026122710005878918",
+  "press": "매일신문",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T14:28:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 민가 1동이 파손되고 80대 주민이 대피함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "13590416eea356f2",
+  "title": "전북 폭설에 차량 고립·교통사고 잇따라…119신고 12건",
+  "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452938",
+  "press": "jeonmin.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T14:32:00+09:00",
+  "date": "2026-12-26",
+  "codes": [],
+  "sidos": [
+   "35"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 고립과 눈길 교통사고가 잇따라 119 신고 12건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "50b6fbb44bb66b86",
+  "title": "강풍 동반 눈 폭탄에 곳곳 피해…화재로 세 남매 숨지고 도로는 출입통...",
+  "link": "https://www.seoul.co.kr/news/society/2026/12/27/20261227500049?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T14:33:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 대설로 강풍·대설 피해 60건이 집계되고 항공편 157편이 결항함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "466866ac7c40f4f6",
+  "title": "성탄절 전후 충북 곳곳서 화재·강풍 피해 잇따라",
+  "link": "https://www.inews365.com/news/article.html?no=949562",
+  "press": "inews365.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T14:50:00+09:00",
+  "date": "2026-12-24",
+  "codes": [],
+  "sidos": [
+   "33"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 나무가 쓰러지는 등 피해 신고가 잇따라 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "51ec120ade630124",
+  "title": "고창 47cm 호남 눈폭탄...차량 고립·강풍 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612271451218859",
+  "press": "YTN",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T14:51:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설과 강풍으로 차량 고립과 피해 80여 건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "2049c004513781e8",
+  "title": "영덕군, 20억 원대 ‘전천후’ 영덕군민테니스장 강풍에 지붕 뜯겨…안...",
+  "link": "https://www.metroseoul.co.kr/article/20261227500120",
+  "press": "metroseoul.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:00:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 테니스장 아치형 지붕 일부가 뜯겨 시설 피해 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "281708970cb7c606",
+  "title": "20억 들인 영덕 군민테니스장, 강풍에 막구조물 400㎡ 파손…부실시공 ...",
+  "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095616",
+  "press": "kyongbuk.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:14:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "37550"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 군민테니스장 막구조물 약 400㎡ 뜯겨 나감",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "6f9f980bd2ffade7",
+  "title": "성탄 연휴 경북 화재 잇따라… 울릉 폭설·어선 표류도",
+  "link": "https://www.hidomin.com/news/articleView.html?idxno=735527",
+  "press": "hidomin.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:16:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "이틀간 43.6㎝ 폭설로 도로 통제가 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "243860a35036d382",
+  "title": "전남광주 강풍·폭설에 축사 붕괴·시설하우스 파손",
+  "link": "https://www.newsis.com/view/NISX20261227_0003924813",
+  "press": "뉴시스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:22:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 축사 붕괴, 시설하우스 파손 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "7a7a998993213b30",
+  "title": "제주공항 이틀간 157편 결항… 강풍·폭설에 13명 병원 이송",
+  "link": "https://www.munhwa.com/article/11641464?ref=naver",
+  "press": "문화일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:28:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 결항, 병원 이송, 전신주·간판 파손 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "bc06aa2ba1bd7f64",
+  "title": "전남 대설·강풍에 소방 출동 57건…빙판길 사고로 6명 부상",
+  "link": "https://www.thepowernews.co.kr/view.php?ud=202612271015018140caa2b7671d_7",
+  "press": "thepowernews.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:42:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설과 강풍으로 빙판길 낙상 등 인명피해 6명 부상 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "1660b0a23a222123",
+  "title": "성탄절 연휴 강풍·폭설에 피해 잇따라",
+  "link": "https://www.samdailbo.com/news/articleView.html?idxno=300360",
+  "press": "samdailbo.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:52:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍에 전신주 파손, 폭설 피해 등 62건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "615487922da0e3ae",
+  "title": "눈발 잦아든 울릉, 일주도로 뚫렸지만 뱃길은 ‘꽁꽁’",
+  "link": "https://www.kbmaeil.com/article/20261227500630",
+  "press": "kbmaeil.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:54:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 시설물 피해와 사고가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "bfa6e57f15cad638",
+  "title": "성탄절 연휴 고창 46㎝ 등 호남에 폭설…눈길 고립·사고 잇따라",
+  "link": "https://news.jtbc.co.kr/article/NB12334987?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T15:58:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설로 차량 고립과 미끄럼 사고 잇따름, 강풍에 나무 쓰러지고 시설물 파손",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "641a5460b7b07b7b",
+  "title": "제주 폭설·강풍에 하늘길·바닷길 '마비'",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=855509",
+  "press": "jemin.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T16:06:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설·강풍으로 인명·시설물 피해 잇따르고 항공·여객선 운항 차질",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "6158ae68225d29b6",
+  "title": "고창 최대 42.5㎝ 폭설…호남권 교통사고·차량 고립 속출",
+  "link": "https://www.hani.co.kr/arti/area/honam/1293827.html",
+  "press": "한겨레",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T16:12:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고와 차량 고립이 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "cc4c2cf760f8f8a4",
+  "title": "연휴 마지막 날도 맹추위…제주·전북 폭설에 사고 잇따라",
+  "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261227.99099008795",
+  "press": "국제신문",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T16:33:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39",
+   "35"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍으로 제주·전북에서 교통사고가 잇따라 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "e23362e9c2999d58",
+  "title": "\"연휴 마지막 날 눈폭탄\"…제주·전북 폭설 피해 속 수도권 대설특보 확...",
+  "link": "http://www.kdfnews.com/news/articleView.html?idxno=192792",
+  "press": "kdfnews.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T16:34:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39",
+   "35"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고와 낙상 사고가 잇따라 부상자 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "9f9b0c5dc2b529c9",
+  "title": "성탄절 연휴 호남 폭설...차량 고립에 빙판길 사고도",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612271641195036",
+  "press": "YTN",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T16:41:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍으로 차량 고립과 빙판길 사고가 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "435de945334db5bb",
+  "title": "제주·전북 폭설에 사고 속출…월요일 수도권 출근길도 눈 비상",
+  "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103915",
+  "press": "newsian.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T16:44:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39",
+   "35"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 사고가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "d3e3a58039fdb93f",
+  "title": "영광군, 최고 53㎝ 기록적 폭설…군수부터 전 직원 제설작업 총력전",
+  "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010657",
+  "press": "asiatoday.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T17:06:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "최고 53㎝ 폭설로 도로와 생활 기반 불편이 커져 제설 작업 진행 중",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "105ee4440ed7d90c",
+  "title": "고창 46.8㎝ 등 전북 서해안 폭설…눈길 고립·교통사고 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749050&ref=A",
+  "press": "KBS",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T17:08:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고와 차량 고립이 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "9c40119345648e12",
+  "title": "제주, 성탄절부터 강풍·폭설…사고·시설물 피해·결항 잇따라",
+  "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238500",
+  "press": "매일경제",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T17:19:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍에 전신주 쓰러지고 신호등·간판 떨어짐, 대설 피해도 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "21f7b73bab5fb7e4",
+  "title": "제주에 40㎝ 육박 많은 눈…각종 피해 67건 속출(종합)",
+  "link": "https://www.newsis.com/view/NISX20261227_0003924911",
+  "press": "뉴시스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T17:21:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "강풍과 대설로 구조·안전조치 건이 잇따라 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "6208ca0757c70617",
+  "title": "눈길에 부딪히고 넘어지고.. 제주서 이틀 새 17명 병원행",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69190?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T17:34:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 대설로 제주에서 부상 17명, 전신주 파손 등 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "5c62617a6befedd0",
+  "title": "제주 성탄절부터 강풍·폭설…17명 병원행·시설물 피해(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20261227019451056?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T17:36:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍·대설로 시설물 피해와 부상자가 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "4b130798ea709cd8",
+  "title": "제주 사흘째 강풍·폭설 피해 67건…빙판길 사고로 16명 병원 이송(종합...",
+  "link": "https://www.news1.kr/local/jeju/6399550",
+  "press": "뉴스1",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T17:46:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍·폭설로 피해 67건 접수되고 빙판길 사고로 16명 이송됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "48d8b899ed98408d",
+  "title": "제주 빙판길에 16명 병원행…해안에도 밤사이 최고 5cm 눈",
+  "link": "https://www.jejusori.net/news/articleView.html?idxno=509691",
+  "press": "jejusori.net",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T17:52:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "빙판길 미끄럼 사고로 16명이 병원에 이송됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "dd7fd06861783988",
+  "title": "[종합] 성탄 연휴 제주 강풍·폭설 피해 속출",
+  "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403743",
+  "press": "jejudomin.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T18:08:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 제주에 시설물 피해와 빙판길 교통사고 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "b13741778d052ad1",
+  "title": "성탄절 연휴 사고로 얼룩… 폭설에 차량 고립도",
+  "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1061116",
+  "press": "jjn.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T18:12:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "35"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 차량 고립 등 안전사고 신고 12건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "4a9927200c95c770",
+  "title": "전북 폭설에 차량 고립·교통사고 잇따라",
+  "link": "https://view.asiae.co.kr/article/2026122717245960866",
+  "press": "아시아경제",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T18:17:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 고속도로 다중 충돌과 차량 고립이 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c1176268d9f15b5c",
+  "title": "‘성탄절 연휴’ 전남광주 최대 31㎝ 폭설…눈길 사고 잇따라",
+  "link": "http://www.jndn.com/article.php?aid=1798363254445668005",
+  "press": "jndn.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T18:24:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고가 잇따르고 도로와 뱃길, 하늘길이 통제됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "7bd990b539bfa3f8",
+  "title": "눈속에 갇힌 아파트 주차장",
+  "link": "https://www.namdonews.com/news/articleView.html?idxno=933269",
+  "press": "namdonews.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T18:30:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설·강풍으로 전남·광주 곳곳에서 신고 92건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "ff4546b081fadf74",
+  "title": "성탄 연휴 호남·제주 덮친 폭설·강풍… 사고 속출",
+  "link": "https://www.kmib.co.kr/article/20261227501090",
+  "press": "국민일보",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T18:39:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설·강풍으로 서해안고속도로 3중 추돌 사고와 시설물 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "390e6949a7f7a0ec",
+  "title": "전북 고창에 47cm 폭설…곳곳 차량 고립",
+  "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566353",
+  "press": "채널A",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T18:48:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 차량 고립과 뱃길 통제 등 피해 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "b8ee82c2667a39fc",
+  "title": "전남광주 덮친 최강 한파·폭설…피해 속출",
+  "link": "https://www.namdonews.com/news/articleView.html?idxno=933273",
+  "press": "namdonews.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T18:50:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "36640",
+   "36670",
+   "36520",
+   "36040"
+  ],
+  "sidos": [
+   "24"
+  ],
+  "hazards": [
+   "대설",
+   "한파"
+  ],
+  "summary": "대설로 낙상·교통사고 잇따라 인명피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "3aae47d5097b49c4",
+  "title": "인천서 눈 관련 신고 15건…제설·고드름 제거 요청",
+  "link": "https://www.yna.co.kr/view/AKR20261227056000065?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T19:05:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "23"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 도로 제설과 고드름 제거 신고가 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "431bc0a40b14092a",
+  "title": "“성탄절 연휴 덮친 눈폭탄”…전남·광주서 축사 붕괴·교통사고 등 피...",
+  "link": "https://www.mk.co.kr/article/12243790",
+  "press": "매일경제",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T19:21:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "36",
+   "24"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설과 강풍으로 축사 붕괴, 비닐하우스 파손, 여객선 9개 항로 통제 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "7c1f609ca2ed3739",
+  "title": "고창·부안 대설 관련 119 신고 12건…차량 고립·추돌 잇따라",
+  "link": "https://www.bzeronews.com/news/articleView.html?idxno=827276",
+  "press": "bzeronews.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T19:44:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570",
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "대설로 차량 고립과 추돌 등 119 신고가 잇따라 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "7f5bf5fda51b8672",
+  "title": "영하 21도 냉동고 한파…강풍·폭설 피해 잇따라",
+  "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238512",
+  "press": "MBN",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T19:51:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39",
+   "21"
+  ],
+  "hazards": [
+   "강풍",
+   "한파"
+  ],
+  "summary": "강풍으로 제주 항공기 결항, 부산 나무 쓰러짐 피해 발생",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "ce2556162cc34f42",
+  "title": "40cm 폭설에 축사 '폭삭'…눈길에 바퀴 헛돌고 '비틀'",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911423&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T20:09:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 축사가 무너지고 눈길 교통이 마비됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "54eb5c3c26e9fdc2",
+  "title": "성탄절 연휴 제주 곳곳서 사고 속출…67건 긴급출동",
+  "link": "https://www.newsjeju.net/news/articleView.html?idxno=430370",
+  "press": "newsjeju.net",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T20:42:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 시설물 파손, 빙판길 사고, 차량 고립이 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c9b97581ab2018c7",
+  "title": "전북 고창에 40cm 넘는 눈…고립·사고 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749080&ref=A",
+  "press": "KBS",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T21:03:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 고창 일대 고립과 추돌사고가 잇따라 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "cdb494c5308a7e9d",
+  "title": "성탄 연휴 전남광주 폭설…축사 붕괴 등 피해 잇따라",
+  "link": "https://www.ikbc.co.kr/article/view/kbc202612270040",
+  "press": "ikbc.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T21:10:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [
+   "24"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍으로 축사 붕괴, 소방 신고 93건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "d62b564ad174f70c",
+  "title": "성탄절 연휴 전남광주 폭설·강풍…피해 신고 96건 잇따라(종합)",
+  "link": "https://www.news1.kr/local/gwangju-jeonnam/6399624",
+  "press": "뉴스1",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T21:11:00+09:00",
+  "date": "2026-12-25",
+  "codes": [
+   "36640",
+   "36520",
+   "36670"
+  ],
+  "sidos": [
+   "24"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍으로 피해 신고가 96건 접수되고 낙상·교통사고 부상자 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "3208ce31f92d765b",
+  "title": "성탄절부터 강풍·폭설…빙판길 교통사고·낙상 17명 부상",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749100&ref=A",
+  "press": "KBS",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T21:18:00+09:00",
+  "date": "2026-12-27",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 대설로 빙판길 교통사고와 낙상 사고가 잇따라 17명 부상",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "ff30097324ed025a",
+  "title": "고창 46.8cm 폭설···비닐하우스 '폭삭'",
+  "link": "https://jtv.co.kr/news/article.php?id=72884",
+  "press": "jtv.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T21:30:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 비닐하우스 골조가 무너지고 눈길 미끄럼 사고가 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "baecde2423eebfc5",
+  "title": "전남지역 대설·강풍 피해 60여 건..7명 부상",
+  "link": "https://mpmbc.co.kr/NewsArticle/1552108",
+  "press": "mpmbc.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T21:50:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "36"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설과 강풍으로 나무 쓰러짐 등 피해 69건, 부상 7명 집계됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "4eee67840d4440f2",
+  "title": "제주 강풍·대설 피해도 잇따라",
+  "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122721492314473?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T21:50:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "빙판길 미끄럼 사고로 통신주 파손됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "ca6881218ef92115",
+  "title": "한라산 42.7㎝ 폭설… 성탄 귀경길 제주발 국내선, 저녁엔 4편 중 3편 늦...",
+  "link": "https://www.fnnews.com/news/202612272201171839",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T22:08:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍·대설로 피해 67건 집계, 빙판길 교통사고도 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c8e67963cdb6196c",
+  "title": "남해·하동 항·포구서 3척 잇따라 전복 등 사고",
+  "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601687",
+  "press": "gnmaeil.com",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T23:08:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "38550",
+   "38560"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "남해·하동 항포구에서 선박 3척이 침수되거나 침몰함",
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "911e08d9d7e11385",
+  "title": "폭설에도 9월 폭염 정보만...전남광주 재난 사이트 '먹통'",
+  "link": "https://www.ytn.co.kr/_ln/0115_202612272333478349",
+  "press": "YTN",
+  "published": "2026-12-27",
+  "published_at": "2026-12-27T23:33:00+09:00",
+  "date": "2026-12-25",
+  "codes": [],
+  "sidos": [
+   "36"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍으로 차량 고립과 여객선 운항 중단이 발생함",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "0864136bd4200e40",
+  "title": "전북 고창 상하 46㎝ '폭설'…축사·비닐하우스 등 33곳 피해",
+  "link": "https://www.pressian.com/pages/articles/2026122718565747714?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2026-12-28",
+  "published_at": "2026-12-28T01:46:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 축사·비닐하우스 등 사유시설 33곳 피해 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "dd1adb1cc0b9f80e",
+  "title": "고창 46.8cm 폭설, '충돌·고립·붕괴' 피해 잇따라...'빙판길·시설물' ...",
+  "link": "http://www.jbsori.com/news/articleView.html?idxno=18427",
+  "press": "jbsori.com",
+  "published": "2026-12-28",
+  "published_at": "2026-12-28T03:40:00+09:00",
+  "date": "2026-12-26",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 눈길 교통사고와 차량 고립, 시설물 붕괴 피해가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "0b4c4ca7e46f6723",
+  "title": "고창 42.5cm 폭설-제주 눈폭풍… 고립되고 차량 충돌 잇달아",
+  "link": "https://www.donga.com/news/Society/article/all/20261228/135273198/2",
+  "press": "동아일보",
+  "published": "2026-12-28",
+  "published_at": "2026-12-28T04:35:00+09:00",
+  "date": "2026-12-27",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "빙판길 사고로 13명 부상, 고립과 차량 충돌 잇달아 발생",
+  "method": "llm",
+  "query": "대설 피해"
  }
 ]
