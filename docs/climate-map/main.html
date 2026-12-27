@@ -206,7 +206,7 @@
   .chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
   .lgyy { font-size: 12.5px; color: var(--muted); margin: 2px 0 6px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
   .lgyy .b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #334EAC; }
-  .lgyy .l { display: inline-block; width: 16px; height: 2px; background: #E8590C; margin-left: 10px; position: relative; }
+  .lgyy .l { display: inline-block; width: 16px; height: 2px; background: #8C95A8; margin-left: 10px; position: relative; }
   .sm-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   .sm { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px 6px; cursor: pointer; text-align: left; font: inherit; color: inherit; }
   .sm:hover, .sm.on { background: var(--sky); }
@@ -396,7 +396,7 @@ function prevMon({ code, sido, hz } = {}) {
   }
   return a;
 }
-const LINE = '#E8590C';
+const LINE = '#8C95A8';   // 지난해 선: 막대(파랑)보다 한발 물러난 회청색
 const legendYY = () => PREVM ? `<p class="lgyy"><span class="b"></span>${YEAR}년(막대) <span class="l"></span>${PY}년(선)</p>` : '';
 function quantBreaks(vals) {
   const nz = vals.filter(v => v > 0).sort((a, b) => a - b); if (!nz.length) return [1, 2, 3];
@@ -518,7 +518,7 @@ function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false
   const max = yMax || Math.max(1, ...vals, ...(line || [])); const nice = small ? max : niceMax(max);
   const ph = h - padT - padB, pw = w - padL - padR, band = pw / cats.length;
   const bw = Math.min(small ? 10 : 24, band * 0.6); const Y = v => padT + ph - v / nice * ph;
-  let s = `<svg viewBox="0 0 ${w} ${h}" role="img">`;
+  let s = `<svg viewBox="0 0 ${w} ${h}" role="img">`, lab = '';   // lab: 막대 숫자(지난해 선 위에 그림)
   if (!small) for (const t of ticks(nice)) s += `<line class="grid" x1="${padL}" x2="${w - padR}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${padL - 6}" y="${Y(t) + 4}" font-size="11" text-anchor="end" fill-opacity=".72">${t}</text>`;
   s += `<line class="axis" x1="${padL}" x2="${w - padR}" y1="${Y(0)}" y2="${Y(0)}"/>`;
   if (bracket) { const [a, b, lab] = bracket; const x1 = padL + band * a + 4, x2 = padL + band * (b + 1) - 4, yb = 16;
@@ -528,16 +528,16 @@ function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false
     s += `<g class="col"><rect class="hl" x="${padL + band * i + 1}" y="${padT - 4}" width="${band - 2}" height="${ph + 4}" rx="6" fill="transparent"/>`;
     const future = partialIdx >= 0 && i > partialIdx;   // 올해 아직 오지 않은 달: 막대·숫자 없음
     if (bh > 0 && !future) s += `<path d="${barPath(cx - bw / 2, y, bw, bh)}" fill="${i === partialIdx ? '#7096D1' : '#334EAC'}"/>`;
-    if (!small && showLabels && !future) s += `<text x="${cx}" y="${y - 6}" font-size="12" font-weight="700" text-anchor="middle">${v}</text>`;
+    if (!small && showLabels && !future) lab += `<text x="${cx}" y="${y - 6}" font-size="12" font-weight="700" text-anchor="middle" pointer-events="none"${line ? ' stroke="#fff" stroke-width="3" paint-order="stroke"' : ''}>${v}</text>`;
     if (c) s += `<text x="${cx}" y="${h - (small ? 4 : 10)}" font-size="${small ? 10 : 12}" text-anchor="middle" ${small ? 'fill-opacity=".72"' : ''}>${c}</text>`;
     s += `<rect class="hit" fill="transparent" x="${padL + band * i}" y="0" width="${band}" height="${h}"><title>${tipFn ? tipFn(i) : `${c}: ${v}일`}${line ? ` · ${PY}년 ${line[i]}일` : ''}</title></rect></g>`;
   });
   if (line) {   // 지난해: 선 + 점(마우스 이벤트는 막대 칸이 받도록)
     const pts = line.map((v, i) => [padL + band * i + band / 2, Y(v)]);
-    s += `<g pointer-events="none"><polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="${LINE}" stroke-width="${small ? 1.5 : 2}" stroke-linejoin="round"/>`
-      + pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${small ? 1.8 : 3}" fill="#fff" stroke="${LINE}" stroke-width="${small ? 1.2 : 1.8}"/>`).join('') + `</g>`;
+    s += `<g pointer-events="none"><polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="${LINE}" stroke-width="${small ? 1.2 : 1.6}" stroke-linejoin="round"/>`
+      + pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${small ? 1.5 : 2.5}" fill="#fff" stroke="${LINE}" stroke-width="${small ? 1 : 1.4}"/>`).join('') + `</g>`;
   }
-  return s + `</svg>`;
+  return s + lab + `</svg>`;
 }
 function barPath(x, y, w, h) { const r = Math.min(4, h, w / 2); return `M${x} ${y + h}V${y + r}Q${x} ${y} ${x + r} ${y}H${x + w - r}Q${x + w} ${y} ${x + w} ${y + r}V${y + h}Z`; }
 function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= v) return m * p; return v; }
@@ -744,7 +744,7 @@ V.trend = () => {
     <section class="card" style="margin-bottom:16px">
       ${legendYY()}<div class="chart">${colChart({ cats, vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 760, h: 320, bracket: BACKFILL, line: prevMon({ hz: hz || undefined, sido: pv || undefined }), tipFn: i => `${i + 1}월: ${mon[i]}일${i < LAUNCH.m - 1 ? ` (${BEFORE})` : ''}` })}</div>
       <p class="note">${NOW.m}월은 ${NOW.d}일까지 센 값이라 연한 막대로 표시했습니다.</p>
-      <p class="note box" style="margin-top:8px">ⓘ ${!PRE ? `${YEAR}년 1월 1일부터 매일 수집한 기사입니다.` : !BF_DONE ? `${LAUNCH.m}월 ${LAUNCH.d}일 수집 시작 전(1~${LAUNCH.m - 1}월)은 ${BF ? '지난 기사를 모으는 중이라 덜 채워져' : '아직 비어'} 있습니다.` : `${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전(1~${LAUNCH.m - 1}월)은 나중에 모아 넣은 기사라 일부 빠졌을 수 있습니다. 개시 후와 같은 무게로 비교하지 마세요.`} <a href="${link('/about')}#period">자세히</a><br>ⓘ ${PREVM ? `주황 선은 ${PY}년 같은 달입니다(달 전체 값).${PY === 2026 ? ' 2026년 1~11월은 나중에 모아 넣은 기사라 덜 잡혔을 수 있습니다.' : ''}` : '연도별 비교는 2027년부터 제공합니다.'}</p>
+      <p class="note box" style="margin-top:8px">ⓘ ${!PRE ? `${YEAR}년 1월 1일부터 매일 수집한 기사입니다.` : !BF_DONE ? `${LAUNCH.m}월 ${LAUNCH.d}일 수집 시작 전(1~${LAUNCH.m - 1}월)은 ${BF ? '지난 기사를 모으는 중이라 덜 채워져' : '아직 비어'} 있습니다.` : `${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전(1~${LAUNCH.m - 1}월)은 나중에 모아 넣은 기사라 일부 빠졌을 수 있습니다. 개시 후와 같은 무게로 비교하지 마세요.`} <a href="${link('/about')}#period">자세히</a><br>ⓘ ${PREVM ? `회색 선은 ${PY}년 같은 달입니다(달 전체 값).${PY === 2026 ? ' 2026년 1~11월은 나중에 모아 넣은 기사라 덜 잡혔을 수 있습니다.' : ''}` : '연도별 비교는 2027년부터 제공합니다.'}</p>
     </section>
     <h2 style="font-size:18px;margin-bottom:2px">유형별로 나눠 보기</h2>
     <p class="note" style="margin-bottom:10px">월별 피해 보도일 · 모든 칸이 같은 세로 눈금(최대 ${smMax}일)이라 유형끼리 크기를 비교할 수 있습니다. 누르면 위 그래프가 그 유형으로 바뀝니다.</p>${legendYY()}
