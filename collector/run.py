@@ -26,6 +26,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 from .gazetteer import Gazetteer
+from .today import build_today, write_today
 from .pipeline import classify
 
 log = logging.getLogger('collector')
@@ -270,10 +271,13 @@ def main(argv=None) -> int:
         log.info('시험 실행: 파일을 쓰지 않음 (사건 %d건, 시도 단위 %d건)', len(cur['events']), len(cur['province']))
         if args.rules_only and not args.dry_run:
             write_site(site)   # 화면 확인용으로만 news.js를 씀(상태·누적 파일은 안 씀)
+            write_today(DATA, build_today(site[max(site)], gaz))
         return 0
     save_json(DATA / 'articles.json', articles)
     save_json(STATE, state)
     write_site(site)
+    # 지도 아래 '오늘 우리동네 기후 재해 피해는?' 상자(하루 1번 호출, 코드로 사실 확인)
+    write_today(DATA, build_today(site[max(site)], gaz, client=client))
     if llm_failed:
         # 진행 상태는 저장했지만 Actions에 실패로 표시해 알림을 받게 한다(크레딧 부족·키 오류 등).
         log.error('LLM 판정이 실패해 중단했습니다. 위 오류를 확인하세요.')
