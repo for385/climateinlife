@@ -256,7 +256,7 @@
   @media (max-width: 1023px) {
     .grid-main { grid-template-columns: 1fr; }
     .grid-main > .today, .grid-main > .side.with-today { grid-column: auto; grid-row: auto; }   /* 한 줄: 지도 → 오늘의 피해 → 광역·유형 */
-    .grid-main > .today { order: 1; max-height: none !important; }
+    .grid-main > .today { order: 1; max-height: none !important; min-height: 0 !important; }
     .grid-main > .side { order: 2; }
     .stack.side { grid-template-columns: 1fr 1fr; }
     .stack.side > .books { grid-column: 1 / -1; height: auto !important; }
@@ -489,15 +489,21 @@ function todayHTML() {
 function fitToday() {   // 데스크톱: 내용만큼 높이. 오른쪽 '재해 유형별' 상자보다 길어지면 그 높이에서 멈추고 안에서 스크롤
   const t = document.getElementById('today'), side = document.getElementById('side');
   if (!t || !side) return;
-  t.style.maxHeight = ''; const bk0 = document.getElementById('books'); if (bk0) bk0.style.height = '';
+  t.style.maxHeight = ''; t.style.minHeight = ''; const bk0 = document.getElementById('books'); if (bk0) bk0.style.height = '';
   if (innerWidth < 1024) return;
   const hz = [...side.querySelectorAll(':scope > .card')].pop();
   if (hz) t.style.maxHeight = Math.max(240, hz.getBoundingClientRect().height) + 'px';
   const bk = document.getElementById('books');
   if (bk) { bk.style.height = ''; const want = t.getBoundingClientRect().bottom - bk.getBoundingClientRect().top;
-    if (want > bk.offsetHeight) bk.style.height = want + 'px'; }
+    if (want > bk.offsetHeight) bk.style.height = want + 'px';
+    else {   // 책 상자가 더 길면 '오늘의 피해' 상자를 늘린다. 위끝은 지도 상자 아래끝 + 칸 간격으로 정해지므로 거기서 바로 계산
+      const map = t.parentNode.firstElementChild, gap = parseFloat(getComputedStyle(t.parentNode).rowGap) || 0;
+      t.style.maxHeight = 'none';
+      t.style.minHeight = (bk.getBoundingClientRect().bottom - map.getBoundingClientRect().bottom - gap) + 'px'; } }
 }
 addEventListener('resize', () => fitToday());
+if (document.fonts) document.fonts.ready.then(() => fitToday());
+addEventListener('load', () => fitToday());
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800); }
 
