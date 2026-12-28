@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&text=%20%21%2C.15%EA%B0%80%EA%B8%B0%EB%84%98%EB%8A%94%EB%8C%80%EB%8F%84%EB%9D%BC%EB%A1%9C%EB%A3%A8%EB%A5%BC%EB%AF%B8%EB%B0%9C%EC%82%AC%EC%84%AC%EC%84%B8%EC%96%B4%EC%9D%98%EC%A0%88%EC%A0%B8%EC%A7%80%EC%BC%9C%ED%88%AC%ED%94%BC%ED%95%B4%ED%9A%8C%ED%9B%84&display=swap" rel="stylesheet" /><!-- 책 제목 전용(제목 글자만 받음) -->
 <style>
   /* ── 팔레트: '절대지켜 카드뉴스' 디자인 시스템(설계서 10.0). 이 밖의 색은 쓰지 않는다. ── */
   :root {
@@ -92,7 +93,7 @@
   .books .track { display: flex; width: 100%; transition: transform .5s ease; }
   .books .bk { flex: 0 0 100%; display: flex; gap: 16px; align-items: center; padding: 4px 12px 10px; box-sizing: border-box; }   /* 좌우 여백: 옆 책 표지 그림자가 비치지 않게 */
   .books .bk img { width: 112px; height: auto; flex: none; border-radius: 4px; box-shadow: 0 2px 8px rgba(8, 31, 92, .18); }
-  .books .bt { font-size: 16px; font-weight: 800; color: var(--galaxy); line-height: 1.35; }
+  .books .bt { font-family: 'Nanum Myeongjo', serif; font-size: 18px; font-weight: 800; color: #1F3A8A; line-height: 1.4; letter-spacing: -.01em; }   /* 상자 제목(고딕·남색)과 구별: 명조·다른 파랑 */
   .books .au { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
   .books .ds { font-size: 13.5px; line-height: 1.6; color: var(--galaxy); opacity: .86; margin: 8px 0 12px; }
   .books .shop { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -256,7 +257,7 @@
   @media (max-width: 1023px) {
     .grid-main { grid-template-columns: 1fr; }
     .grid-main > .today, .grid-main > .side.with-today { grid-column: auto; grid-row: auto; }   /* 한 줄: 지도 → 오늘의 피해 → 광역·유형 */
-    .grid-main > .today { order: 1; max-height: none !important; }
+    .grid-main > .today { order: 1; max-height: none !important; min-height: 0 !important; }
     .grid-main > .side { order: 2; }
     .stack.side { grid-template-columns: 1fr 1fr; }
     .stack.side > .books { grid-column: 1 / -1; height: auto !important; }
@@ -444,7 +445,7 @@ function regLinks(codes) {   // 근거 시군구로 가는 단추(그 화면에 
   const multi = new Set(rs.map(r => r.sidoShort)).size > 1;
   return `<div class="rg">${rs.slice(0, 5).map(r => `<a href="${link('/region/' + r.code)}">${multi ? r.sidoShort + ' ' : ''}${r.name} →</a>`).join('')}${rs.length > 5 ? `<span class="note">외 ${rs.length - 5}곳</span>` : ''}</div>`;
 }
-// 책 소개(4권, 3초마다 다음 책). 표지는 img/books, 문구·링크는 저자 제공
+// 책 소개(4권, 5초마다 다음 책, 첫 책은 무작위). 표지는 img/books, 문구·링크는 저자 제공
 const BOOKS = [
   { t: '기후피해세대를 넘어 기후기회세대로', d: '기후위기라는 거대한 파도 앞에서 국가와 기업, 개인이 살아남고 새로운 기회를 잡기 위한 가장 현실적인 생존 전략서입니다.',
     k: 'https://product.kyobobook.co.kr/detail/S000200762573', y: 'https://www.yes24.com/product/goods/117077187' },
@@ -466,15 +467,16 @@ let bkTimer = null;
 function wireBooks() {   // 3초마다 다음 책. 마우스를 올리거나 버튼에 초점이 있으면 멈춤. '동작 줄이기' 설정이면 자동으로 넘기지 않음
   const box = document.getElementById('books'); if (!box) return;
   const tr = box.querySelector('.track'), slides = [...tr.children], dots = [...box.querySelectorAll('[data-bk]')];
-  let i = 0, hold = false;
+  let i = 0, hold = false;   // 첫 책은 방문할 때마다 무작위
   const show = n => { i = (n + BOOKS.length) % BOOKS.length; tr.style.transform = `translateX(-${i * 100}%)`;
     slides.forEach((s, k) => { s.setAttribute('aria-hidden', k !== i); s.querySelectorAll('a').forEach(a => a.tabIndex = k === i ? 0 : -1); });
     dots.forEach((d, k) => d.setAttribute('aria-current', k === i)); };
   dots.forEach(d => d.onclick = () => show(+d.dataset.bk));
+  tr.style.transition = 'none'; show(Math.floor(Math.random() * BOOKS.length)); tr.offsetWidth; tr.style.transition = '';
   ['mouseenter', 'focusin'].forEach(ev => box.addEventListener(ev, () => hold = true));
   ['mouseleave', 'focusout'].forEach(ev => box.addEventListener(ev, () => hold = false));
   clearInterval(bkTimer);
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) bkTimer = setInterval(() => { if (!document.getElementById('books')) return clearInterval(bkTimer); if (!hold && !document.hidden) show(i + 1); }, 3000);
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) bkTimer = setInterval(() => { if (!document.getElementById('books')) return clearInterval(bkTimer); if (!hold && !document.hidden) show(i + 1); }, 5000);
 }
 function todayHTML() {
   const [d, hm] = TODAY.updated.split(' '); const [, mo, dd] = d.split('-');
@@ -489,15 +491,21 @@ function todayHTML() {
 function fitToday() {   // 데스크톱: 내용만큼 높이. 오른쪽 '재해 유형별' 상자보다 길어지면 그 높이에서 멈추고 안에서 스크롤
   const t = document.getElementById('today'), side = document.getElementById('side');
   if (!t || !side) return;
-  t.style.maxHeight = ''; const bk0 = document.getElementById('books'); if (bk0) bk0.style.height = '';
+  t.style.maxHeight = ''; t.style.minHeight = ''; const bk0 = document.getElementById('books'); if (bk0) bk0.style.height = '';
   if (innerWidth < 1024) return;
   const hz = [...side.querySelectorAll(':scope > .card')].pop();
   if (hz) t.style.maxHeight = Math.max(240, hz.getBoundingClientRect().height) + 'px';
   const bk = document.getElementById('books');
   if (bk) { bk.style.height = ''; const want = t.getBoundingClientRect().bottom - bk.getBoundingClientRect().top;
-    if (want > bk.offsetHeight) bk.style.height = want + 'px'; }
+    if (want > bk.offsetHeight) bk.style.height = want + 'px';
+    else {   // 책 상자가 더 길면 '오늘의 피해' 상자를 늘린다. 위끝은 지도 상자 아래끝 + 칸 간격으로 정해지므로 거기서 바로 계산
+      const map = t.parentNode.firstElementChild, gap = parseFloat(getComputedStyle(t.parentNode).rowGap) || 0;
+      t.style.maxHeight = 'none';
+      t.style.minHeight = (bk.getBoundingClientRect().bottom - map.getBoundingClientRect().bottom - gap) + 'px'; } }
 }
 addEventListener('resize', () => fitToday());
+if (document.fonts) document.fonts.ready.then(() => fitToday());
+addEventListener('load', () => fitToday());
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800); }
 
