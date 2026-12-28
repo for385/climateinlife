@@ -85,6 +85,22 @@
   .today .bd { margin: 4px 0 0; font-size: 14px; line-height: 1.6; color: var(--galaxy); opacity: .86; }
   .today .empty1 { padding: 18px 0; color: var(--muted); }
   .today .foot1 { margin-top: 8px; font-size: 12px; color: var(--muted); }
+  /* 책 소개: 오른쪽 '재해 유형별' 아래. 데스크톱에서는 아래끝을 '오늘의 피해' 상자 아래끝에 맞춘다(fitToday) */
+  .books { background: var(--white); border-radius: 14px; border: 1px solid var(--line); padding: 16px 18px; display: flex; flex-direction: column; overflow: hidden; }
+  .books h2 { font-size: 16px; margin-bottom: 10px; }
+  .books .vp { overflow: hidden; flex: 1; display: flex; }
+  .books .track { display: flex; width: 100%; transition: transform .5s ease; }
+  .books .bk { flex: 0 0 100%; display: flex; gap: 16px; align-items: center; padding: 4px 12px 10px; box-sizing: border-box; }   /* 좌우 여백: 옆 책 표지 그림자가 비치지 않게 */
+  .books .bk img { width: 112px; height: auto; flex: none; border-radius: 4px; box-shadow: 0 2px 8px rgba(8, 31, 92, .18); }
+  .books .bt { font-size: 16px; font-weight: 800; color: var(--galaxy); line-height: 1.35; }
+  .books .au { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .books .ds { font-size: 13.5px; line-height: 1.6; color: var(--galaxy); opacity: .86; margin: 8px 0 12px; }
+  .books .shop { display: flex; gap: 8px; flex-wrap: wrap; }
+  .books .shop a { font-size: 13px; font-weight: 700; color: var(--planetary); border: 1.5px solid var(--planetary); border-radius: 999px; padding: 5px 14px; text-decoration: none; background: var(--white); }
+  .books .shop a:hover { background: var(--sky); }
+  .books .dots { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
+  .books .dots button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: var(--line); cursor: pointer; }
+  .books .dots button[aria-current="true"] { background: var(--planetary); width: 20px; border-radius: 4px; }
   .today .rg { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
   .today .rg a { font-size: 12.5px; color: var(--planetary); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; text-decoration: none; background: #fff; }
   .today .rg a:hover { border-color: var(--planetary); }
@@ -243,6 +259,7 @@
     .grid-main > .today { order: 1; max-height: none !important; }
     .grid-main > .side { order: 2; }
     .stack.side { grid-template-columns: 1fr 1fr; }
+    .stack.side > .books { grid-column: 1 / -1; height: auto !important; }
     .kpis { grid-template-columns: 1fr 1fr; }
     .kpis .trendkpi { grid-column: 1 / -1; }
   }
@@ -427,6 +444,38 @@ function regLinks(codes) {   // 근거 시군구로 가는 단추(그 화면에 
   const multi = new Set(rs.map(r => r.sidoShort)).size > 1;
   return `<div class="rg">${rs.slice(0, 5).map(r => `<a href="${link('/region/' + r.code)}">${multi ? r.sidoShort + ' ' : ''}${r.name} →</a>`).join('')}${rs.length > 5 ? `<span class="note">외 ${rs.length - 5}곳</span>` : ''}</div>`;
 }
+// 책 소개(4권, 3초마다 다음 책). 표지는 img/books, 문구·링크는 저자 제공
+const BOOKS = [
+  { t: '기후피해세대를 넘어 기후기회세대로', d: '기후위기라는 거대한 파도 앞에서 국가와 기업, 개인이 살아남고 새로운 기회를 잡기 위한 가장 현실적인 생존 전략서입니다.',
+    k: 'https://product.kyobobook.co.kr/detail/S000200762573', y: 'https://www.yes24.com/product/goods/117077187' },
+  { t: '사라져 가는 미지의 섬, 투발루', d: '반복되는 일상을 떠나 바닷물에 잠겨가는 남태평양의 작은 섬으로 향한 저자의 여정 속에서, 기후위기의 민낯과 진짜 자유의 의미를 마주할 수 있습니다.',
+    k: 'https://product.kyobobook.co.kr/detail/S000216860813', y: 'https://www.yes24.com/product/goods/147795749' },
+  { t: '절대 지켜, 1.5도!', d: '지구를 지키는 마지노선 1.5도가 왜 중요한지, 우리 아이들이 일상에서 무엇을 실천할 수 있는지를 쉽고 다정하게 풀어낸 어린이 기후 필독서입니다.',
+    k: 'https://product.kyobobook.co.kr/detail/S000213611591', y: 'https://www.yes24.com/product/goods/128118934' },
+  { t: '절대 지켜, 사라지는 섬!', d: '투발루에서 인천·부산의 해안, 그리고 5대양 6대륙의 바다 생물까지 넘나들며 해수면 상승이 곧 우리의 내일임을 일깨우는 어린이 환경 교과서입니다.',
+    k: 'https://product.kyobobook.co.kr/detail/S000220516589', y: 'https://www.yes24.com/product/goods/193700874' },
+];
+const booksHTML = () => `<section class="books" id="books" aria-roledescription="carousel" aria-label="책 소개">
+  <h2>기후위기, 책으로 더 알아보기</h2>
+  <div class="vp"><div class="track" id="bkTrack">${BOOKS.map((b, i) => `<div class="bk" role="group" aria-roledescription="slide" aria-label="${i + 1} / ${BOOKS.length}" ${i ? 'aria-hidden="true"' : ''}>
+    <img src="img/books/book${i + 1}.jpg" alt="${esc(b.t)} 표지" width="112" height="${[162, 166, 157, 157][i]}" loading="lazy">
+    <div><div class="bt">${esc(b.t)}</div><div class="au">이재형 지음</div><p class="ds">${esc(b.d)}</p>
+    <div class="shop"><a href="${b.k}" target="_blank" rel="noopener" ${i ? 'tabindex="-1"' : ''}>교보문고 ↗</a><a href="${b.y}" target="_blank" rel="noopener" ${i ? 'tabindex="-1"' : ''}>YES24 ↗</a></div></div></div>`).join('')}</div></div>
+  <div class="dots">${BOOKS.map((b, i) => `<button aria-label="${i + 1}번째 책: ${esc(b.t)}" aria-current="${!i}" data-bk="${i}"></button>`).join('')}</div></section>`;
+let bkTimer = null;
+function wireBooks() {   // 3초마다 다음 책. 마우스를 올리거나 버튼에 초점이 있으면 멈춤. '동작 줄이기' 설정이면 자동으로 넘기지 않음
+  const box = document.getElementById('books'); if (!box) return;
+  const tr = box.querySelector('.track'), slides = [...tr.children], dots = [...box.querySelectorAll('[data-bk]')];
+  let i = 0, hold = false;
+  const show = n => { i = (n + BOOKS.length) % BOOKS.length; tr.style.transform = `translateX(-${i * 100}%)`;
+    slides.forEach((s, k) => { s.setAttribute('aria-hidden', k !== i); s.querySelectorAll('a').forEach(a => a.tabIndex = k === i ? 0 : -1); });
+    dots.forEach((d, k) => d.setAttribute('aria-current', k === i)); };
+  dots.forEach(d => d.onclick = () => show(+d.dataset.bk));
+  ['mouseenter', 'focusin'].forEach(ev => box.addEventListener(ev, () => hold = true));
+  ['mouseleave', 'focusout'].forEach(ev => box.addEventListener(ev, () => hold = false));
+  clearInterval(bkTimer);
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) bkTimer = setInterval(() => { if (!document.getElementById('books')) return clearInterval(bkTimer); if (!hold && !document.hidden) show(i + 1); }, 3000);
+}
 function todayHTML() {
   const [d, hm] = TODAY.updated.split(' '); const [, mo, dd] = d.split('-');
   const when = `${+mo}월 ${+dd}일 ${+hm.slice(0, 2)}시 기준`;
@@ -440,10 +489,13 @@ function todayHTML() {
 function fitToday() {   // 데스크톱: 내용만큼 높이. 오른쪽 '재해 유형별' 상자보다 길어지면 그 높이에서 멈추고 안에서 스크롤
   const t = document.getElementById('today'), side = document.getElementById('side');
   if (!t || !side) return;
-  t.style.maxHeight = '';
+  t.style.maxHeight = ''; const bk0 = document.getElementById('books'); if (bk0) bk0.style.height = '';
   if (innerWidth < 1024) return;
   const hz = [...side.querySelectorAll(':scope > .card')].pop();
   if (hz) t.style.maxHeight = Math.max(240, hz.getBoundingClientRect().height) + 'px';
+  const bk = document.getElementById('books');
+  if (bk) { bk.style.height = ''; const want = t.getBoundingClientRect().bottom - bk.getBoundingClientRect().top;
+    if (want > bk.offsetHeight) bk.style.height = want + 'px'; }
 }
 addEventListener('resize', () => fitToday());
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -636,9 +688,11 @@ V.main = () => {
         <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">광역별</button><button role="tab" aria-selected="false" data-tab="1">유형별</button></div>
         <section class="card show"><h2>광역지자체별</h2><p class="sub">시군구별 피해 발생일 합계 · 누르면 광역 화면</p>${hbars(prov, k => link('/province/' + k), { isNew: k => list.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</section>
         <section class="card"><h2>재해 유형별</h2><p class="sub">전국 합계 · 유형이 겹친 날은 유형마다 셉니다 · 누르면 유형 화면</p>${hbars(hz, k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</section>
+        ${booksHTML()}
       </div>
       ${TODAY ? todayHTML() : ''}
     </div>`;
+  wireBooks();
   if (TODAY) requestAnimationFrame(fitToday);
   const shown = { ...vals };   // 지도 색·툴팁·팝업이 읽는 값. 유형을 고르면 바꿔 끼운다
   const paint = () => {
