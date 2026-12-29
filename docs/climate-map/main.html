@@ -460,6 +460,66 @@
     .lead { font-size: 14px; margin-bottom: 6px; } .lead .note { display: none; }
     main { padding-top: 10px; }
   }
+  /* ── 활동지(NIE): 화면에서 기사를 고르고, 인쇄·PDF에는 A4 한 장만 ── */
+  .ws-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
+  .ws-tools .back { margin-right: auto; color: var(--planetary); font-weight: 700; }
+  .seg { display: inline-flex; border: 1.5px solid var(--planetary); border-radius: 9px; overflow: hidden; }
+  .seg button { border: 0; background: #fff; color: var(--planetary); font: inherit; font-weight: 700; padding: 7px 12px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--planetary); color: #fff; }
+  .ws-body { display: grid; grid-template-columns: minmax(300px, 400px) 1fr; gap: 18px; align-items: start; margin-top: 10px; }
+  .ws-pick { background: #fff; border-radius: 16px; padding: 16px; box-shadow: 0 1px 3px rgba(21,38,58,.08); position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto; }
+  .ws-pick h2 { font-size: 17px; margin: 0 0 4px; } .ws-pick .cnt { font-weight: 800; color: var(--planetary); }
+  .ws-chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0; }
+  .ws-chips button { border: 1px solid var(--venus); background: #fff; border-radius: 999px; padding: 3px 10px; font: inherit; font-size: 13px; cursor: pointer; color: var(--galaxy); }
+  .ws-chips button[aria-pressed="true"] { background: var(--planetary); border-color: var(--planetary); color: #fff; }
+  .ws-hard { font-size: 13px; color: #5A6B80; display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }
+  .ws-ev { display: grid; grid-template-columns: 20px 1fr; gap: 2px 8px; padding: 8px 4px; border-top: 1px solid var(--meteor); font-size: 13.5px; cursor: pointer; }
+  .ws-ev input { margin-top: 3px; } .ws-ev .m { color: #5A6B80; font-size: 12px; } .ws-ev .m a { margin-left: 6px; }
+  .ws-ev.on { background: var(--sky); border-radius: 8px; }
+  .ws-scroll { overflow-x: auto; background: #D9E2EE; border-radius: 16px; padding: 18px; }
+  .ws-sheet { width: 794px; height: 1123px; margin: 0 auto; background: #fff; box-shadow: 0 2px 10px rgba(21,38,58,.15); padding: 38px 44px; color: #15263A; display: flex; flex-direction: column; overflow: hidden; }
+  .ws-sheet .hd { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #17395E; padding-bottom: 10px; }
+  .ws-sheet .hd h1 { margin: 0; font-size: 28px; font-weight: 800; color: #17395E; } .ws-sheet .hd .s { font-size: 13px; color: #5A6B80; margin-top: 4px; }
+  .ws-sheet .nm { font-size: 14px; line-height: 2; } .ws-sheet .nm span { display: inline-block; width: 110px; border-bottom: 1px solid #15263A; }
+  .ws-sheet h2 { font-size: 16px; font-weight: 800; margin: 16px 0 8px; color: #17395E; }
+  .ws-sheet h2 b { display: inline-block; background: #17395E; color: #fff; border-radius: 50%; width: 22px; height: 22px; text-align: center; line-height: 22px; font-size: 13px; margin-right: 6px; }
+  .ws-sheet h2 small { font-weight: 400; font-size: 12px; color: #7D8CA0; }
+  .ws-sheet .auto { background: #F4F8FD; border: 1px solid #DCE6F4; border-radius: 12px; padding: 12px 14px; display: flex; gap: 14px; }
+  .ws-sheet .kp { flex: 1; } .ws-sheet .kv { background: #fff; border-radius: 10px; padding: 7px 12px; margin-bottom: 8px; } .ws-sheet .kv:last-child { margin: 0; }
+  .ws-sheet .kv small { font-size: 11.5px; color: #5A6B80; } .ws-sheet .kv div { font-size: 21px; font-weight: 800; } .ws-sheet .kv div i { font-style: normal; font-size: 13px; }
+  .ws-sheet table { width: 100%; border-collapse: collapse; font-size: 12.5px; table-layout: fixed; }
+  .ws-sheet td { padding: 6px 5px; border-bottom: 1px solid #E2E8F0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ws-sheet .ck { font-size: 16px; width: 26px; } .ws-sheet .dt { width: 74px; color: #5A6B80; } .ws-sheet .hzc { width: 50px; } .ws-sheet .pr { color: #5A6B80; width: 92px; text-align: right; }
+  .ws-sheet .hz { background: #E8EEF7; border-radius: 6px; padding: 2px 6px; font-size: 11px; font-weight: 700; }
+  .ws-sheet .g4 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .ws-sheet .g6 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+  .ws-sheet .bx { border: 1.5px solid #B9C7DC; border-radius: 10px; padding: 7px 10px; height: 62px; font-size: 13px; font-weight: 700; }
+  .ws-sheet .g6 .bx { height: 74px; font-size: 14px; font-weight: 400; } .ws-sheet .g6 .bx b { font-weight: 800; color: #17395E; margin-right: 6px; } .ws-sheet .g6 .bx small { font-size: 11px; color: #8A98AC; }
+  .ws-sheet .q { font-size: 13px; line-height: 1.9; } .ws-sheet .ln { border-bottom: 1px solid #9AA8BC; height: 26px; }
+  .ws-sheet .src { background: #F4F8FD; border: 1px solid #DCE6F4; border-radius: 12px; padding: 10px 14px; font-size: 13px; }
+  .ws-sheet .src .top { display: flex; gap: 18px; margin-bottom: 4px; } .ws-sheet .src .top b { font-size: 17px; font-weight: 800; } .ws-sheet .src .top small { color: #5A6B80; margin-right: 4px; }
+  .ws-sheet .art { background: #fff; border-radius: 8px; padding: 7px 10px; margin-top: 5px; display: flex; gap: 10px; align-items: center; white-space: nowrap; }
+  .ws-sheet .art .t { overflow: hidden; text-overflow: ellipsis; } .ws-sheet .art .mt { color: #5A6B80; font-size: 12px; margin-left: auto; }
+  .ws-sheet .paper { border: 1.5px solid #B9C7DC; border-radius: 12px; padding: 10px 16px; flex: 1; display: flex; flex-direction: column; }
+  .ws-sheet .tt { display: flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 700; } .ws-sheet .tt span { flex: 1; border-bottom: 2px solid #15263A; height: 30px; }
+  .ws-sheet .by { font-size: 12px; color: #5A6B80; text-align: right; margin: 6px 0 0; }
+  .ws-sheet .paper .rule { flex: 1; display: flex; flex-direction: column; } .ws-sheet .paper .rule i { flex: 1; border-bottom: 1px solid #B5C1D1; }
+  .ws-sheet .chk { display: flex; gap: 16px; font-size: 12.5px; margin-top: 10px; color: #33465C; }
+  .ws-sheet .empty1 { font-size: 13px; color: #5A6B80; padding: 10px 4px; }
+  .ws-sheet .grow { flex: 1; }
+  .ws-sheet .ft { margin-top: 12px; font-size: 10.5px; color: #7D8CA0; display: flex; justify-content: space-between; border-top: 1px solid #DCE3EC; padding-top: 8px; }
+  @media (max-width: 1180px) { .ws-body { grid-template-columns: 1fr; } .ws-pick { position: static; max-height: none; } }
+  @media (max-width: 599px) { .ws-scroll { padding: 8px; } }
+  @media print {
+    @page { size: A4; margin: 0; }
+    html, body { background: #fff !important; }
+    body::before, body::after { display: none !important; }
+    .demo-note, header.top, #foot, .bgcredit, .ws-tools, .ws-pick, .ws-help, .toast { display: none !important; }
+    main { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+    .ws-body { display: block !important; margin: 0 !important; }
+    .ws-scroll { overflow: visible !important; padding: 0 !important; background: none !important; border-radius: 0 !important; }
+    .ws-sheet { box-shadow: none !important; margin: 0 !important; width: 210mm; height: 296mm; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
 </style>
 </head>
 <body>
@@ -1036,7 +1096,7 @@ V.region = ([code]) => {
     document.getElementById('cnt').textContent = `${list.length}건`; wireTable(document.getElementById('tbl'), draw);
   };
   app.innerHTML = `
-    <div class="crumb"><a href="${link('/')}">← 지도로</a><button class="btn ghost" id="copy">링크 복사</button></div>
+    <div class="crumb"><a href="${link('/')}">← 지도로</a><span style="display:flex;gap:8px"><a class="btn" href="${link('/worksheet/' + code)}" title="NIE 수업용 A4 활동지">활동지 만들기</a><button class="btn ghost" id="copy">링크 복사</button></span></div>
     <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}<span class="cap">${PERIOD}</span></h1>
     ${warnBanner(code)}<div class="kpis two-col">
       <div class="kpi"><div class="k">피해 발생일</div><div class="n">${nDays(all)}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날(유형이 겹쳐도 하루)</div></div>
@@ -1060,6 +1120,103 @@ V.region = ([code]) => {
   draw();
   document.getElementById('fHz').onchange = e => go('/region/' + code, { hz: e.target.value });
   document.querySelectorAll('[data-rhz]').forEach(b => b.onclick = () => go('/region/' + code, { hz: b.dataset.rhz === fHz ? '' : b.dataset.rhz }));
+  document.getElementById('copy').onclick = () => { try { navigator.clipboard.writeText(location.href).catch(() => {}); } catch (_) {} toast('링크를 복사했습니다'); };
+};
+
+// ════════════════ 활동지(NIE) ════════════════
+// 동네 기사로 A4 활동지 한 장. 1안: 읽고 정리하기, 2안: 육하원칙으로 기사 쓰기. 화면에서 고른 기사만 인쇄된다.
+const WS_MAX = { 1: 6, 2: 2 }, WS_DEF = { 1: 5, 2: 2 };
+const WS_HARD = /사망|숨져|숨진|숨졌|숨지|시신|실종|목숨|희생자|사상자|변사|익사/;   // 초등 활동지에서 기본으로 빼는 기사
+const wsKey = e => `${e.m}-${e.d}-${HAZ.indexOf(e.hz)}`;
+const wsHard = e => WS_HARD.test(e.summary + ' ' + e.articles.map(a => a.title).join(' '));
+function wsChart(mon) {
+  const mx = Math.max(1, ...mon); let s = '<svg width="330" height="110" aria-hidden="true">';
+  mon.forEach((v, i) => { const h = Math.round(v / mx * 70), x = 18 + i * 26;
+    if (v) s += `<rect x="${x}" y="${90 - h}" width="20" height="${h}" rx="3" fill="#4C6EB8"/><text x="${x + 10}" y="${86 - h}" text-anchor="middle" font-size="10" font-weight="700" fill="#15263A">${v}</text>`;
+    s += `<text x="${x + 10}" y="104" text-anchor="middle" font-size="9.5" fill="#5A6B80">${i + 1}</text>`; });
+  return s + '<line x1="14" y1="90" x2="330" y2="90" stroke="#B9C7DC"/></svg>';
+}
+V.worksheet = ([code]) => {
+  const r = REG_BY[code];
+  if (!r) { app.innerHTML = `<div class="empty"><h2>찾을 수 없는 지역입니다</h2><p class="note">주소를 확인하거나 <a href="${link('/')}">지도에서 찾아 주세요</a>.</p></div>`; return; }
+  let type = S.q.get('type') === '2' ? 2 : 1;
+  let fHz = pick(S.q.get('hz'), HAZ), showHard = S.q.get('hard') === '1';
+  const all = evs({ code }).slice().sort((a, b) => (b.m * 100 + b.d) - (a.m * 100 + a.d) || HAZ.indexOf(a.hz) - HAZ.indexOf(b.hz));
+  const byKey = new Map(all.map(e => [wsKey(e), e]));
+  const auto = n => { const safe = all.filter(e => !wsHard(e)), out = [], seen = new Set();
+    for (const e of safe) if (out.length < n && !seen.has(e.hz)) { out.push(e); seen.add(e.hz); }
+    for (const e of safe) if (out.length < n && !out.includes(e)) out.push(e);
+    return out.map(wsKey); };
+  let picks = S.q.has('pick') ? (S.q.get('pick') || '').split(',').filter(k => byKey.has(k)) : auto(WS_DEF[type]);
+  picks = picks.slice(0, WS_MAX[type]);
+  const days = nDays(all), mon = byMonth(all);
+  const topHz = HAZ.map(h => [h, nDays(all.filter(e => e.hz === h))]).sort((a, b) => b[1] - a[1])[0];
+  const per = FINAL ? `${YEAR}년` : `${YEAR}년 ${NOW.m}월 ${NOW.d}일까지`;
+  const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+  const save = () => history.replaceState(null, '', link('/worksheet/' + code, { type: type === 2 ? 2 : '', pick: picks.join(',') || '-', hz: fHz, hard: showHard ? 1 : '' }));
+  const head = (t, sub) => `<div class="hd"><div><h1>${t}</h1><div class="s">${sub}</div></div><div class="nm">학년 반 <span></span><br>이름 <span></span></div></div>`;
+  const foot = `<div class="ft"><span>자료: 우리동네 기후위험 지도 (localclimatemap.vercel.app) · 기사는 자동으로 모아 틀릴 수 있어요</span><span>${today} 출력</span></div>`;
+  const chosen = () => picks.map(k => byKey.get(k));
+  const noArt = `<div class="empty1">고른 기사가 없어요. ${all.length ? '왼쪽 목록에서 기사를 골라 주세요.' : `이 기간 ${esc(r.name)} 기사가 없어요. 이웃 동네 기사를 찾아보세요.`}</div>`;
+  const sheet1 = () => `${head('우리 동네 기후 피해 기자', '신문 기사로 우리 동네에 일어난 기후 재해를 기록해요')}
+    <h2><b>1</b>우리 동네 살펴보기 <small>· 사이트가 채워 줘요</small></h2>
+    <div class="auto"><div class="kp"><div class="kv"><small>우리 동네</small><div>${r.sidoShort} ${esc(r.name)}</div></div>
+      <div class="kv"><small>${per} 기후 피해가 난 날</small><div>${days}<i>일</i></div></div>
+      <div class="kv"><small>가장 자주 일어난 재해</small><div>${topHz[1] ? `${topHz[0]} <i>${topHz[1]}번</i>` : '<i>없음</i>'}</div></div></div>
+      <div><div style="font-size:12.5px;font-weight:700;margin-bottom:2px">달마다 피해가 난 날</div>${wsChart(mon)}
+      <div class="q" style="font-size:12.5px">피해가 가장 많은 달은 <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>월이에요. 그 달에 무슨 일이 있었을까요?</div></div></div>
+    <h2><b>2</b>기사 고르기 <small>· 읽을 기사 하나에 ✓ 하세요</small></h2>
+    ${picks.length ? `<table>${chosen().map(e => `<tr><td class="ck">□</td><td class="dt">${fmtDate(e)}</td><td class="hzc"><span class="hz">${e.hz}</span></td><td>${esc(e.articles[0].title)}</td><td class="pr">${esc(e.articles[0].press)}</td></tr>`).join('')}</table>` : noArt}
+    <h2><b>3</b>기사 읽고 정리하기</h2>
+    <div class="g4"><div class="bx">언제?</div><div class="bx">어디서?</div><div class="bx">무슨 재해?</div><div class="bx">어떤 피해?</div></div>
+    <h2><b>4</b>기사 따져 보기</h2>
+    <div class="q">이 기사는 정말 <b>기후 재해</b> 때문에 생긴 피해일까요?&nbsp; □ 그렇다&nbsp; □ 아니다&nbsp; □ 잘 모르겠다<br>그렇게 생각한 까닭:</div><div class="ln"></div>
+    <h2><b>5</b>나의 생각</h2>
+    <div class="q">같은 피해가 또 일어나지 않으려면 우리 동네에 무엇이 필요할까요?</div><div class="ln"></div><div class="ln"></div>
+    <div class="grow"></div>${foot}`;
+  const six = [['누가', '피해를 입은 사람·곳'], ['언제', '날짜'], ['어디서', '동네·장소'], ['무엇을', '어떤 피해'], ['어떻게', '어떤 일이 벌어졌나'], ['왜', '어떤 날씨·재해 때문에']];
+  const sheet2 = () => `${head('우리 동네 기후 뉴스 기자', '육하원칙으로 취재하고 우리 동네 기후 기사를 직접 써요')}
+    <h2><b>1</b>취재 자료 <small>· 사이트가 채워 줘요</small></h2>
+    <div class="src"><div class="top"><div><small>우리 동네</small><b>${r.sidoShort} ${esc(r.name)}</b></div><div><small>${per} 피해 난 날</small><b>${days}일</b></div>${topHz[1] ? `<div><small>가장 잦은 재해</small><b>${topHz[0]} ${topHz[1]}번</b></div>` : ''}</div>
+      ${picks.length ? chosen().map(e => `<div class="art"><span class="hz">${e.hz}</span><span class="t">${esc(e.articles[0].title)}</span><span class="mt">${esc(e.articles[0].press)} · ${fmtDate(e)}</span></div>`).join('') : noArt}</div>
+    <h2><b>2</b>취재 수첩 <small>· 기사를 읽고 육하원칙으로 정리해요</small></h2>
+    <div class="g6">${six.map(([a, b]) => `<div class="bx"><b>${a}</b><small>${b}</small></div>`).join('')}</div>
+    <h2><b>3</b>기사 쓰기 <small>· 취재 수첩을 보고 내 말로 써요</small></h2>
+    <div class="paper"><div class="tt">제목<span></span></div><div class="by">__________학교 ______ 기자</div><div class="rule">${'<i></i>'.repeat(13)}</div></div>
+    <div class="chk"><b>다 썼나요?</b><span>□ 육하원칙 여섯 가지가 다 들어갔나요</span><span>□ 숫자·날짜를 정확히 옮겼나요</span><span>□ 사실과 내 생각을 나눠 썼나요</span></div>${foot}`;
+  const drawSheet = () => { document.getElementById('wsSheet').innerHTML = type === 2 ? sheet2() : sheet1(); };
+  const drawPick = () => {
+    const vis = all.filter(e => (showHard || !wsHard(e) || picks.includes(wsKey(e))));
+    const hzs = HAZ.filter(h => vis.some(e => e.hz === h));
+    const list = vis.filter(e => !fHz || e.hz === fHz);
+    const nHard = all.filter(wsHard).length;
+    document.getElementById('wsPick').innerHTML = `<h2>기사 고르기 <span class="cnt">${picks.length}/${WS_MAX[type]}</span></h2>
+      <p class="note" style="margin:0">체크한 기사만 활동지에 들어가요. 제목 옆 '원문'으로 기사를 먼저 읽어 볼 수 있어요.</p>
+      ${hzs.length > 1 ? `<div class="ws-chips"><button data-whz="" aria-pressed="${!fHz}">전체 ${vis.length}</button>${hzs.map(h => `<button data-whz="${h}" aria-pressed="${h === fHz}">${h} ${vis.filter(e => e.hz === h).length}</button>`).join('')}</div>` : ''}
+      ${nHard ? `<label class="ws-hard"><input type="checkbox" id="wsHard" ${showHard ? 'checked' : ''}> 사망·실종 기사도 보기 (${nHard}건)</label>` : ''}
+      ${list.length ? list.map(e => { const k = wsKey(e), on = picks.includes(k), a = e.articles[0];
+        return `<label class="ws-ev ${on ? 'on' : ''}"><input type="checkbox" data-k="${k}" ${on ? 'checked' : ''}><span>${esc(a.title)}</span><span></span><span class="m">${fmtDate(e)} · ${e.hz} · ${esc(a.press)}${artA(a, '', '원문 ↗')}</span></label>`; }).join('')
+        : `<div class="note" style="padding:10px 0">${all.length ? '보여 줄 기사가 없어요.' : `이 기간 ${esc(r.name)}에는 집계된 피해 기사가 없어요. <a href="${link('/province/' + r.sidoShort)}">${r.sidoShort} 다른 동네 보기</a>`}</div>`}`;
+    document.querySelectorAll('[data-whz]').forEach(b => b.onclick = () => { fHz = b.dataset.whz; save(); drawPick(); });
+    const hb = document.getElementById('wsHard'); if (hb) hb.onchange = () => { showHard = hb.checked; save(); drawPick(); };
+    document.querySelectorAll('#wsPick input[data-k]').forEach(c => c.onchange = () => {
+      const k = c.dataset.k;
+      if (c.checked) { if (picks.length >= WS_MAX[type]) { c.checked = false; toast(`${type}안은 기사를 ${WS_MAX[type]}개까지 고를 수 있어요`); return; } picks.push(k); }
+      else picks = picks.filter(x => x !== k);
+      picks.sort((a, b) => all.indexOf(byKey.get(a)) - all.indexOf(byKey.get(b)));
+      save(); drawPick(); drawSheet(); });
+  };
+  app.innerHTML = `<div class="ws">
+    <div class="ws-tools"><a class="back" href="${link('/region/' + code)}">← ${esc(r.name)} 페이지로</a>
+      <span class="seg" role="group" aria-label="활동지 종류"><button data-type="1" aria-pressed="${type === 1}">1안 읽고 정리하기</button><button data-type="2" aria-pressed="${type === 2}">2안 기사 쓰기</button></span>
+      <button class="btn" id="wsPrint">저장·인쇄</button><button class="btn ghost" id="copy">링크 복사</button></div>
+    <p class="note ws-help">'저장·인쇄'를 누른 뒤 인쇄 창에서 대상을 <b>PDF로 저장</b>으로 고르면 파일로 저장돼요. 링크를 보내면 같은 기사가 골라진 활동지가 열려요.</p>
+    <div class="ws-body"><div class="ws-pick" id="wsPick"></div><div class="ws-scroll"><div class="ws-sheet" id="wsSheet"></div></div></div></div>`;
+  drawPick(); drawSheet();
+  document.querySelectorAll('[data-type]').forEach(b => b.onclick = () => {
+    type = +b.dataset.type; picks = picks.slice(0, WS_MAX[type]); if (!picks.length) picks = auto(WS_DEF[type]);
+    document.querySelectorAll('[data-type]').forEach(x => x.setAttribute('aria-pressed', x === b)); save(); drawPick(); drawSheet(); });
+  document.getElementById('wsPrint').onclick = () => window.print();
   document.getElementById('copy').onclick = () => { try { navigator.clipboard.writeText(location.href).catch(() => {}); } catch (_) {} toast('링크를 복사했습니다'); };
 };
 
@@ -1214,7 +1371,7 @@ V.about = () => {
 
 // ════════════════ 라우터 ════════════════
 function boxify() {   // 하위 화면: 상자 밖에 떠 있는 제목·설명·필터·목록을 이어지는 것끼리 흰 상자로 묶는다
-  const stop = el => el.matches('.card, .vsec, .kpis, .two, .grid-main, details.prov, .empty');
+  const stop = el => el.matches('.card, .vsec, .kpis, .two, .grid-main, details.prov, .empty, .ws');
   let box = null;
   for (const el of [...app.children]) {
     if (stop(el)) { box = null; continue; }
