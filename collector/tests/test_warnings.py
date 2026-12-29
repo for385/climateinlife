@@ -208,3 +208,17 @@ def test_older_pending_not_applied_after_newer():
     s = replay({}, [issue, clear], NOW, marks)
     s = replay(s, [issue, clear], NOW + timedelta(hours=4), marks)
     assert active_warnings(s) == []
+
+
+# ── 실제 응답(2026-12) 모양: 변경(6)은 한 줄로 '이 단계로 바뀜' ──
+def test_real_downgrade_then_clear():
+    rows = [r('C', 3, 1, '202612251100', reg='L1011100'), r('C', 2, 6, '202612261100', reg='L1011100'),
+            r('C', 2, 3, '202612271000', reg='L1011100')]
+    assert active_warnings(replay({}, rows, NOW)) == []
+
+
+def test_real_escalate_single_row():
+    rows = [r('S', 1, 1, '202612080830'), r('S', 2, 1, '202612090400'), r('S', 3, 6, '202612092000')]
+    assert active_warnings(replay({}, rows, NOW)) == [('L1', 'S', 3)]
+    rows += [r('S', 2, 6, '202612101500'), r('S', 2, 3, '202612101600')]
+    assert active_warnings(replay({}, rows, NOW)) == []

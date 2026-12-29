@@ -18,16 +18,3 @@ jobs:
       - env:
           KMA_API_KEY: ${{ secrets.KMA_API_KEY }}
         run: |
-          python - <<'PY'
-          import os, urllib.request
-          from datetime import datetime, timedelta
-          from collector.warnings import KST
-          now = datetime.now(KST); k = os.environ['KMA_API_KEY']
-          u = f'https://apihub.kma.go.kr/api/typ01/url/wrn_met_data.php?wrn=A&reg=0&tmfc1={now-timedelta(days=30):%Y%m%d%H%M}&tmfc2={now:%Y%m%d%H%M}&disp=0&help=0&authKey={k}'
-          t = urllib.request.urlopen(u, timeout=90).read().decode('euc-kr', 'replace')
-          lines = [l for l in t.splitlines() if l[:1].isdigit()]
-          import collections
-          print('CMD x LVL', sorted(collections.Counter((l.split(',')[6].strip(), l.split(',')[7].strip()) for l in lines).items()))
-          for z in ['L1022110, W', 'L1011100, C', 'L1022020, S', 'L1014200, W']:
-              print('==', z); [print(l[:80]) for l in lines if z.replace(', ', ',') in l.replace(' ', '')]
-          PY

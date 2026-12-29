@@ -41,7 +41,7 @@ def replay(state: dict[str, list[int]], rows: list[dict], now: datetime,
            marks: dict[str, str] | None = None) -> dict[str, list[int]]:
     """state('구역|종류' → 켜진 LVL 목록)에 rows를 발표시각 순서로 이어서 적용한 새 상태.
 
-    같은 발표시각·구역·종류의 줄은 한 묶음으로 본다. 주의보↔경보 변경은 같은 시각에
+    같은 발표시각·구역·종류의 줄은 한 묶음으로 본다. 변경(6)이 한 줄이면 그 LVL로 바뀐 것(이전 단계는 끈다). 주의보↔경보 변경은 같은 시각에
     'LVL 2, CMD 6'과 'LVL 3, CMD 6' 두 줄로 오므로, 변경(6)이 둘 이상인 묶음은
     **이전 상태에 있던 LVL은 끄고 없던 LVL은 켠다**(줄 순서와 무관). 발효시각이 아직 오지 않은 묶음은 건너뛴다.
 
@@ -63,7 +63,10 @@ def replay(state: dict[str, list[int]], rows: list[dict], now: datetime,
         marks[key] = stamp
         cur = st.setdefault(key, set())
         before = set(cur)
-        swap = sum(r['cmd'] == 6 for r in g) >= 2
+        changes = [r for r in g if r['cmd'] == 6]
+        swap = len(changes) >= 2
+        if len(changes) == 1:            # 실제 응답: 변경은 보통 한 줄, '이 단계로 바뀜'(경보→주의보, 주의보→경보)
+            cur.clear()
         for r in g:
             if r['cmd'] in OFF:
                 cur.discard(r['lvl'])
