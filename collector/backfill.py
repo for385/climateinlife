@@ -129,7 +129,8 @@ def main(argv=None) -> int:
     run.save_json(run.DATA / 'articles.json', articles)
     run.save_json(BACKFILL_STATE, state)
     site = run.build_sites(articles, datetime.fromisoformat(live['start']),
-                               datetime.fromisoformat(live.get('checkpoint', live['start'])), gaz)
+                               datetime.fromisoformat(live.get('checkpoint', live['start'])), gaz,
+                           run.load_json(run.SAME, {}))   # 같은 사건 판정은 정기 수집이 하고, 여기서는 쓰기만
     run.write_site(site)
     return exit_code
 
