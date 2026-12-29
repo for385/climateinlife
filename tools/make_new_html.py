@@ -12,7 +12,7 @@ CSS = r"""
   /* ════════ 새 디자인(시안): 지도 중심 · 남색 메뉴 · FEMA형 색 ════════ */
   .demo-note { background: #E4EBF3; color: #0E2A47; } .demo-note a { color: #17395E; }
   :root { --navy: #0E2A47; --navy2: #17395E; --bg: #F2F4F7; }
-  body { background: linear-gradient(rgba(244,248,252,.55), rgba(244,248,252,.72)), #E9EFF5 url(img/winter-bg.jpg) center top / cover fixed no-repeat; }
+  body { background: #EEF5FC; }
   .bgcredit { position: fixed; left: 10px; bottom: 8px; z-index: 5; font-size: 11px; color: rgba(14,42,71,.75); background: rgba(255,255,255,.75); border-radius: 6px; padding: 2px 7px; pointer-events: none; margin: 0; }
   header.top { background: var(--navy); border-bottom: 0; }
   .top-in { max-width: 1440px; gap: 10px 20px; }
@@ -78,7 +78,7 @@ CSS = r"""
   .vbar .l { font-size: 13px; margin-top: 6px; white-space: nowrap; }
   .vbar:hover .b { background: #4C6EB8; }
   .vbar.on .b { background: var(--navy); } .vbar.on .v, .vbar.on .l { color: var(--navy); font-weight: 800; }
-  .vsec + .crumb { display: none; }
+  .vsec + .flow > .crumb { display: none; }
   @media (max-width: 1180px) { header .search { width: 220px; } nav.tabsnav a { padding: 7px 8px; } }
   @media (max-width: 1023px) {
     .stage { grid-template-columns: 1fr; }
@@ -246,6 +246,61 @@ s = s[:a] + r"""V.main = () => {
 
 # 같은 화면에서 r·hz만 바뀌면(검색·상위 5곳·유형 막대) 다시 그린다(확대 상태는 처음으로)
 rep('<footer id="foot"></footer>', '<footer id="foot"></footer>\n<p class="bgcredit">배경 사진: AI로 생성한 이미지</p>')
+# ── 시안 3: 특보 아이콘·0일 빗금·휴대폰 헤더·평균 비교·상자형 하위 화면·배경 레이어 ──
+rep("</style>", """  body:not(.home) { background: linear-gradient(180deg, #DCEBF8 0, #EAF3FB 380px, #F4F8FD 100%); }
+  body.home::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(244,248,252,.55), rgba(244,248,252,.72)), #E9EFF5 url(img/winter-bg.webp) center top / cover no-repeat; }
+  body:not(.home) .bgcredit { display: none; }
+  .flow { margin-bottom: 16px; }
+  .flow > :last-child { margin-bottom: 0; }
+  .flow table.ev { border: 0; border-radius: 0; }
+  .warnline .dot { background: #0E2A47; box-shadow: 0 0 0 1.5px #fff, 0 0 0 3.5px #B3261E; }
+  .warnline .dot.w { background: #0E2A47; box-shadow: 0 0 0 1.5px #fff, 0 0 0 3.5px #D96B0B; margin-left: 10px; }
+  .warnline .key { margin-left: 3px; }
+  .panel .cmp { font-size: 13.5px; color: var(--galaxy); background: #EEF3FA; border-radius: 10px; padding: 8px 12px; margin: -6px 0 12px; }
+  .panel .cmp b { color: var(--navy); }
+  .sbtn { display: none; }
+  @media (max-width: 599px) {
+    .demo-note { font-size: 12px; padding: 5px 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .top-in { padding: 8px 14px 6px; gap: 6px 10px; }
+    .sbtn { display: inline-flex; align-items: center; justify-content: center; margin-left: auto; width: 38px; height: 38px; border: 0; border-radius: 10px; background: var(--navy2); cursor: pointer; }
+    header .search { display: none; }
+    header.top.sopen .search { display: block; }
+    nav.tabsnav a { padding: 6px 10px; font-size: 14px; }
+    .lead { font-size: 14px; margin-bottom: 6px; } .lead .note { display: none; }
+    main { padding-top: 10px; }
+  }
+  @media (max-width: 1023px) { .bgcredit { position: static; display: inline-block; margin: 0 14px 16px; } }
+</style>""")
+rep('aria-label="전국 기초지자체 지도. 시군구 이름으로 찾기를 함께 쓸 수 있습니다.">`;', 'aria-label="전국 기초지자체 지도. 시군구 이름으로 찾기를 함께 쓸 수 있습니다."><defs><pattern id="h0" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#E4E8ED"/><line x1="1" y1="0" x2="1" y2="6" stroke="#AEB7C2" stroke-width="1.6"/></pattern></defs>`;')
+rep("const SHADE = ['#DDE2E8',", "const HATCH = 'repeating-linear-gradient(45deg, #E4E8ED 0 3px, #AEB7C2 3px 4.6px)';   // 0일 빗금(범례)\nconst SHADE = ['url(#h0)',")
+rep('style="background:${SHADE[n - i]}"', 'style="background:${n - i ? SHADE[n - i] : HATCH}"')
+rep('<circle class="bg" r="11.5" fill="${WARN_C(lvl)}" stroke="#fff" stroke-width="2.6"/>', '<circle r="13.8" fill="#fff"/><circle class="bg" r="11.4" fill="#0E2A47" stroke="${WARN_C(lvl)}" stroke-width="3.2"/>')
+rep("""    ${searchHTML()}`;
+  wireSearch();""", """    <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>${searchHTML()}`;
+  wireSearch();
+  document.getElementById('sBtn').onclick = () => { const h = document.querySelector('header.top'); const o = h.classList.toggle('sopen'); document.getElementById('sBtn').setAttribute('aria-expanded', o); if (o) document.getElementById('q').focus(); };""")
+rep("  const pane = document.getElementById('panel');", """  const cmp = n => {   // 전국 시군구와 견주기(지금 고른 유형 기준)
+    const v = Object.values(selHz ? byRegion(evs({ hz: selHz })) : vals); const avg = v.reduce((a, b) => a + b, 0) / v.length;
+    if (!n) return `전국 시군구 평균 ${avg.toFixed(1)}일 · 이 기간 피해 보도 없음`;
+    const r = n / avg, rank = 1 + v.filter(x => x > n).length;
+    return `전국 ${v.length}곳 중 <b>${rank}위</b> · 평균 ${avg.toFixed(1)}일${r >= 1.1 ? `의 <b>${r.toFixed(1)}배</b>` : r <= .9 ? '보다 적음' : '과 비슷'}`; };
+  const pane = document.getElementById('panel');""")
+rep("""        <div><div class="k">관련 기사</div><div class="n">${nArt}<small>건</small></div></div></div>""", """        <div><div class="k">관련 기사</div><div class="n">${nArt}<small>건</small></div></div></div>
+      <p class="cmp">${cmp(nDays(l))}</p>""")
+rep("function render() {", """function boxify() {   // 하위 화면: 상자 밖에 떠 있는 제목·설명·필터·목록을 이어지는 것끼리 흰 상자로 묶는다
+  const stop = el => el.matches('.card, .vsec, .kpis, .two, .grid-main, details.prov, .empty');
+  let box = null;
+  for (const el of [...app.children]) {
+    if (stop(el)) { box = null; continue; }
+    if (!box) { box = document.createElement('section'); box.className = 'card flow'; el.before(box); }
+    box.appendChild(el);
+  }
+}
+function render() {""")
+rep("""  view(parts.slice(1));
+""", """  view(parts.slice(1));
+  const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home); if (!home) boxify();
+""")
 # 색을 한 계열로: 남은 초록(막대·동그라미·버튼)을 파랑·남색으로
 for g, bl in [('#5F9479', '#4C6EB8'), ('#93BFA2', '#9FB4DE'), ("['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47']", "['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47']"), ('--planetary: #3F6B55;', '--planetary: #17395E;'), ('--sky: #EAF3E7;', '--sky: #E8EEF7;'), ('--universe: #689E7E;', '--universe: #7D9AD3;')]:
     assert g in s, g; s = s.replace(g, bl)
