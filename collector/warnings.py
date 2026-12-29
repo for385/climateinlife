@@ -1,6 +1,6 @@
 """지금 내려진 기상 경보(기상청 API허브 특보자료) → 화면 데이터 data/warnings.js.
 
-GitHub Actions에서 3시간마다 돈다. 특보 발표·해제 이력을 받아 구역·종류별 상태에 이어서 재생하고,
+GitHub Actions에서 매시간 돈다. 특보 발표·해제 이력을 받아 구역·종류별 상태에 이어서 재생하고,
 지금 유효한 육상 경보(LVL 3, 폭염 중대경보 LVL 4)만 시군구로 바꿔 지도에 올린다.
 인증키는 환경변수 KMA_API_KEY(GitHub Secret)로만 읽는다.
 """
@@ -246,7 +246,7 @@ def main(argv=None, fetch=None) -> int:
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps({'last': now.isoformat(), 'state': state, 'marks': marks}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     DATA_JS.parent.mkdir(parents=True, exist_ok=True)
-    DATA_JS.write_text('// 자동 생성(collector/warnings.py, 3시간마다). 직접 고치지 마세요.\n'
+    DATA_JS.write_text('// 자동 생성(collector/warnings.py, 매시간). 직접 고치지 마세요.\n'
                        + 'window.CLIMATE_WARNINGS = ' + json.dumps(site, ensure_ascii=False, separators=(',', ':')) + ';\n',
                        encoding='utf-8')
     return 0
