@@ -182,21 +182,24 @@ STATE = ROOT / 'collector' / 'state' / 'warnings_state.json'
 DATA_JS = ROOT / 'docs' / 'climate-map' / 'data' / 'warnings.js'
 API = 'https://apihub.kma.go.kr/api/typ01/url/wrn_met_data.php'
 FIRST_DAYS = 30
+TRIES, WAIT = 5, 60           # 응답이 없을 때 다시 시도하는 횟수와 간격(초)
 CHUNK = timedelta(days=3)     # 한 번에 받는 기간(첫 실행 30일은 10번에 나눠 받는다)
 OVERLAP = timedelta(days=1)   # 지난 실행과 겹쳐 받는 폭: 미리 발표된 특보(발효가 늦은 줄)를 발효 뒤 실행에서 적용
 
 
 def _fetch(url: str) -> bytes:
-    for i in range(3):            # 연결이 가끔 끊긴다(2026-12-29 시험에서 한 번): 잠깐 쉬고 다시
+    # 기상청 서버가 가끔 한동안 답하지 않는다(2026-12-29 하루에 두 번 시간 초과): 1분 쉬고 다시, 최대 5번
+    for i in range(TRIES):
         try:
-            with urllib.request.urlopen(url, timeout=90) as r:
+            with urllib.request.urlopen(url, timeout=60) as r:
                 return r.read()
         except urllib.error.HTTPError:
             raise
         except (urllib.error.URLError, TimeoutError):
-            if i == 2:
+            if i == TRIES - 1:
                 raise
-            time.sleep(20)
+            log.info('기상청 응답 없음, %d초 뒤 다시 시도(%d/%d)', WAIT, i + 2, TRIES)
+            time.sleep(WAIT)
 
 
 def main(argv=None, fetch=None) -> int:

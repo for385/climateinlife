@@ -17,7 +17,7 @@ concurrency:
 jobs:
   warnings:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25   # 기상청 응답이 없으면 1분씩 쉬며 5번까지(한 구간 최대 약 9분)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
