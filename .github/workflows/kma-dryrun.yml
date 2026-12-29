@@ -18,19 +18,16 @@ jobs:
       - env:
           KMA_API_KEY: ${{ secrets.KMA_API_KEY }}
         run: |
-          python -m collector.warnings || true
-          python -c "import ssl,socket; c=ssl.create_default_context(); s=c.wrap_socket(socket.create_connection(('apihub.kma.go.kr',443),10),server_hostname='apihub.kma.go.kr'); print('tls ok', s.version())" || true
-          curl -sS -o /dev/null -w "curl %{http_code} %{ssl_verify_result}\n" "https://apihub.kma.go.kr/api/typ01/url/wrn_reg.php?tmfc=0&authKey=$KMA_API_KEY" || true
           python - <<'PY'
-          import json
-          s = json.load(open('collector/state/warnings_state.json'))
-          print('켜진 특보', len(s['state']), '표시 marks', len(s['marks']))
-          lv = {}
-          for k, v in s['state'].items():
-              lv.setdefault(max(v), []).append(k)
-          for l in sorted(lv): print('LVL', l, len(lv[l]), lv[l][:15])
-          from collector.kma_zones import load_table
-          t = load_table()
-          print('표에 없는 육상 구역:', sorted({k.split('|')[0] for k in s['state'] if k.startswith('L') and k.split('|')[0] not in t}))
+          import os, urllib.request
+          from datetime import datetime, timedelta
+          from collector.warnings import KST
+          now = datetime.now(KST); k = os.environ['KMA_API_KEY']
+          u = f'https://apihub.kma.go.kr/api/typ01/url/wrn_met_data.php?wrn=A&reg=0&tmfc1={now-timedelta(days=30):%Y%m%d%H%M}&tmfc2={now:%Y%m%d%H%M}&disp=0&help=0&authKey={k}'
+          t = urllib.request.urlopen(u, timeout=90).read().decode('euc-kr', 'replace')
+          lines = [l for l in t.splitlines() if l[:1].isdigit()]
+          import collections
+          print('CMD x LVL', sorted(collections.Counter((l.split(',')[6].strip(), l.split(',')[7].strip()) for l in lines).items()))
+          for z in ['L1022110, W', 'L1011100, C', 'L1022020, S', 'L1014200, W']:
+              print('==', z); [print(l[:80]) for l in lines if z.replace(', ', ',') in l.replace(' ', '')]
           PY
-          cat docs/climate-map/data/warnings.js | head -c 3000
