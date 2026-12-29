@@ -81,11 +81,11 @@ def replay(state: dict[str, list[int]], rows: list[dict], now: datetime,
 
 
 def active_warnings(state: dict[str, list[int]]) -> list[tuple[str, str, int]]:
-    """지금 표시할 경보: 육상 구역, 경보(3)·폭염 중대경보(4), 풍랑·안개 제외."""
+    """지금 표시할 특보: 육상 구역, 주의보(2)·경보(3)·폭염 중대경보(4). 예비특보·풍랑·안개 제외."""
     out = []
     for key, lvls in state.items():
         reg, wrn = key.split('|')
-        if reg.startswith('L') and wrn not in SKIP_WRN and lvls and max(lvls) >= 3:
+        if reg.startswith('L') and wrn not in SKIP_WRN and lvls and max(lvls) >= 2:
             out.append((reg, wrn, max(lvls)))
     return sorted(out)
 
@@ -115,12 +115,14 @@ def _fine_zones(table: dict[str, list[str]]) -> dict[str, set[str]]:
 
 def site_data(active: list[tuple[str, str, int]], table: dict[str, list[str]], geo: dict[str, dict],
               gaz, asof: datetime) -> dict:
-    """지금 경보 → {'asof', 'groups': [{hz, codes, x, y, names}], 'byCode': {code: [{hz, partial}]}}."""
+    """지금 특보 → {'asof', 'groups': [{hz, lvl, codes, x, y, names}], 'byCode': {code: [{hz, lvl, partial}]}}.
+
+    한 시군구·유형에 경보와 주의보가 함께 있으면 높은 단계만 남긴다. partial은 그 단계가 시군구 일부 구역에만 있을 때.
+    """
     from .sgg_geo import point_in
     fine = _fine_zones(table)
-    whole: dict[tuple, bool] = {}               # (시군구, 유형) → 시군구 전체 경보인가
-    hit_fine: dict[tuple, set] = defaultdict(set)
-    for reg, wrn, _ in active:
+    hits: dict[tuple, list] = defaultdict(list)  # (시군구, 유형) → [(단계, 잘게 나뉜 구역이면 그 구역)]
+    for reg, wrn, lvl in active:
         hz = HZ.get(wrn)
         if hz is None:
             continue
@@ -129,19 +131,19 @@ def site_data(active: list[tuple[str, str, int]], table: dict[str, list[str]], g
             log.warning('특보구역 표에 없는 구역: %s (%s)', reg, wrn)
             continue
         for c in codes:
-            key = (c, hz)
-            if reg in fine.get(c, set()) and len(fine[c]) > 1:
-                hit_fine[key].add(reg)
-                whole.setdefault(key, False)
-            else:
-                whole[key] = True
+            split = reg in fine.get(c, set()) and len(fine[c]) > 1
+            hits[(c, hz)].append((lvl, reg if split else None))
+    top: dict[tuple, int] = {}
     by_code: dict[str, list[dict]] = defaultdict(list)
-    for (c, hz), w in sorted(whole.items()):
-        partial = not w and hit_fine[(c, hz)] != fine[c]
-        by_code[c].append({'hz': hz, 'partial': partial})
+    for (c, hz), hs in sorted(hits.items()):
+        lv = max(l for l, _ in hs)
+        at = [z for l, z in hs if l == lv]
+        partial = None not in at and set(at) != fine[c]
+        top[(c, hz)] = lv
+        by_code[c].append({'hz': hz, 'lvl': lv, 'partial': partial})
     groups = []
-    for hz in sorted({hz for _, hz in whole}):
-        left = {c for c, h in whole if h == hz}
+    for hz, lv in sorted(set((hz, lv) for (_, hz), lv in top.items())):
+        left = {c for (c, h), l in top.items() if h == hz and l == lv}
         while left:
             comp, stack = set(), [min(left)]
             while stack:
@@ -159,9 +161,9 @@ def site_data(active: list[tuple[str, str, int]], table: dict[str, list[str]], g
                 x, y = geo[c]['ix'], geo[c]['iy']
             codes = sorted(comp)
             big = sorted(comp, key=lambda c: -geo[c]['area'])[:3]
-            groups.append({'hz': hz, 'codes': codes, 'x': round(x, 1), 'y': round(y, 1),
+            groups.append({'hz': hz, 'lvl': lv, 'codes': codes, 'x': round(x, 1), 'y': round(y, 1),
                            'names': [gaz.regions[c].name for c in big]})
-    groups.sort(key=lambda g: (g['hz'], g['codes'][0]))
+    groups.sort(key=lambda g: (g['lvl'], g['hz'], g['codes'][0]))   # 주의보 먼저: 화면은 차례로 그려 경보가 위에 온다
     return {'asof': asof.astimezone(KST).strftime('%Y-%m-%d %H:%M'), 'groups': groups, 'byCode': dict(by_code)}
 
 

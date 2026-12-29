@@ -159,7 +159,9 @@
   .legend .sw { display: inline-block; width: 22px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
   .legend .sw.zero { box-shadow: inset 0 0 0 1px var(--line); }
   .warnline { font-size: 13px; margin-top: 6px; color: var(--muted); }
-  .warnline .dot { display: inline-block; vertical-align: -1px; margin-right: 5px; width: 12px; height: 12px; border-radius: 50%; background: #B3261E; box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px #B3261E; }
+  .warnline .dot { display: inline-block; vertical-align: -1px; margin-right: 4px; width: 12px; height: 12px; border-radius: 50%; background: #B3261E; box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px #B3261E; }
+  .warnline .dot.w { background: #D96B0B; box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px #D96B0B; margin-left: 8px; }
+  .warnline .key { color: var(--galaxy); font-weight: 700; margin-right: 6px; }
   .warnline b { color: var(--galaxy); }
   .warnline a { color: inherit; }
   svg.map .wi { cursor: pointer; }
@@ -167,6 +169,7 @@
   svg.map .wi:focus-visible circle.bg { stroke: var(--galaxy); stroke-width: 3; }
   .warnban { background: #FBE9E7; color: #6E1410; border-radius: 10px; padding: 9px 12px; margin: -4px 0 14px; font-size: 15px; font-weight: 700; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
   .warnban small { font-weight: 400; font-size: 13px; }
+  .warnban.w { background: #FFF1E0; color: #7A3A00; }
   .note { font-size: 13px; color: var(--muted); margin-top: 6px; }
   .note.box { background: var(--meteor); border-radius: 10px; padding: 9px 12px; color: var(--galaxy); }
 
@@ -483,27 +486,29 @@ const WARN_G = {
   '해일': `<g ${WARN_W}><path d="M-7.5 4C-5 4 -4.5 -1.5 -0.5 -4.5C2.5 -6.5 6 -5 6.5 -2.5C4 -3.5 2 -2 2.5 0.5"/><path d="M-7.5 6.5H7.5"/></g>`,
   '기타': `<g ${WARN_W}><path d="M0 -6V1.5"/></g><circle cx="0" cy="5" r="1.4" fill="#fff"/>`,
 };
-const warnName = hz => hz === '기타' ? '기타 경보(건조·황사)' : hz + '경보';
+const WARN_C = lvl => lvl >= 3 ? '#B3261E' : '#D96B0B';   // 경보 빨강, 주의보 주황
+const warnName = (hz, lvl) => { const k = lvl >= 4 ? ' 중대경보' : lvl >= 3 ? '경보' : '주의보'; return hz === '기타' ? `기타 ${k.trim()}(건조·황사)` : hz + k; };
 const warnWhere = g => g.names.join('·') + (g.codes.length > g.names.length ? ` 외 ${g.codes.length - g.names.length}곳` : '');
-function warnIcon(hz) { return `<circle class="bg" r="11.5" fill="#B3261E" stroke="#fff" stroke-width="2"/>${WARN_G[hz] || WARN_G['기타']}`; }
+function warnIcon(hz, lvl) { return `<circle class="bg" r="11.5" fill="${WARN_C(lvl)}" stroke="#fff" stroke-width="2"/>${WARN_G[hz] || WARN_G['기타']}`; }
 function warnLayer() {
   if (!WARN || WARN.stale) return '';
   const placed = [];
   return '<g class="warn">' + WARN.groups.map((g, i) => {
     const near = placed.filter(p => Math.hypot(p[0] - g.x, p[1] - g.y) < 14).length; placed.push([g.x, g.y]);
-    return `<g class="wi" data-i="${i}" data-x="${g.x}" data-y="${g.y}" data-dx="${near * 26}" tabindex="0" role="button" aria-label="${warnName(g.hz)} · ${warnWhere(g)}" transform="translate(${g.x} ${g.y})">${warnIcon(g.hz)}</g>`;
+    return `<g class="wi" data-i="${i}" data-x="${g.x}" data-y="${g.y}" data-dx="${near * 26}" tabindex="0" role="button" aria-label="${warnName(g.hz, g.lvl)} · ${warnWhere(g)}" transform="translate(${g.x} ${g.y})">${warnIcon(g.hz, g.lvl)}</g>`;
   }).join('') + '</g>';
 }
-function warnLegend(tail) {   // 경보 안내와 지도 사용법을 한 줄에
+function warnLegend(tail) {   // 경보·주의보 범례와 지도 사용법을 한 줄에
   const src = '<a href="https://www.weather.go.kr/w/special-report/overall.do" target="_blank" rel="noopener">기상청 날씨누리</a>';
-  const w = !WARN ? '' : WARN.stale ? `경보 정보 갱신 지연(최신 특보는 ${src}) · `
-    : !WARN.groups.length ? `지금 내려진 경보 없음 (${WARN.hm} 기준 · ${src}) · `
-    : `<span class="dot"></span><b>지금 내려진 경보</b> (${WARN.hm} 기준 · ${src}) · `;
+  const key = '<span class="dot"></span><span class="key">경보</span><span class="dot w"></span><span class="key">주의보</span>· ';
+  const w = !WARN ? '' : WARN.stale ? `특보 정보 갱신 지연(최신 특보는 ${src}) · `
+    : `${key}${WARN.groups.length ? '지금 내려진 특보' : '지금 내려진 경보·주의보 없음'} (${WARN.hm} 기준 · ${src}) · `;
   return `<p class="note warnline">${w}${tail}</p>`;
 }
 function warnBanner(code) {
   const ws = WARN && !WARN.stale && WARN.byCode[code]; if (!ws || !ws.length) return '';
-  return `<div class="warnban" role="status">⚠ 지금 ${ws.map(w => warnName(w.hz) + (w.partial ? ' (일부 지역)' : '')).join(' · ')}<small>${WARN.md} ${WARN.hm} 기준, 기상청</small></div>`;
+  const top = Math.max(...ws.map(w => w.lvl));
+  return `<div class="warnban ${top >= 3 ? '' : 'w'}" role="status">⚠ 지금 ${ws.slice().sort((a, b) => b.lvl - a.lvl).map(w => warnName(w.hz, w.lvl) + (w.partial ? ' (일부 지역)' : '')).join(' · ')}<small>${WARN.md} ${WARN.hm} 기준, 기상청</small></div>`;
 }
 function regLinks(codes) {   // 근거 시군구로 가는 단추(그 화면에 기사 원문 링크가 있다). 많으면 5곳까지
   const rs = (codes || []).map(c => REG_BY[c]).filter(Boolean); if (!rs.length) return '';
@@ -637,8 +642,8 @@ function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 �
     const cx = ev && ev.clientX ? ev.clientX : ib.left + ib.width / 2, cy = ev && ev.clientY ? ev.clientY : ib.top + ib.height / 2;
     let x = cx - b.left + 14, y = cy - b.top - 20; if (x + 215 > b.width) x = cx - b.left - 224; if (x < 4) x = 4;
     const pop = document.createElement('div'); pop.className = 'pop'; pop.style.left = x + 'px'; pop.style.top = Math.max(4, Math.min(y, b.height - 150)) + 'px';
-    pop.innerHTML = `<button class="x" aria-label="닫기">×</button><div class="ph" style="background:#FBE9E7;color:#6E1410">${warnName(g.hz)}<small>${WARN.hm} 기준 · 기상청</small></div>
-      <div class="pb">${warnWhere(g)}<div class="note" style="margin-top:4px">${g.codes.length > 1 ? `시군구 ${g.codes.length}곳 · ` : ''}경보가 내려진 곳에 한 개씩 표시합니다.</div></div>`;
+    pop.innerHTML = `<button class="x" aria-label="닫기">×</button><div class="ph" style="${g.lvl >= 3 ? 'background:#FBE9E7;color:#6E1410' : 'background:#FFF1E0;color:#7A3A00'}">${warnName(g.hz, g.lvl)}<small>${WARN.hm} 기준 · 기상청</small></div>
+      <div class="pb">${warnWhere(g)}<div class="note" style="margin-top:4px">${g.codes.length > 1 ? `시군구 ${g.codes.length}곳 · ` : ''}맞닿은 곳끼리 아이콘 하나로 표시합니다.</div></div>`;
     pop.querySelector('.x').onclick = e => { e.stopPropagation(); closePop(); };
     wrap.appendChild(pop); pop.querySelector('.x').focus({ preventScroll: true });
   }
