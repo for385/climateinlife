@@ -205,12 +205,12 @@ s = s[:a] + r"""V.main = () => {
     const narrow = innerWidth < 1024;
     if (!selR) {
       const l = evs({ hz: selHz }); const v = selHz ? byRegion(l) : vals;
-      const top = REG.map(r => [r.name, v[r.code], r.code]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 5);
+      const prov = SIDO_ORDER.map(s => [s, nDays(l.filter(e => REG_BY[e.code].sidoShort === s)), s]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
       pane.classList.remove('sheet');
       pane.innerHTML = `<div class="phd"><div><h2>전국 ${selHz ? esc(selHz) + ' ' : ''}요약</h2><small>${PERIOD}</small></div></div><div class="pbd">
         <div class="k2"><div><div class="k">피해 발생일 합계</div><div class="n">${Object.values(v).reduce((a, b) => a + b, 0)}<small>일</small></div></div>
           <div><div class="k">피해가 난 시군구</div><div class="n">${Object.values(v).filter(x => x > 0).length}<small>곳 / 229</small></div></div></div>
-        <h3>많은 시군구<small>상위 5곳</small></h3>${hbars(top, k => link('/', { hz: selHz, r: k }), { wide: true })}
+        <h3>광역지자체별<small>시군구 합계 · 누르면 광역 화면</small></h3><div class="pprov">${hbars(prov, k => link('/province/' + k, { hz: selHz }), { isNew: k => l.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</div>
         ${selHz ? '' : `<h3>재해 유형별<small>시군구 합계</small></h3>${hbars(HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]), k => link('/', { hz: k }))}`}
       </div>`;
       return;
@@ -259,6 +259,7 @@ rep("</style>", """  body:not(.home) { background: linear-gradient(180deg, #DCEB
   .warnline .key { margin-left: 3px; }
   .panel .cmp { font-size: 13.5px; color: var(--galaxy); background: #EEF3FA; border-radius: 10px; padding: 8px 12px; margin: -6px 0 12px; }
   .panel .cmp b { color: var(--navy); }
+  .pprov .hbars { gap: 0; } .pprov .hbar { padding: 1px 6px; font-size: 13.5px; } .pprov .hbar .fill { height: 11px; } .pprov .hbar .v { font-size: 12.5px; }   /* 17줄이라 촘촘하게 */
   .sbtn { display: none; }
   @media (max-width: 599px) {
     .demo-note { font-size: 12px; padding: 5px 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
