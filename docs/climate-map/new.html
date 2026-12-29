@@ -359,7 +359,7 @@
   :focus-visible { outline-color: #2F6FD0; }
   header :focus-visible { outline-color: #fff; }
   main { max-width: 1440px; }
-  .stage { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px; align-items: start; }
+  .stage { display: grid; grid-template-columns: minmax(0, 1fr) 440px; gap: 16px; align-items: start; }   /* 오른쪽 칸 = 아래 책 소개 칸과 같은 폭 */
   .mapcard { padding: 4px 0 0; background: transparent; border: 0; box-shadow: none; }
   .mapcard .mapflex { grid-template-columns: 92px minmax(0, 1fr); }
   .mapcard .mapwrap svg.map { max-height: calc(100vh - 215px); min-height: 480px; }
@@ -373,7 +373,7 @@
   svg.map .wi { filter: drop-shadow(0 1px 2px rgba(0,0,0,.55)); }
   .mapcard svg.map { filter: drop-shadow(0 2px 5px rgba(14,42,71,.28)); }   /* 옅은 색(매우 낮음)이 눈 배경에 묻히지 않게 */
   .map path.rgn.sel { stroke: #111; stroke-width: 3.5px; }
-  .panel { position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow: auto; padding: 0; }
+  .panel { padding: 0; }   /* 요약 창은 내용만큼 늘어남(안쪽 스크롤 없음) */
   .panel .phd { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
   .panel .phd h2 { font-size: 21px; margin: 0; }
   .panel .phd small { display: block; font-size: 13px; color: var(--muted); font-weight: 400; margin-top: 2px; }
@@ -398,7 +398,8 @@
   .panel { box-shadow: 0 10px 30px rgba(14,42,71,.16); border: 0; }
   .card { border-color: transparent; box-shadow: 0 4px 18px rgba(14,42,71,.08); }
   .mapcard.card { box-shadow: none; }
-  .below { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; align-items: start; }
+  .below { display: grid; grid-template-columns: minmax(0, 1fr) 440px; gap: 16px; margin-top: 16px; align-items: stretch; }   /* 오늘의 피해·책 소개 높이 같게 */
+  .below > .today { max-height: none !important; min-height: 0 !important; }
   .vsec { margin-bottom: 18px; }
   .vbars { display: flex; align-items: stretch; gap: 6px; height: 230px; overflow-x: auto; padding: 8px 2px 2px; scrollbar-width: thin; }
   .vwrap { position: relative; }
@@ -953,7 +954,7 @@ V.main = () => {
         <div class="k2"><div><div class="k">피해 발생일 합계</div><div class="n">${Object.values(v).reduce((a, b) => a + b, 0)}<small>일</small></div></div>
           <div><div class="k">피해가 난 시군구</div><div class="n">${Object.values(v).filter(x => x > 0).length}<small>곳 / 229</small></div></div></div>
         <h3>광역지자체별<small>시군구 합계 · 누르면 광역 화면</small></h3><div class="pprov">${hbars(prov, k => link('/province/' + k, { hz: selHz }), { isNew: k => l.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</div>
-        ${selHz ? '' : `<h3>재해 유형별<small>시군구 합계 · 누르면 유형 화면</small></h3>${hbars(HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]), k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}`}
+        ${selHz ? '' : `<h3>재해 유형별<small>시군구 합계 · 누르면 유형 화면</small></h3><div class="pprov">${hbars(HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]), k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</div>`}
       </div>`;
       return;
     }
@@ -988,8 +989,17 @@ V.main = () => {
     paint();
   });
   wireMap(document.getElementById('mw'), shown, { hz: () => selHz, onPick: pick });
-  paint(); mark();
+  paint(); mark(); fitMap();
 };
+function fitMap() {   // PC: 지도를 오른쪽 요약 창 높이만큼 키워 둘의 아래끝을 맞춘다(지도 밑 빈칸 없게). 동네를 골라 창이 짧아져도 지도는 그대로
+  const svg = document.querySelector('.mapcard svg.map'), card = document.querySelector('.mapcard'), pane = document.getElementById('panel');
+  if (!svg || !pane) return; svg.style.maxHeight = '';
+  if (innerWidth < 1024) return;
+  const need = pane.offsetHeight - (card.offsetHeight - svg.getBoundingClientRect().height);
+  if (need > svg.getBoundingClientRect().height) svg.style.maxHeight = Math.round(need) + 'px';
+}
+addEventListener('resize', () => { if (document.querySelector('.mapcard')) fitMap(); });
+if (document.fonts) document.fonts.ready.then(() => { if (document.querySelector('.mapcard')) fitMap(); });
 
 function vbars(rows, sel, href) {
   const max = Math.max(1, ...rows.map(r => r[1]));
