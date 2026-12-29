@@ -169,6 +169,7 @@ def site_data(active: list[tuple[str, str, int]], table: dict[str, list[str]], g
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -182,8 +183,16 @@ OVERLAP = timedelta(days=1)   # 지난 실행과 겹쳐 받는 폭: 미리 발�
 
 
 def _fetch(url: str) -> bytes:
-    with urllib.request.urlopen(url, timeout=60) as r:
-        return r.read()
+    for i in range(3):            # 연결이 가끔 끊긴다(2026-12-29 시험에서 한 번): 잠깐 쉬고 다시
+        try:
+            with urllib.request.urlopen(url, timeout=90) as r:
+                return r.read()
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, TimeoutError):
+            if i == 2:
+                raise
+            time.sleep(20)
 
 
 def main(argv=None, fetch=None) -> int:
