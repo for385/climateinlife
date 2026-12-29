@@ -12,7 +12,8 @@ CSS = r"""
   /* ════════ 새 디자인(시안): 지도 중심 · 남색 메뉴 · FEMA형 색 ════════ */
   .demo-note { background: #E4EBF3; color: #0E2A47; } .demo-note a { color: #17395E; }
   :root { --navy: #0E2A47; --navy2: #17395E; --bg: #F2F4F7; }
-  body { background: #E9EFF5 url(img/winter-bg.svg) center top / cover fixed no-repeat; }
+  body { background: linear-gradient(rgba(244,248,252,.55), rgba(244,248,252,.72)), #E9EFF5 url(img/winter-bg.jpg) center top / cover fixed no-repeat; }
+  .bgcredit { position: fixed; left: 10px; bottom: 8px; z-index: 5; font-size: 11px; color: rgba(14,42,71,.75); background: rgba(255,255,255,.75); border-radius: 6px; padding: 2px 7px; pointer-events: none; margin: 0; }
   header.top { background: var(--navy); border-bottom: 0; }
   .top-in { max-width: 1440px; gap: 10px 20px; }
   .brand { color: #fff; margin-right: 0; }
@@ -40,6 +41,7 @@ CSS = r"""
   .legend.ov b { margin-bottom: 2px; }
   .mapbtns button { border-color: #C9D2DD; color: var(--navy); }
   svg.map .wi { filter: drop-shadow(0 1px 2px rgba(0,0,0,.55)); }
+  .mapcard svg.map { filter: drop-shadow(0 2px 5px rgba(14,42,71,.28)); }   /* 옅은 색(매우 낮음)이 눈 배경에 묻히지 않게 */
   .map path.rgn.sel { stroke: #111; stroke-width: 3.5px; }
   .panel { position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow: auto; padding: 0; }
   .panel .phd { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
@@ -243,6 +245,7 @@ s = s[:a] + r"""V.main = () => {
 """ + s[b:]
 
 # 같은 화면에서 r·hz만 바뀌면(검색·상위 5곳·유형 막대) 다시 그린다(확대 상태는 처음으로)
+rep('<footer id="foot"></footer>', '<footer id="foot"></footer>\n<p class="bgcredit">배경 사진: AI로 생성한 이미지</p>')
 # 색을 한 계열로: 남은 초록(막대·동그라미·버튼)을 파랑·남색으로
 for g, bl in [('#5F9479', '#4C6EB8'), ('#93BFA2', '#9FB4DE'), ("['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47']", "['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47']"), ('--planetary: #3F6B55;', '--planetary: #17395E;'), ('--sky: #EAF3E7;', '--sky: #E8EEF7;'), ('--universe: #689E7E;', '--universe: #7D9AD3;')]:
     assert g in s, g; s = s.replace(g, bl)
