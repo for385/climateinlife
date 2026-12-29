@@ -115,3 +115,69 @@ def test_unknown_zone_skipped(caplog):
 def test_names_biggest_first():
     d = sd([(zone('전북', '고창군'), 'S', 3), (zone('전북', '부안군'), 'S', 3), (zone('전북', '정읍시'), 'S', 3)])
     assert len(d['groups'][0]['names']) == 3 and set(d['groups'][0]['names']) == {'고창군', '부안군', '정읍시'}
+
+
+# ── 실행 ──
+import json
+import urllib.error
+from urllib.parse import parse_qs, urlparse
+
+import pytest
+
+import collector.warnings as W
+
+API_OK = ("#START7777\n# h\n"
+          "202612290600, 202612290600, 202612290550, 146, " + zone('전북', '고창군') + ",   S,   3,   1,  00,    ,      , =\n"
+          "#7777END\n").encode('euc-kr')
+
+
+@pytest.fixture
+def files(tmp_path, monkeypatch):
+    monkeypatch.setattr(W, 'STATE', tmp_path / 'state.json')
+    monkeypatch.setattr(W, 'DATA_JS', tmp_path / 'warnings.js')
+    monkeypatch.setenv('KMA_API_KEY', 'SECRETKEY123')
+    return tmp_path
+
+
+def test_first_run_window_30d(files):
+    urls = []
+    assert W.main([], fetch=lambda u: urls.append(u) or API_OK) == 0
+    q = parse_qs(urlparse(urls[0]).query)
+    t1 = datetime.strptime(q['tmfc1'][0], '%Y%m%d%H%M').replace(tzinfo=KST)
+    assert timedelta(days=29, hours=23) < datetime.now(KST) - t1 < timedelta(days=30, hours=1)
+
+
+def test_writes_js_and_state(files):
+    assert W.main([], fetch=lambda u: API_OK) == 0
+    js = (files / 'warnings.js').read_text(encoding='utf-8')
+    assert 'window.CLIMATE_WARNINGS = ' in js
+    data = json.loads(js[js.index('=') + 1:].strip().rstrip(';'))
+    assert data['groups'][0]['hz'] == '대설'
+    st = json.loads((files / 'state.json').read_text())
+    assert st['state'] and st['last']
+    urls = []
+    W.main([], fetch=lambda u: urls.append(u) or API_OK)        # 두 번째: 지난 실행 −1시간부터
+    t1 = datetime.strptime(parse_qs(urlparse(urls[0]).query)['tmfc1'][0], '%Y%m%d%H%M').replace(tzinfo=KST)
+    assert datetime.now(KST) - t1 < timedelta(hours=1, minutes=5)
+
+
+def test_api_error_keeps_files(files):
+    (files / 'warnings.js').write_text('OLD')
+
+    def boom(u):
+        raise urllib.error.HTTPError('https://x', 403, 'Forbidden', {}, None)
+    assert W.main([], fetch=boom) == 1
+    assert (files / 'warnings.js').read_text() == 'OLD' and not (files / 'state.json').exists()
+    assert W.main([], fetch=lambda u: b'{"result":{"status":403}}') == 1
+
+
+def test_key_not_in_logs(files, caplog):
+    def boom(u):
+        raise urllib.error.HTTPError(u, 401, 'bad', {}, None)
+    W.main([], fetch=boom)
+    assert 'SECRETKEY123' not in caplog.text
+
+
+def test_no_key(files, monkeypatch):
+    monkeypatch.delenv('KMA_API_KEY')
+    assert W.main([], fetch=lambda u: API_OK) == 2

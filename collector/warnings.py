@@ -150,3 +150,67 @@ def site_data(active: list[tuple[str, str, int]], table: dict[str, list[str]], g
                            'names': [gaz.regions[c].name for c in big]})
     groups.sort(key=lambda g: (g['hz'], g['codes'][0]))
     return {'asof': asof.astimezone(KST).strftime('%Y-%m-%d %H:%M'), 'groups': groups, 'byCode': dict(by_code)}
+
+
+# ── 실행 ──
+import json
+import os
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / 'collector' / 'state' / 'warnings_state.json'
+DATA_JS = ROOT / 'docs' / 'climate-map' / 'data' / 'warnings.js'
+API = 'https://apihub.kma.go.kr/api/typ01/url/wrn_met_data.php'
+FIRST_DAYS = 30
+
+
+def _fetch(url: str) -> bytes:
+    with urllib.request.urlopen(url, timeout=60) as r:
+        return r.read()
+
+
+def main(argv=None, fetch=None) -> int:
+    """지난 실행 이후 특보 이력을 받아 상태에 이어 붙이고 data/warnings.js를 쓴다. 오류면 파일을 그대로 둔다."""
+    logging.basicConfig(level=logging.INFO, format='%(message)s')
+    key = os.environ.get('KMA_API_KEY')
+    if not key:
+        log.error('KMA_API_KEY 환경변수가 없습니다.')
+        return 2
+    fetch = fetch or _fetch
+    now = datetime.now(KST).replace(second=0, microsecond=0)
+    saved = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else None
+    since = datetime.fromisoformat(saved['last']) - timedelta(hours=1) if saved else now - timedelta(days=FIRST_DAYS)
+    url = (f'{API}?wrn=A&reg=0&tmfc1={since:%Y%m%d%H%M}&tmfc2={now:%Y%m%d%H%M}&disp=0&help=0&authKey={key}')
+    try:
+        text = fetch(url).decode('euc-kr', errors='replace')
+    except urllib.error.HTTPError as e:
+        log.error('기상청 API 오류 HTTP %s: 키와 활용신청을 확인하세요.', e.code)   # URL(키 포함)은 찍지 않는다
+        return 1
+    except (urllib.error.URLError, TimeoutError) as e:
+        log.error('기상청 API 연결 실패: %s', type(e).__name__)
+        return 1
+    if '#START7777' not in text:
+        log.error('기상청 API 응답 형식이 다릅니다(앞부분: %r)', text[:80])
+        return 1
+    rows = parse_rows(text)
+    state = replay(saved['state'] if saved else {}, rows, now)
+    from .gazetteer import Gazetteer
+    from .kma_zones import load_table
+    from .sgg_geo import load_geo
+    act = active_warnings(state)
+    site = site_data(act, load_table(), load_geo(), Gazetteer(), now)
+    log.info('특보 %d줄 · 켜진 특보 %d · 표시할 경보 %d · 묶음 %d', len(rows), len(state), len(act), len(site['groups']))
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps({'last': now.isoformat(), 'state': state}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    DATA_JS.parent.mkdir(parents=True, exist_ok=True)
+    DATA_JS.write_text('// 자동 생성(collector/warnings.py, 3시간마다). 직접 고치지 마세요.\n'
+                       + 'window.CLIMATE_WARNINGS = ' + json.dumps(site, ensure_ascii=False, separators=(',', ':')) + ';\n',
+                       encoding='utf-8')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
