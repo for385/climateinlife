@@ -109,7 +109,8 @@ def _fine_zones(table: dict[str, list[str]]) -> dict[str, set[str]]:
             single[cs[0]].add(z)
     fine = {}
     for c, zs in single.items():
-        fine[c] = {z for z in zs if not any(o != z and o[:-2] == z[:-2] and z.endswith('00') for o in zs)}
+        fine[c] = {z for z in zs if not z.endswith('0000')          # 시도급 구역(울릉도.독도 L1600000)은 세부 구역이 아니다
+                   and not any(o != z and o[:-k] == z[:-k] and z.endswith('0' * k) for o in zs for k in (2, 3))}   # 상위(…00, …000)
     return fine
 
 

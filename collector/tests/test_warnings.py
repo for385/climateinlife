@@ -285,3 +285,13 @@ def test_partial_warning_rest_watch():
 def test_heat_major_is_warning_level():
     d = sd([(zone('전북', '고창군'), 'H', 4)])
     assert d['groups'][0]['lvl'] == 4
+
+
+def test_ulleung_whole_island_not_partial():
+    d = sd([('L1072100', 'W', 2)])      # 울릉도.독도 구역 하나뿐(상위 L1600000은 같은 섬의 시도급 구역)
+    assert d['byCode'][code('경북', '울릉군')] == [{'hz': '강풍', 'lvl': 2, 'partial': False}]
+
+
+def test_ongjin_parent_zone_not_counted():
+    d = sd([('L1013600', 'W', 2), ('L1014200', 'W', 2), ('L1014300', 'W', 2)])   # 옹진 세부 구역 셋 다
+    assert d['byCode'][code('인천', '옹진군')] == [{'hz': '강풍', 'lvl': 2, 'partial': False}]
