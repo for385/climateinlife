@@ -1,5 +1,5 @@
 # 매시간 기상청 특보 이력을 받아 지금 내려진 육상 경보·주의보를 docs/climate-map/data/warnings.js로 커밋한다.
-# main에 커밋되면 Vercel이 화면을 다시 배포한다. 필요한 Secret: KMA_API_KEY
+# main에 커밋되면 Vercel이 화면을 다시 배포한다. 특보 내용이 같으면 5시간에 한 번만 커밋한다. 필요한 Secret: KMA_API_KEY
 name: 기상 경보 갱신
 
 on:
@@ -36,7 +36,18 @@ jobs:
         run: |
           git config user.name "climate-collector[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/climate-map/data/warnings.js collector/state/warnings_state.json
+          # 특보 내용이 지난 커밋과 같으면(기준 시각 asof만 다르면) 커밋하지 않는다: 커밋마다 Vercel 배포가 하나씩 쓰인다.
+          # 단, 화면은 기준 시각이 7시간 넘게 지나면 '갱신 지연'으로 보므로, 마지막 커밋이 5시간 넘었으면 같아도 커밋한다.
+          W=docs/climate-map/data/warnings.js
+          if git cat-file -e HEAD:$W 2>/dev/null; then
+            strip() { sed -E 's/"asof":"[^"]*"//'; }
+            OLD=$(git show HEAD:$W | grep -o '"asof":"[^"]*"' | head -1 | cut -d'"' -f4)
+            AGE=$(( ( $(date +%s) - $(TZ=Asia/Seoul date -d "$OLD" +%s) ) / 3600 ))
+            if cmp -s <(git show HEAD:$W | strip) <(strip < $W) && [ "$AGE" -lt 5 ]; then
+              echo "특보 내용 같음(마지막 커밋 기준 시각 $OLD, ${AGE}시간 전) - 커밋 안 함"; exit 0
+            fi
+          fi
+          git add $W collector/state/warnings_state.json
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           git commit -m "경보 갱신 $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
           for i in 1 2 3 4; do   # 뉴스 수집과 거의 같은 때 push하면 거절되니 다시 받아 재시도(파일은 서로 겹치지 않는다)
