@@ -71,7 +71,14 @@ CSS = r"""
   .mapcard.card { box-shadow: none; }
   .below { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; align-items: start; }
   .vsec { margin-bottom: 18px; }
-  .vbars { display: flex; align-items: stretch; gap: 6px; height: 230px; overflow-x: auto; padding: 8px 2px 2px; }
+  .vbars { display: flex; align-items: stretch; gap: 6px; height: 230px; overflow-x: auto; padding: 8px 2px 2px; scrollbar-width: thin; }
+  .vwrap { position: relative; }
+  .vwrap::before, .vwrap::after { content: ""; position: absolute; top: 0; bottom: 0; width: 44px; pointer-events: none; opacity: 0; transition: opacity .2s; z-index: 1; }
+  .vwrap::before { left: 0; background: linear-gradient(90deg, #fff, rgba(255,255,255,0)); }
+  .vwrap::after { right: 0; background: linear-gradient(270deg, #fff, rgba(255,255,255,0)); }
+  .vwrap.more-l::before, .vwrap.more-r::after { opacity: 1; }
+  .vhint { display: none; font-size: 12px; color: var(--muted); margin: 2px 0 0; text-align: right; }
+  .vwrap.more-r + .vhint, .vwrap.more-l + .vhint { display: block; }
   .vbar { flex: 1 0 34px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; text-decoration: none; color: var(--galaxy); border-radius: 8px; padding: 0 2px 4px; }
   .vbar .bw { flex: 1 1 auto; min-height: 0; width: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
   .vbar .v { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted); margin-bottom: 3px; }
@@ -125,8 +132,6 @@ function renderTop(route) {
 function renderTopOld(route) {
   document.getElementById('top').innerHTML = `""")
 rep('placeholder="시군구 이름으로 찾기 (예: 남원, 해운대, 중구)"', 'placeholder="지역 찾기 (예: 남원, 해운대)"')
-rep("""box.innerHTML = items.length ? items.map(r => `<a role="option" href="${link('/region/' + r.code)}">""",
-    """box.innerHTML = items.length ? items.map(r => `<a role="option" href="${link('/', { r: r.code })}">""")
 rep("""  document.addEventListener('click', e => { if (!e.target.closest('.search')) box.hidden = true; });""",
     """  box.addEventListener('click', () => { box.hidden = true; q.value = ''; });
   if (!window.__sugg) { window.__sugg = 1; document.addEventListener('click', e => { if (!e.target.closest('.search')) { const b = document.getElementById('sugg'); if (b) b.hidden = true; } }); }""")
@@ -141,8 +146,18 @@ rep("""    const p = ev.target.closest('path.rgn'); closePop(); if (!p) return;
 # 새 화면: 광역별 · 재해 유형별 = 세로 막대(누르면 아래에 그 정보)
 rep("V.region = ([code]) => {", r"""function vbars(rows, sel, href) {
   const max = Math.max(1, ...rows.map(r => r[1]));
-  return `<div class="vbars">` + rows.map(([label, v, key]) => `<a class="vbar ${key === sel ? 'on' : ''}" href="${href(key)}" ${key === sel ? 'aria-current="true"' : ''} title="${label} ${v}일"><span class="bw"><span class="v">${v}</span><span class="b" style="height:${(v / max * 82).toFixed(1)}%"></span></span><span class="l">${label}</span></a>`).join('') + `</div>`;
+  return `<div class="vwrap"><div class="vbars">` + rows.map(([label, v, key]) => `<a class="vbar ${key === sel ? 'on' : ''}" href="${href(key)}" ${key === sel ? 'aria-current="true"' : ''} title="${label} ${v}일"><span class="bw"><span class="v">${v}</span><span class="b" style="height:${(v / max * 82).toFixed(1)}%"></span></span><span class="l">${label}</span></a>`).join('') + `</div></div><p class="vhint">← 옆으로 밀어서 더 보기 →</p>`;
 }
+function wireVbars() {   // 막대가 넘치면 가려진 쪽 끝을 흐리게, 고른 막대가 보이게
+  document.querySelectorAll('.vwrap').forEach(w => {
+    const sc = w.querySelector('.vbars');
+    const upd = () => { w.classList.toggle('more-l', sc.scrollLeft > 4); w.classList.toggle('more-r', sc.scrollLeft + sc.clientWidth < sc.scrollWidth - 4); };
+    const on = sc.querySelector('.vbar.on');
+    if (on && sc.scrollWidth > sc.clientWidth) sc.scrollLeft = Math.max(0, on.offsetLeft - sc.clientWidth / 2 + on.offsetWidth / 2);
+    sc.addEventListener('scroll', upd, { passive: true }); upd();
+  });
+}
+addEventListener('resize', () => wireVbars && document.querySelectorAll('.vwrap').forEach(w => w.querySelector('.vbars').dispatchEvent(new Event('scroll'))));
 const provRows = () => SIDO_ORDER.map(s => [s, nDays(evs({ sido: s })), s]).sort((a, b) => b[1] - a[1]);
 const hazRows = () => HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
 V.provinces = () => V.province([provRows()[0][0]]);
@@ -279,7 +294,7 @@ rep("function render() {", """function boxify() {   // 하위 화면: 상자 밖
 }
 function render() {""")
 rep("""document.body.classList.toggle('home', home);
-""", """document.body.classList.toggle('home', home); if (!home) boxify();
+""", """document.body.classList.toggle('home', home); if (!home) { boxify(); wireVbars(); }
 """)
 # 색을 한 계열로: 남은 초록(막대·동그라미·버튼)을 파랑·남색으로
 for g, bl in [('#5F9479', '#4C6EB8'), ('#93BFA2', '#9FB4DE'), ("['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47']", "['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47']"), ('--planetary: #3F6B55;', '--planetary: #17395E;'), ('--sky: #EAF3E7;', '--sky: #E8EEF7;'), ('--universe: #689E7E;', '--universe: #7D9AD3;')]:
