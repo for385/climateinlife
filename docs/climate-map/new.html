@@ -328,12 +328,21 @@
     .cards-m { display: block; }
     .pop { width: 190px; }
   }
+  /* 첫 화면: 겨울 사진 배경 위에 지도(상자 없음). 다른 화면은 기존 바탕 */
+  body.home::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(244,248,252,.55), rgba(244,248,252,.72)), #E9EFF5 url(img/winter-bg.webp) center top / cover no-repeat; }
+  body.home { background: transparent; }
+  .card.bare { background: transparent; border: 0; box-shadow: none; }
+  .card.bare svg.map { filter: drop-shadow(0 2px 5px rgba(14,42,71,.28)); }
+  .bgcredit { display: block; width: fit-content; margin: 0 0 14px max(24px, calc((100% - 1232px) / 2)); font-size: 11px; color: rgba(14,42,71,.75); background: rgba(255,255,255,.75); border-radius: 6px; padding: 2px 7px; pointer-events: none; }
+  body:not(.home) .bgcredit { display: none; }
+  @media (max-width: 599px) { .bgcredit { margin-left: 14px; } }
 
   /* ════════ 새 디자인(시안): 지도 중심 · 남색 메뉴 · FEMA형 색 ════════ */
   .demo-note { background: #E4EBF3; color: #0E2A47; } .demo-note a { color: #17395E; }
   :root { --navy: #0E2A47; --navy2: #17395E; --bg: #F2F4F7; }
   body { background: #EEF5FC; }
-  .bgcredit { position: fixed; left: 10px; bottom: 8px; z-index: 5; font-size: 11px; color: rgba(14,42,71,.75); background: rgba(255,255,255,.75); border-radius: 6px; padding: 2px 7px; pointer-events: none; margin: 0; }
+  .bgcredit { position: fixed; left: 10px; bottom: 8px; z-index: 5; margin: 0; }
+  @media (max-width: 1023px) { .bgcredit { position: static; display: inline-block; margin: 0 14px 16px; } }
   header.top { background: var(--navy); border-bottom: 0; }
   .top-in { max-width: 1440px; gap: 10px 20px; }
   .brand { color: #fff; margin-right: 0; }
@@ -421,8 +430,6 @@
     .menu-btn { display: none; }
   }
   body:not(.home) { background: linear-gradient(180deg, #DCEBF8 0, #EAF3FB 380px, #F4F8FD 100%); }
-  body.home::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(244,248,252,.55), rgba(244,248,252,.72)), #E9EFF5 url(img/winter-bg.webp) center top / cover no-repeat; }
-  body:not(.home) .bgcredit { display: none; }
   .flow { margin-bottom: 16px; }
   .flow > :last-child { margin-bottom: 0; }
   .flow table.ev { border: 0; border-radius: 0; }
@@ -440,7 +447,6 @@
     .lead { font-size: 14px; margin-bottom: 6px; } .lead .note { display: none; }
     main { padding-top: 10px; }
   }
-  @media (max-width: 1023px) { .bgcredit { position: static; display: inline-block; margin: 0 14px 16px; } }
 </style>
 </head>
 <body>

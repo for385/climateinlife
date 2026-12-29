@@ -327,6 +327,14 @@
     .cards-m { display: block; }
     .pop { width: 190px; }
   }
+  /* 첫 화면: 겨울 사진 배경 위에 지도(상자 없음). 다른 화면은 기존 바탕 */
+  body.home::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(244,248,252,.55), rgba(244,248,252,.72)), #E9EFF5 url(img/winter-bg.webp) center top / cover no-repeat; }
+  body.home { background: transparent; }
+  .card.bare { background: transparent; border: 0; box-shadow: none; }
+  .card.bare svg.map { filter: drop-shadow(0 2px 5px rgba(14,42,71,.28)); }
+  .bgcredit { display: block; width: fit-content; margin: 0 0 14px max(24px, calc((100% - 1232px) / 2)); font-size: 11px; color: rgba(14,42,71,.75); background: rgba(255,255,255,.75); border-radius: 6px; padding: 2px 7px; pointer-events: none; }
+  body:not(.home) .bgcredit { display: none; }
+  @media (max-width: 599px) { .bgcredit { margin-left: 14px; } }
 </style>
 </head>
 <body>
@@ -334,6 +342,7 @@
 <header class="top"><div class="top-in" id="top"></div></header>
 <main id="app" tabindex="-1"></main>
 <footer id="foot"></footer>
+<p class="bgcredit">배경 사진: AI로 생성한 이미지</p>
 
 <script src="korea-sigungu.js"></script>
 <script src="data/years.js"></script><!-- 수집기가 만드는 연도 목록 -->
@@ -779,7 +788,7 @@ V.main = () => {
   app.innerHTML = `
     <p class="lead"><b>${PERIOD}</b>, <span id="leadHz">${selHz ? `<b>${selHz}</b> ` : '기후 재해 '}</span>피해가 일어난 날을 시군구별로 세었습니다. <span class="note">뉴스로 확인된 피해만 셉니다.</span></p>
     <div class="grid-main">
-      <section class="card" aria-label="지도">
+      <section class="card bare" aria-label="지도">
         ${searchHTML()}
         <div class="mapflex">
           <div class="hzbtns" role="group" aria-label="재해 유형으로 지도 바꾸기">${hzBtns}</div>
@@ -1005,6 +1014,7 @@ function render() {
   const parts = parse(); const route = parts[0] || 'main'; const view = V[route] || V.main;
   renderTop(V[route] ? route : 'main');
   view(parts.slice(1));
+  const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home);
   const anchor = location.hash.split('#')[2]; if (anchor) { const el = document.getElementById(anchor); el && el.scrollIntoView(); } else window.scrollTo(0, 0);
 }
 // 다른 해를 고르면 그해 파일을 읽으러 새로 연다.

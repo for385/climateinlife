@@ -13,7 +13,8 @@ CSS = r"""
   .demo-note { background: #E4EBF3; color: #0E2A47; } .demo-note a { color: #17395E; }
   :root { --navy: #0E2A47; --navy2: #17395E; --bg: #F2F4F7; }
   body { background: #EEF5FC; }
-  .bgcredit { position: fixed; left: 10px; bottom: 8px; z-index: 5; font-size: 11px; color: rgba(14,42,71,.75); background: rgba(255,255,255,.75); border-radius: 6px; padding: 2px 7px; pointer-events: none; margin: 0; }
+  .bgcredit { position: fixed; left: 10px; bottom: 8px; z-index: 5; margin: 0; }
+  @media (max-width: 1023px) { .bgcredit { position: static; display: inline-block; margin: 0 14px 16px; } }
   header.top { background: var(--navy); border-bottom: 0; }
   .top-in { max-width: 1440px; gap: 10px 20px; }
   .brand { color: #fff; margin-right: 0; }
@@ -235,11 +236,8 @@ s = s[:a] + r"""V.main = () => {
 """ + s[b:]
 
 # 같은 화면에서 r·hz만 바뀌면(검색·상위 5곳·유형 막대) 다시 그린다(확대 상태는 처음으로)
-rep('<footer id="foot"></footer>', '<footer id="foot"></footer>\n<p class="bgcredit">배경 사진: AI로 생성한 이미지</p>')
 # ── 시안 3: 특보 아이콘·0일 빗금·휴대폰 헤더·평균 비교·상자형 하위 화면·배경 레이어 ──
 rep("</style>", """  body:not(.home) { background: linear-gradient(180deg, #DCEBF8 0, #EAF3FB 380px, #F4F8FD 100%); }
-  body.home::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(244,248,252,.55), rgba(244,248,252,.72)), #E9EFF5 url(img/winter-bg.webp) center top / cover no-repeat; }
-  body:not(.home) .bgcredit { display: none; }
   .flow { margin-bottom: 16px; }
   .flow > :last-child { margin-bottom: 0; }
   .flow table.ev { border: 0; border-radius: 0; }
@@ -257,7 +255,6 @@ rep("</style>", """  body:not(.home) { background: linear-gradient(180deg, #DCEB
     .lead { font-size: 14px; margin-bottom: 6px; } .lead .note { display: none; }
     main { padding-top: 10px; }
   }
-  @media (max-width: 1023px) { .bgcredit { position: static; display: inline-block; margin: 0 14px 16px; } }
 </style>""")
 rep("""    ${searchHTML()}`;
   wireSearch();""", """    <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>${searchHTML()}`;
@@ -281,9 +278,8 @@ rep("function render() {", """function boxify() {   // 하위 화면: 상자 밖
   }
 }
 function render() {""")
-rep("""  view(parts.slice(1));
-""", """  view(parts.slice(1));
-  const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home); if (!home) boxify();
+rep("""document.body.classList.toggle('home', home);
+""", """document.body.classList.toggle('home', home); if (!home) boxify();
 """)
 # 색을 한 계열로: 남은 초록(막대·동그라미·버튼)을 파랑·남색으로
 for g, bl in [('#5F9479', '#4C6EB8'), ('#93BFA2', '#9FB4DE'), ("['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47']", "['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47']"), ('--planetary: #3F6B55;', '--planetary: #17395E;'), ('--sky: #EAF3E7;', '--sky: #E8EEF7;'), ('--universe: #689E7E;', '--universe: #7D9AD3;')]:
