@@ -4,6 +4,22 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>우리동네 기후위험 지도</title>
+<meta name="description" content="기후위기는 우리 동네의 일입니다. 전국 229개 시군구마다 기후 재해 피해가 일어난 날을 뉴스로 기록한 지도입니다." />
+<meta name="theme-color" content="#3F6B55" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="우리동네 기후위험 지도" />
+<meta property="og:title" content="우리동네 기후위험 지도" />
+<meta property="og:description" content="기후위기는 우리 동네의 일입니다. 전국 229개 시군구마다 기후 재해 피해가 일어난 날을 뉴스로 기록한 지도입니다." />
+<meta property="og:url" content="https://localclimatemap.vercel.app/main.html" />
+<meta property="og:image" content="https://localclimatemap.vercel.app/img/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="시군구별 기후 재해 피해 발생일을 색으로 칠한 대한민국 지도" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="fonts/pretendard.css" rel="stylesheet" /><!-- Pretendard(OFL-1.1) 400·700·800, 글자 조각별로 필요한 것만 받는다 -->
@@ -14,7 +30,7 @@
     --milky-way: #FBFCFA;  /* 화면 바탕 */
     --white: #FFFFFF;      /* 카드·표 바탕 */
     --galaxy: #262B28;     /* 제목·본문 글자, 지도 4단계 */
-    --planetary: #4C7A63;  /* 링크·버튼·경보 막대, 지도 3단계 */
+    --planetary: #3F6B55;  /* 링크·버튼·경보 막대, 지도 3단계 */
     --universe: #689E7E;   /* 그래픽 전용(글자 금지), 지도 2단계 */
     --venus: #DCEBD3;      /* 지도 1단계 */
     --sky: #EAF3E7;        /* hover·선택 표시, 표 줄 강조 */
@@ -35,7 +51,7 @@
 
   /* ── 상단 ── */
   .demo-note { background: #E7F0E4; color: #262B28; font-size: 13px; text-align: center; padding: 7px 12px; }
-  .demo-note a { color: #4C7A63; margin-left: 4px; white-space: nowrap; }
+  .demo-note a { color: #3F6B55; margin-left: 4px; white-space: nowrap; }
   header.top { background: var(--white); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
   .top-in { max-width: 1280px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
   .brand { font-size: 19px; font-weight: 800; color: var(--galaxy); text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 8px; }
@@ -46,11 +62,11 @@
     background-position: calc(100% - 15px) 52%, calc(100% - 10px) 52%; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
   .mapflex { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px; align-items: start; }
   .hzbtns { display: flex; flex-direction: column; gap: 4px; }
-  .hzbtns button { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; min-height: 34px; padding: 5px 8px; border: 1.5px solid var(--venus); border-radius: 8px; background: var(--white); color: var(--galaxy); font-size: 14px; cursor: pointer; text-align: left; }
+  .hzbtns button { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; min-height: 34px; padding: 5px 8px; border: 1.5px solid #9DBBA4; border-radius: 8px; background: var(--white); color: var(--galaxy); font-size: 14px; cursor: pointer; text-align: left; }
   .hzbtns button small { font-size: 11px; color: var(--muted); }
   .hzbtns button:hover { border-color: var(--planetary); }
   .hzbtns button[aria-pressed="true"] { background: var(--planetary); border-color: var(--planetary); color: var(--white); font-weight: 700; }
-  .hzbtns button[aria-pressed="true"] small { color: var(--venus); }
+  .hzbtns button[aria-pressed="true"] small { color: #FFFFFF; }
   .hzbtns button:disabled { color: var(--muted); background: var(--meteor); border-color: var(--meteor); cursor: default; }
   @media (max-width: 600px) {
     .mapflex { grid-template-columns: 1fr; }
@@ -94,7 +110,7 @@
   .books .track { display: flex; width: 100%; transition: transform .5s ease; }
   .books .bk { flex: 0 0 100%; display: flex; gap: 16px; align-items: center; padding: 4px 12px 10px; box-sizing: border-box; }   /* 좌우 여백: 옆 책 표지 그림자가 비치지 않게 */
   .books .bk img { width: 112px; height: auto; flex: none; border-radius: 4px; box-shadow: 0 2px 8px rgba(38, 43, 40, .18); }
-  .books .bt { font-family: 'Nanum Myeongjo', serif; font-size: 18px; font-weight: 800; color: #4C7A63; line-height: 1.4; letter-spacing: -.01em; }   /* 상자 제목(고딕·남색)과 구별: 명조·다른 파랑 */
+  .books .bt { font-family: 'Nanum Myeongjo', serif; font-size: 18px; font-weight: 800; color: #3F6B55; line-height: 1.4; letter-spacing: -.01em; }   /* 상자 제목(고딕·남색)과 구별: 명조·다른 파랑 */
   .books .au { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
   .books .ds { font-size: 13.5px; line-height: 1.6; color: var(--galaxy); opacity: .86; margin: 8px 0 12px; }
   .books .shop { display: flex; gap: 8px; flex-wrap: wrap; }
