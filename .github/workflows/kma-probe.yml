@@ -18,7 +18,10 @@ jobs:
           get() { code=$(curl -sS -m 60 -o "out/$1.txt" -w '%{http_code}' "$2&authKey=$KEY"); echo "$1: HTTP $code, $(wc -l < out/$1.txt) lines"; }
           get wrn_reg "$B/wrn_reg.php?tmfc=0&help=1"
           get wrn_met_data "$B/wrn_met_data.php?wrn=A&reg=0&tmfc1=$from&tmfc2=$now&disp=0&help=1"
-          get wrn_now_data "$B/wrn_now_data.php?fe=f&tm=&disp=0&help=1"
-          for f in out/*.txt; do echo "===== $f (head)"; head -n 40 "$f"; echo "===== $f (tail)"; tail -n 15 "$f"; done
+          from30=$(TZ=Asia/Seoul date -d '-60 day' +%Y%m%d%H%M)
+          get met60 "$B/wrn_met_data.php?wrn=A&reg=0&tmfc1=$from30&tmfc2=$now&disp=0&help=0"
+          echo "===== REG"; iconv -f euc-kr -t utf-8 out/wrn_reg.txt | grep -v '^#' | awk '{print $1, $5, $6, $NF}'
+          echo "===== LVL counts 60d (WRN LVL CMD)"; grep -v '^#' out/met60.txt | awk -F', *' '{print $6, $7, $8}' | sort | uniq -c | sort -rn
+          echo "===== LVL3+ 60d"; grep -v '^#' out/met60.txt | awk -F', *' '$7>=3' | head -60
       - uses: actions/upload-artifact@v4
         with: {name: kma-probe, path: out, retention-days: 3}
