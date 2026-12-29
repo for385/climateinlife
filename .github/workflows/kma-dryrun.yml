@@ -18,3 +18,13 @@ jobs:
       - env:
           KMA_API_KEY: ${{ secrets.KMA_API_KEY }}
         run: |
+          python -m collector.warnings
+          python - <<'PY'
+          import json
+          s = json.load(open('collector/state/warnings_state.json'))
+          lv = {}
+          for k, v in s['state'].items():
+              lv.setdefault(max(v), []).append(k)
+          for l in sorted(lv): print('LVL', l, len(lv[l]), lv[l][:20])
+          PY
+          head -c 3000 docs/climate-map/data/warnings.js
