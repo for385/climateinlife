@@ -13,7 +13,8 @@ CSS = r"""
   .demo-note { background: #E4EBF3; color: #0E2A47; } .demo-note a { color: #17395E; }
   :root { --navy: #0E2A47; --navy2: #17395E; --bg: #F2F4F7; }
   body { background: #EEF5FC; }
-  .bgcredit { position: fixed; left: 10px; bottom: 8px; z-index: 5; font-size: 11px; color: rgba(14,42,71,.75); background: rgba(255,255,255,.75); border-radius: 6px; padding: 2px 7px; pointer-events: none; margin: 0; }
+  .bgcredit { position: fixed; left: 10px; bottom: 8px; z-index: 5; margin: 0; }
+  @media (max-width: 1023px) { .bgcredit { position: static; display: inline-block; margin: 0 14px 16px; } }
   header.top { background: var(--navy); border-bottom: 0; }
   .top-in { max-width: 1440px; gap: 10px 20px; }
   .brand { color: #fff; margin-right: 0; }
@@ -104,19 +105,9 @@ CSS = r"""
 rep("</style>", CSS + "</style>")
 
 # 색: FEMA형 5단계(낮음 파랑 → 높음 빨강), 0일은 연회색. 5분위로 나눈다
-rep("const SHADE = ['#F0F1EE', '#DCEBD3', '#A6CDA2', '#689E7E', '#2F5D47'];",
-    "const SHADE = ['#DDE2E8', '#E5F1E9', '#B9DCC3', '#73B58A', '#E8B65C', '#C75B4B'];   // 시안: 0일 회색 + 매우 낮음·낮음·보통(초록 3단) → 높음(황토) → 매우 높음(적갈)")
-rep("""  const b = [q(.25), q(.5), q(.75)]; for (let i = 1; i < 3; i++) if (b[i] <= b[i - 1]) b[i] = b[i - 1] + 1; return b;""",
-    """  const b = [q(.2), q(.4), q(.6), q(.8)]; for (let i = 1; i < 4; i++) if (b[i] <= b[i - 1]) b[i] = b[i - 1] + 1; return b;""")
-rep("if (!nz.length) return [1, 2, 3];", "if (!nz.length) return [1, 2, 3, 4];")
-rep("function level(v, b) { if (v <= 0) return 0; if (v <= b[0]) return 1; if (v <= b[1]) return 2; if (v <= b[2]) return 3; return 4; }",
-    "function level(v, b) { if (v <= 0) return 0; for (let i = 0; i < b.length; i++) if (v <= b[i]) return i + 1; return b.length + 1; }")
-rep("function legendRanges(b) { return ['0', b[0] > 1 ? `1–${b[0]}` : '1', b[1] > b[0] + 1 ? `${b[0] + 1}–${b[1]}` : `${b[1]}`, b[2] > b[1] + 1 ? `${b[1] + 1}–${b[2]}` : `${b[2]}`, `${b[2] + 1} 이상`]; }",
-    "function legendRanges(b) { const r = ['0', b[0] > 1 ? `1–${b[0]}` : '1']; for (let i = 1; i < b.length; i++) r.push(b[i] > b[i - 1] + 1 ? `${b[i - 1] + 1}–${b[i]}` : `${b[i]}`); r.push(`${b[b.length - 1] + 1} 이상`); return r.reverse(); }")
-rep("""  return `<div class="legend" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i ? '' : 'zero'}" style="background:${SHADE[i]}"></span>${t}일</span>`).join('') + `</div>`;""",
+rep("""  return `<div class="legend" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i ? '' : 'zero'}" style="background:${i ? SHADE[i] : HATCH}"></span>${['없음', '매우 낮음', '낮음', '보통', '높음', '매우 높음'][i]} <span class="note" style="margin:0">${/이상$/.test(t) ? t.replace(' 이상', '일 이상') : t + '일'}</span></span>`).join('') + `</div>`;""",
     """  const n = SHADE.length - 1;   // 높은 단계가 위
-  return `<div class="legend ov" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i === n ? 'zero' : ''}" style="background:${SHADE[n - i]}"></span>${['매우 높음', '높음', '보통', '낮음', '매우 낮음', '없음'][i]} <span class="note" style="margin:0">${/이상$/.test(t) ? t.replace(' 이상', '일 이상') : t + '일'}</span></span>`).join('') + `</div>`;""")
-rep('<circle class="bg" r="11.5" fill="${WARN_C(lvl)}" stroke="#fff" stroke-width="2"/>', '<circle class="bg" r="11.5" fill="${WARN_C(lvl)}" stroke="#fff" stroke-width="2.6"/>')
+  return `<div class="legend ov" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).reverse().map((t, i) => `<span><span class="sw ${i === n ? 'zero' : ''}" style="background:${n - i ? SHADE[n - i] : HATCH}"></span>${['매우 높음', '높음', '보통', '낮음', '매우 낮음', '없음'][i]} <span class="note" style="margin:0">${/이상$/.test(t) ? t.replace(' 이상', '일 이상') : t + '일'}</span></span>`).join('') + `</div>`;""")
 
 # 상단: 남색 바 + 탭 + 검색
 rep("""function renderTop(route) {
@@ -245,16 +236,11 @@ s = s[:a] + r"""V.main = () => {
 """ + s[b:]
 
 # 같은 화면에서 r·hz만 바뀌면(검색·상위 5곳·유형 막대) 다시 그린다(확대 상태는 처음으로)
-rep('<footer id="foot"></footer>', '<footer id="foot"></footer>\n<p class="bgcredit">배경 사진: AI로 생성한 이미지</p>')
 # ── 시안 3: 특보 아이콘·0일 빗금·휴대폰 헤더·평균 비교·상자형 하위 화면·배경 레이어 ──
 rep("</style>", """  body:not(.home) { background: linear-gradient(180deg, #DCEBF8 0, #EAF3FB 380px, #F4F8FD 100%); }
-  body.home::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(244,248,252,.55), rgba(244,248,252,.72)), #E9EFF5 url(img/winter-bg.webp) center top / cover no-repeat; }
-  body:not(.home) .bgcredit { display: none; }
   .flow { margin-bottom: 16px; }
   .flow > :last-child { margin-bottom: 0; }
   .flow table.ev { border: 0; border-radius: 0; }
-  .warnline .dot { background: #0E2A47; box-shadow: 0 0 0 1.5px #fff, 0 0 0 3.5px #B3261E; }
-  .warnline .dot.w { background: #0E2A47; box-shadow: 0 0 0 1.5px #fff, 0 0 0 3.5px #D96B0B; margin-left: 10px; }
   .warnline .key { margin-left: 3px; }
   .panel .cmp { font-size: 13.5px; color: var(--galaxy); background: #EEF3FA; border-radius: 10px; padding: 8px 12px; margin: -6px 0 12px; }
   .panel .cmp b { color: var(--navy); }
@@ -269,12 +255,7 @@ rep("</style>", """  body:not(.home) { background: linear-gradient(180deg, #DCEB
     .lead { font-size: 14px; margin-bottom: 6px; } .lead .note { display: none; }
     main { padding-top: 10px; }
   }
-  @media (max-width: 1023px) { .bgcredit { position: static; display: inline-block; margin: 0 14px 16px; } }
 </style>""")
-rep('aria-label="전국 기초지자체 지도. 시군구 이름으로 찾기를 함께 쓸 수 있습니다.">`;', 'aria-label="전국 기초지자체 지도. 시군구 이름으로 찾기를 함께 쓸 수 있습니다."><defs><pattern id="h0" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#E4E8ED"/><line x1="1" y1="0" x2="1" y2="6" stroke="#AEB7C2" stroke-width="1.6"/></pattern></defs>`;')
-rep("const SHADE = ['#DDE2E8',", "const HATCH = 'repeating-linear-gradient(45deg, #E4E8ED 0 3px, #AEB7C2 3px 4.6px)';   // 0일 빗금(범례)\nconst SHADE = ['url(#h0)',")
-rep('style="background:${SHADE[n - i]}"', 'style="background:${n - i ? SHADE[n - i] : HATCH}"')
-rep('<circle class="bg" r="11.5" fill="${WARN_C(lvl)}" stroke="#fff" stroke-width="2.6"/>', '<circle r="13.8" fill="#fff"/><circle class="bg" r="11.4" fill="#0E2A47" stroke="${WARN_C(lvl)}" stroke-width="3.2"/>')
 rep("""    ${searchHTML()}`;
   wireSearch();""", """    <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>${searchHTML()}`;
   wireSearch();
@@ -297,9 +278,8 @@ rep("function render() {", """function boxify() {   // 하위 화면: 상자 밖
   }
 }
 function render() {""")
-rep("""  view(parts.slice(1));
-""", """  view(parts.slice(1));
-  const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home); if (!home) boxify();
+rep("""document.body.classList.toggle('home', home);
+""", """document.body.classList.toggle('home', home); if (!home) boxify();
 """)
 # 색을 한 계열로: 남은 초록(막대·동그라미·버튼)을 파랑·남색으로
 for g, bl in [('#5F9479', '#4C6EB8'), ('#93BFA2', '#9FB4DE'), ("['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47']", "['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47']"), ('--planetary: #3F6B55;', '--planetary: #17395E;'), ('--sky: #EAF3E7;', '--sky: #E8EEF7;'), ('--universe: #689E7E;', '--universe: #7D9AD3;')]:
