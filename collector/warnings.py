@@ -37,20 +37,30 @@ def parse_rows(text: str) -> list[dict]:
     return rows
 
 
-def replay(state: dict[str, list[int]], rows: list[dict], now: datetime) -> dict[str, list[int]]:
+def replay(state: dict[str, list[int]], rows: list[dict], now: datetime,
+           marks: dict[str, str] | None = None) -> dict[str, list[int]]:
     """state('구역|종류' → 켜진 LVL 목록)에 rows를 발표시각 순서로 이어서 적용한 새 상태.
 
     같은 발표시각·구역·종류의 줄은 한 묶음으로 본다. 주의보↔경보 변경은 같은 시각에
     'LVL 2, CMD 6'과 'LVL 3, CMD 6' 두 줄로 오므로, 변경(6)이 둘 이상인 묶음은
-    **이전 상태에 있던 LVL은 끄고 없던 LVL은 켠다**(줄 순서와 무관). 발효시각이 아직 오지 않은 줄은 건너뛴다.
+    **이전 상태에 있던 LVL은 끄고 없던 LVL은 켠다**(줄 순서와 무관). 발효시각이 아직 오지 않은 묶음은 건너뛴다.
+
+    marks('구역|종류' → 마지막으로 적용한 발표시각 YYYYmmddHHMM)를 주면 그보다 이르거나 같은 묶음은
+    건너뛰고 적용한 묶음을 기록한다(제자리에서 고침). 실행마다 받는 창이 겹쳐 같은 줄을 다시 받아도
+    두 번 적용되지 않고, 미리 발표돼 다음 실행에 발효되는 줄은 그때 적용되며, 더 새 발표가 이미
+    적용된 구역에는 옛 예고가 뒤늦게 덮어쓰지 않는다.
     """
+    marks = {} if marks is None else marks
     st = {k: set(v) for k, v in state.items()}
     groups: dict[tuple, list[dict]] = defaultdict(list)
     for r in rows:
-        if r['ef'] <= now:
-            groups[(r['fc'], r['reg'], r['wrn'])].append(r)
+        groups[(r['fc'], r['reg'], r['wrn'])].append(r)
     for (fc, reg, wrn), g in sorted(groups.items(), key=lambda kv: kv[0][0]):
         key = f'{reg}|{wrn}'
+        stamp = f'{fc:%Y%m%d%H%M}'
+        if max(r['ef'] for r in g) > now or stamp <= marks.get(key, ''):
+            continue
+        marks[key] = stamp
         cur = st.setdefault(key, set())
         before = set(cur)
         swap = sum(r['cmd'] == 6 for r in g) >= 2
@@ -165,6 +175,7 @@ STATE = ROOT / 'collector' / 'state' / 'warnings_state.json'
 DATA_JS = ROOT / 'docs' / 'climate-map' / 'data' / 'warnings.js'
 API = 'https://apihub.kma.go.kr/api/typ01/url/wrn_met_data.php'
 FIRST_DAYS = 30
+OVERLAP = timedelta(days=1)   # 지난 실행과 겹쳐 받는 폭: 미리 발표된 특보(발효가 늦은 줄)를 발효 뒤 실행에서 적용
 
 
 def _fetch(url: str) -> bytes:
@@ -182,7 +193,7 @@ def main(argv=None, fetch=None) -> int:
     fetch = fetch or _fetch
     now = datetime.now(KST).replace(second=0, microsecond=0)
     saved = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else None
-    since = datetime.fromisoformat(saved['last']) - timedelta(hours=1) if saved else now - timedelta(days=FIRST_DAYS)
+    since = datetime.fromisoformat(saved['last']) - OVERLAP if saved else now - timedelta(days=FIRST_DAYS)
     url = (f'{API}?wrn=A&reg=0&tmfc1={since:%Y%m%d%H%M}&tmfc2={now:%Y%m%d%H%M}&disp=0&help=0&authKey={key}')
     try:
         text = fetch(url).decode('euc-kr', errors='replace')
@@ -196,7 +207,10 @@ def main(argv=None, fetch=None) -> int:
         log.error('기상청 API 응답 형식이 다릅니다(앞부분: %r)', text[:80])
         return 1
     rows = parse_rows(text)
-    state = replay(saved['state'] if saved else {}, rows, now)
+    marks = dict(saved.get('marks', {})) if saved else {}
+    state = replay(saved['state'] if saved else {}, rows, now, marks)
+    keep = f'{since - OVERLAP:%Y%m%d%H%M}'        # 다시 받을 일이 없는 오래된 표시는 버린다
+    marks = {k: v for k, v in sorted(marks.items()) if v >= keep}
     from .gazetteer import Gazetteer
     from .kma_zones import load_table
     from .sgg_geo import load_geo
@@ -204,7 +218,7 @@ def main(argv=None, fetch=None) -> int:
     site = site_data(act, load_table(), load_geo(), Gazetteer(), now)
     log.info('특보 %d줄 · 켜진 특보 %d · 표시할 경보 %d · 묶음 %d', len(rows), len(state), len(act), len(site['groups']))
     STATE.parent.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps({'last': now.isoformat(), 'state': state}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    STATE.write_text(json.dumps({'last': now.isoformat(), 'state': state, 'marks': marks}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     DATA_JS.parent.mkdir(parents=True, exist_ok=True)
     DATA_JS.write_text('// 자동 생성(collector/warnings.py, 3시간마다). 직접 고치지 마세요.\n'
                        + 'window.CLIMATE_WARNINGS = ' + json.dumps(site, ensure_ascii=False, separators=(',', ':')) + ';\n',

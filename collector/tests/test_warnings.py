@@ -156,9 +156,9 @@ def test_writes_js_and_state(files):
     st = json.loads((files / 'state.json').read_text())
     assert st['state'] and st['last']
     urls = []
-    W.main([], fetch=lambda u: urls.append(u) or API_OK)        # 두 번째: 지난 실행 −1시간부터
+    W.main([], fetch=lambda u: urls.append(u) or API_OK)        # 두 번째: 지난 실행 −1일부터
     t1 = datetime.strptime(parse_qs(urlparse(urls[0]).query)['tmfc1'][0], '%Y%m%d%H%M').replace(tzinfo=KST)
-    assert datetime.now(KST) - t1 < timedelta(hours=1, minutes=5)
+    assert timedelta(hours=23) < datetime.now(KST) - t1 < timedelta(days=1, minutes=5)
 
 
 def test_api_error_keeps_files(files):
@@ -181,3 +181,30 @@ def test_key_not_in_logs(files, caplog):
 def test_no_key(files, monkeypatch):
     monkeypatch.delenv('KMA_API_KEY')
     assert W.main([], fetch=lambda u: API_OK) == 2
+
+
+# ── 겹치는 창 재처리 ──
+def test_replay_twice_keeps_escalation():
+    rows = [r('S', 2, 1, '202612280600'), r('S', 2, 6, '202612281000'), r('S', 3, 6, '202612281000')]
+    marks = {}
+    s = replay({}, rows, NOW, marks)
+    s = replay(s, rows, NOW, marks)             # 다음 실행이 같은 줄을 다시 받음
+    assert active_warnings(s) == [('L1', 'S', 3)]
+
+
+def test_advance_notice_applied_later():
+    rows = [r('C', 3, 1, '202612291000', ef='202612291500')]
+    marks = {}
+    s = replay({}, rows, NOW, marks)            # 12:00: 아직 발효 전
+    assert active_warnings(s) == []
+    s = replay(s, rows, NOW + timedelta(hours=4), marks)   # 16:00: 같은 줄을 다시 받아 적용
+    assert active_warnings(s) == [('L1', 'C', 3)]
+
+
+def test_older_pending_not_applied_after_newer():
+    issue = r('C', 3, 1, '202612291000', ef='202612291500')
+    clear = r('C', 3, 3, '202612291100')        # 발효 전에 취소
+    marks = {}
+    s = replay({}, [issue, clear], NOW, marks)
+    s = replay(s, [issue, clear], NOW + timedelta(hours=4), marks)
+    assert active_warnings(s) == []
