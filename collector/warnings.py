@@ -6,8 +6,12 @@ GitHub Actions에서 3시간마다 돈다. 특보 발표·해제 이력을 받�
 """
 from __future__ import annotations
 
+import logging
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
+from functools import lru_cache
+
+log = logging.getLogger(__name__)
 
 KST = timezone(timedelta(hours=9))
 ON = {1, 2, 5, 6}        # 발표, 대치, 연장, 변경
@@ -71,3 +75,78 @@ def active_warnings(state: dict[str, list[int]]) -> list[tuple[str, str, int]]:
         if reg.startswith('L') and wrn not in SKIP_WRN and lvls and max(lvls) >= 3:
             out.append((reg, wrn, max(lvls)))
     return sorted(out)
+
+
+# ── 화면 데이터 ──
+HZ = {'W': '강풍', 'R': '호우', 'C': '한파', 'S': '대설', 'H': '폭염', 'T': '태풍',
+      'D': '기타', 'Y': '기타', 'O': '해일', 'N': '해일'}
+
+
+@lru_cache(maxsize=1)
+def _kmap():
+    from .sgg_geo import kmap
+    return kmap()
+
+
+def _fine_zones(table: dict[str, list[str]]) -> dict[str, set[str]]:
+    """시군구 → 그 시군구만 가리키는 가장 잘게 나뉜 구역들(평지·산지, 북부·남부 등)."""
+    single: dict[str, set[str]] = defaultdict(set)
+    for z, cs in table.items():
+        if len(cs) == 1:
+            single[cs[0]].add(z)
+    fine = {}
+    for c, zs in single.items():
+        fine[c] = {z for z in zs if not any(o != z and o[:-2] == z[:-2] and z.endswith('00') for o in zs)}
+    return fine
+
+
+def site_data(active: list[tuple[str, str, int]], table: dict[str, list[str]], geo: dict[str, dict],
+              gaz, asof: datetime) -> dict:
+    """지금 경보 → {'asof', 'groups': [{hz, codes, x, y, names}], 'byCode': {code: [{hz, partial}]}}."""
+    from .sgg_geo import point_in
+    fine = _fine_zones(table)
+    whole: dict[tuple, bool] = {}               # (시군구, 유형) → 시군구 전체 경보인가
+    hit_fine: dict[tuple, set] = defaultdict(set)
+    for reg, wrn, _ in active:
+        hz = HZ.get(wrn)
+        if hz is None:
+            continue
+        codes = table.get(reg)
+        if not codes:
+            log.warning('특보구역 표에 없는 구역: %s (%s)', reg, wrn)
+            continue
+        for c in codes:
+            key = (c, hz)
+            if reg in fine.get(c, set()) and len(fine[c]) > 1:
+                hit_fine[key].add(reg)
+                whole.setdefault(key, False)
+            else:
+                whole[key] = True
+    by_code: dict[str, list[dict]] = defaultdict(list)
+    for (c, hz), w in sorted(whole.items()):
+        partial = not w and hit_fine[(c, hz)] != fine[c]
+        by_code[c].append({'hz': hz, 'partial': partial})
+    groups = []
+    for hz in sorted({hz for _, hz in whole}):
+        left = {c for c, h in whole if h == hz}
+        while left:
+            comp, stack = set(), [min(left)]
+            while stack:
+                c = stack.pop()
+                if c in comp:
+                    continue
+                comp.add(c)
+                stack += [n for n in geo[c]['nb'] if n in left and n not in comp]
+            left -= comp
+            A = sum(geo[c]['area'] for c in comp)
+            x = sum(geo[c]['area'] * geo[c]['cx'] for c in comp) / A
+            y = sum(geo[c]['area'] * geo[c]['cy'] for c in comp) / A
+            if not any(point_in(c, x, y, _kmap()) for c in comp):
+                c = min(comp, key=lambda c: (geo[c]['ix'] - x) ** 2 + (geo[c]['iy'] - y) ** 2)
+                x, y = geo[c]['ix'], geo[c]['iy']
+            codes = sorted(comp)
+            big = sorted(comp, key=lambda c: -geo[c]['area'])[:3]
+            groups.append({'hz': hz, 'codes': codes, 'x': round(x, 1), 'y': round(y, 1),
+                           'names': [gaz.regions[c].name for c in big]})
+    groups.sort(key=lambda g: (g['hz'], g['codes'][0]))
+    return {'asof': asof.astimezone(KST).strftime('%Y-%m-%d %H:%M'), 'groups': groups, 'byCode': dict(by_code)}
