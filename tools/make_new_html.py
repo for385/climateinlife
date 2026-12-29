@@ -103,7 +103,7 @@ rep("</style>", CSS + "</style>")
 
 # 색: FEMA형 5단계(낮음 파랑 → 높음 빨강), 0일은 연회색. 5분위로 나눈다
 rep("const SHADE = ['#F0F1EE', '#DCEBD3', '#A6CDA2', '#689E7E', '#2F5D47'];",
-    "const SHADE = ['#E6E9EE', '#4C6EB8', '#86B6DC', '#F2D45C', '#EE8A5B', '#C8384F'];   // 시안: 0일 회색 + 매우 낮음 파랑 → 매우 높음 빨강(FEMA형)")
+    "const SHADE = ['#DDE2E8', '#E5F1E9', '#B9DCC3', '#73B58A', '#E8B65C', '#C75B4B'];   // 시안: 0일 회색 + 매우 낮음·낮음·보통(초록 3단) → 높음(황토) → 매우 높음(적갈)")
 rep("""  const b = [q(.25), q(.5), q(.75)]; for (let i = 1; i < 3; i++) if (b[i] <= b[i - 1]) b[i] = b[i - 1] + 1; return b;""",
     """  const b = [q(.2), q(.4), q(.6), q(.8)]; for (let i = 1; i < 4; i++) if (b[i] <= b[i - 1]) b[i] = b[i - 1] + 1; return b;""")
 rep("if (!nz.length) return [1, 2, 3];", "if (!nz.length) return [1, 2, 3, 4];")
@@ -113,7 +113,7 @@ rep("function legendRanges(b) { return ['0', b[0] > 1 ? `1–${b[0]}` : '1', b[1
     "function legendRanges(b) { const r = ['0', b[0] > 1 ? `1–${b[0]}` : '1']; for (let i = 1; i < b.length; i++) r.push(b[i] > b[i - 1] + 1 ? `${b[i - 1] + 1}–${b[i]}` : `${b[i]}`); r.push(`${b[b.length - 1] + 1} 이상`); return r.reverse(); }")
 rep("""  return `<div class="legend" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i ? '' : 'zero'}" style="background:${SHADE[i]}"></span>${t}일</span>`).join('') + `</div>`;""",
     """  const n = SHADE.length - 1;   // 높은 단계가 위
-  return `<div class="legend ov" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i === n ? 'zero' : ''}" style="background:${SHADE[n - i]}"></span>${t}일</span>`).join('') + `</div>`;""")
+  return `<div class="legend ov" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i === n ? 'zero' : ''}" style="background:${SHADE[n - i]}"></span>${['매우 높음', '높음', '보통', '낮음', '매우 낮음', '없음'][i]} <span class="note" style="margin:0">${/이상$/.test(t) ? t.replace(' 이상', '일 이상') : t + '일'}</span></span>`).join('') + `</div>`;""")
 rep('<circle class="bg" r="11.5" fill="${WARN_C(lvl)}" stroke="#fff" stroke-width="2"/>', '<circle class="bg" r="11.5" fill="${WARN_C(lvl)}" stroke="#fff" stroke-width="2.6"/>')
 
 # 상단: 남색 바 + 탭 + 검색

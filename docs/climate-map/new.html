@@ -456,7 +456,7 @@ const BEFORE = BF_DONE ? '소급 수집' : (BF ? '소급 수집 중' : '수집 �
 if (LIVE) document.getElementById('note').innerHTML =   // 사이트 소개(고정 문구만 넣는다)
   (FINAL ? `${YEAR}년 확정 자료입니다. ` : '') + '기후위기는 우리 동네의 일입니다. 동네마다 기후 재해 피해가 일어난 날을 뉴스로 기록합니다. ' +
   '<a href="#/about">자동 판정이라 틀릴 수 있어요 · 집계 기준</a>';
-const SHADE = ['#E6E9EE', '#4C6EB8', '#86B6DC', '#F2D45C', '#EE8A5B', '#C8384F'];   // 시안: 0일 회색 + 매우 낮음 파랑 → 매우 높음 빨강(FEMA형)  // meteor + venus→universe→planetary→galaxy
+const SHADE = ['#DDE2E8', '#E5F1E9', '#B9DCC3', '#73B58A', '#E8B65C', '#C75B4B'];   // 시안: 0일 회색 + 매우 낮음·낮음·보통(초록 3단) → 높음(황토) → 매우 높음(적갈)  // meteor + venus→universe→planetary→galaxy
 const HAZ = ['태풍','호우','대설','풍랑','강풍','낙뢰','한파','우박','폭염','산불','가뭄','기타'];
 const HAZ_NOTE = { '기타': '건조·황사' };
 const SIDO_ORDER = ['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주'];
@@ -710,7 +710,7 @@ function mapHTML(id, values, breaks, warn = false) {
 }
 function legendHTML(breaks) {
   const n = SHADE.length - 1;   // 높은 단계가 위
-  return `<div class="legend ov" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i === n ? 'zero' : ''}" style="background:${SHADE[n - i]}"></span>${t}일</span>`).join('') + `</div>`;
+  return `<div class="legend ov" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i === n ? 'zero' : ''}" style="background:${SHADE[n - i]}"></span>${['매우 높음', '높음', '보통', '낮음', '매우 낮음', '없음'][i]} <span class="note" style="margin:0">${/이상$/.test(t) ? t.replace(' 이상', '일 이상') : t + '일'}</span></span>`).join('') + `</div>`;
 }
 function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 유형(메인 지도)
   const svg = wrap.querySelector('svg.map'); const vb0 = K.viewBox.split(' ').map(Number); let vb = vb0.slice();
