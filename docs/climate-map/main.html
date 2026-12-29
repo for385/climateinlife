@@ -158,6 +158,15 @@
   .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 13px; margin-top: 10px; }
   .legend .sw { display: inline-block; width: 22px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
   .legend .sw.zero { box-shadow: inset 0 0 0 1px var(--line); }
+  .warnline { font-size: 13px; margin-top: 6px; color: var(--muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .warnline .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #B3261E; box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px #B3261E; }
+  .warnline b { color: var(--galaxy); }
+  .warnline a { color: inherit; }
+  svg.map .wi { cursor: pointer; }
+  svg.map .wi:focus { outline: none; }
+  svg.map .wi:focus-visible circle.bg { stroke: var(--galaxy); stroke-width: 3; }
+  .warnban { background: #FBE9E7; color: #6E1410; border-radius: 10px; padding: 9px 12px; margin: -4px 0 14px; font-size: 15px; font-weight: 700; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .warnban small { font-weight: 400; font-size: 13px; }
   .note { font-size: 13px; color: var(--muted); margin-top: 6px; }
   .note.box { background: var(--meteor); border-radius: 10px; padding: 9px 12px; color: var(--galaxy); }
 
@@ -317,6 +326,7 @@
 <script src="korea-sigungu.js"></script>
 <script src="data/years.js"></script><!-- 수집기가 만드는 연도 목록 -->
 <script src="data/today.js"></script><!-- 매일 06시 지난 24시간 새 피해 요약(collector/today.py) -->
+<script src="data/warnings.js"></script><!-- 3시간마다 지금 내려진 기상 경보(collector/warnings.py) -->
 <script>
 // 주소의 year(없으면 가장 최근 해)에 맞는 연도 파일을 읽는다. 연도 목록이 없으면 data/news.js. 없으면 가짜 데이터로 동작.
 (function () {
@@ -455,6 +465,46 @@ const MONTHS = Array.from({ length: 12 }, (_, i) => `${i + 1}월`);
 const fmtDate = e => `${e.m}월 ${e.d}일`;
 // 오늘 우리동네 기후 재해 피해는?: 올해 화면에서만, 지도 데이터와 같은 시각에 만든 요약일 때만
 const TODAY = window.CLIMATE_TODAY && LIVE && !FINAL && window.CLIMATE_TODAY.updated === LIVE.updated ? window.CLIMATE_TODAY : null;
+// 지금 내려진 기상 경보: 올해 화면에서만. 7시간 넘게 갱신이 없으면 아이콘을 숨긴다
+const WARN = (() => {
+  const w = window.CLIMATE_WARNINGS; if (FINAL || !w || !w.asof) return null;
+  const t = new Date(w.asof.replace(' ', 'T') + ':00+09:00');
+  if (!(Date.now() - t < 7 * 3600e3)) return { stale: true, hm: w.asof.slice(11) };
+  return { ...w, hm: w.asof.slice(11), md: `${+w.asof.slice(5, 7)}/${+w.asof.slice(8, 10)}` };
+})();
+const WARN_W = 'stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"';
+const WARN_G = {
+  '강풍': `<g ${WARN_W}><path d="M-7 -3H3a2.6 2.6 0 1 0-2.6-2.6"/><path d="M-7 1H6a2.6 2.6 0 1 1-2.6 2.6"/><path d="M-7 5H-1"/></g>`,
+  '호우': `<g ${WARN_W}><path d="M-5.5 0.5a3.5 3.5 0 0 1 .6-6.9 4.6 4.6 0 0 1 8.8 1.2 3 3 0 0 1 .6 5.7Z"/><path d="M-3.5 3.5l-1.2 3M0.5 3.5l-1.2 3M4.5 3.5l-1.2 3"/></g>`,
+  '한파': `<g ${WARN_W}><path d="M0 -6.5V2"/><path d="M2.5 -4H4M2.5 -1.5H4"/></g><circle cx="0" cy="4.2" r="2.6" fill="#fff"/>`,
+  '대설': `<g ${WARN_W}><path d="M0 -7V7M-6 -3.5L6 3.5M-6 3.5L6 -3.5"/><path d="M-1.8 -5.2L0 -3.6L1.8 -5.2M-1.8 5.2L0 3.6L1.8 5.2"/></g>`,
+  '폭염': `<g ${WARN_W}><circle r="3"/><path d="M0 -7.2V-5.2M0 5.2V7.2M-7.2 0H-5.2M5.2 0H7.2M-5.1 -5.1L-3.7 -3.7M3.7 3.7L5.1 5.1M-5.1 5.1L-3.7 3.7M3.7 -3.7L5.1 -5.1"/></g>`,
+  '태풍': `<g ${WARN_W}><circle r="2"/><path d="M-1.5 -6.5C4 -7.5 7 -3 5.5 1M1.5 6.5C-4 7.5 -7 3 -5.5 -1"/></g>`,
+  '해일': `<g ${WARN_W}><path d="M-7.5 4C-5 4 -4.5 -1.5 -0.5 -4.5C2.5 -6.5 6 -5 6.5 -2.5C4 -3.5 2 -2 2.5 0.5"/><path d="M-7.5 6.5H7.5"/></g>`,
+  '기타': `<g ${WARN_W}><path d="M0 -6V1.5"/></g><circle cx="0" cy="5" r="1.4" fill="#fff"/>`,
+};
+const warnName = hz => hz === '기타' ? '기타 경보(건조·황사)' : hz + '경보';
+const warnWhere = g => g.names.join('·') + (g.codes.length > g.names.length ? ` 외 ${g.codes.length - g.names.length}곳` : '');
+function warnIcon(hz) { return `<circle class="bg" r="11.5" fill="#B3261E" stroke="#fff" stroke-width="2"/>${WARN_G[hz] || WARN_G['기타']}`; }
+function warnLayer() {
+  if (!WARN || WARN.stale) return '';
+  const placed = [];
+  return '<g class="warn">' + WARN.groups.map((g, i) => {
+    const near = placed.filter(p => Math.hypot(p[0] - g.x, p[1] - g.y) < 14).length; placed.push([g.x, g.y]);
+    return `<g class="wi" data-i="${i}" data-x="${g.x}" data-y="${g.y}" data-dx="${near * 26}" tabindex="0" role="button" aria-label="${warnName(g.hz)} · ${warnWhere(g)}" transform="translate(${g.x} ${g.y})">${warnIcon(g.hz)}</g>`;
+  }).join('') + '</g>';
+}
+function warnLegend() {
+  const src = '<a href="https://www.weather.go.kr/w/special-report/overall.do" target="_blank" rel="noopener">기상청 날씨누리</a>';
+  if (!WARN) return '';
+  if (WARN.stale) return `<div class="warnline">경보 정보 갱신 지연 · 최신 특보는 ${src}에서 확인하세요</div>`;
+  if (!WARN.groups.length) return `<div class="warnline">지금 내려진 경보 없음 (${WARN.hm} 기준 · ${src})</div>`;
+  return `<div class="warnline"><span class="dot"></span><b>지금 내려진 경보</b> · ${WARN.hm} 기준 · ${src} · 아이콘을 누르면 지역이 나옵니다</div>`;
+}
+function warnBanner(code) {
+  const ws = WARN && !WARN.stale && WARN.byCode[code]; if (!ws || !ws.length) return '';
+  return `<div class="warnban" role="status">⚠ 지금 ${ws.map(w => warnName(w.hz) + (w.partial ? ' (일부 지역)' : '')).join(' · ')}<small>${WARN.md} ${WARN.hm} 기준, 기상청</small></div>`;
+}
 function regLinks(codes) {   // 근거 시군구로 가는 단추(그 화면에 기사 원문 링크가 있다). 많으면 5곳까지
   const rs = (codes || []).map(c => REG_BY[c]).filter(Boolean); if (!rs.length) return '';
   const multi = new Set(rs.map(r => r.sidoShort)).size > 1;
@@ -537,17 +587,21 @@ document.getElementById('foot').innerHTML = `<p class="contact">문의 : <a href
   : `데이터 출처: 네이버 뉴스 검색(기사 제목과 링크만 표시) · 행정구역 경계: 국토교통부 V-World · 수집 시작 2026-01-01(${LAUNCH.m}월 ${LAUNCH.d}일 서비스 개시 전은 소급 수집) · 마지막 갱신 2026-12-07 05:00 · <a href="${link('/about')}">집계 기준 안내</a>`);
 
 // ════════════════ 지도 ════════════════
-function mapHTML(id, values, breaks) {
+function mapHTML(id, values, breaks, warn = false) {
   let s = `<svg class="map" id="${id}" viewBox="${K.viewBox}" role="img" aria-label="전국 기초지자체 지도. 시군구 이름으로 찾기를 함께 쓸 수 있습니다.">`;
   for (const r of REG) s += `<path class="rgn" d="${r.d}" fill="${SHADE[level(values[r.code], breaks)]}" data-code="${r.code}"></path>`;
-  return s + `<path class="mesh sido" d="${K.sidoMesh}"/><path class="mesh inset" d="${K.inset}"/><text x="${K.insetLabel[0]}" y="${K.insetLabel[1]}">울릉·독도</text></svg>`;
+  return s + `<path class="mesh sido" d="${K.sidoMesh}"/><path class="mesh inset" d="${K.inset}"/><text x="${K.insetLabel[0]}" y="${K.insetLabel[1]}">울릉·독도</text>${warn ? warnLayer() : ''}</svg>`;
 }
 function legendHTML(breaks) {
   return `<div class="legend" aria-label="범례"><b>피해 발생일</b>` + legendRanges(breaks).map((t, i) => `<span><span class="sw ${i ? '' : 'zero'}" style="background:${SHADE[i]}"></span>${t}일</span>`).join('') + `</div>`;
 }
 function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 유형(메인 지도)
   const svg = wrap.querySelector('svg.map'); const vb0 = K.viewBox.split(' ').map(Number); let vb = vb0.slice();
-  const setVB = () => svg.setAttribute('viewBox', vb.join(' '));
+  const wis = [...svg.querySelectorAll('.wi')];
+  const sizeIcons = () => { if (!wis.length || !svg.clientWidth) return; const k = Math.max(vb[2] / svg.clientWidth, vb[3] / svg.clientHeight) * 24 / 26;   // 화면에서 늘 지름 24px(가로세로 중 꽉 찬 쪽 기준)
+    for (const w of wis) w.setAttribute('transform', `translate(${w.dataset.x} ${w.dataset.y}) scale(${k.toFixed(4)}) translate(${w.dataset.dx} 0)`); };
+  const setVB = () => { svg.setAttribute('viewBox', vb.join(' ')); sizeIcons(); };
+  if (wis.length) { sizeIcons(); new ResizeObserver(sizeIcons).observe(svg); }
   let tip = null, drag = null, moved = false;
   const closePop = () => { wrap.querySelectorAll('.pop').forEach(p => p.remove()); svg.querySelectorAll('.sel').forEach(p => p.classList.remove('sel')); };
   svg.addEventListener('pointermove', ev => {
@@ -564,6 +618,7 @@ function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 �
   window.addEventListener('pointerup', () => { drag = null; });
   svg.addEventListener('click', ev => {
     if (moved) { moved = false; return; }
+    const wi = ev.target.closest('.wi'); if (wi) { closePop(); warnPop(wi, ev); return; }
     const p = ev.target.closest('path.rgn'); closePop(); if (!p) return;
     p.classList.add('sel'); p.parentNode.insertBefore(p, svg.querySelector('path.mesh'));
     const r = REG_BY[p.dataset.code]; const b = wrap.getBoundingClientRect();
@@ -577,6 +632,17 @@ function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 �
     pop.querySelector('.x').onclick = e => { e.stopPropagation(); closePop(); };
     wrap.appendChild(pop); pop.querySelector('a').focus({ preventScroll: true });
   });
+  function warnPop(wi, ev) {
+    const g = WARN.groups[+wi.dataset.i]; const b = wrap.getBoundingClientRect(); const ib = wi.getBoundingClientRect();
+    const cx = ev && ev.clientX ? ev.clientX : ib.left + ib.width / 2, cy = ev && ev.clientY ? ev.clientY : ib.top + ib.height / 2;
+    let x = cx - b.left + 14, y = cy - b.top - 20; if (x + 215 > b.width) x = cx - b.left - 224; if (x < 4) x = 4;
+    const pop = document.createElement('div'); pop.className = 'pop'; pop.style.left = x + 'px'; pop.style.top = Math.max(4, Math.min(y, b.height - 150)) + 'px';
+    pop.innerHTML = `<button class="x" aria-label="닫기">×</button><div class="ph" style="background:#FBE9E7;color:#6E1410">${warnName(g.hz)}<small>${WARN.hm} 기준 · 기상청</small></div>
+      <div class="pb">${warnWhere(g)}<div class="note" style="margin-top:4px">${g.codes.length > 1 ? `시군구 ${g.codes.length}곳 · ` : ''}경보가 내려진 곳에 한 개씩 표시합니다.</div></div>`;
+    pop.querySelector('.x').onclick = e => { e.stopPropagation(); closePop(); };
+    wrap.appendChild(pop); pop.querySelector('.x').focus({ preventScroll: true });
+  }
+  svg.addEventListener('keydown', ev => { const wi = ev.target.closest && ev.target.closest('.wi'); if (wi && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); closePop(); warnPop(wi); } });
   const zoom = f => { const cx = vb[0] + vb[2] / 2, cy = vb[1] + vb[3] / 2; vb[2] = Math.min(vb0[2], Math.max(vb0[2] / 8, vb[2] * f)); vb[3] = vb[2] * vb0[3] / vb0[2]; vb[0] = cx - vb[2] / 2; vb[1] = cy - vb[3] / 2; if (vb[2] === vb0[2]) vb = vb0.slice(); setVB(); closePop(); };
   wrap.querySelector('[data-z="in"]').onclick = () => zoom(0.6);
   wrap.querySelector('[data-z="out"]').onclick = () => zoom(1 / 0.6);
@@ -702,9 +768,9 @@ V.main = () => {
         ${searchHTML()}
         <div class="mapflex">
           <div class="hzbtns" role="group" aria-label="재해 유형으로 지도 바꾸기">${hzBtns}</div>
-          <div class="mapwrap" id="mw">${mapHTML('m1', vals, br)}${MAPBTNS}</div>
+          <div class="mapwrap" id="mw">${mapHTML('m1', vals, br, true)}${MAPBTNS}</div>
         </div>
-        ${legendHTML(br)}
+        ${legendHTML(br)}${warnLegend()}
         <p class="note">색 단계는 전체 유형 기준으로 전국 시군구 분포를 4등분해 정했고, 유형을 골라도 그대로 씁니다. 시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.</p>
       </section>
       <div class="stack side tabbed ${TODAY ? 'with-today' : ''}" id="side">
@@ -752,7 +818,7 @@ V.region = ([code]) => {
   app.innerHTML = `
     <div class="crumb"><a href="${link('/')}">← 지도로</a><button class="btn ghost" id="copy">링크 복사</button></div>
     <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}<span class="cap">${PERIOD}</span></h1>
-    <div class="kpis two-col">
+    ${warnBanner(code)}<div class="kpis two-col">
       <div class="kpi"><div class="k">피해 발생일</div><div class="n">${nDays(all)}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날(유형이 겹쳐도 하루)</div></div>
       <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">월별 피해 발생일 · ${r.sidoShort} 추이 보기 →</div>
         <div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 360, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일`, line: prevMon({ code }) })}</div>
