@@ -31,10 +31,10 @@
     --milky-way: #FBFCFA;  /* 화면 바탕 */
     --white: #FFFFFF;      /* 카드·표 바탕 */
     --galaxy: #262B28;     /* 제목·본문 글자, 지도 4단계 */
-    --planetary: #3F6B55;  /* 링크·버튼·경보 막대, 지도 3단계 */
-    --universe: #689E7E;   /* 그래픽 전용(글자 금지), 지도 2단계 */
+    --planetary: #17395E;  /* 링크·버튼·경보 막대, 지도 3단계 */
+    --universe: #7D9AD3;   /* 그래픽 전용(글자 금지), 지도 2단계 */
     --venus: #DCEBD3;      /* 지도 1단계 */
-    --sky: #EAF3E7;        /* hover·선택 표시, 표 줄 강조 */
+    --sky: #E8EEF7;        /* hover·선택 표시, 표 줄 강조 */
     --meteor: #F0F1EE;     /* 지도 0건, 옅은 칸 */
     --line: rgba(38, 43, 40, .14);   /* galaxy 14% — 구분선 */
     --muted: rgba(38, 43, 40, .72);  /* galaxy 72% — 보조 글자(milky-way 위 7:1 이상) */
@@ -189,7 +189,7 @@
   .hbar.wide { grid-template-columns: 76px 1fr; }
   .hbar:hover, .hbar:focus-visible, .hbar.on { background: var(--sky); }
   .hbar .track { display: flex; align-items: center; gap: 6px; min-width: 0; }
-  .hbar .fill { height: 14px; background: #5F9479; border-radius: 0 4px 4px 0; min-width: 2px; }
+  .hbar .fill { height: 14px; background: #4C6EB8; border-radius: 0 4px 4px 0; min-width: 2px; }
   .hbar .v { font-size: 13px; font-variant-numeric: tabular-nums; }
   .hbar .new { font-size: 11px; font-weight: 800; line-height: 1; color: #3D1704; background: #F4AA78; border-radius: 3px; padding: 2px 4px; align-self: flex-start; letter-spacing: .02em; }
   .tabs { display: none; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
@@ -250,7 +250,7 @@
   .chart text { font-family: var(--font); fill: var(--galaxy); }
   .chart .axis { stroke: var(--line); stroke-width: 1; }
   .chart .grid { stroke: var(--line); stroke-width: 1; }
-  .chart rect.bar { fill: #5F9479; }
+  .chart rect.bar { fill: #4C6EB8; }
   .chart rect.bar.partial { fill: #A6CDA2; }
   .chart rect.hit { fill: transparent; cursor: pointer; }
   .chart g.col:hover rect.hl { fill: var(--sky); }
@@ -263,7 +263,7 @@
   .chart-legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; margin: 2px 0 6px; align-items: center; }
   .chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
   .lgyy { font-size: 12.5px; color: var(--muted); margin: 2px 0 6px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-  .lgyy .b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #5F9479; }
+  .lgyy .b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #4C6EB8; }
   .lgyy .l { display: inline-block; width: 16px; height: 2px; background: #8C95A8; margin-left: 10px; position: relative; }
   .sm-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   .sm { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px 6px; cursor: pointer; text-align: left; font: inherit; color: inherit; }
@@ -332,7 +332,7 @@
   /* ════════ 새 디자인(시안): 지도 중심 · 남색 메뉴 · FEMA형 색 ════════ */
   .demo-note { background: #E4EBF3; color: #0E2A47; } .demo-note a { color: #17395E; }
   :root { --navy: #0E2A47; --navy2: #17395E; --bg: #F2F4F7; }
-  body { background: var(--bg); }
+  body { background: #E9EFF5 url(img/winter-bg.svg) center top / cover fixed no-repeat; }
   header.top { background: var(--navy); border-bottom: 0; }
   .top-in { max-width: 1440px; gap: 10px 20px; }
   .brand { color: #fff; margin-right: 0; }
@@ -349,7 +349,7 @@
   header :focus-visible { outline-color: #fff; }
   main { max-width: 1440px; }
   .stage { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px; align-items: start; }
-  .mapcard { padding: 14px; }
+  .mapcard { padding: 4px 0 0; background: transparent; border: 0; box-shadow: none; }
   .mapcard .mapflex { grid-template-columns: 92px minmax(0, 1fr); }
   .mapcard .mapwrap svg.map { max-height: calc(100vh - 215px); min-height: 480px; }
   .hzbtns .hzt { font-size: 12px; font-weight: 800; color: var(--muted); margin: 2px 0 2px 2px; }
@@ -383,8 +383,20 @@
   .panel ul.recent .hz { margin-right: 6px; }
   .panel .btn { background: var(--navy); font-size: 15px; padding: 11px 12px; border-radius: 10px; }
   .panel .hint { font-size: 13px; color: var(--muted); background: var(--bg); border-radius: 10px; padding: 9px 12px; margin-bottom: 12px; }
+  .panel { box-shadow: 0 10px 30px rgba(14,42,71,.16); border: 0; }
+  .card { border-color: transparent; box-shadow: 0 4px 18px rgba(14,42,71,.08); }
+  .mapcard.card { box-shadow: none; }
   .below { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; align-items: start; }
-  .listpage .card { max-width: 760px; }
+  .vsec { margin-bottom: 18px; }
+  .vbars { display: flex; align-items: stretch; gap: 6px; height: 230px; overflow-x: auto; padding: 8px 2px 2px; }
+  .vbar { flex: 1 0 34px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; text-decoration: none; color: var(--galaxy); border-radius: 8px; padding: 0 2px 4px; }
+  .vbar .bw { flex: 1 1 auto; min-height: 0; width: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+  .vbar .v { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted); margin-bottom: 3px; }
+  .vbar .b { width: 72%; max-width: 46px; background: #A9BCE2; border-radius: 6px 6px 0 0; min-height: 2px; }
+  .vbar .l { font-size: 13px; margin-top: 6px; white-space: nowrap; }
+  .vbar:hover .b { background: #4C6EB8; }
+  .vbar.on .b { background: var(--navy); } .vbar.on .v, .vbar.on .l { color: var(--navy); font-weight: 800; }
+  .vsec + .crumb { display: none; }
   @media (max-width: 1180px) { header .search { width: 220px; } nav.tabsnav a { padding: 7px 8px; } }
   @media (max-width: 1023px) {
     .stage { grid-template-columns: 1fr; }
@@ -681,7 +693,7 @@ function renderTop(route) {
 }
 function renderTopOld(route) {
   document.getElementById('top').innerHTML = `
-    <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z" fill="#5F9479"/><circle cx="12" cy="10" r="3.2" fill="#FBFCFA"/></svg>우리동네 기후위험 지도</a>
+    <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z" fill="#4C6EB8"/><circle cx="12" cy="10" r="3.2" fill="#FBFCFA"/></svg>우리동네 기후위험 지도</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="links" id="menuBtn">메뉴</button>
     <nav class="links" id="links">${YEARS.length > 1 ? YEARS.map(y => `<a href="#/?year=${y}" ${y === YEAR ? 'aria-current="true"' : ''}>${y}년</a>`).join('') : ''}<a href="${link('/trend')}" ${route === 'trend' ? 'aria-current="page"' : ''}>추이</a><a href="${link('/about')}" ${route === 'about' ? 'aria-current="page"' : ''}>집계 기준 안내</a></nav>`;
   const mb = document.getElementById('menuBtn'); mb.onclick = () => { const l = document.getElementById('links'); const o = l.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
@@ -756,7 +768,7 @@ function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 �
 }
 const MAPBTNS = `<div class="mapbtns"><button data-z="in" aria-label="확대">+</button><button data-z="out" aria-label="축소">−</button><button data-z="home" aria-label="전국 보기" style="font-size:13px">전국</button></div>`;
 
-function searchHTML() { return `<div class="search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#5F9479" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#5F9479" stroke-width="2.4" stroke-linecap="round"/></svg>
+function searchHTML() { return `<div class="search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#4C6EB8" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#4C6EB8" stroke-width="2.4" stroke-linecap="round"/></svg>
   <input id="q" type="search" placeholder="지역 찾기 (예: 남원, 해운대)" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugg" aria-label="시군구 이름으로 찾기"><div class="sugg" id="sugg" role="listbox" hidden></div></div>`; }
 function wireSearch() {
   const q = document.getElementById('q'), box = document.getElementById('sugg'); let idx = -1;
@@ -797,7 +809,7 @@ function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false
     const cx = padL + band * i + band / 2, v = vals[i], y = Y(v), bh = Y(0) - y;
     s += `<g class="col"><rect class="hl" x="${padL + band * i + 1}" y="${padT - 4}" width="${band - 2}" height="${ph + 4}" rx="6" fill="transparent"/>`;
     const future = partialIdx >= 0 && i > partialIdx;   // 올해 아직 오지 않은 달: 막대·숫자 없음
-    if (bh > 0 && !future) s += `<path d="${barPath(cx - bw / 2, y, bw, bh)}" fill="${i === partialIdx ? '#93BFA2' : '#5F9479'}"/>`;
+    if (bh > 0 && !future) s += `<path d="${barPath(cx - bw / 2, y, bw, bh)}" fill="${i === partialIdx ? '#9FB4DE' : '#4C6EB8'}"/>`;
     if (!small && showLabels && !future) lab += `<text x="${cx}" y="${y - 6}" font-size="12" font-weight="700" text-anchor="middle" pointer-events="none"${line ? ' stroke="#fff" stroke-width="3" paint-order="stroke"' : ''}>${v}</text>`;
     if (c) s += `<text x="${cx}" y="${h - (small ? 4 : 10)}" font-size="${small ? 10 : 12}" text-anchor="middle" ${small ? 'fill-opacity=".72"' : ''}>${c}</text>`;
     s += `<rect class="hit" fill="transparent" x="${padL + band * i}" y="0" width="${band}" height="${h}"><title>${tipFn ? tipFn(i) : `${c}: ${v}일`}${line ? ` · ${PY}년 ${line[i]}일` : ''}</title></rect></g>`;
@@ -892,7 +904,6 @@ V.main = () => {
       const top = REG.map(r => [r.name, v[r.code], r.code]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 5);
       pane.classList.remove('sheet');
       pane.innerHTML = `<div class="phd"><div><h2>전국 ${selHz ? esc(selHz) + ' ' : ''}요약</h2><small>${PERIOD}</small></div></div><div class="pbd">
-        <p class="hint">지도에서 시군구를 누르면 그 동네 요약이 여기 나옵니다.</p>
         <div class="k2"><div><div class="k">피해 발생일 합계</div><div class="n">${Object.values(v).reduce((a, b) => a + b, 0)}<small>일</small></div></div>
           <div><div class="k">피해가 난 시군구</div><div class="n">${Object.values(v).filter(x => x > 0).length}<small>곳 / 229</small></div></div></div>
         <h3>많은 시군구<small>상위 5곳</small></h3>${hbars(top, k => link('/', { hz: selHz, r: k }), { wide: true })}
@@ -908,7 +919,7 @@ V.main = () => {
       <div class="k2"><div><div class="k">피해 발생일</div><div class="n">${nDays(l)}<small>일</small></div></div>
         <div><div class="k">관련 기사</div><div class="n">${nArt}<small>건</small></div></div></div>
       ${!selHz && hzRows(all).length ? `<h3>재해 유형별<small>피해 발생일</small></h3>${hbars(hzRows(all), k => link('/region/' + selR, { hz: k }))}` : ''}
-      <h3>월별 피해 발생일</h3><div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 340, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일` }).replace(/#5F9479/g, '#4C6EB8').replace(/#93BFA2/g, '#9FB4DE')}</div>
+      <h3>월별 피해 발생일</h3><div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 340, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일` }).replace(/#4C6EB8/g, '#4C6EB8').replace(/#9FB4DE/g, '#9FB4DE')}</div>
       <h3>최근 사건</h3>${l.length ? `<ul class="recent">${recent(l).slice(0, 3).map(e => `<li><span class="date">${fmtDate(e)}</span><b class="hz">${esc(e.hz)}</b>${esc(e.summary)}</li>`).join('')}</ul>` : `<p class="note">${PERIOD}에 집계된 피해 보도가 없습니다.</p>`}
       <a class="btn full" href="${link('/region/' + selR, { hz: selHz })}">지역 상세정보 보기 →</a>
     </div>`;
@@ -933,16 +944,14 @@ V.main = () => {
   paint(); mark();
 };
 
-V.provinces = () => {
-  const list = evs(); const prov = SIDO_ORDER.map(s => [s, nDays(list.filter(e => REG_BY[e.code].sidoShort === s)), s]).sort((a, b) => b[1] - a[1]);
-  app.innerHTML = `<div class="listpage"><h1 class="title">광역지자체별<span class="cap">${PERIOD} · 시군구별 피해 발생일 합계</span></h1>
-    <section class="card"><p class="sub">누르면 그 광역의 시군구·재해 유형을 봅니다.</p>${hbars(prov, k => link('/province/' + k), { isNew: k => list.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</section></div>`;
-};
-V.hazards = () => {
-  const list = evs(); const hz = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).sort((a, b) => b[1] - a[1]);
-  app.innerHTML = `<div class="listpage"><h1 class="title">재해 유형별<span class="cap">${PERIOD} · 전국 합계 · 유형이 겹친 날은 유형마다 셉니다</span></h1>
-    <section class="card"><p class="sub">누르면 그 유형의 지도와 사건 목록을 봅니다.</p>${hbars(hz, k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</section></div>`;
-};
+function vbars(rows, sel, href) {
+  const max = Math.max(1, ...rows.map(r => r[1]));
+  return `<div class="vbars">` + rows.map(([label, v, key]) => `<a class="vbar ${key === sel ? 'on' : ''}" href="${href(key)}" ${key === sel ? 'aria-current="true"' : ''} title="${label} ${v}일"><span class="bw"><span class="v">${v}</span><span class="b" style="height:${(v / max * 82).toFixed(1)}%"></span></span><span class="l">${label}</span></a>`).join('') + `</div>`;
+}
+const provRows = () => SIDO_ORDER.map(s => [s, nDays(evs({ sido: s })), s]).sort((a, b) => b[1] - a[1]);
+const hazRows = () => HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
+V.provinces = () => V.province([provRows()[0][0]]);
+V.hazards = () => V.hazard([hazRows()[0][0]]);
 
 V.region = ([code]) => {
   const r = REG_BY[code];
@@ -984,7 +993,7 @@ V.region = ([code]) => {
 };
 
 // 광역 화면: 시군구 × 재해 유형. 동그라미 넓이 = 피해 발생일(광역 안 모든 칸이 한 기준), 많을수록 짙은 색
-const BUB_C = ['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47'];
+const BUB_C = ['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47'];
 const bubR = (n, mx) => Math.max(2.5, 15 * Math.sqrt(n / mx));
 const bubC = (n, mx) => BUB_C[Math.min(3, Math.floor(4 * n / mx - 1e-9))];
 function bubbleData(list, regs) {
@@ -1076,6 +1085,12 @@ V.hazard = ([hz]) => {
   document.getElementById('hSel').onchange = e => go('/hazard/' + e.target.value);
   document.getElementById('fS').onchange = e => go('/hazard/' + hz, { sido: e.target.value });
 };
+
+{ const P0 = V.province, H0 = V.hazard;
+  V.province = ([sido]) => { if (!SIDO_ORDER.includes(sido)) sido = provRows()[0][0]; P0([sido]);
+    app.insertAdjacentHTML('afterbegin', `<section class="card vsec"><h2>광역지자체별 피해 발생일</h2><p class="sub">${PERIOD} · 시군구 합계 · 막대를 누르면 아래에 그 광역 정보</p>${vbars(provRows(), sido, k => link('/province/' + k))}</section>`); };
+  V.hazard = ([hz]) => { if (!HAZ.includes(hz)) hz = hazRows()[0][0]; H0([hz]);
+    app.insertAdjacentHTML('afterbegin', `<section class="card vsec"><h2>재해 유형별 피해 발생일</h2><p class="sub">${PERIOD} · 시군구 합계 · 막대를 누르면 아래에 그 유형 정보</p>${vbars(hazRows(), hz, k => link('/hazard/' + k))}</section>`); }; }
 
 V.trend = () => {
   const hz = pick(S.q.get('hazard'), HAZ), pv = pick(S.q.get('province'), SIDO_ORDER);

@@ -12,7 +12,7 @@ CSS = r"""
   /* ════════ 새 디자인(시안): 지도 중심 · 남색 메뉴 · FEMA형 색 ════════ */
   .demo-note { background: #E4EBF3; color: #0E2A47; } .demo-note a { color: #17395E; }
   :root { --navy: #0E2A47; --navy2: #17395E; --bg: #F2F4F7; }
-  body { background: var(--bg); }
+  body { background: #E9EFF5 url(img/winter-bg.svg) center top / cover fixed no-repeat; }
   header.top { background: var(--navy); border-bottom: 0; }
   .top-in { max-width: 1440px; gap: 10px 20px; }
   .brand { color: #fff; margin-right: 0; }
@@ -29,7 +29,7 @@ CSS = r"""
   header :focus-visible { outline-color: #fff; }
   main { max-width: 1440px; }
   .stage { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px; align-items: start; }
-  .mapcard { padding: 14px; }
+  .mapcard { padding: 4px 0 0; background: transparent; border: 0; box-shadow: none; }
   .mapcard .mapflex { grid-template-columns: 92px minmax(0, 1fr); }
   .mapcard .mapwrap svg.map { max-height: calc(100vh - 215px); min-height: 480px; }
   .hzbtns .hzt { font-size: 12px; font-weight: 800; color: var(--muted); margin: 2px 0 2px 2px; }
@@ -63,8 +63,20 @@ CSS = r"""
   .panel ul.recent .hz { margin-right: 6px; }
   .panel .btn { background: var(--navy); font-size: 15px; padding: 11px 12px; border-radius: 10px; }
   .panel .hint { font-size: 13px; color: var(--muted); background: var(--bg); border-radius: 10px; padding: 9px 12px; margin-bottom: 12px; }
+  .panel { box-shadow: 0 10px 30px rgba(14,42,71,.16); border: 0; }
+  .card { border-color: transparent; box-shadow: 0 4px 18px rgba(14,42,71,.08); }
+  .mapcard.card { box-shadow: none; }
   .below { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; align-items: start; }
-  .listpage .card { max-width: 760px; }
+  .vsec { margin-bottom: 18px; }
+  .vbars { display: flex; align-items: stretch; gap: 6px; height: 230px; overflow-x: auto; padding: 8px 2px 2px; }
+  .vbar { flex: 1 0 34px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; text-decoration: none; color: var(--galaxy); border-radius: 8px; padding: 0 2px 4px; }
+  .vbar .bw { flex: 1 1 auto; min-height: 0; width: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+  .vbar .v { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted); margin-bottom: 3px; }
+  .vbar .b { width: 72%; max-width: 46px; background: #A9BCE2; border-radius: 6px 6px 0 0; min-height: 2px; }
+  .vbar .l { font-size: 13px; margin-top: 6px; white-space: nowrap; }
+  .vbar:hover .b { background: #4C6EB8; }
+  .vbar.on .b { background: var(--navy); } .vbar.on .v, .vbar.on .l { color: var(--navy); font-weight: 800; }
+  .vsec + .crumb { display: none; }
   @media (max-width: 1180px) { header .search { width: 220px; } nav.tabsnav a { padding: 7px 8px; } }
   @media (max-width: 1023px) {
     .stage { grid-template-columns: 1fr; }
@@ -133,22 +145,29 @@ rep("""    const p = ev.target.closest('path.rgn'); closePop(); if (!p) return;
     p.classList.add('sel'); p.parentNode.insertBefore(p, svg.querySelector('path.mesh'));
     if (opt.onPick) { opt.onPick(p.dataset.code); return; }""")
 
-# 새 화면: 광역별 · 재해 유형별 목록
-rep("V.region = ([code]) => {", r"""V.provinces = () => {
-  const list = evs(); const prov = SIDO_ORDER.map(s => [s, nDays(list.filter(e => REG_BY[e.code].sidoShort === s)), s]).sort((a, b) => b[1] - a[1]);
-  app.innerHTML = `<div class="listpage"><h1 class="title">광역지자체별<span class="cap">${PERIOD} · 시군구별 피해 발생일 합계</span></h1>
-    <section class="card"><p class="sub">누르면 그 광역의 시군구·재해 유형을 봅니다.</p>${hbars(prov, k => link('/province/' + k), { isNew: k => list.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</section></div>`;
-};
-V.hazards = () => {
-  const list = evs(); const hz = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).sort((a, b) => b[1] - a[1]);
-  app.innerHTML = `<div class="listpage"><h1 class="title">재해 유형별<span class="cap">${PERIOD} · 전국 합계 · 유형이 겹친 날은 유형마다 셉니다</span></h1>
-    <section class="card"><p class="sub">누르면 그 유형의 지도와 사건 목록을 봅니다.</p>${hbars(hz, k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</section></div>`;
-};
+# 새 화면: 광역별 · 재해 유형별 = 세로 막대(누르면 아래에 그 정보)
+rep("V.region = ([code]) => {", r"""function vbars(rows, sel, href) {
+  const max = Math.max(1, ...rows.map(r => r[1]));
+  return `<div class="vbars">` + rows.map(([label, v, key]) => `<a class="vbar ${key === sel ? 'on' : ''}" href="${href(key)}" ${key === sel ? 'aria-current="true"' : ''} title="${label} ${v}일"><span class="bw"><span class="v">${v}</span><span class="b" style="height:${(v / max * 82).toFixed(1)}%"></span></span><span class="l">${label}</span></a>`).join('') + `</div>`;
+}
+const provRows = () => SIDO_ORDER.map(s => [s, nDays(evs({ sido: s })), s]).sort((a, b) => b[1] - a[1]);
+const hazRows = () => HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
+V.provinces = () => V.province([provRows()[0][0]]);
+V.hazards = () => V.hazard([hazRows()[0][0]]);
 
 V.region = ([code]) => {""")
+rep("V.trend = () => {", r"""{ const P0 = V.province, H0 = V.hazard;
+  V.province = ([sido]) => { if (!SIDO_ORDER.includes(sido)) sido = provRows()[0][0]; P0([sido]);
+    app.insertAdjacentHTML('afterbegin', `<section class="card vsec"><h2>광역지자체별 피해 발생일</h2><p class="sub">${PERIOD} · 시군구 합계 · 막대를 누르면 아래에 그 광역 정보</p>${vbars(provRows(), sido, k => link('/province/' + k))}</section>`); };
+  V.hazard = ([hz]) => { if (!HAZ.includes(hz)) hz = hazRows()[0][0]; H0([hz]);
+    app.insertAdjacentHTML('afterbegin', `<section class="card vsec"><h2>재해 유형별 피해 발생일</h2><p class="sub">${PERIOD} · 시군구 합계 · 막대를 누르면 아래에 그 유형 정보</p>${vbars(hazRows(), hz, k => link('/hazard/' + k))}</section>`); }; }
+
+V.trend = () => {""")
+
+
 
 # 메인: 지도 + 오른쪽 요약 창
-a = s.index("V.main = () => {"); b = s.index("V.provinces = () => {")
+a = s.index("V.main = () => {"); b = s.index("function vbars(rows, sel, href) {")
 s = s[:a] + r"""V.main = () => {
   const list = evs(); const vals = byRegion(list); const br = quantBreaks(Object.values(vals));   // 색 구간은 전체 유형 기준으로 고정
   let selHz = HAZ.includes(S.q.get('hz')) ? S.q.get('hz') : '';
@@ -181,7 +200,6 @@ s = s[:a] + r"""V.main = () => {
       const top = REG.map(r => [r.name, v[r.code], r.code]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 5);
       pane.classList.remove('sheet');
       pane.innerHTML = `<div class="phd"><div><h2>전국 ${selHz ? esc(selHz) + ' ' : ''}요약</h2><small>${PERIOD}</small></div></div><div class="pbd">
-        <p class="hint">지도에서 시군구를 누르면 그 동네 요약이 여기 나옵니다.</p>
         <div class="k2"><div><div class="k">피해 발생일 합계</div><div class="n">${Object.values(v).reduce((a, b) => a + b, 0)}<small>일</small></div></div>
           <div><div class="k">피해가 난 시군구</div><div class="n">${Object.values(v).filter(x => x > 0).length}<small>곳 / 229</small></div></div></div>
         <h3>많은 시군구<small>상위 5곳</small></h3>${hbars(top, k => link('/', { hz: selHz, r: k }), { wide: true })}
@@ -225,5 +243,8 @@ s = s[:a] + r"""V.main = () => {
 """ + s[b:]
 
 # 같은 화면에서 r·hz만 바뀌면(검색·상위 5곳·유형 막대) 다시 그린다(확대 상태는 처음으로)
+# 색을 한 계열로: 남은 초록(막대·동그라미·버튼)을 파랑·남색으로
+for g, bl in [('#5F9479', '#4C6EB8'), ('#93BFA2', '#9FB4DE'), ("['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47']", "['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47']"), ('--planetary: #3F6B55;', '--planetary: #17395E;'), ('--sky: #EAF3E7;', '--sky: #E8EEF7;'), ('--universe: #689E7E;', '--universe: #7D9AD3;')]:
+    assert g in s, g; s = s.replace(g, bl)
 open(dst, 'w').write(s)
 print('ok', len(s))
