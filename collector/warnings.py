@@ -201,7 +201,8 @@ def main(argv=None, fetch=None) -> int:
         log.error('기상청 API 오류 HTTP %s: 키와 활용신청을 확인하세요.', e.code)   # URL(키 포함)은 찍지 않는다
         return 1
     except (urllib.error.URLError, TimeoutError) as e:
-        log.error('기상청 API 연결 실패: %s', type(e).__name__)
+        reason = getattr(e, 'reason', e)
+        log.error('기상청 API 연결 실패: %s: %s', type(reason).__name__, str(reason).replace(key, '***'))
         return 1
     if '#START7777' not in text:
         log.error('기상청 API 응답 형식이 다릅니다(앞부분: %r)', text[:80])

@@ -18,7 +18,9 @@ jobs:
       - env:
           KMA_API_KEY: ${{ secrets.KMA_API_KEY }}
         run: |
-          python -m collector.warnings
+          python -m collector.warnings || true
+          python -c "import ssl,socket; c=ssl.create_default_context(); s=c.wrap_socket(socket.create_connection(('apihub.kma.go.kr',443),10),server_hostname='apihub.kma.go.kr'); print('tls ok', s.version())" || true
+          curl -sS -o /dev/null -w "curl %{http_code} %{ssl_verify_result}\n" "https://apihub.kma.go.kr/api/typ01/url/wrn_reg.php?tmfc=0&authKey=$KMA_API_KEY" || true
           python - <<'PY'
           import json
           s = json.load(open('collector/state/warnings_state.json'))
