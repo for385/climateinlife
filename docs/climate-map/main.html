@@ -463,7 +463,7 @@
 </style>
 </head>
 <body>
-<div class="demo-note" id="note">시안(v2, 뉴스만 집계)입니다. 숫자·사건·기사는 모두 가짜이고 서비스 개시일(12월 1일)도 가정이며, 지도 경계만 실제(국토교통부 V-World 2025-06-30 기준)입니다.</div>
+<div class="demo-note" id="note">기후위기는 우리 동네의 일입니다. 동네마다 기후 재해 피해가 일어난 날을 뉴스로 기록합니다. <a href="#/about">자동 판정이라 틀릴 수 있어요 · 집계 기준</a></div><!-- 자료를 읽는 동안 이 문구가 먼저 보이므로 실제 사이트 문구를 기본으로 둔다 -->
 <header class="top"><div class="top-in" id="top"></div></header>
 <main id="app" tabindex="-1"></main>
 <footer id="foot"></footer>
@@ -496,9 +496,9 @@ const BF = LIVE && LIVE.backfill;            // 1~11월 소급 수집 진행 상
 const PRE = LAUNCH.m > 1 || LAUNCH.d > 1;          // 서비스 개시 전 기간이 있는 해(2026년)만 소급 수집 안내
 const BF_DONE = !LIVE || !PRE || (BF && BF.done);
 const BEFORE = BF_DONE ? '소급 수집' : (BF ? '소급 수집 중' : '수집 전');  // 개시일 이전 달의 이름표
-if (LIVE) document.getElementById('note').innerHTML =   // 사이트 소개(고정 문구만 넣는다)
-  (FINAL ? `${YEAR}년 확정 자료입니다. ` : '') + '기후위기는 우리 동네의 일입니다. 동네마다 기후 재해 피해가 일어난 날을 뉴스로 기록합니다. ' +
-  '<a href="#/about">자동 판정이라 틀릴 수 있어요 · 집계 기준</a>';
+if (!LIVE) document.getElementById('note').textContent =   // 실데이터가 없을 때만 시안 안내로 바꾼다
+  '시안(v2, 뉴스만 집계)입니다. 숫자·사건·기사는 모두 가짜이고 서비스 개시일(12월 1일)도 가정이며, 지도 경계만 실제(국토교통부 V-World 2025-06-30 기준)입니다.';
+else if (FINAL) document.getElementById('note').insertAdjacentText('afterbegin', `${YEAR}년 확정 자료입니다. `);
 const SHADE = ['url(#h0)', '#E5F1E9', '#B9DCC3', '#73B58A', '#E8B65C', '#C75B4B'];   // 0일 빗금 + 매우 낮음·낮음·보통(초록 3단) → 높음(황토) → 매우 높음(적갈)
 const HATCH = 'repeating-linear-gradient(45deg, #E4E8ED 0 3px, #AEB7C2 3px 4.6px)';   // 0일 빗금(범례)
 const HAZ = ['태풍','호우','대설','풍랑','강풍','낙뢰','한파','우박','폭염','산불','가뭄','기타'];
