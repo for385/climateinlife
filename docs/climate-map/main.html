@@ -170,6 +170,15 @@
   .warnban { background: #FBE9E7; color: #6E1410; border-radius: 10px; padding: 9px 12px; margin: -4px 0 14px; font-size: 15px; font-weight: 700; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
   .warnban small { font-weight: 400; font-size: 13px; }
   .warnban.w { background: #FFF1E0; color: #7A3A00; }
+  .bub { position: relative; }
+  .bub .sc { overflow-x: auto; }
+  .bub .lab { position: absolute; left: 0; top: 0; background: var(--white); pointer-events: none; }
+  .bub circle { cursor: pointer; }
+  .bub a:focus-visible circle { stroke: var(--galaxy); stroke-width: 2.5; }
+  .bub .more { display: none; font-size: 12px; color: var(--muted); text-align: right; margin-top: 2px; }
+  .bub.scroll .more { display: block; }
+  .bubleg { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .bubleg span { display: inline-flex; align-items: center; gap: 4px; }
   .note { font-size: 13px; color: var(--muted); margin-top: 6px; }
   .note.box { background: var(--meteor); border-radius: 10px; padding: 9px 12px; color: var(--galaxy); }
 
@@ -847,6 +856,35 @@ V.region = ([code]) => {
   document.getElementById('copy').onclick = () => { try { navigator.clipboard.writeText(location.href).catch(() => {}); } catch (_) {} toast('링크를 복사했습니다'); };
 };
 
+// 광역 화면: 시군구 × 재해 유형. 동그라미 넓이 = 피해 발생일(광역 안 모든 칸이 한 기준), 많을수록 짙은 색
+const BUB_C = ['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47'];
+const bubR = (n, mx) => Math.max(2.5, 15 * Math.sqrt(n / mx));
+const bubC = (n, mx) => BUB_C[Math.min(3, Math.floor(4 * n / mx - 1e-9))];
+function bubbleData(list, regs) {
+  const cols = regs.map(r => [r, nDays(list.filter(e => e.code === r.code))]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  const rows = HAZ.map(h => [h, list.filter(e => e.hz === h).length]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  const v = {}; let mx = 0; for (const e of list) { const k = e.code + '|' + e.hz; v[k] = (v[k] || 0) + 1; mx = Math.max(mx, v[k]); }
+  return { cols, rows, v, mx };
+}
+function bubbleSVG(d, width, href) {
+  const left = 52, rh = 34, top = 8, bottom = 44;
+  const cw = Math.max(30, (width - left - 4) / d.cols.length);
+  const W = left + cw * d.cols.length + 4, yb = top + d.rows.length * rh;
+  let s = `<svg width="${W}" height="${yb + bottom}" role="img" aria-label="시군구별 재해 유형별 피해 발생일">`;
+  d.rows.forEach((h, i) => { const y = top + i * rh + rh / 2; s += `<line x1="${left}" x2="${W - 4}" y1="${y}" y2="${y}" stroke="#E4E9E5"/>`; });
+  d.cols.forEach((r, j) => { const x = left + j * cw + cw / 2;
+    s += `<text transform="translate(${x + 4} ${yb + 10}) rotate(-40)" text-anchor="end" font-size="12" fill="#262B28">${r.name.length > 2 ? r.name.replace(/(시|군|구)$/, '') : r.name}</text>`;
+    d.rows.forEach((h, i) => { const n = d.v[r.code + '|' + h]; if (!n) return; const y = top + i * rh + rh / 2;
+      s += `<a href="${href(r.code, h)}" aria-label="${r.name} ${h} 피해 발생일 ${n}일"><circle cx="${x.toFixed(1)}" cy="${y}" r="${bubR(n, d.mx).toFixed(1)}" fill="${bubC(n, d.mx)}"><title>${r.name} · ${h} · 피해 발생일 ${n}일</title></circle></a>`; }); });
+  let lab = `<svg class="lab" width="${left}" height="${yb}" aria-hidden="true">`;
+  d.rows.forEach((h, i) => { lab += `<text x="${left - 8}" y="${top + i * rh + rh / 2 + 4}" text-anchor="end" font-size="13" font-weight="700" fill="#262B28">${h}</text>`; });
+  return s + '</svg>' + lab + '</svg>';
+}
+function bubbleLegend(mx) {   // 색 단계마다 한 칸: 그 단계의 일수 범위, 동그라미는 그 범위의 가장 큰 값 크기
+  const g = []; for (let n = 1; n <= mx; n++) { const c = bubC(n, mx); if (g.length && g[g.length - 1].c === c) g[g.length - 1].b = n; else g.push({ c, a: n, b: n }); }
+  return `<div class="bubleg"><b style="color:var(--galaxy)">피해 발생일</b>${g.map(x => `<span><svg width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="${bubR(x.b, mx)}" fill="${x.c}"/></svg>${x.a === x.b ? x.a : x.a + '–' + x.b}일</span>`).join('')}</div>`;
+}
+
 V.province = ([sido]) => {
   if (!SIDO_ORDER.includes(sido)) sido = '충남';
   const list = evs({ sido }); const regs = REG.filter(r => r.sidoShort === sido);
@@ -854,6 +892,7 @@ V.province = ([sido]) => {
   const reps = PROV_REPORTS.filter(p => p.sido === sido).sort((a, b) => b.m - a.m || b.d - a.d);   // 아래 사건 목록처럼 최근 순
   const regRows = regs.map(r => [r.name, nDays(list.filter(e => e.code === r.code)), r.code]).sort((a, b) => b[1] - a[1]);
   const hzRows = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
+  const bub = bubbleData(list, regs);
   const draw = (page = 20) => { const l = list.filter(e => (!fHz || e.hz === fHz) && (!fReg || e.code === fReg));
     document.getElementById('tbl').innerHTML = l.length ? evTable(l, ['region', 'hz', 'date', 'sum', 'src'], { page }) : `<div class="empty">조건에 맞는 사건이 없습니다.</div>`;
     document.getElementById('cnt').textContent = `${l.length}건`; wireTable(document.getElementById('tbl'), draw); };
@@ -865,6 +904,8 @@ V.province = ([sido]) => {
       ${sido === '세종' ? '' : `<section class="card"><h2>시군구별</h2><p class="sub">누르면 시군구 상세</p>${hbars(regRows, k => link('/region/' + k), { wide: true, isNew: k => list.some(e => e.new && e.code === k) })}</section>`}
       <section class="card"><h2>재해 유형별</h2><p class="sub">누르면 아래 목록을 그 유형으로 좁힘</p>${hbars(hzRows, k => link('/province/' + sido, { hz: k === fHz ? '' : k }), { onCls: fHz, isNew: k => list.some(e => e.new && e.hz === k) })}</section>
     </div>
+    ${sido === '세종' ? '' : `<section class="card" style="margin-top:16px"><h2>시군구 × 재해 유형</h2><p class="sub">동그라미가 크고 짙을수록 피해 발생일이 많음 · 누르면 아래 목록을 그 시군구·유형으로 좁힘</p>
+      <div class="bub" id="bub"><div class="sc"></div><div class="more">옆으로 밀어 더 보기 →</div></div>${bubbleLegend(bub.mx)}</section>`}
     <details class="prov card" open><summary>시도 단위 보도 ${reps.length}건</summary>
       <p class="note">특정 시군구를 지목하지 않은 피해 보도입니다. 엉뚱한 동네에 찍히지 않도록 지도와 시군구 집계에는 넣지 않았습니다. <a href="${link('/about')}#province">자세히</a></p>
       ${reps.length ? `<ul>${reps.map(p => `<li><span class="date">${p.m}월 ${p.d}일</span><b>${p.hz}</b><span style="flex:1">${esc(p.title)} <span class="rel">${esc(p.press)}</span></span>${artA(p, 'chip news', '기사 ↗')}</li>`).join('')}</ul>` : '<p class="note">올해 시도 단위 보도가 없습니다.</p>'}</details>
@@ -878,6 +919,12 @@ V.province = ([sido]) => {
   document.getElementById('pSel').onchange = e => go('/province/' + e.target.value);
   const upd = () => go('/province/' + sido, { hz: document.getElementById('fHz').value, r: (document.getElementById('fReg') || {}).value || '' });
   document.getElementById('fHz').onchange = upd; const fr = document.getElementById('fReg'); if (fr) fr.onchange = upd;
+  const bx = document.getElementById('bub');
+  if (bx) { const sc = bx.querySelector('.sc');
+    const paint = () => { if (!sc.clientWidth) return; sc.innerHTML = bubbleSVG(bub, sc.clientWidth, (c, h) => link('/province/' + sido, { r: c, hz: h }) + '#tbl');
+      bx.appendChild(sc.querySelector('.lab')); bx.querySelectorAll('.lab').forEach((l, i, a) => i < a.length - 1 && l.remove());
+      bx.classList.toggle('scroll', sc.scrollWidth > sc.clientWidth + 2); };
+    paint(); new ResizeObserver(paint).observe(sc); }
 };
 
 V.hazard = ([hz]) => {
