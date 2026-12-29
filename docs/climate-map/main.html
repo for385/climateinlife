@@ -158,8 +158,8 @@
   .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 13px; margin-top: 10px; }
   .legend .sw { display: inline-block; width: 22px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
   .legend .sw.zero { box-shadow: inset 0 0 0 1px var(--line); }
-  .warnline { font-size: 13px; margin-top: 6px; color: var(--muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-  .warnline .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #B3261E; box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px #B3261E; }
+  .warnline { font-size: 13px; margin-top: 6px; color: var(--muted); }
+  .warnline .dot { display: inline-block; vertical-align: -1px; margin-right: 5px; width: 12px; height: 12px; border-radius: 50%; background: #B3261E; box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px #B3261E; }
   .warnline b { color: var(--galaxy); }
   .warnline a { color: inherit; }
   svg.map .wi { cursor: pointer; }
@@ -494,12 +494,12 @@ function warnLayer() {
     return `<g class="wi" data-i="${i}" data-x="${g.x}" data-y="${g.y}" data-dx="${near * 26}" tabindex="0" role="button" aria-label="${warnName(g.hz)} · ${warnWhere(g)}" transform="translate(${g.x} ${g.y})">${warnIcon(g.hz)}</g>`;
   }).join('') + '</g>';
 }
-function warnLegend() {
+function warnLegend(tail) {   // 경보 안내와 지도 사용법을 한 줄에
   const src = '<a href="https://www.weather.go.kr/w/special-report/overall.do" target="_blank" rel="noopener">기상청 날씨누리</a>';
-  if (!WARN) return '';
-  if (WARN.stale) return `<div class="warnline">경보 정보 갱신 지연 · 최신 특보는 ${src}에서 확인하세요</div>`;
-  if (!WARN.groups.length) return `<div class="warnline">지금 내려진 경보 없음 (${WARN.hm} 기준 · ${src})</div>`;
-  return `<div class="warnline"><span class="dot"></span><b>지금 내려진 경보</b> · ${WARN.hm} 기준 · ${src} · 아이콘을 누르면 지역이 나옵니다</div>`;
+  const w = !WARN ? '' : WARN.stale ? `경보 정보 갱신 지연(최신 특보는 ${src}) · `
+    : !WARN.groups.length ? `지금 내려진 경보 없음 (${WARN.hm} 기준 · ${src}) · `
+    : `<span class="dot"></span><b>지금 내려진 경보</b> (${WARN.hm} 기준 · ${src}) · `;
+  return `<p class="note warnline">${w}${tail}</p>`;
 }
 function warnBanner(code) {
   const ws = WARN && !WARN.stale && WARN.byCode[code]; if (!ws || !ws.length) return '';
@@ -770,8 +770,7 @@ V.main = () => {
           <div class="hzbtns" role="group" aria-label="재해 유형으로 지도 바꾸기">${hzBtns}</div>
           <div class="mapwrap" id="mw">${mapHTML('m1', vals, br, true)}${MAPBTNS}</div>
         </div>
-        ${legendHTML(br)}${warnLegend()}
-        <p class="note">시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.</p>
+        ${legendHTML(br)}${warnLegend('시군구를 누르면 숫자와 [자세히 보기]가 나옵니다.')}
       </section>
       <div class="stack side tabbed ${TODAY ? 'with-today' : ''}" id="side">
         <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="0">광역별</button><button role="tab" aria-selected="false" data-tab="1">유형별</button></div>
