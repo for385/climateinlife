@@ -28,12 +28,14 @@ from pathlib import Path
 from .gazetteer import Gazetteer
 from .today import build_today, write_today
 from .pipeline import classify
+from . import same_event
 
 log = logging.getLogger('collector')
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'docs' / 'climate-map' / 'data'
 STATE = ROOT / 'collector' / 'state' / 'state.json'
+SAME = ROOT / 'collector' / 'state' / 'same_event.json'   # 같은 사건 판정(후속 보도를 앞선 날짜로 합침)
 
 API = 'https://naverapihub.apigw.ntruss.com/search/v1/news'
 QUERIES = ['호우 피해', '폭우 피해', '침수 피해', '태풍 피해', '폭염 온열질환', '한파 동파', '대설 피해',
@@ -118,21 +120,23 @@ def fetch_query(query: str, since: datetime, until: datetime, cid: str, secret: 
 
 # ── 화면 데이터 ──
 def build_site_data(articles: list[dict], start: datetime, updated: datetime, gaz: Gazetteer,
-                    year: int | None = None) -> dict:
+                    year: int | None = None, same: dict | None = None) -> dict:
     """사건 = (시군구, 날짜, 유형). 같은 키 기사는 묶고 가장 먼저 난 기사를 대표로.
+    same(같은 사건 판정)에서 후속 보도로 판정된 날짜는 앞선 날짜 사건으로 합친다.
     year를 주면 피해일이 그해인 기사만 센다(매년 1월 1일에 새로 센다). 지난해는 12월 31일까지로 확정한다."""
     year = year or updated.year
     final = updated.year > year
     if year != start.year:
         start = datetime(year, 1, 1, tzinfo=KST)          # 개시 이듬해부터는 1월 1일부터 정기 수집
     articles = [a for a in articles if a['date'][:4] == str(year)]
+    merged = same_event.merge_map(articles, same or {})
     groups: dict[tuple, list[dict]] = defaultdict(list)
     prov: list[dict] = []
     for a in sorted(articles, key=lambda a: a['published_at']):
         d = datetime.fromisoformat(a['date'])
         for code in a['codes']:
             for hz in a['hazards']:
-                groups[(code, a['date'], hz)].append(a)
+                groups[(code, merged.get((code, a['date'], hz), a['date']), hz)].append(a)
         if not a['codes']:
             for sc in a['sidos']:
                 short = gaz.sido_short.get(sc)
@@ -163,9 +167,10 @@ def build_site_data(articles: list[dict], start: datetime, updated: datetime, ga
             'nArticles': len(articles), 'events': events, 'province': prov}
 
 
-def build_sites(articles: list[dict], start: datetime, updated: datetime, gaz: Gazetteer) -> dict[int, dict]:
+def build_sites(articles: list[dict], start: datetime, updated: datetime, gaz: Gazetteer,
+                same: dict | None = None) -> dict[int, dict]:
     """개시한 해부터 올해까지 연도별 화면 데이터."""
-    return {y: build_site_data(articles, start, updated, gaz, y) for y in range(start.year, updated.year + 1)}
+    return {y: build_site_data(articles, start, updated, gaz, y, same) for y in range(start.year, updated.year + 1)}
 
 
 def write_site(sites: dict[int, dict]) -> None:
@@ -195,6 +200,8 @@ def main(argv=None) -> int:
     ap.add_argument('--rules-only', action='store_true', help='LLM 없이(시험용, 상태를 저장하지 않음)')
     ap.add_argument('--max-llm', type=int, default=int(os.environ.get('MAX_LLM_CALLS', '1000')),
                     help='실행당 LLM 호출 상한(설계서: 일일 판정 상한)')
+    ap.add_argument('--max-same', type=int, default=int(os.environ.get('MAX_SAME_CALLS', '2000')),
+                    help='실행당 같은 사건 판정 호출 상한')
     ap.add_argument('--dry-run', action='store_true', help='파일을 쓰지 않음')
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format='%(message)s')
@@ -267,7 +274,10 @@ def main(argv=None) -> int:
     state['checkpoint'] = max(since, done_until if done_until == until else done_until - timedelta(minutes=1)).isoformat()
     state['last_run'] = now.isoformat(timespec='seconds')
 
-    site = build_sites(articles, datetime.fromisoformat(state['start']), datetime.fromisoformat(state['checkpoint']), gaz)
+    # 같은 시군구·유형으로 하루이틀 뒤 다시 잡힌 기사가 같은 사건의 후속 보도인지 판정(새 쌍만)
+    same = load_json(SAME, {})
+    same_event.judge_new_pairs(articles, same, client, gaz, args.max_same)
+    site = build_sites(articles, datetime.fromisoformat(state['start']), datetime.fromisoformat(state['checkpoint']), gaz, same)
     if args.dry_run or args.rules_only:
         cur = site[max(site)]
         log.info('시험 실행: 파일을 쓰지 않음 (사건 %d건, 시도 단위 %d건)', len(cur['events']), len(cur['province']))
@@ -277,6 +287,7 @@ def main(argv=None) -> int:
         return 0
     save_json(DATA / 'articles.json', articles)
     save_json(STATE, state)
+    save_json(SAME, same)
     write_site(site)
     # 지도 아래 '오늘 우리동네 기후 재해 피해는?' 상자(하루 1번 호출, 코드로 사실 확인)
     write_today(DATA, build_today(site[max(site)], gaz, client=client))
