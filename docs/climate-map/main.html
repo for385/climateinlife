@@ -851,7 +851,7 @@ V.province = ([sido]) => {
   if (!SIDO_ORDER.includes(sido)) sido = '충남';
   const list = evs({ sido }); const regs = REG.filter(r => r.sidoShort === sido);
   const fHz = pick(S.q.get('hz'), HAZ), fReg = pick(S.q.get('r'), REG.map(r => r.code));
-  const reps = PROV_REPORTS.filter(p => p.sido === sido);
+  const reps = PROV_REPORTS.filter(p => p.sido === sido).sort((a, b) => b.m - a.m || b.d - a.d);   // 아래 사건 목록처럼 최근 순
   const regRows = regs.map(r => [r.name, nDays(list.filter(e => e.code === r.code)), r.code]).sort((a, b) => b[1] - a[1]);
   const hzRows = HAZ.map(h => [h, list.filter(e => e.hz === h).length, h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
   const draw = (page = 20) => { const l = list.filter(e => (!fHz || e.hz === fHz) && (!fReg || e.code === fReg));
