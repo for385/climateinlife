@@ -106,3 +106,21 @@ def test_build_today_fallback_and_empty():
     assert t['method'] == 'data' and t['items'] and all(i['hz'] != '호우' for i in t['items'])
     assert build_today({**SITE, 'events': [e for e in SITE['events'] if not e['new']]}, GAZ)['items'] == []
     assert build_today({**SITE, 'final': True}, GAZ)['nEvents'] == 0
+
+
+def test_snow_damage_prefers_snow_tag():
+    """눈길·빙판길 사고는 근거에 대설이 있으면 강풍·한파로 골라도 대설 꼬리표를 단다. 근거에 대설이 없으면 그대로."""
+    gaz = Gazetteer()
+    title = '눈길에 가압장 들이받아 100여가구 단수···경기도내 28건 소방 출동'
+    ev = lambda i, hz: {'id': i, 'code': '31240', 'sido': '경기도', 'sigungu': '화성시', 'sidoShort': '경기', 'hz': hz, 'm': 12, 'd': 27,
+                        'summary': '눈길 차량 사고로 가압장 파손', 'titles': [title]}
+    evs = {'e0': ev('e0', '강풍'), 'e1': ev('e1', '대설')}
+    it = {'hazard': '강풍', 'headline': '화성 가압장 파손에 100여 가구 단수', 'body': '눈길 차량 사고로 가압장이 부서져 100여 가구 물이 끊겼다.', 'event_ids': ['e0', 'e1']}
+    out, why = check_item(it, evs, gaz, 12)
+    assert out and out['hz'] == '대설', why
+    only_wind = {'e0': evs['e0']}
+    out, why = check_item({**it, 'event_ids': ['e0']}, only_wind, gaz, 12)
+    assert out and out['hz'] == '강풍', why
+    calm = {**it, 'hazard': '강풍', 'headline': '화성 강풍에 가압장 파손', 'body': '강풍으로 시설이 부서졌다.'}
+    out, why = check_item(calm, evs, gaz, 12)
+    assert out and out['hz'] == '강풍', why
