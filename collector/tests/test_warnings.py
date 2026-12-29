@@ -40,15 +40,19 @@ def test_escalation_order_independent():
 
 def test_downgrade_turns_off():
     for rows in ([r('S', 3, 6), r('S', 2, 6)], [r('S', 2, 6), r('S', 3, 6)]):
-        assert active_warnings(replay({'L1|S': [3]}, rows, NOW)) == []
+        assert active_warnings(replay({'L1|S': [3]}, rows, NOW)) == [('L1', 'S', 2)]   # 경보는 꺼지고 주의보로
 
 
 def test_future_effective_ignored():
     assert active_warnings(replay({}, [r('C', 3, 1, ef='202612300600')], NOW)) == []
 
 
-def test_sea_watch_fog_dropped():
-    assert active_warnings({'S1324020|V': [3], 'L1|W': [2], 'L2|F': [3]}) == []
+def test_sea_fog_preliminary_dropped():
+    assert active_warnings({'S1324020|V': [3], 'L3|W': [1], 'L2|F': [3]}) == []
+
+
+def test_watch_included():
+    assert active_warnings({'L1|W': [2], 'L2|C': [3]}) == [('L1', 'W', 2), ('L2', 'C', 3)]
 
 
 def test_heat_major():
@@ -97,15 +101,15 @@ def test_icon_on_land():
 
 def test_partial_flag():
     d = sd([('L1083010', 'W', 3)])                       # 하동군북부만
-    assert d['byCode'][code('경남', '하동군')] == [{'hz': '강풍', 'partial': True}]
+    assert d['byCode'][code('경남', '하동군')] == [{'hz': '강풍', 'lvl': 3, 'partial': True}]
     d = sd([('L1083010', 'W', 3), ('L1083020', 'W', 3)])
-    assert d['byCode'][code('경남', '하동군')] == [{'hz': '강풍', 'partial': False}]
+    assert d['byCode'][code('경남', '하동군')] == [{'hz': '강풍', 'lvl': 3, 'partial': False}]
 
 
 def test_hazard_names():
     d = sd([(zone('전북', '고창군'), 'D', 3), (zone('전북', '고창군'), 'Y', 3), (zone('강원', '평창군'), 'O', 3)])
     assert sorted(g['hz'] for g in d['groups']) == ['기타', '해일']
-    assert d['byCode'][code('전북', '고창군')] == [{'hz': '기타', 'partial': False}]
+    assert d['byCode'][code('전북', '고창군')] == [{'hz': '기타', 'lvl': 3, 'partial': False}]
 
 
 def test_unknown_zone_skipped(caplog):
@@ -253,4 +257,31 @@ def test_duplicate_rows_at_chunk_boundary(files):
             "#7777END\n").encode('euc-kr')
     assert W.main([], fetch=lambda u: body) == 0               # 10번 모두 같은 줄(경계 중복의 극단)
     js = (files / 'warnings.js').read_text(encoding='utf-8')
-    assert '"groups":[]' in js                                 # 경보→주의보 변경 한 줄이 두 번 와도 경보는 꺼짐
+    assert '"lvl":3' not in js and '"lvl":2' in js            # 경보→주의보 변경 한 줄이 두 번 와도 경보는 꺼지고 주의보만
+
+
+# ── 주의보도 표시(2026-12-29 결정) ──
+def test_groups_carry_level():
+    d = sd([(zone('전북', '고창군'), 'S', 2), (zone('강원', '평창군'), 'C', 3)])
+    assert sorted((g['hz'], g['lvl']) for g in d['groups']) == [('대설', 2), ('한파', 3)]
+    assert d['byCode'][code('전북', '고창군')] == [{'hz': '대설', 'lvl': 2, 'partial': False}]
+
+
+def test_warning_beats_watch_same_place():
+    d = sd([(zone('전북', '고창군'), 'S', 2), (zone('전북', '고창군'), 'S', 3)])
+    assert [(g['hz'], g['lvl']) for g in d['groups']] == [('대설', 3)]
+
+
+def test_watch_and_warning_neighbors_separate_groups():
+    d = sd([(zone('전북', '고창군'), 'S', 3), (zone('전북', '부안군'), 'S', 2)])
+    assert sorted((g['lvl'], g['codes'][0]) for g in d['groups']) == [(2, code('전북', '부안군')), (3, code('전북', '고창군'))]
+
+
+def test_partial_warning_rest_watch():
+    d = sd([('L1083010', 'W', 3), ('L1083020', 'W', 2)])    # 하동 북부 경보, 남부 주의보
+    assert d['byCode'][code('경남', '하동군')] == [{'hz': '강풍', 'lvl': 3, 'partial': True}]
+
+
+def test_heat_major_is_warning_level():
+    d = sd([(zone('전북', '고창군'), 'H', 4)])
+    assert d['groups'][0]['lvl'] == 4
