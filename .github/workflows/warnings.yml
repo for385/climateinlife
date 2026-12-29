@@ -1,10 +1,10 @@
-# 3시간마다 기상청 특보 이력을 받아 지금 내려진 육상 경보를 docs/climate-map/data/warnings.js로 커밋한다.
+# 매시간 기상청 특보 이력을 받아 지금 내려진 육상 경보·주의보를 docs/climate-map/data/warnings.js로 커밋한다.
 # main에 커밋되면 Vercel이 화면을 다시 배포한다. 필요한 Secret: KMA_API_KEY
 name: 기상 경보 갱신
 
 on:
   schedule:
-    - cron: '17 */3 * * *'   # 3시간마다 17분(UTC). 뉴스 수집(21:07 UTC)과 겹치지 않게
+    - cron: '17 * * * *'   # 매시 17분. GitHub 예약 실행이 가끔 건너뛰므로 3시간 대신 매시간(화면은 7시간 넘게 갱신이 없을 때만 '지연')
   workflow_dispatch:
 
 permissions:
