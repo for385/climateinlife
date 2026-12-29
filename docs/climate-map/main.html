@@ -15,8 +15,8 @@
     --white: #FFFFFF;      /* 카드·표 바탕 */
     --galaxy: #262B28;     /* 제목·본문 글자, 지도 4단계 */
     --planetary: #4C7A63;  /* 링크·버튼·경보 막대, 지도 3단계 */
-    --universe: #93BFA2;   /* 그래픽 전용(글자 금지), 지도 2단계 */
-    --venus: #E2EEDB;      /* 지도 1단계 */
+    --universe: #689E7E;   /* 그래픽 전용(글자 금지), 지도 2단계 */
+    --venus: #DCEBD3;      /* 지도 1단계 */
     --sky: #EAF3E7;        /* hover·선택 표시, 표 줄 강조 */
     --meteor: #F0F1EE;     /* 지도 0건, 옅은 칸 */
     --line: rgba(38, 43, 40, .14);   /* galaxy 14% — 구분선 */
@@ -193,7 +193,7 @@
   table.ev tbody tr:hover { background: var(--sky); }
   table.ev .date { white-space: nowrap; font-variant-numeric: tabular-nums; }
   .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 9px; border: 1.5px solid var(--planetary); color: var(--planetary); background: var(--white); cursor: pointer; margin: 1px 4px 1px 0; white-space: nowrap; text-decoration: none; }
-  .chip.news { background: var(--galaxy); border-color: var(--galaxy); color: var(--white); }
+  .chip.news { background: var(--sky); border-color: var(--planetary); color: var(--planetary); }
   .chip[aria-expanded="true"] { background: var(--planetary); color: var(--white); }
   .rel { font-size: 12px; color: var(--muted); white-space: nowrap; }
   .raw { margin-top: 8px; background: var(--meteor); border-radius: 8px; padding: 8px 10px; font-size: 13px; }
@@ -213,7 +213,7 @@
   .chart .axis { stroke: var(--line); stroke-width: 1; }
   .chart .grid { stroke: var(--line); stroke-width: 1; }
   .chart rect.bar { fill: #5F9479; }
-  .chart rect.bar.partial { fill: var(--universe); }
+  .chart rect.bar.partial { fill: #A6CDA2; }
   .chart rect.hit { fill: transparent; cursor: pointer; }
   .chart g.col:hover rect.hl { fill: var(--sky); }
   .sm svg { display: block; width: 100%; height: auto; }
@@ -327,7 +327,7 @@ const BEFORE = BF_DONE ? '소급 수집' : (BF ? '소급 수집 중' : '수집 �
 if (LIVE) document.getElementById('note').innerHTML =   // 사이트 소개(고정 문구만 넣는다)
   (FINAL ? `${YEAR}년 확정 자료입니다. ` : '') + '기후위기는 우리 동네의 일입니다. 동네마다 기후 재해 피해가 일어난 날을 뉴스로 기록합니다. ' +
   '<a href="#/about">자동 판정이라 틀릴 수 있어요 · 집계 기준</a>';
-const SHADE = ['#F0F1EE', '#E2EEDB', '#C3DDBF', '#93BFA2', '#2F5D47'];  // meteor + venus→universe→planetary→galaxy
+const SHADE = ['#F0F1EE', '#DCEBD3', '#A6CDA2', '#689E7E', '#2F5D47'];  // meteor + venus→universe→planetary→galaxy
 const HAZ = ['태풍','호우','대설','풍랑','강풍','낙뢰','한파','우박','폭염','산불','가뭄','기타'];
 const HAZ_NOTE = { '기타': '건조·황사' };
 const SIDO_ORDER = ['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주'];
