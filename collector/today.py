@@ -31,7 +31,7 @@ SYSTEM = """당신은 한국 기후재난 지도의 편집자입니다. 지난 2
 ## 쓰는 법
 - 항목은 최대 4개. 피해가 크거나 여러 지역에 걸친 것부터. 같은 일을 다룬 사건은 한 항목으로 묶습니다.
 - 항목마다 headline(34자 이내 기사 제목 투, 명사형 또는 '…' 사용 가능)과 body(1~2문장, 120자 이내, '~했다/~됐다/~이어졌다' 같은 기사 문체)를 씁니다.
-- event_ids에는 그 항목의 근거가 된 사건 id를 모두 넣습니다. hazard에는 근거 사건의 유형 중 대표 하나를 넣습니다.
+- event_ids에는 그 항목의 근거가 된 사건 id를 모두 넣습니다. hazard에는 근거 사건의 유형 중 대표 하나를 넣습니다. 눈길·빙판길 사고처럼 눈 때문에 생긴 피해는 근거에 대설이 있으면 대설로 넣습니다.
 
 ## 반드시 지킬 것 (어기면 그 항목은 자동으로 버려집니다)
 - 숫자는 근거 사건의 '기사 제목'에 있는 숫자와 단위만 그대로 씁니다. 계산·합산·반올림·추정하지 않습니다. 제목마다 숫자가 다르면 "42.5~46.8㎝"처럼 범위로 씁니다.
@@ -64,6 +64,8 @@ SCHEMA = {
 }
 
 # 계절에 맞지 않는 유형(월): 이런 달에 나오면 오분류일 수 있어 유형 표시를 뺀다.
+# 눈 때문에 생긴 피해(눈길 사고, 빙판길 등)는 강풍·한파와 함께 잡혀도 대설 꼬리표를 먼저 단다(근거 사건에 대설이 있을 때만)
+SNOW_RE = re.compile(r'눈길|빙판|폭설|대설|눈폭탄|눈\s*폭탄|적설|제설|설해|눈\s*(?:무게|더미|쌓|내려|덮)')
 OFF_SEASON = {'호우': {12, 1, 2}, '대설': {5, 6, 7, 8, 9, 10}, '한파': {5, 6, 7, 8, 9}, '폭염': {11, 12, 1, 2, 3}, '태풍': {12, 1, 2, 3, 4}}
 # 무거운 낱말 → 근거 제목에 있어야 하는 같은 뜻의 낱말
 SEVERE = [
@@ -165,8 +167,11 @@ def check_item(it: dict, evs_by_id: dict[str, dict], gaz: Gazetteer, month: int)
             return None, '기사 제목을 그대로 옮김'
     # 6) 유형
     hz = it.get('hazard')
-    if hz not in {e['hz'] for e in cited}:
+    cited_hz = {e['hz'] for e in cited}
+    if hz not in cited_hz:
         hz = cited[0]['hz']
+    if hz != '대설' and '대설' in cited_hz and SNOW_RE.search(head + ' ' + body):
+        hz = '대설'
     if month in OFF_SEASON.get(hz, set()):
         hz = None
     return {'hz': hz, 'title': head, 'body': body, 'codes': sorted(codes)}, ''
