@@ -6,22 +6,24 @@
 <title>우리동네 기후위험 지도</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet" />
+<link href="fonts/pretendard.css" rel="stylesheet" /><!-- Pretendard(OFL-1.1) 400·700·800, 글자 조각별로 필요한 것만 받는다 -->
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&text=%20%21%2C.15%EA%B0%80%EA%B8%B0%EB%84%98%EB%8A%94%EB%8C%80%EB%8F%84%EB%9D%BC%EB%A1%9C%EB%A3%A8%EB%A5%BC%EB%AF%B8%EB%B0%9C%EC%82%AC%EC%84%AC%EC%84%B8%EC%96%B4%EC%9D%98%EC%A0%88%EC%A0%B8%EC%A7%80%EC%BC%9C%ED%88%AC%ED%94%BC%ED%95%B4%ED%9A%8C%ED%9B%84&display=swap" rel="stylesheet" /><!-- 책 제목 전용(제목 글자만 받음) -->
 <style>
-  /* ── 팔레트: '절대지켜 카드뉴스' 디자인 시스템(설계서 10.0). 이 밖의 색은 쓰지 않는다. ── */
+  /* ── 팔레트: 바다·섬 청록 계열(런칭 전 교체, 정당 색과 겹치지 않게). 이 밖의 색은 쓰지 않는다. ── */
   :root {
-    --milky-way: #FFF9F0;  /* 화면 바탕 */
+    --milky-way: #F5FAFA;  /* 화면 바탕(Seafoam White) */
     --white: #FFFFFF;      /* 카드·표 바탕 */
-    --galaxy: #081F5C;     /* 제목·본문 글자, 지도 4단계 */
-    --planetary: #334EAC;  /* 링크·버튼·경보 막대, 지도 3단계 */
-    --universe: #7096D1;   /* 그래픽 전용(글자 금지), 지도 2단계 */
-    --venus: #BAD6EB;      /* 지도 1단계 */
-    --sky: #D0E3FF;        /* hover·선택 표시, 표 줄 강조 */
-    --meteor: #F7F2EB;     /* 지도 0건, 옅은 칸 */
-    --line: rgba(8, 31, 92, .14);   /* galaxy 14% — 구분선 */
-    --muted: rgba(8, 31, 92, .72);  /* galaxy 72% — 보조 글자(milky-way 위 7:1 이상) */
-    --font: "나눔스퀘어", "NanumSquare", "Nanum Gothic", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+    --galaxy: #1E2B2C;     /* 제목·본문 글자(Deep Charcoal) */
+    --planetary: #1F6E6C;  /* 링크·버튼·막대, 지도 3단계(Deep Ocean Teal) */
+    --abyss: #143B3E;      /* 맨 위 띠·짙은 배경, 지도 4단계(Abyss Wave) */
+    --universe: #58CBC4;   /* 그래픽 전용(글자 금지), 지도 2단계(Aqua Wave) */
+    --venus: #BFE8E4;      /* 지도 1단계 */
+    --sky: #DCF1EF;        /* 선택 표시, 표 줄 강조, 유형 꼬리표 바탕 */
+    --meteor: #E6ECEC;     /* 지도 0건, 옅은 칸 */
+    --lime: #E8F158;       /* 강조 배지·짙은 바탕 위 링크(Island Lime Yellow) */
+    --line: rgba(30, 43, 44, .14);   /* 글자색 14% — 구분선 */
+    --muted: #5A7273;      /* 보조 글자(Slate Teal) */
+    --font: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-text-size-adjust: 100%; }
@@ -34,7 +36,8 @@
   .num { font-variant-numeric: tabular-nums; }
 
   /* ── 상단 ── */
-  .demo-note { background: var(--galaxy); color: var(--white); font-size: 12px; text-align: center; padding: 5px 12px; }
+  .demo-note { background: var(--abyss); color: var(--white); font-size: 13px; text-align: center; padding: 7px 12px; }
+  .demo-note a { color: var(--lime); margin-left: 4px; white-space: nowrap; }
   header.top { background: var(--white); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
   .top-in { max-width: 1280px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
   .brand { font-size: 19px; font-weight: 800; color: var(--galaxy); text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 8px; }
@@ -92,8 +95,8 @@
   .books .vp { overflow: hidden; flex: 1; display: flex; }
   .books .track { display: flex; width: 100%; transition: transform .5s ease; }
   .books .bk { flex: 0 0 100%; display: flex; gap: 16px; align-items: center; padding: 4px 12px 10px; box-sizing: border-box; }   /* 좌우 여백: 옆 책 표지 그림자가 비치지 않게 */
-  .books .bk img { width: 112px; height: auto; flex: none; border-radius: 4px; box-shadow: 0 2px 8px rgba(8, 31, 92, .18); }
-  .books .bt { font-family: 'Nanum Myeongjo', serif; font-size: 18px; font-weight: 800; color: #1F3A8A; line-height: 1.4; letter-spacing: -.01em; }   /* 상자 제목(고딕·남색)과 구별: 명조·다른 파랑 */
+  .books .bk img { width: 112px; height: auto; flex: none; border-radius: 4px; box-shadow: 0 2px 8px rgba(30, 43, 44, .18); }
+  .books .bt { font-family: 'Nanum Myeongjo', serif; font-size: 18px; font-weight: 800; color: #143B3E; line-height: 1.4; letter-spacing: -.01em; }   /* 상자 제목(고딕·남색)과 구별: 명조·다른 파랑 */
   .books .au { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
   .books .ds { font-size: 13.5px; line-height: 1.6; color: var(--galaxy); opacity: .86; margin: 8px 0 12px; }
   .books .shop { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -113,7 +116,7 @@
   .search input { width: 100%; font: inherit; font-size: 15px; color: var(--galaxy); border: 1.5px solid var(--planetary); border-radius: 10px; padding: 9px 12px 9px 36px; background: var(--white); }
   .search input::placeholder { color: var(--muted); }
   .search svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); }
-  .sugg { position: absolute; z-index: 15; left: 0; right: 0; top: calc(100% + 4px); background: var(--white); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 6px 20px rgba(8,31,92,.12); overflow: hidden; }
+  .sugg { position: absolute; z-index: 15; left: 0; right: 0; top: calc(100% + 4px); background: var(--white); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 6px 20px rgba(30,43,44,.12); overflow: hidden; }
   .sugg a { display: flex; justify-content: space-between; padding: 8px 12px; text-decoration: none; color: var(--galaxy); }
   .sugg a:hover, .sugg a.on { background: var(--sky); }
   .sugg small { color: var(--muted); }
@@ -129,7 +132,7 @@
   .mapbtns { position: absolute; right: 6px; bottom: 6px; display: flex; flex-direction: column; gap: 4px; }
   .mapbtns button { width: 32px; height: 32px; border-radius: 8px; border: 1.5px solid var(--planetary); background: var(--white); color: var(--planetary); font-size: 18px; font-weight: 700; cursor: pointer; line-height: 1; }
   .tip { position: absolute; pointer-events: none; background: var(--galaxy); color: var(--white); font-size: 13px; padding: 4px 8px; border-radius: 6px; white-space: nowrap; z-index: 12; }
-  .pop { position: absolute; z-index: 14; width: 210px; background: var(--white); border-radius: 12px; box-shadow: 0 8px 24px rgba(8,31,92,.22); overflow: hidden; }
+  .pop { position: absolute; z-index: 14; width: 210px; background: var(--white); border-radius: 12px; box-shadow: 0 8px 24px rgba(30,43,44,.22); overflow: hidden; }
   .pop .ph { background: var(--sky); padding: 8px 34px 8px 12px; font-weight: 800; font-size: 15px; }
   .pop .ph small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
   .pop .pb { padding: 10px 12px 12px; font-size: 14px; }
@@ -152,7 +155,7 @@
   .hbar .track { display: flex; align-items: center; gap: 6px; min-width: 0; }
   .hbar .fill { height: 14px; background: var(--planetary); border-radius: 0 4px 4px 0; min-width: 2px; }
   .hbar .v { font-size: 13px; font-variant-numeric: tabular-nums; }
-  .hbar .new { font-size: 10px; font-weight: 700; line-height: 1; color: #fff; background: #D9480F; border-radius: 3px; padding: 2px 4px; align-self: flex-start; letter-spacing: .02em; }
+  .hbar .new { font-size: 10px; font-weight: 700; line-height: 1; color: #143B3E; background: #E8F158; border-radius: 3px; padding: 2px 4px; align-self: flex-start; letter-spacing: .02em; }
   .tabs { display: none; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
   .tabs button { flex: 1; border: 0; background: none; padding: 8px; font-size: 15px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; }
   .tabs button[aria-selected="true"] { color: var(--galaxy); font-weight: 800; border-bottom-color: var(--planetary); }
@@ -224,8 +227,8 @@
   .chart-legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; margin: 2px 0 6px; align-items: center; }
   .chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
   .lgyy { font-size: 12.5px; color: var(--muted); margin: 2px 0 6px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-  .lgyy .b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #334EAC; }
-  .lgyy .l { display: inline-block; width: 16px; height: 2px; background: #8C95A8; margin-left: 10px; position: relative; }
+  .lgyy .b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: #1F6E6C; }
+  .lgyy .l { display: inline-block; width: 16px; height: 2px; background: #97A3A4; margin-left: 10px; position: relative; }
   .sm-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   .sm { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px 6px; cursor: pointer; text-align: left; font: inherit; color: inherit; }
   .sm:hover, .sm.on { background: var(--sky); }
@@ -323,12 +326,10 @@ const BF = LIVE && LIVE.backfill;            // 1~11월 소급 수집 진행 상
 const PRE = LAUNCH.m > 1 || LAUNCH.d > 1;          // 서비스 개시 전 기간이 있는 해(2026년)만 소급 수집 안내
 const BF_DONE = !LIVE || !PRE || (BF && BF.done);
 const BEFORE = BF_DONE ? '소급 수집' : (BF ? '소급 수집 중' : '수집 전');  // 개시일 이전 달의 이름표
-if (LIVE) document.getElementById('note').textContent =
-  (FINAL ? `${YEAR}년 확정 자료입니다. ` : `시험 운영 중입니다. `) + `네이버 뉴스를 자동으로 판정해 오분류가 있을 수 있습니다. ` +
-  (!PRE ? '' : BF_DONE ? `${LIVE.start.replace(/-/g, '.')} 전 기사는 나중에 모아 넣은 것이라 일부 빠졌을 수 있습니다.`
-    : BF ? `1~${+LIVE.start.slice(5, 7) - 1}월 기사를 모으는 중입니다(${Math.round(100 * BF.queries_done / BF.queries_total)}%).`
-    : `${LIVE.start.replace(/-/g, '.')} 전 기간은 아직 비어 있습니다.`);
-const SHADE = ['#F7F2EB', '#BAD6EB', '#7096D1', '#334EAC', '#081F5C'];  // meteor + venus→universe→planetary→galaxy
+if (LIVE) document.getElementById('note').innerHTML =   // 사이트 소개(고정 문구만 넣는다)
+  (FINAL ? `${YEAR}년 확정 자료입니다. ` : '') + '기후위기는 우리 동네의 일입니다. 동네마다 기후 재해 피해가 일어난 날을 뉴스로 기록합니다. ' +
+  '<a href="#/about">자동 판정이라 틀릴 수 있어요 · 집계 기준</a>';
+const SHADE = ['#E6ECEC', '#BFE8E4', '#58CBC4', '#1F6E6C', '#143B3E'];  // meteor + venus→universe→planetary→abyss
 const HAZ = ['태풍','호우','대설','풍랑','강풍','낙뢰','한파','우박','폭염','산불','가뭄','기타'];
 const HAZ_NOTE = { '기타': '건조·황사' };
 const SIDO_ORDER = ['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주'];
@@ -424,7 +425,7 @@ function prevMon({ code, sido, hz } = {}) {
   }
   return a;
 }
-const LINE = '#8C95A8';   // 지난해 선: 막대(파랑)보다 한발 물러난 회청색
+const LINE = '#97A3A4';   // 지난해 선: 막대(청록)보다 한발 물러난 회색
 const legendYY = () => PREVM ? `<p class="lgyy"><span class="b"></span>${YEAR}년(막대) <span class="l"></span>${PY}년(선)</p>` : '';
 function quantBreaks(vals) {
   const nz = vals.filter(v => v > 0).sort((a, b) => a - b); if (!nz.length) return [1, 2, 3];
@@ -512,7 +513,7 @@ function toast(t) { const d = document.createElement('div'); d.className = 'toas
 // ════════════════ 상단 · 하단 ════════════════
 function renderTop(route) {
   document.getElementById('top').innerHTML = `
-    <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z" fill="#334EAC"/><circle cx="12" cy="10" r="3.2" fill="#FFF9F0"/></svg>우리동네 기후위험 지도</a>
+    <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z" fill="#1F6E6C"/><circle cx="12" cy="10" r="3.2" fill="#F5FAFA"/></svg>우리동네 기후위험 지도</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="links" id="menuBtn">메뉴</button>
     <nav class="links" id="links">${YEARS.length > 1 ? YEARS.map(y => `<a href="#/?year=${y}" ${y === YEAR ? 'aria-current="true"' : ''}>${y}년</a>`).join('') : ''}<a href="${link('/trend')}" ${route === 'trend' ? 'aria-current="page"' : ''}>추이</a><a href="${link('/about')}" ${route === 'about' ? 'aria-current="page"' : ''}>집계 기준 안내</a></nav>`;
   const mb = document.getElementById('menuBtn'); mb.onclick = () => { const l = document.getElementById('links'); const o = l.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
@@ -569,7 +570,7 @@ function wireMap(wrap, values, opt = {}) {   // opt.hz(): 지금 고른 재해 �
 }
 const MAPBTNS = `<div class="mapbtns"><button data-z="in" aria-label="확대">+</button><button data-z="out" aria-label="축소">−</button><button data-z="home" aria-label="전국 보기" style="font-size:13px">전국</button></div>`;
 
-function searchHTML() { return `<div class="search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#334EAC" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#334EAC" stroke-width="2.4" stroke-linecap="round"/></svg>
+function searchHTML() { return `<div class="search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#1F6E6C" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#1F6E6C" stroke-width="2.4" stroke-linecap="round"/></svg>
   <input id="q" type="search" placeholder="시군구 이름으로 찾기 (예: 남원, 해운대, 중구)" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugg" aria-label="시군구 이름으로 찾기"><div class="sugg" id="sugg" role="listbox" hidden></div></div>`; }
 function wireSearch() {
   const q = document.getElementById('q'), box = document.getElementById('sugg'); let idx = -1;
@@ -604,12 +605,12 @@ function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false
   if (!small) for (const t of ticks(nice)) s += `<line class="grid" x1="${padL}" x2="${w - padR}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${padL - 6}" y="${Y(t) + 4}" font-size="11" text-anchor="end" fill-opacity=".72">${t}</text>`;
   s += `<line class="axis" x1="${padL}" x2="${w - padR}" y1="${Y(0)}" y2="${Y(0)}"/>`;
   if (bracket) { const [a, b, lab] = bracket; const x1 = padL + band * a + 4, x2 = padL + band * (b + 1) - 4, yb = 16;
-    s += `<path d="M${x1} ${yb + 8}V${yb}H${x2}V${yb + 8}" fill="none" stroke="#081F5C" stroke-opacity=".4" stroke-width="1.5"/><text x="${(x1 + x2) / 2}" y="${yb - 5}" font-size="12" text-anchor="middle" fill-opacity=".8">${lab}</text>`; }
+    s += `<path d="M${x1} ${yb + 8}V${yb}H${x2}V${yb + 8}" fill="none" stroke="#1E2B2C" stroke-opacity=".4" stroke-width="1.5"/><text x="${(x1 + x2) / 2}" y="${yb - 5}" font-size="12" text-anchor="middle" fill-opacity=".8">${lab}</text>`; }
   cats.forEach((c, i) => {
     const cx = padL + band * i + band / 2, v = vals[i], y = Y(v), bh = Y(0) - y;
     s += `<g class="col"><rect class="hl" x="${padL + band * i + 1}" y="${padT - 4}" width="${band - 2}" height="${ph + 4}" rx="6" fill="transparent"/>`;
     const future = partialIdx >= 0 && i > partialIdx;   // 올해 아직 오지 않은 달: 막대·숫자 없음
-    if (bh > 0 && !future) s += `<path d="${barPath(cx - bw / 2, y, bw, bh)}" fill="${i === partialIdx ? '#7096D1' : '#334EAC'}"/>`;
+    if (bh > 0 && !future) s += `<path d="${barPath(cx - bw / 2, y, bw, bh)}" fill="${i === partialIdx ? '#58CBC4' : '#1F6E6C'}"/>`;
     if (!small && showLabels && !future) lab += `<text x="${cx}" y="${y - 6}" font-size="12" font-weight="700" text-anchor="middle" pointer-events="none"${line ? ' stroke="#fff" stroke-width="3" paint-order="stroke"' : ''}>${v}</text>`;
     if (c) s += `<text x="${cx}" y="${h - (small ? 4 : 10)}" font-size="${small ? 10 : 12}" text-anchor="middle" ${small ? 'fill-opacity=".72"' : ''}>${c}</text>`;
     s += `<rect class="hit" fill="transparent" x="${padL + band * i}" y="0" width="${band}" height="${h}"><title>${tipFn ? tipFn(i) : `${c}: ${v}일`}${line ? ` · ${PY}년 ${line[i]}일` : ''}</title></rect></g>`;
@@ -620,7 +621,7 @@ function colChart({ cats, vals, partialIdx = -1, w = 640, h = 260, small = false
       + pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${small ? 1.5 : 2.5}" fill="#fff" stroke="${LINE}" stroke-width="${small ? 1 : 1.4}"/>`).join('') + `</g>`;
     const pk = Math.max(...line);   // 지난해 가장 높은 달: 숫자 표시
     if (pk > 0) { const [x, y] = pts[line.indexOf(pk)];
-      lab += `<text x="${Math.min(Math.max(x, padL + 8), w - padR - 8)}" y="${Math.max(y - (small ? 4 : 7), small ? 8 : 12)}" font-size="${small ? 9 : 11.5}" font-weight="700" text-anchor="middle" fill="#5F687C" stroke="#fff" stroke-width="3" paint-order="stroke" pointer-events="none">${pk}</text>`; }
+      lab += `<text x="${Math.min(Math.max(x, padL + 8), w - padR - 8)}" y="${Math.max(y - (small ? 4 : 7), small ? 8 : 12)}" font-size="${small ? 9 : 11.5}" font-weight="700" text-anchor="middle" fill="#5A7273" stroke="#fff" stroke-width="3" paint-order="stroke" pointer-events="none">${pk}</text>`; }
   }
   return s + lab + `</svg>`;
 }

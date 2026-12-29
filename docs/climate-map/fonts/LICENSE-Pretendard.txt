@@ -1,0 +1,6 @@
+Pretendard (version 1.3.9, https://github.com/orioncactus/pretendard)
+Author: Kil Hyung-jin
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
+
+Only the 400, 700 and 800 weights of the dynamic-subset WOFF2 files are included, unmodified.
