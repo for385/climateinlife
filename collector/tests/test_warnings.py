@@ -295,3 +295,30 @@ def test_ulleung_whole_island_not_partial():
 def test_ongjin_parent_zone_not_counted():
     d = sd([('L1013600', 'W', 2), ('L1014200', 'W', 2), ('L1014300', 'W', 2)])   # 옹진 세부 구역 셋 다
     assert d['byCode'][code('인천', '옹진군')] == [{'hz': '강풍', 'lvl': 2, 'partial': False}]
+
+
+def test_fetch_retries_five_times_with_minute_wait(monkeypatch):
+    calls, waits = [], []
+
+    def slow(url, timeout):
+        calls.append(timeout)
+        if len(calls) < 5:
+            raise TimeoutError('timed out')
+        class R:
+            def __enter__(self): return self
+            def __exit__(self, *a): pass
+            def read(self): return b'ok'
+        return R()
+    monkeypatch.setattr(W.urllib.request, 'urlopen', slow)
+    monkeypatch.setattr(W.time, 'sleep', waits.append)
+    assert W._fetch('https://x') == b'ok'
+    assert len(calls) == 5 and waits == [60, 60, 60, 60]
+
+
+def test_fetch_gives_up_after_five(monkeypatch):
+    n = []
+    monkeypatch.setattr(W.urllib.request, 'urlopen', lambda url, timeout: n.append(1) or (_ for _ in ()).throw(TimeoutError()))
+    monkeypatch.setattr(W.time, 'sleep', lambda s: None)
+    with pytest.raises(TimeoutError):
+        W._fetch('https://x')
+    assert len(n) == 5
