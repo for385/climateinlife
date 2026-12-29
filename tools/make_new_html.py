@@ -6,7 +6,7 @@ def rep(a, b, n=1):
     global s
     assert s.count(a) == n, (s.count(a), a[:80]); s = s.replace(a, b)
 
-rep('<meta name="theme-color" content="#3F6B55" />', '<meta name="theme-color" content="#0E2A47" />\n<meta name="robots" content="noindex" /><!-- 새 디자인 시안: 의견을 받는 동안 검색에 안 나오게 -->')
+rep('<meta name="theme-color" content="#17395E" />', '<meta name="theme-color" content="#0E2A47" />\n<meta name="robots" content="noindex" /><!-- 새 디자인 시안: 의견을 받는 동안 검색에 안 나오게 -->')
 
 CSS = r"""
   /* ════════ 새 디자인(시안): 지도 중심 · 남색 메뉴 · FEMA형 색 ════════ */
@@ -296,8 +296,5 @@ function render() {""")
 rep("""document.body.classList.toggle('home', home);
 """, """document.body.classList.toggle('home', home); if (!home) { boxify(); wireVbars(); }
 """)
-# 색을 한 계열로: 남은 초록(막대·동그라미·버튼)을 파랑·남색으로
-for g, bl in [('#5F9479', '#4C6EB8'), ('#93BFA2', '#9FB4DE'), ("['#A6CDA2', '#7FB08F', '#4E8467', '#2F5D47']", "['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47']"), ('--planetary: #3F6B55;', '--planetary: #17395E;'), ('--sky: #EAF3E7;', '--sky: #E8EEF7;'), ('--universe: #689E7E;', '--universe: #7D9AD3;')]:
-    assert g in s, g; s = s.replace(g, bl)
 open(dst, 'w').write(s)
 print('ok', len(s))
