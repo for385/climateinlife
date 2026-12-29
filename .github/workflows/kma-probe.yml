@@ -1,0 +1,24 @@
+# 확인용(임시): 기상청 특보 API 응답 형식 확인. 브랜치에서만 돌고 main에는 넣지 않는다.
+name: 기상청 특보 API 확인(임시)
+on:
+  push:
+    branches: [claude/weather-warnings]
+    paths: ['.github/workflows/kma-probe.yml']
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 호출
+        env:
+          KEY: ${{ secrets.KMA_API_KEY }}
+        run: |
+          mkdir out
+          B=https://apihub.kma.go.kr/api/typ01/url
+          now=$(TZ=Asia/Seoul date +%Y%m%d%H%M); from=$(TZ=Asia/Seoul date -d '-3 day' +%Y%m%d%H%M)
+          get() { code=$(curl -sS -m 60 -o "out/$1.txt" -w '%{http_code}' "$2&authKey=$KEY"); echo "$1: HTTP $code, $(wc -l < out/$1.txt) lines"; }
+          get wrn_reg "$B/wrn_reg.php?tmfc=0&help=1"
+          get wrn_met_data "$B/wrn_met_data.php?wrn=A&reg=0&tmfc1=$from&tmfc2=$now&disp=0&help=1"
+          get wrn_now_data "$B/wrn_now_data.php?fe=f&tm=&disp=0&help=1"
+          for f in out/*.txt; do echo "===== $f (head)"; head -n 40 "$f"; echo "===== $f (tail)"; tail -n 15 "$f"; done
+      - uses: actions/upload-artifact@v4
+        with: {name: kma-probe, path: out, retention-days: 3}
