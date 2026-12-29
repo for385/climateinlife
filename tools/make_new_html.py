@@ -211,7 +211,7 @@ s = s[:a] + r"""V.main = () => {
         <div class="k2"><div><div class="k">피해 발생일 합계</div><div class="n">${Object.values(v).reduce((a, b) => a + b, 0)}<small>일</small></div></div>
           <div><div class="k">피해가 난 시군구</div><div class="n">${Object.values(v).filter(x => x > 0).length}<small>곳 / 229</small></div></div></div>
         <h3>광역지자체별<small>시군구 합계 · 누르면 광역 화면</small></h3><div class="pprov">${hbars(prov, k => link('/province/' + k, { hz: selHz }), { isNew: k => l.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</div>
-        ${selHz ? '' : `<h3>재해 유형별<small>시군구 합계</small></h3>${hbars(HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]), k => link('/', { hz: k }))}`}
+        ${selHz ? '' : `<h3>재해 유형별<small>시군구 합계 · 누르면 유형 화면</small></h3>${hbars(HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]), k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}`}
       </div>`;
       return;
     }
