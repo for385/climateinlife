@@ -904,7 +904,7 @@ V.province = ([sido]) => {
       ${sido === '세종' ? '' : `<section class="card"><h2>시군구별</h2><p class="sub">누르면 시군구 상세</p>${hbars(regRows, k => link('/region/' + k), { wide: true, isNew: k => list.some(e => e.new && e.code === k) })}</section>`}
       <section class="card"><h2>재해 유형별</h2><p class="sub">누르면 아래 목록을 그 유형으로 좁힘</p>${hbars(hzRows, k => link('/province/' + sido, { hz: k === fHz ? '' : k }), { onCls: fHz, isNew: k => list.some(e => e.new && e.hz === k) })}</section>
     </div>
-    ${sido === '세종' ? '' : `<section class="card" style="margin-top:16px"><h2>시군구 × 재해 유형</h2><p class="sub">동그라미가 크고 짙을수록 피해 발생일이 많음 · 누르면 아래 목록을 그 시군구·유형으로 좁힘</p>
+    ${sido === '세종' ? '' : `<section class="card" style="margin:16px 0"><h2>시군구 × 재해 유형</h2><p class="sub">동그라미가 크고 짙을수록 피해 발생일이 많음 · 누르면 아래 목록을 그 시군구·유형으로 좁힘</p>
       <div class="bub" id="bub"><div class="sc"></div><div class="more">옆으로 밀어 더 보기 →</div></div>${bubbleLegend(bub.mx)}</section>`}
     <details class="prov card" open><summary>시도 단위 보도 ${reps.length}건</summary>
       <p class="note">특정 시군구를 지목하지 않은 피해 보도입니다. 엉뚱한 동네에 찍히지 않도록 지도와 시군구 집계에는 넣지 않았습니다. <a href="${link('/about')}#province">자세히</a></p>
