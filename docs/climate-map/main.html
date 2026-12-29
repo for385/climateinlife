@@ -6,7 +6,7 @@
 <title>우리동네 기후위험 지도</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet" />
+<link href="fonts/pretendard.css" rel="stylesheet" /><!-- Pretendard(OFL-1.1) 400·700·800, 글자 조각별로 필요한 것만 받는다 -->
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&text=%20%21%2C.15%EA%B0%80%EA%B8%B0%EB%84%98%EB%8A%94%EB%8C%80%EB%8F%84%EB%9D%BC%EB%A1%9C%EB%A3%A8%EB%A5%BC%EB%AF%B8%EB%B0%9C%EC%82%AC%EC%84%AC%EC%84%B8%EC%96%B4%EC%9D%98%EC%A0%88%EC%A0%B8%EC%A7%80%EC%BC%9C%ED%88%AC%ED%94%BC%ED%95%B4%ED%9A%8C%ED%9B%84&display=swap" rel="stylesheet" /><!-- 책 제목 전용(제목 글자만 받음) -->
 <style>
   /* ── 팔레트: '절대지켜 카드뉴스' 디자인 시스템(설계서 10.0). 이 밖의 색은 쓰지 않는다. ── */
@@ -21,7 +21,7 @@
     --meteor: #F7F2EB;     /* 지도 0건, 옅은 칸 */
     --line: rgba(8, 31, 92, .14);   /* galaxy 14% — 구분선 */
     --muted: rgba(8, 31, 92, .72);  /* galaxy 72% — 보조 글자(milky-way 위 7:1 이상) */
-    --font: "나눔스퀘어", "NanumSquare", "Nanum Gothic", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+    --font: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-text-size-adjust: 100%; }
@@ -34,7 +34,8 @@
   .num { font-variant-numeric: tabular-nums; }
 
   /* ── 상단 ── */
-  .demo-note { background: var(--galaxy); color: var(--white); font-size: 12px; text-align: center; padding: 5px 12px; }
+  .demo-note { background: var(--galaxy); color: var(--white); font-size: 13px; text-align: center; padding: 7px 12px; }
+  .demo-note a { color: var(--sky); margin-left: 4px; white-space: nowrap; }
   header.top { background: var(--white); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
   .top-in { max-width: 1280px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
   .brand { font-size: 19px; font-weight: 800; color: var(--galaxy); text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 8px; }
@@ -323,11 +324,9 @@ const BF = LIVE && LIVE.backfill;            // 1~11월 소급 수집 진행 상
 const PRE = LAUNCH.m > 1 || LAUNCH.d > 1;          // 서비스 개시 전 기간이 있는 해(2026년)만 소급 수집 안내
 const BF_DONE = !LIVE || !PRE || (BF && BF.done);
 const BEFORE = BF_DONE ? '소급 수집' : (BF ? '소급 수집 중' : '수집 전');  // 개시일 이전 달의 이름표
-if (LIVE) document.getElementById('note').textContent =
-  (FINAL ? `${YEAR}년 확정 자료입니다. ` : `시험 운영 중입니다. `) + `네이버 뉴스를 자동으로 판정해 오분류가 있을 수 있습니다. ` +
-  (!PRE ? '' : BF_DONE ? `${LIVE.start.replace(/-/g, '.')} 전 기사는 나중에 모아 넣은 것이라 일부 빠졌을 수 있습니다.`
-    : BF ? `1~${+LIVE.start.slice(5, 7) - 1}월 기사를 모으는 중입니다(${Math.round(100 * BF.queries_done / BF.queries_total)}%).`
-    : `${LIVE.start.replace(/-/g, '.')} 전 기간은 아직 비어 있습니다.`);
+if (LIVE) document.getElementById('note').innerHTML =   // 사이트 소개(고정 문구만 넣는다)
+  (FINAL ? `${YEAR}년 확정 자료입니다. ` : '') + '기후위기는 우리 동네의 일입니다. 동네마다 기후 재해 피해가 일어난 날을 뉴스로 기록합니다. ' +
+  '<a href="#/about">자동 판정이라 틀릴 수 있어요 · 집계 기준</a>';
 const SHADE = ['#F7F2EB', '#BAD6EB', '#7096D1', '#334EAC', '#081F5C'];  // meteor + venus→universe→planetary→galaxy
 const HAZ = ['태풍','호우','대설','풍랑','강풍','낙뢰','한파','우박','폭염','산불','가뭄','기타'];
 const HAZ_NOTE = { '기타': '건조·황사' };
