@@ -179,6 +179,7 @@ STATE = ROOT / 'collector' / 'state' / 'warnings_state.json'
 DATA_JS = ROOT / 'docs' / 'climate-map' / 'data' / 'warnings.js'
 API = 'https://apihub.kma.go.kr/api/typ01/url/wrn_met_data.php'
 FIRST_DAYS = 30
+CHUNK = timedelta(days=3)     # 한 번에 받는 기간(첫 실행 30일은 10번에 나눠 받는다)
 OVERLAP = timedelta(days=1)   # 지난 실행과 겹쳐 받는 폭: 미리 발표된 특보(발효가 늦은 줄)를 발효 뒤 실행에서 적용
 
 
@@ -206,20 +207,26 @@ def main(argv=None, fetch=None) -> int:
     now = datetime.now(KST).replace(second=0, microsecond=0)
     saved = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else None
     since = datetime.fromisoformat(saved['last']) - OVERLAP if saved else now - timedelta(days=FIRST_DAYS)
-    url = (f'{API}?wrn=A&reg=0&tmfc1={since:%Y%m%d%H%M}&tmfc2={now:%Y%m%d%H%M}&disp=0&help=0&authKey={key}')
-    try:
-        text = fetch(url).decode('euc-kr', errors='replace')
-    except urllib.error.HTTPError as e:
-        log.error('기상청 API 오류 HTTP %s: 키와 활용신청을 확인하세요.', e.code)   # URL(키 포함)은 찍지 않는다
-        return 1
-    except (urllib.error.URLError, TimeoutError) as e:
-        reason = getattr(e, 'reason', e)
-        log.error('기상청 API 연결 실패: %s: %s', type(reason).__name__, str(reason).replace(key, '***'))
-        return 1
-    if '#START7777' not in text:
-        log.error('기상청 API 응답 형식이 다릅니다(앞부분: %r)', text[:80])
-        return 1
-    rows = parse_rows(text)
+    rows = []
+    a = since
+    while a < now:                     # 기상청 응답이 느려 긴 기간은 시간 초과가 난다: CHUNK씩 나눠 받는다
+        b = min(a + CHUNK, now)
+        url = f'{API}?wrn=A&reg=0&tmfc1={a:%Y%m%d%H%M}&tmfc2={b:%Y%m%d%H%M}&disp=0&help=0&authKey={key}'
+        try:
+            text = fetch(url).decode('euc-kr', errors='replace')
+        except urllib.error.HTTPError as e:
+            log.error('기상청 API 오류 HTTP %s: 키와 활용신청을 확인하세요.', e.code)   # URL(키 포함)은 찍지 않는다
+            return 1
+        except (urllib.error.URLError, TimeoutError) as e:
+            reason = getattr(e, 'reason', e)
+            log.error('기상청 API 연결 실패: %s: %s', type(reason).__name__, str(reason).replace(key, '***'))
+            return 1
+        if '#START7777' not in text:
+            log.error('기상청 API 응답 형식이 다릅니다(앞부분: %r)', text[:80])
+            return 1
+        rows += parse_rows(text)
+        a = b
+    rows = list({tuple(sorted(r.items())): r for r in rows}.values())   # 나눈 경계 시각의 줄은 두 번 올 수 있다
     marks = dict(saved.get('marks', {})) if saved else {}
     state = replay(saved['state'] if saved else {}, rows, now, marks)
     keep = f'{since - OVERLAP:%Y%m%d%H%M}'        # 다시 받을 일이 없는 오래된 표시는 버린다

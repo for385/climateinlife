@@ -222,3 +222,35 @@ def test_real_escalate_single_row():
     assert active_warnings(replay({}, rows, NOW)) == [('L1', 'S', 3)]
     rows += [r('S', 2, 6, '202612101500'), r('S', 2, 3, '202612101600')]
     assert active_warnings(replay({}, rows, NOW)) == []
+
+
+def test_first_run_split_into_chunks(files):
+    urls = []
+    assert W.main([], fetch=lambda u: urls.append(u) or API_OK) == 0
+    spans = [tuple(datetime.strptime(parse_qs(urlparse(u).query)[k][0], '%Y%m%d%H%M') for k in ('tmfc1', 'tmfc2')) for u in urls]
+    assert len(spans) == 10                                    # 30일을 3일씩
+    assert all(b - a <= timedelta(days=3) for a, b in spans)
+    assert all(spans[i][1] == spans[i + 1][0] for i in range(len(spans) - 1))   # 빈틈 없이 이어짐
+
+
+def test_chunk_error_keeps_files(files):
+    n = []
+
+    def half(u):
+        n.append(u)
+        if len(n) == 4:
+            raise urllib.error.HTTPError('https://x', 500, 'err', {}, None)
+        return API_OK
+    assert W.main([], fetch=half) == 1
+    assert not (files / 'state.json').exists() and not (files / 'warnings.js').exists()
+
+
+def test_duplicate_rows_at_chunk_boundary(files):
+    z = zone('전북', '고창군')
+    body = ("#START7777\n"
+            f"202612280600, 202612280600, 202612280550, 146, {z},   S,   3,   1,  00,    ,      , =\n"
+            f"202612281000, 202612281000, 202612280950, 146, {z},   S,   2,   6,  00,    ,      , =\n"
+            "#7777END\n").encode('euc-kr')
+    assert W.main([], fetch=lambda u: body) == 0               # 10번 모두 같은 줄(경계 중복의 극단)
+    js = (files / 'warnings.js').read_text(encoding='utf-8')
+    assert '"groups":[]' in js                                 # 경보→주의보 변경 한 줄이 두 번 와도 경보는 꺼짐
