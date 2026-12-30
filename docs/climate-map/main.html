@@ -507,6 +507,77 @@
   .ws-sheet .empty1 { font-size: 13px; color: #5A6B80; padding: 10px 4px; }
   .ws-sheet .grow { flex: 1; }
   .ws-sheet .ft { margin-top: 12px; font-size: 10.5px; color: #7D8CA0; display: flex; justify-content: space-between; border-top: 1px solid #DCE3EC; padding-top: 8px; }
+  /* 활동지 탭 */
+  .ws-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px; }
+  .ws-hero h1 { font-size: 28px; margin: 0 0 6px; font-weight: 800; } .ws-hero .sub { color: #4A5D75; margin: 0 0 14px; line-height: 1.6; }
+  .ws-hero .steps { display: flex; gap: 10px; } .ws-hero .st { flex: 1; background: var(--sky); border-radius: 12px; padding: 10px 12px; font-size: 13px; color: #4A5D75; }
+  .ws-hero .st b { display: block; color: var(--planetary); font-size: 14px; margin-bottom: 2px; }
+  .ws-hero .st i { font-style: normal; display: inline-block; background: var(--planetary); color: #fff; border-radius: 50%; width: 20px; height: 20px; text-align: center; line-height: 20px; font-size: 12px; margin-right: 6px; }
+  .ws-hero .who h2 { font-size: 17px; margin: 0 0 8px; } .ws-hero .who div { display: grid; grid-template-columns: 86px 1fr; gap: 10px; font-size: 13.5px; line-height: 1.5; padding: 8px 0; border-top: 1px solid var(--meteor); } .ws-hero .who b { color: var(--planetary); }
+  .ws-gh { font-size: 18px; margin: 24px 0 10px; color: var(--planetary); }
+  .ws-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .wc { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 1px 3px rgba(21,38,58,.08); display: flex; border: 2px solid transparent; cursor: pointer; }
+  .wc:hover { border-color: #C4D2EA; } .wc.sel { border-color: #4C6EB8; }
+  .wc .tb { width: 118px; flex: none; background: #DCE6F4; padding: 12px; display: flex; flex-direction: column; gap: 5px; } .wc .tb > * { flex: none; }
+  .wc .tb .h { display: block; height: 8px; width: 70%; background: var(--planetary); border-radius: 2px; margin-bottom: 3px; } .wc .tb .l { display: block; height: 3px; background: #B5C1D1; border-radius: 2px; }
+  .wc .tb .l.d { background: repeating-linear-gradient(90deg, #9AA8BC 0 3px, transparent 3px 5px); }
+  .wc .row { display: flex; gap: 5px; height: 34px; } .wc .bx2 { flex: 1; background: #fff; border-radius: 4px; display: block; height: 34px; }
+  .wc .mini { flex: 1; background: #fff; border-radius: 4px; display: flex; align-items: flex-end; gap: 3px; padding: 4px; } .wc .mini em { flex: 1; background: #4C6EB8; border-radius: 1px; }
+  .wc .g2, .wc .g3, .wc .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; } .wc .g3, .wc .cmp { grid-template-columns: 1fr 1fr 1fr; }
+  .wc .g2 span, .wc .g3 span { height: 13px; border: 1px solid #9FB4DE; border-radius: 3px; background: #fff; }
+  .wc .cmp span { background: #fff; border-radius: 3px; padding: 3px; display: flex; flex-direction: column; gap: 3px; height: 34px; }
+  .wc .cal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; } .wc .cal span { height: 13px; background: #fff; border-radius: 2px; }
+  .wc .cal .a { background: #9FB4DE; } .wc .cal .b { background: #E8B65C; } .wc .cal .c { background: #73B58A; } .wc .cal .d { background: #4C6EB8; }
+  .wc .hb { display: flex; flex-direction: column; gap: 4px; background: #fff; border-radius: 4px; padding: 5px; } .wc .hb em { height: 7px; background: #4C6EB8; border-radius: 2px; } .wc .hb em:first-child { background: var(--navy); }
+  .wc .dn { flex: none; border-radius: 50%; background: conic-gradient(#0E2A47 0 30%, #4C6EB8 0 55%, #9FB4DE 0 75%, #D5D9DF 0); height: 34px; width: 34px; -webkit-mask: radial-gradient(circle, transparent 8px, #000 9px); mask: radial-gradient(circle, transparent 8px, #000 9px); }
+  .wc .bd { padding: 14px 16px; display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 0; }
+  .wc .tg { display: flex; gap: 6px; flex-wrap: wrap; } .wc .tg span { font-size: 12px; font-weight: 700; border-radius: 6px; padding: 2px 7px; }
+  .wc .kd { background: var(--planetary); color: #fff; } .wc .gr { background: #E8EEF7; color: var(--planetary); } .wc .tm { background: #F1F3F6; color: #4A5D75; }
+  .wc h3 { margin: 2px 0 0; font-size: 18px; font-weight: 800; } .wc p { margin: 0; font-size: 13.5px; color: #4A5D75; line-height: 1.5; } .wc .pk { font-size: 12.5px; color: #7D8CA0; margin-top: auto; }
+  .wc .go { align-self: flex-start; background: var(--planetary); color: #fff; border: 0; border-radius: 8px; padding: 6px 12px; font: inherit; font-weight: 700; font-size: 13.5px; margin-top: 4px; cursor: pointer; } .wc.sel .go { background: #4C6EB8; }
+  .ws-step { margin-top: 18px; border: 2px solid #4C6EB8; } .ws-step h2 { margin: 0 0 4px; font-size: 18px; color: var(--planetary); } .ws-step .d { font-size: 13.5px; color: #4A5D75; margin: 0 0 14px; }
+  .ws-step .rg { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; } .ws-step .fld { display: flex; flex-direction: column; gap: 6px; min-width: 240px; }
+  .ws-step .lb { font-size: 13px; font-weight: 700; color: #4A5D75; } .ws-step .me { font-weight: 800; font-size: 17px; color: var(--galaxy); }
+  .ws-step .chips, .ws-step .sug, .ws-step .hzb { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; } .ws-step .sug { margin-top: 12px; font-size: 13px; color: #5A6B80; }
+  .ws-step .chips button, .ws-step .sug button, .ws-step .hzb button { border: 1px solid var(--venus); background: var(--sky); color: var(--planetary); border-radius: 999px; padding: 5px 11px; font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+  .ws-step .chips button.on, .ws-step .hzb button[aria-pressed="true"] { background: var(--planetary); border-color: var(--planetary); color: #fff; }
+  .ws-step .hzb button { border-radius: 8px; padding: 7px 14px; } .ws-step button:disabled { opacity: .4; cursor: default; }
+  .ws-step .kpl { margin-top: 12px; display: inline-block; background: var(--planetary); color: #fff; border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 700; }
+  .ws-step .ft { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 16px; border-top: 1px solid var(--meteor); padding-top: 12px; font-size: 13px; color: #5A6B80; }
+  .ws-rin { position: relative; } .ws-in { border: 1.5px solid #B9C7DC; border-radius: 10px; padding: 9px 12px; font: inherit; font-size: 14.5px; width: 100%; min-width: 220px; background: #fff; }
+  .ws-sg { position: absolute; z-index: 5; left: 0; right: 0; top: 100%; margin-top: 4px; background: #fff; border-radius: 10px; box-shadow: 0 6px 20px rgba(21,38,58,.18); overflow: hidden; }
+  .ws-sg button { display: flex; justify-content: space-between; gap: 8px; width: 100%; border: 0; background: #fff; padding: 8px 12px; font: inherit; font-size: 14px; cursor: pointer; text-align: left; } .ws-sg button:hover { background: var(--sky); } .ws-sg small { color: #7D8CA0; }
+  .ws-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; } .ws-extra h3 { margin: 0 0 6px; font-size: 16px; } .ws-extra p { margin: 0; font-size: 14px; color: #4A5D75; line-height: 1.6; }
+  .ws-reg { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; padding-bottom: 12px; margin-bottom: 10px; border-bottom: 1px solid var(--meteor); }
+  .ws-reg .lb { font-size: 12.5px; color: #5A6B80; font-weight: 700; } .ws-reg b { font-size: 16px; } .ws-reg .ws-rin { flex: 1 1 100%; } .ws-reg .ws-in { padding: 7px 10px; font-size: 13.5px; }
+  .ws-pick .ws-hard { margin: 12px 0 0; font-size: 12px; } .ws-chips button:disabled { opacity: .4; cursor: default; }
+  .ws-title { font-size: 17px; color: var(--planetary); }
+  .seg { flex-wrap: wrap; }
+  /* 활동지 종이: 새 종류 */
+  .ws-sheet .auto.blk { display: block; } .ws-sheet .sm { margin-top: 6px; color: #33465C; font-size: 13.5px; line-height: 1.55; }
+  .ws-sheet table.arts td { white-space: normal; border: 1px solid #C9D3E0; padding: 6px 8px; font-size: 13px; } .ws-sheet table.arts .lt { width: 34px; text-align: center; font-weight: 800; }
+  .ws-sheet table.arts .mt { font-size: 11.5px; color: #5A6B80; margin-top: 2px; }
+  .ws-sheet table.cmpt th, .ws-sheet table.cmpt td, .ws-sheet table.nbt th, .ws-sheet table.nbt td { border: 1px solid #C9D3E0; padding: 6px 8px; text-align: left; white-space: normal; }
+  .ws-sheet table.cmpt th, .ws-sheet table.nbt th { background: #F4F8FD; color: #17395E; font-size: 12.5px; } .ws-sheet table.cmpt td { height: 54px; } .ws-sheet table.cmpt .q1 { width: 150px; font-weight: 700; font-size: 12.5px; }
+  .ws-sheet table.nbt td { height: 34px; font-size: 12.5px; } .ws-sheet table.nbt small { font-weight: 400; color: #7D8CA0; }
+  .ws-sheet .cal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; } .ws-sheet .cm { border: 1.5px solid #B9C7DC; border-radius: 10px; padding: 7px 9px; height: 112px; display: flex; flex-direction: column; }
+  .ws-sheet .mh { display: flex; justify-content: space-between; font-size: 14px; } .ws-sheet .mh span { font-size: 11px; color: #7D8CA0; }
+  .ws-sheet .dots { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; min-height: 14px; } .ws-sheet .dots i { width: 14px; height: 14px; border-radius: 50%; }
+  .ws-sheet .dd { font-size: 11.5px; color: #5A6B80; margin-top: 4px; } .ws-sheet .fill { flex: 1; border-top: 1px dashed #C9D3E0; margin-top: 6px; }
+  .ws-sheet .lg { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 12px; margin-top: 8px; } .ws-sheet .lg span { display: flex; align-items: center; gap: 4px; } .ws-sheet .lg i { width: 12px; height: 12px; border-radius: 50%; }
+  .ws-sheet .br { display: grid; grid-template-columns: 76px 1fr 52px; gap: 10px; align-items: center; margin: 8px 0; font-size: 14px; }
+  .ws-sheet .br .tr { height: 22px; background: #E6ECF3; border-radius: 6px; } .ws-sheet .br .tr em { display: block; height: 100%; background: #4C6EB8; border-radius: 6px; } .ws-sheet .br.me .tr em { background: #0E2A47; }
+  .ws-sheet .br.blank b { border-bottom: 1px solid #15263A; height: 20px; } .ws-sheet .br.blank .tr { background: none; border: 1.5px dashed #9FB4DE; }
+  .ws-sheet .two6 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } .ws-sheet .cap { font-size: 12.5px; }
+  .ws-sheet .mcs { display: flex; align-items: flex-end; gap: 4px; height: 150px; padding-top: 6px; } .ws-sheet .mc { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
+  .ws-sheet .mc em { display: block; width: 100%; background: #4C6EB8; border-radius: 2px 2px 0 0; } .ws-sheet .mc span { font-size: 10px; color: #5A6B80; } .ws-sheet .mc small { font-size: 8.5px; color: #33465C; }
+  .ws-sheet .rk { display: flex; gap: 8px; margin-top: 6px; } .ws-sheet .rk div { flex: 1; background: #fff; border-radius: 8px; padding: 6px 8px; text-align: center; font-size: 12px; } .ws-sheet .rk b { display: block; font-size: 17px; }
+  .ws-sheet .ex { font-size: 12.5px; margin-top: 10px; line-height: 1.5; } .ws-sheet .ex span { color: #5A6B80; } .ws-sheet .unit { font-size: 11px; color: #7D8CA0; margin-top: 8px; }
+  .ws-sheet .card4 { border: 2px solid #17395E; border-radius: 14px; padding: 12px 14px; } .ws-sheet .card4 .ln { height: 32px; }
+  .ws-sheet .card4 .t { display: flex; align-items: center; gap: 10px; } .ws-sheet .card4 .ic { width: 52px; height: 52px; border-radius: 12px; background: #E8EEF7; border: 1.5px dashed #9FB4DE; font-size: 10px; color: #7D8CA0; display: flex; align-items: center; justify-content: center; text-align: center; }
+  .ws-sheet .cap2 { font-size: 12px; color: #5A6B80; }
+  @media (max-width: 1180px) { .ws-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 760px) { .ws-hero, .ws-extra { grid-template-columns: 1fr; } .ws-grid { grid-template-columns: 1fr; } .ws-hero .steps { flex-direction: column; } .wc .tb { width: 92px; } }
   @media (max-width: 1180px) { .ws-body { grid-template-columns: 1fr; } .ws-pick { position: static; max-height: none; } }
   @media (max-width: 599px) { .ws-scroll { padding: 8px; } }
   @media print {
@@ -793,13 +864,13 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800); }
 
 // ════════════════ 상단 · 하단 ════════════════
-const TAB_OF = { main: 'main', provinces: 'provinces', province: 'provinces', hazards: 'hazards', hazard: 'hazards', trend: 'trend', about: 'about' };
+const TAB_OF = { main: 'main', provinces: 'provinces', province: 'provinces', hazards: 'hazards', hazard: 'hazards', trend: 'trend', about: 'about', worksheets: 'worksheets', worksheet: 'worksheets' };
 function renderTop(route) {
   const cur = TAB_OF[route] || '';
   const tab = (k, p, t) => `<a href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''}>${t}</a>`;
   document.getElementById('top').innerHTML = `
     <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z"/><circle cx="12" cy="10" r="3.2"/></svg>우리동네 기후위험 지도</a>
-    <nav class="tabsnav" aria-label="화면">${tab('main', '/', '전국 지도')}${tab('provinces', '/provinces', '광역별')}${tab('hazards', '/hazards', '재해 유형별')}${tab('trend', '/trend', '추이')}${tab('about', '/about', '자료·방법')}</nav>
+    <nav class="tabsnav" aria-label="화면">${tab('main', '/', '전국 지도')}${tab('provinces', '/provinces', '광역별')}${tab('hazards', '/hazards', '재해 유형별')}${tab('trend', '/trend', '추이')}${tab('worksheets', '/worksheets', '활동지')}${tab('about', '/about', '자료·방법')}</nav>
     ${YEARS.length > 1 ? `<span class="yrs">${YEARS.map(y => `<a href="#/?year=${y}" ${y === YEAR ? 'aria-current="true"' : ''}>${y}년</a>`).join('')}</span>` : ''}
     <a class="fbk" href="mailto:climateinlife@gmail.com?subject=${encodeURIComponent('[우리동네 기후위험 지도] 의견')}&body=${encodeURIComponent('보고 계신 화면: ' + location.href + '\n\n의견:\n')}" title="메일로 의견 보내기"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="lt">의견 보내기</span><span class="st">의견</span></a>
     <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>${searchHTML()}`;
@@ -1105,7 +1176,7 @@ V.region = ([code]) => {
     document.getElementById('cnt').textContent = `${list.length}건`; wireTable(document.getElementById('tbl'), draw);
   };
   app.innerHTML = `
-    <div class="crumb"><a href="${link('/')}">← 지도로</a><span style="display:flex;gap:8px"><a class="btn" href="${link('/worksheet/' + code)}" title="NIE 수업용 A4 활동지">활동지 만들기</a><button class="btn ghost" id="copy">링크 복사</button></span></div>
+    <div class="crumb"><a href="${link('/')}">← 지도로</a><button class="btn ghost" id="copy">링크 복사</button></div>
     <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}<span class="cap">${PERIOD}</span></h1>
     ${warnBanner(code)}<div class="kpis two-col">
       <div class="kpi"><div class="k">피해 발생일</div><div class="n">${nDays(all)}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날(유형이 겹쳐도 하루)</div></div>
@@ -1133,11 +1204,109 @@ V.region = ([code]) => {
 };
 
 // ════════════════ 활동지(NIE) ════════════════
-// 동네 기사로 A4 활동지 한 장. 1안: 읽고 정리하기, 2안: 육하원칙으로 기사 쓰기. 화면에서 고른 기사만 인쇄된다.
+// 활동지 탭(#/worksheets)에서 활동지를 고르고, 대상(지역·재해 유형)을 고른 뒤 A4 한 장으로 인쇄한다. 화면에서 고른 것만 인쇄된다.
+const WS_T = {
+  1: { n: '읽고 정리하기', k: '기사 읽기', gr: '중·고학년', tm: '40분', d: '우리 동네 기사를 골라 읽고 언제·어디서·무슨 재해·어떤 피해를 정리해요', pk: '지역 1곳 · 기사 5개', s: '읽고 정리하기' },
+  3: { n: '같은 사건, 다른 기사', k: '기사 읽기', gr: '고학년', tm: '40분', d: '한 사건을 다룬 기사 2~3개의 제목을 나란히 놓고 낱말·숫자·강조점을 비교해요', pk: '지역 1곳 · 사건 1개', s: '같은 사건' },
+  2: { n: '기사 쓰기', k: '기사 쓰기', gr: '고학년', tm: '40~80분', d: '육하원칙 취재 수첩을 채우고 우리 동네 기후 기사를 직접 써요', pk: '지역 1곳 · 기사 2개', s: '기사 쓰기' },
+  4: { n: '우리 동네 재해 달력', k: '자료 읽기', gr: '저·중학년', tm: '40분', d: '12달 달력으로 달마다 있었던 재해를 살펴보고 계절마다 잦은 재해를 찾아요', pk: '지역 1곳', s: '재해 달력' },
+  5: { n: '이웃 동네와 비교', k: '자료 읽기', gr: '중·고학년', tm: '40분', d: '우리 동네와 이웃 동네의 피해 날 수를 막대로 비교하고 차이의 까닭을 추측해요', pk: '지역 여러 곳 (이웃 자동 추천)', s: '이웃 비교' },
+  6: { n: '재해 유형 탐구 카드', k: '자료 읽기', gr: '중학년', tm: '40분', d: '재해 하나를 맡아 언제·어디서 많은지와 실제 사례를 카드로 정리해요', pk: '재해 유형', s: '탐구 카드' },
+};
+const WS_ORDER = [1, 3, 2, 4, 5, 6], WS_REGION_T = [1, 3, 2, 4, 5];
 const WS_MAX = { 1: 5, 2: 5 }, WS_DEF = { 1: 5, 2: 2 };
-const WS_HARD = /사망|숨져|숨진|숨졌|숨지|시신|실종|목숨|희생자|사상자|변사|익사/;   // 학습지에는 넣지 않는 기사(사망·실종)
+const WS_HARD = /사망|숨져|숨진|숨졌|숨지|시신|실종|목숨|희생자|사상자|변사|익사/;   // 활동지에는 넣지 않는 기사(사망·실종)
+const WS_HC = { 태풍: '#6B5BA8', 호우: '#4C6EB8', 대설: '#9FB4DE', 풍랑: '#2F8C8C', 강풍: '#7DBFC7', 낙뢰: '#E8C93C', 한파: '#3E5C8A', 우박: '#8FA0B5', 폭염: '#E8875C', 산불: '#C75B4B', 가뭄: '#D9B44A', 기타: '#B8A58A' };
 const wsKey = e => `${e.m}-${e.d}-${HAZ.indexOf(e.hz)}`;
 const wsHard = e => WS_HARD.test(e.summary + ' ' + e.articles.map(a => a.title).join(' '));
+const wsType = () => { const t = +S.q.get('type'); return WS_T[t] ? t : 1; };
+const wsRegName = r => `${r.sidoShort} ${r.name}`;
+function wsRemember(code) { try { localStorage.setItem('ws-region', code); } catch (_) {} }
+function wsRemembered() { try { const c = localStorage.getItem('ws-region'); return REG_BY[c] ? c : ''; } catch (_) { return ''; } }
+// 이웃 추천: 같은 광역 안에서 지도 중심점이 가까운 순
+let WS_CEN = null;
+function wsCenter(code) {
+  if (!WS_CEN) { WS_CEN = {}; for (const r of REG) { const n = r.d.match(/-?\d+(\.\d+)?/g).map(Number); let x = 0, y = 0, k = 0; for (let i = 0; i + 1 < n.length; i += 2) { x += n[i]; y += n[i + 1]; k++; } WS_CEN[r.code] = [x / k, y / k]; } }
+  return WS_CEN[code];
+}
+function wsNear(code, n = 4) {
+  const r = REG_BY[code], [x, y] = wsCenter(code);
+  return REG.filter(o => o.code !== code && o.sidoShort === r.sidoShort).map(o => { const [a, b] = wsCenter(o.code); return [o.code, (a - x) ** 2 + (b - y) ** 2]; }).sort((a, b) => a[1] - b[1]).slice(0, n).map(x => x[0]);
+}
+// 지역 고르기 칸(검색해서 고르면 onPick(code))
+function wsRegionInput(id, ph, onPick) {
+  const el = document.getElementById(id); if (!el) return;
+  el.innerHTML = `<input type="search" class="ws-in" placeholder="${ph}" autocomplete="off" aria-label="${ph}"><div class="ws-sg" hidden></div>`;
+  const q = el.querySelector('input'), box = el.querySelector('.ws-sg');
+  q.oninput = () => { const t = q.value.replace(/\s/g, ''); if (!t) { box.hidden = true; return; }
+    const items = REG.filter(r => (r.sidoShort + r.name + r.sido).replace(/\s/g, '').includes(t)).slice(0, 8);
+    box.innerHTML = items.length ? items.map(r => `<button type="button" data-c="${r.code}"><span>${r.name}</span><small>${r.sido}</small></button>`).join('') : '<div class="note" style="padding:8px 12px;margin:0">찾는 시군구가 없어요</div>';
+    box.hidden = false; box.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { box.hidden = true; q.value = ''; onPick(b.dataset.c); }); };
+  q.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const b = box.querySelector('[data-c]'); b && b.click(); } };
+}
+function wsThumb(t) {
+  const L = '<i class="l"></i>';
+  return '<div class="tb" aria-hidden="true"><b class="h"></b>' + ({
+    1: '<div class="row"><span class="bx2"></span><span class="mini"><em style="height:30%"></em><em style="height:70%"></em><em style="height:45%"></em><em style="height:90%"></em></span></div>' + L.repeat(3) + '<div class="g2"><span></span><span></span><span></span><span></span></div>',
+    3: '<div class="cmp"><span>' + L.repeat(3) + '</span><span>' + L.repeat(3) + '</span><span>' + L.repeat(3) + '</span></div><div class="g2"><span></span><span></span></div>' + L.repeat(2),
+    2: '<span class="bx2" style="height:14px"></span><div class="g3"><span></span><span></span><span></span><span></span><span></span><span></span></div>' + '<i class="l d"></i>'.repeat(5),
+    4: '<div class="cal">' + 'a b - - - c d d b - - a'.split(' ').map(c => `<span class="${c}"></span>`).join('') + '</div>' + L.repeat(3),
+    5: '<div class="hb"><em style="width:85%"></em><em style="width:55%"></em><em style="width:35%"></em></div>' + L.repeat(4),
+    6: '<div class="row"><span class="dn"></span><span class="mini"><em style="height:20%"></em><em style="height:90%"></em><em style="height:60%"></em><em style="height:30%"></em></span></div>' + L.repeat(4),
+  }[t]) + '</div>';
+}
+// ── 활동지 탭: 1 활동지 고르기 → 2 대상 고르기 → 만들기
+V.worksheets = () => {
+  let t = WS_T[+S.q.get('t')] ? +S.q.get('t') : 0;
+  let code = wsRemembered(), hz = '', withs = [];
+  app.innerHTML = `<div class="ws">
+    <div class="ws-hero"><section class="card"><h1>기후 활동지 만들기</h1><p class="sub">우리 동네의 실제 기후 재해 기사와 자료로 A4 활동지를 만들어요. 고른 지역·기사가 들어간 활동지를 인쇄하거나 PDF로 저장하고, 링크로 나눠 줄 수 있어요.</p>
+      <div class="steps"><div class="st"><b><i>1</i>활동지 고르기</b>학년·목표에 맞게</div><div class="st"><b><i>2</i>대상 고르기</b>지역 1곳·여러 곳·재해 유형</div><div class="st"><b><i>3</i>기사 고르고 인쇄</b>미리보기 · PDF · 링크</div></div></section>
+      <section class="card who"><h2>이렇게 써요</h2>
+        <div><b>학부모</b><span>아이와 우리 동네로 한 장 만들어 함께 읽고 써요.</span></div>
+        <div><b>선생님</b><span>같은 동네·같은 기사로 반 전체 활동지를 만들고 링크를 학생 기기로 보내요.</span></div>
+        <div><b>환경교육사</b><span>학교가 있는 지역을 골라 지역마다 다른 활동지를 몇 분 안에 뽑아요.</span></div></section></div>
+    <h2 class="ws-gh">1 활동지 고르기</h2>
+    <div class="ws-grid">${WS_ORDER.map(k => { const w = WS_T[k]; return `<article class="wc" data-t="${k}">${wsThumb(k)}<div class="bd"><div class="tg"><span class="kd">${w.k}</span><span class="gr">${w.gr}</span><span class="tm">${w.tm}</span></div><h3>${w.n}</h3><p>${w.d}</p><div class="pk">고르는 것 · ${w.pk}</div><button type="button" class="go" data-t="${k}">만들기 →</button></div></article>`; }).join('')}</div>
+    <section class="card ws-step" id="wsStep" hidden></section>
+    <div class="ws-extra"><section class="card"><h3>링크로 나눠 주기</h3><p>활동지 화면의 '링크 복사'로 주소를 보내면 같은 지역·같은 기사가 골라진 활동지가 그대로 열려요. 학생 기기에서 보거나 각자 인쇄할 수 있어요.</p></section>
+      <section class="card"><h3>활동지에 넣지 않는 것</h3><p>사망·실종 기사는 모든 활동지에서 빠져요. 기사는 자동으로 모았기 때문에 틀릴 수 있어요. 인쇄 전에 미리보기로 한 번 확인해 주세요.</p></section></div></div>`;
+  const make = () => {
+    if (t === 6) { if (hz) go('/worksheet/' + hz, { type: 6 }); return; }
+    if (!code) { toast('지역을 먼저 골라 주세요'); return; }
+    wsRemember(code); go('/worksheet/' + code, { type: t, with: t === 5 ? withs.join(',') : '' });
+  };
+  const drawStep = () => {
+    const st = document.getElementById('wsStep');
+    document.querySelectorAll('.wc').forEach(c => c.classList.toggle('sel', +c.dataset.t === t));
+    if (!t) { st.hidden = true; return; }
+    st.hidden = false; const w = WS_T[t];
+    if (t === 6) {
+      const has = new Set(EVENTS.map(e => e.hz));
+      st.innerHTML = `<h2>2 대상 고르기 · ${w.n}</h2><p class="d">탐구할 재해 유형을 하나 골라요. 반 친구들이 서로 다른 유형을 맡으면 재해 도감이 돼요.</p>
+        <div class="hzb">${HAZ.map(h => `<button type="button" data-h="${h}" aria-pressed="${h === hz}" ${has.has(h) ? '' : 'disabled title="기록이 없어요"'}>${h}</button>`).join('')}</div>
+        <div class="ft"><span>재해 유형을 고른 뒤 만들기를 눌러요.</span><button type="button" class="btn" id="wsMake" ${hz ? '' : 'disabled'}>3 내용 고르고 미리보기 →</button></div>`;
+      st.querySelectorAll('[data-h]').forEach(b => b.onclick = () => { hz = b.dataset.h; drawStep(); });
+    } else {
+      const r = REG_BY[code];
+      if (t === 5 && code && !withs.length) withs = wsNear(code, 2);
+      const near = code ? wsNear(code, 4) : [];
+      st.innerHTML = `<h2>2 대상 고르기 · ${w.n}</h2><p class="d">${t === 5 ? '우리 동네 1곳과 비교할 동네를 1~3곳 골라요. 같은 광역의 이웃을 먼저 추천하고, 멀리 떨어진 동네도 고를 수 있어요.' : '활동지에 쓸 우리 동네(시군구)를 골라요.'}</p>
+        <div class="rg"><div class="fld"><span class="lb">우리 동네</span>${r ? `<span class="me">${wsRegName(r)}</span>` : ''}<div class="ws-rin" id="wsRin"></div></div>
+        ${t === 5 && r ? `<div class="fld"><span class="lb">비교 동네 <small>${withs.length}/3</small></span><div class="chips">${withs.map(c => `<button type="button" class="on" data-rm="${c}">${wsRegName(REG_BY[c])} ✕</button>`).join('')}</div>${withs.length < 3 ? '<div class="ws-rin" id="wsWin"></div>' : ''}</div>` : ''}</div>
+        ${t === 5 && r ? `<div class="sug">이웃 추천: ${near.map(c => `<button type="button" data-add="${c}" ${withs.includes(c) ? 'disabled' : ''}>${REG_BY[c].name}</button>`).join('')}</div>` : ''}
+        ${r ? `<div class="kpl">${wsRegName(r)} · 피해 난 날 ${nDays(evs({ code }))}일 · 활동지에 쓸 수 있는 기사 ${evs({ code }).filter(e => !wsHard(e)).length}건</div>` : ''}
+        <div class="ft"><span>고른 지역은 이 기기에 기억해 두었다가 다른 활동지에서도 미리 채워 드려요.</span><button type="button" class="btn" id="wsMake" ${code ? '' : 'disabled'}>3 내용 고르고 미리보기 →</button></div>`;
+      wsRegionInput('wsRin', r ? '다른 동네로 바꾸기' : '시군구 이름 (예: 포항, 해운대)', c => { code = c; withs = []; wsRemember(c); drawStep(); });
+      wsRegionInput('wsWin', '다른 지역 더하기', c => { if (c !== code && !withs.includes(c) && withs.length < 3) withs.push(c); drawStep(); });
+      st.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { withs = withs.filter(x => x !== b.dataset.rm); drawStep(); });
+      st.querySelectorAll('[data-add]').forEach(b => b.onclick = () => { if (withs.length >= 3) { toast('비교 동네는 3곳까지 고를 수 있어요'); return; } withs.push(b.dataset.add); drawStep(); });
+    }
+    document.getElementById('wsMake').onclick = make;
+  };
+  document.querySelectorAll('.wc').forEach(c => c.onclick = () => { t = +c.dataset.t; withs = []; history.replaceState(null, '', link('/worksheets', { t })); drawStep(); document.getElementById('wsStep').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+  drawStep();
+};
 function wsChart(mon) {
   const mx = Math.max(1, ...mon); let s = '<svg width="330" height="110" aria-hidden="true">';
   mon.forEach((v, i) => { const h = Math.round(v / mx * 70), x = 18 + i * 26;
@@ -1145,84 +1314,190 @@ function wsChart(mon) {
     s += `<text x="${x + 10}" y="104" text-anchor="middle" font-size="9.5" fill="#5A6B80">${i + 1}</text>`; });
   return s + '<line x1="14" y1="90" x2="330" y2="90" stroke="#B9C7DC"/></svg>';
 }
-V.worksheet = ([code]) => {
-  const r = REG_BY[code];
-  if (!r) { app.innerHTML = `<div class="empty"><h2>찾을 수 없는 지역입니다</h2><p class="note">주소를 확인하거나 <a href="${link('/')}">지도에서 찾아 주세요</a>.</p></div>`; return; }
-  let type = S.q.get('type') === '2' ? 2 : 1;
-  let fHz = pick(S.q.get('hz'), HAZ);
-  const all = evs({ code }).filter(e => !wsHard(e)).slice().sort((a, b) => (b.m * 100 + b.d) - (a.m * 100 + a.d) || HAZ.indexOf(a.hz) - HAZ.indexOf(b.hz));
-  const byKey = new Map(all.map(e => [wsKey(e), e]));
-  const auto = n => { const safe = all, out = [], seen = new Set();
-    for (const e of safe) if (out.length < n && !seen.has(e.hz)) { out.push(e); seen.add(e.hz); }
-    for (const e of safe) if (out.length < n && !out.includes(e)) out.push(e);
-    return out.map(wsKey); };
-  let picks = S.q.has('pick') ? (S.q.get('pick') || '').split(',').filter(k => byKey.has(k)) : auto(WS_DEF[type]);
-  picks = picks.slice(0, WS_MAX[type]);
-  const every = evs({ code });   // 숫자·그래프는 모든 사건으로 센다(기사 목록에서만 사망·실종을 뺀다)
-  const days = nDays(every), mon = byMonth(every);
-  const topHz = HAZ.map(h => [h, nDays(every.filter(e => e.hz === h))]).sort((a, b) => b[1] - a[1])[0];
+// ── 활동지 한 장: #/worksheet/<시군구 코드>?type=1~5, #/worksheet/<재해 유형>?type=6
+V.worksheet = ([arg]) => {
+  const type = wsType();
+  const isHz = type === 6;
+  const hz = isHz ? (pick(arg, HAZ) || hazRows()[0][0]) : '';
+  const code = isHz ? '' : arg, r = REG_BY[code];
+  if (!isHz && !r) { app.innerHTML = `<div class="empty"><h2>찾을 수 없는 지역입니다</h2><p class="note">주소를 확인하거나 <a href="${link('/worksheets')}">활동지 고르기</a>에서 다시 골라 주세요.</p></div>`; return; }
+  if (r) wsRemember(code);
+  const w = WS_T[type];
   const per = FINAL ? `${YEAR}년` : `${YEAR}년 ${NOW.m}월 ${NOW.d}일까지`;
   const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
-  const save = () => history.replaceState(null, '', link('/worksheet/' + code, { type: type === 2 ? 2 : '', pick: picks.join(',') || '-', hz: fHz }));
   const head = (t, sub) => `<div class="hd"><div><h1>${t}</h1><div class="s">${sub}</div></div><div class="nm">학년 반 <span></span><br>이름 <span></span></div></div>`;
   const foot = `<div class="ft"><span>자료: 우리동네 기후위험 지도 (localclimatemap.vercel.app) · 기사는 자동으로 모아 틀릴 수 있어요</span><span>${today} 출력</span></div>`;
-  const chosen = () => picks.map(k => byKey.get(k));
-  const noArt = `<div class="empty1">고른 기사가 없어요. ${all.length ? '왼쪽 목록에서 기사를 골라 주세요.' : `이 기간 ${esc(r.name)} 기사가 없어요. 이웃 동네 기사를 찾아보세요.`}</div>`;
-  const sheet1 = () => `${head('우리 동네 기후 피해 정리', '신문 기사로 우리 동네에 일어난 기후 재해를 정리해요')}
-    <h2><b>1</b>우리 동네 살펴보기 <small>· 사이트가 채워 줘요</small></h2>
-    <div class="auto"><div class="kp"><div class="kv"><small>우리 동네</small><div>${r.sidoShort} ${esc(r.name)}</div></div>
-      <div class="kv"><small>${per} 기후 피해가 난 날</small><div>${days}<i>일</i></div></div>
-      <div class="kv"><small>가장 자주 일어난 재해</small><div>${topHz[1] ? `${topHz[0]} <i>${topHz[1]}번</i>` : '<i>없음</i>'}</div></div></div>
-      <div><div style="font-size:12.5px;font-weight:700;margin-bottom:2px">달마다 피해가 난 날</div>${wsChart(mon)}
-      <div class="q" style="font-size:12.5px">피해가 가장 많은 달은 <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>월이에요. 그 달에 무슨 일이 있었을까요?</div></div></div>
-    <h2><b>2</b>기사 고르기 <small>· 읽을 기사 하나에 ✓ 하세요</small></h2>
-    ${picks.length ? `<table>${chosen().map(e => `<tr><td class="ck">□</td><td class="dt">${fmtDate(e)}</td><td class="hzc"><span class="hz">${e.hz}</span></td><td>${esc(e.articles[0].title)}</td><td class="pr">${esc(e.articles[0].press)}</td></tr>`).join('')}</table>` : noArt}
-    <h2><b>3</b>기사 읽고 정리하기</h2>
-    <div class="g4"><div class="bx">언제?</div><div class="bx">어디서?</div><div class="bx">무슨 재해?</div><div class="bx">어떤 피해?</div></div>
-    <h2><b>4</b>기사 따져 보기</h2>
-    <div class="q">이 기사는 정말 <b>기후 재해</b> 때문에 생긴 피해일까요?&nbsp; □ 그렇다&nbsp; □ 아니다&nbsp; □ 잘 모르겠다<br>그렇게 생각한 까닭:</div><div class="ln"></div>
-    <h2><b>5</b>나의 생각</h2>
-    <div class="q">같은 피해가 또 일어나지 않으려면 우리 동네에 무엇이 필요할까요?</div><div class="ln"></div><div class="ln"></div>
-    <div class="grow"></div>${foot}`;
-  const six = [['누가', '피해를 입은 사람·곳'], ['언제', '날짜'], ['어디서', '동네·장소'], ['무엇을', '어떤 피해'], ['어떻게', '어떤 일이 벌어졌나'], ['왜', '어떤 날씨·재해 때문에']];
-  const sheet2 = () => `${head('우리 동네 기후 뉴스 기자', '육하원칙으로 취재하고 우리 동네 기후 기사를 직접 써요')}
-    <h2><b>1</b>취재 자료 <small>· 사이트가 채워 줘요</small></h2>
-    <div class="src"><div class="top"><div><small>우리 동네</small><b>${r.sidoShort} ${esc(r.name)}</b></div><div><small>${per} 피해 난 날</small><b>${days}일</b></div>${topHz[1] ? `<div><small>가장 잦은 재해</small><b>${topHz[0]} ${topHz[1]}번</b></div>` : ''}</div>
-      ${picks.length ? chosen().map(e => `<div class="art"><span class="hz">${e.hz}</span><span class="t">${esc(e.articles[0].title)}</span><span class="mt">${esc(e.articles[0].press)} · ${fmtDate(e)}</span></div>`).join('') : noArt}</div>
-    <h2><b>2</b>취재 수첩 <small>· 기사를 읽고 육하원칙으로 정리해요</small></h2>
-    <div class="g6">${six.map(([a, b]) => `<div class="bx"><b>${a}</b><small>${b}</small></div>`).join('')}</div>
-    <h2><b>3</b>기사 쓰기 <small>· 취재 수첩을 보고 내 말로 써요</small></h2>
-    <div class="paper"><div class="tt">제목<span></span></div><div class="by">__________학교 ______ 기자</div><div class="rule">${'<i></i>'.repeat(13)}</div></div>
-    <div class="chk"><b>다 썼나요?</b><span>□ 육하원칙 여섯 가지가 다 들어갔나요</span><span>□ 숫자·날짜를 정확히 옮겼나요</span><span>□ 사실과 내 생각을 나눠 썼나요</span></div>${foot}`;
-  const drawSheet = () => { document.getElementById('wsSheet').innerHTML = type === 2 ? sheet2() : sheet1(); };
+  const H2 = (n, t, s) => `<h2><b>${n}</b>${t}${s ? ` <small>· ${s}</small>` : ''}</h2>`;
+  const LN = n => '<div class="ln"></div>'.repeat(n);
+  const U = n => `<u>${'&nbsp;'.repeat(n)}</u>`;
+  const evOrder = (a, b) => (b.m * 100 + b.d) - (a.m * 100 + a.d) || HAZ.indexOf(a.hz) - HAZ.indexOf(b.hz);
+  const every = isHz ? evs({ hz }) : evs({ code });   // 숫자·그래프는 모든 사건으로 센다(기사 목록에서만 사망·실종을 뺀다)
+  const all = every.filter(e => !wsHard(e)).slice().sort(evOrder);
+  const byKey = new Map(all.map(e => [wsKey(e) + (isHz ? '-' + e.code : ''), e]));
+  const keyOf = e => wsKey(e) + (isHz ? '-' + e.code : '');
+  let fHz = pick(S.q.get('hz'), HAZ);
+  // 상태(주소에 남겨 링크로 나눠 줄 수 있게)
+  const auto = n => { const out = [], seen = new Set();
+    for (const e of all) if (out.length < n && !seen.has(e.hz)) { out.push(e); seen.add(e.hz); }
+    for (const e of all) if (out.length < n && !out.includes(e)) out.push(e);
+    return out.map(keyOf); };
+  const uniqArts = e => { const s = new Set(); return e.articles.filter(a => !s.has(a.title) && s.add(a.title)); };
+  const cmpEvs = type === 3 ? all.filter(e => uniqArts(e).length >= 2).sort((a, b) => b.articles.length - a.articles.length || evOrder(a, b)) : [];
+  const hzEvs = isHz ? all.slice().sort((a, b) => b.articles.length - a.articles.length || evOrder(a, b)).slice(0, 12) : [];
+  let picks = [], arts = [], withs = [];
+  if (type === 1 || type === 2) { picks = S.q.has('pick') ? (S.q.get('pick') || '').split(',').filter(k => byKey.has(k)) : auto(WS_DEF[type]); picks = picks.slice(0, WS_MAX[type]); }
+  if (type === 3) { const k = S.q.get('pick'); picks = cmpEvs.some(e => keyOf(e) === k) ? [k] : cmpEvs.length ? [keyOf(cmpEvs[0])] : [];
+    const n = picks.length ? uniqArts(byKey.get(picks[0])).length : 0;
+    arts = S.q.has('arts') ? (S.q.get('arts') || '').split(',').map(Number).filter(i => Number.isInteger(i) && i >= 0 && i < n) : [0, 1, 2].filter(i => i < n); arts = [...new Set(arts)].slice(0, 3); }
+  if (type === 5) { withs = S.q.has('with') ? (S.q.get('with') || '').split(',').filter(c => REG_BY[c] && c !== code) : wsNear(code, 2); withs = [...new Set(withs)].slice(0, 3); }
+  if (isHz) { const k = S.q.get('pick'); picks = hzEvs.some(e => keyOf(e) === k) ? [k] : hzEvs.length ? [keyOf(hzEvs[0])] : []; }
+  const save = () => history.replaceState(null, '', link('/worksheet/' + (isHz ? hz : code), { type: type === 1 ? '' : type, pick: (type <= 3 || isHz) ? (picks.join(',') || '-') : '', arts: type === 3 ? arts.join(',') : '', with: type === 5 ? (withs.join(',') || '-') : '', hz: (type === 1 || type === 2) ? fHz : '' }));
+  const chosen = () => picks.map(k => byKey.get(k)).filter(Boolean);
+  const noArt = `<div class="empty1">고른 기사가 없어요. ${all.length ? '왼쪽 목록에서 기사를 골라 주세요.' : `이 기간 ${esc(isHz ? hz : r.name)} 기사가 없어요.`}</div>`;
+  const days = nDays(every), mon = byMonth(every);
+  const topHz = HAZ.map(h => [h, nDays(every.filter(e => e.hz === h))]).sort((a, b) => b[1] - a[1])[0];
+  const sheets = {
+    1: () => `${head('우리 동네 기후 피해 정리', '신문 기사로 우리 동네에 일어난 기후 재해를 정리해요')}
+      ${H2(1, '우리 동네 살펴보기', '사이트가 채워 줘요')}
+      <div class="auto"><div class="kp"><div class="kv"><small>우리 동네</small><div>${wsRegName(r)}</div></div>
+        <div class="kv"><small>${per} 기후 피해가 난 날</small><div>${days}<i>일</i></div></div>
+        <div class="kv"><small>가장 자주 일어난 재해</small><div>${topHz[1] ? `${topHz[0]} <i>${topHz[1]}번</i>` : '<i>없음</i>'}</div></div></div>
+        <div><div style="font-size:12.5px;font-weight:700;margin-bottom:2px">달마다 피해가 난 날</div>${wsChart(mon)}
+        <div class="q" style="font-size:12.5px">피해가 가장 많은 달은 ${U(5)}월이에요. 그 달에 무슨 일이 있었을까요?</div></div></div>
+      ${H2(2, '기사 고르기', '읽을 기사 하나에 ✓ 하세요')}
+      ${picks.length ? `<table>${chosen().map(e => `<tr><td class="ck">□</td><td class="dt">${fmtDate(e)}</td><td class="hzc"><span class="hz">${e.hz}</span></td><td>${esc(e.articles[0].title)}</td><td class="pr">${esc(e.articles[0].press)}</td></tr>`).join('')}</table>` : noArt}
+      ${H2(3, '기사 읽고 정리하기')}
+      <div class="g4"><div class="bx">언제?</div><div class="bx">어디서?</div><div class="bx">무슨 재해?</div><div class="bx">어떤 피해?</div></div>
+      ${H2(4, '기사 따져 보기')}
+      <div class="q">이 기사는 정말 <b>기후 재해</b> 때문에 생긴 피해일까요?&nbsp; □ 그렇다&nbsp; □ 아니다&nbsp; □ 잘 모르겠다<br>그렇게 생각한 까닭:</div>${LN(1)}
+      ${H2(5, '나의 생각')}
+      <div class="q">같은 피해가 또 일어나지 않으려면 우리 동네에 무엇이 필요할까요?</div>${LN(2)}
+      <div class="grow"></div>${foot}`,
+    2: () => { const six = [['누가', '피해를 입은 사람·곳'], ['언제', '날짜'], ['어디서', '동네·장소'], ['무엇을', '어떤 피해'], ['어떻게', '어떤 일이 벌어졌나'], ['왜', '어떤 날씨·재해 때문에']];
+      return `${head('우리 동네 기후 뉴스 기자', '육하원칙으로 취재하고 우리 동네 기후 기사를 직접 써요')}
+      ${H2(1, '취재 자료', '사이트가 채워 줘요')}
+      <div class="src"><div class="top"><div><small>우리 동네</small><b>${wsRegName(r)}</b></div><div><small>${per} 피해 난 날</small><b>${days}일</b></div>${topHz[1] ? `<div><small>가장 잦은 재해</small><b>${topHz[0]} ${topHz[1]}번</b></div>` : ''}</div>
+        ${picks.length ? chosen().map(e => `<div class="art"><span class="hz">${e.hz}</span><span class="t">${esc(e.articles[0].title)}</span><span class="mt">${esc(e.articles[0].press)} · ${fmtDate(e)}</span></div>`).join('') : noArt}</div>
+      ${H2(2, '취재 수첩', '기사를 읽고 육하원칙으로 정리해요')}
+      <div class="g6">${six.map(([a, b]) => `<div class="bx"><b>${a}</b><small>${b}</small></div>`).join('')}</div>
+      ${H2(3, '기사 쓰기', '취재 수첩을 보고 내 말로 써요')}
+      <div class="paper"><div class="tt">제목<span></span></div><div class="by">__________학교 ______ 기자</div><div class="rule">${'<i></i>'.repeat(13)}</div></div>
+      <div class="chk"><b>다 썼나요?</b><span>□ 육하원칙 여섯 가지가 다 들어갔나요</span><span>□ 숫자·날짜를 정확히 옮겼나요</span><span>□ 사실과 내 생각을 나눠 썼나요</span></div>${foot}`; },
+    3: () => { const e = chosen()[0]; const ua = e ? uniqArts(e) : [], sel = arts.map(i => ua[i]).filter(Boolean), L3 = '가나다';
+      return `${head('같은 사건, 다른 기사', '한 사건을 다룬 여러 기사를 비교하며 기사를 꼼꼼히 읽어요')}
+      ${H2(1, '어떤 사건일까요?', '사이트가 채워 줘요')}
+      ${e ? `<div class="auto blk"><div><span class="hz">${e.hz}</span> <b>${YEAR}년 ${fmtDate(e)} · ${wsRegName(r)}</b></div><div class="sm">${esc(e.summary)}. 이 사건을 다룬 기사는 모두 <b>${e.articles.length}건</b>이에요.</div></div>` : `<div class="empty1">${esc(r.name)}에는 기사가 2개 이상인 사건이 아직 없어요. 다른 동네를 골라 보세요.</div>`}
+      ${H2(2, `${sel.length ? ['', '한', '두', '세'][sel.length] : ''} 기사의 제목`, '선생님이 고른 기사')}
+      ${sel.length ? `<table class="arts">${sel.map((a, i) => `<tr><td class="lt">${L3[i]}</td><td class="wrap"><b>${esc(a.title)}</b><div class="mt">${esc(a.press)}${a.m ? ` · ${a.m}월 ${a.d}일` : ''}</div></td></tr>`).join('')}</table>` : noArt}
+      ${H2(3, '나란히 비교하기')}
+      <table class="cmpt"><tr><th class="q1"></th>${sel.map((_, i) => `<th>${L3[i]}</th>`).join('') || '<th>가</th><th>나</th>'}</tr>${['숫자는 몇이라고 썼나요?', '어떤 낱말이 눈에 띄나요?', '무엇을 가장 강조했나요?', '읽고 든 느낌'].map(q => `<tr><td class="q1">${q}</td>${'<td></td>'.repeat(Math.max(2, sel.length))}</tr>`).join('')}</table>
+      ${H2(4, '생각 나누기')}
+      <div class="q">기사마다 숫자나 낱말이 조금씩 달라요. 왜 다를까요? 어떤 기사를 믿으면 좋을까요?</div>${LN(2)}
+      <div class="q">내가 기자라면 이 사건의 제목을 어떻게 붙일까요?</div>${LN(2)}
+      <div class="q">같은 사건을 다룬 기사를 하나 더 찾아 제목을 적어요.</div>${LN(2)}
+      <div class="grow"></div>${foot}`; },
+    4: () => { const season = ['겨울', '겨울', '봄', '봄', '봄', '여름', '여름', '여름', '가을', '가을', '가을', '겨울'];
+      const hzm = Array.from({ length: 12 }, (_, i) => HAZ.filter(h => every.some(e => e.m === i + 1 && e.hz === h)));
+      const used = HAZ.filter(h => hzm.some(x => x.includes(h)));
+      return `${head('우리 동네 재해 달력', '달마다 어떤 기후 재해가 있었는지 달력으로 살펴봐요')}
+      ${H2(1, `${YEAR}년 ${wsRegName(r)}의 재해 달력`, '동그라미는 그 달에 있었던 재해, 빈칸에는 내가 알게 된 것을 써요')}
+      <div class="cal">${hzm.map((hs, i) => `<div class="cm"><div class="mh"><b>${i + 1}월</b><span>${season[i]}</span></div><div class="dots">${hs.map(h => `<i style="background:${WS_HC[h]}" title="${h}"></i>`).join('')}</div><div class="dd">${!FINAL && i + 1 > NOW.m ? '아직 오지 않은 달' : `피해 난 날 <b>${mon[i]}</b>일`}</div><div class="fill"></div></div>`).join('')}</div>
+      <div class="lg">${used.length ? used.map(h => `<span><i style="background:${WS_HC[h]}"></i>${h}</span>`).join('') : '<span>이 기간 기록된 재해가 없어요</span>'}</div>
+      ${H2(2, '달력 읽기')}
+      <div class="q">① 피해가 가장 많았던 달은 ${U(4)}월, 그 달의 재해는 ${U(8)}이에요.<br>② 여름(6~8월)에 자주 일어난 재해: ${U(12)} &nbsp; 겨울(12~2월): ${U(12)}<br>③ 내가 생각했던 계절과 다른 때 일어난 재해가 있나요? 왜 그럴까요?</div>${LN(1)}
+      ${H2(3, '우리 가족 재해 준비 달력')}
+      <div class="q">재해가 잦은 달에 우리 가족이 미리 할 일을 하나씩 정해요. (예: 8월 - 물 자주 마시기)</div>${LN(9)}
+      <div class="grow"></div>${foot}`; },
+    5: () => { const rows = [code, ...withs].map(c => { const l = evs({ code: c }); return [c, nDays(l), HAZ.map(h => [h, nDays(l.filter(e => e.hz === h))]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 3)]; });
+      const mx = Math.max(1, ...rows.map(x => x[1]));
+      return `${head('이웃 동네와 비교', '우리 동네와 이웃 동네의 기후 피해를 비교하고 까닭을 생각해요')}
+      ${H2(1, `${per} 피해가 난 날`, '사이트가 채워 줘요')}
+      <div class="auto blk">${rows.map(([c, v], i) => `<div class="br ${i ? '' : 'me'}"><b>${REG_BY[c].name}</b><div class="tr"><em style="width:${(v / mx * 100).toFixed(0)}%"></em></div><span>${v}일</span></div>`).join('')}</div>
+      ${H2(2, '표로 살펴보기')}
+      <table class="nbt"><tr><th>동네</th><th>피해 난 날</th><th>많았던 재해</th><th>어떤 곳일까? <small>(바다·산·도시…)</small></th></tr>${rows.map(([c, v, t]) => `<tr><td><b>${wsRegName(REG_BY[c])}</b></td><td>${v}일</td><td>${t.map(([h, n]) => `${h} ${n}`).join(' · ') || '없음'}</td><td></td></tr>`).join('')}</table>
+      ${H2(3, '직접 그려 보기', '동네를 하나 더 찾아 막대를 그려요')}
+      <div class="br blank"><b></b><div class="tr"></div><span>___일</span></div>
+      ${H2(4, '왜 다를까요?')}
+      <div class="q">① 피해가 가장 많은 동네는 ${U(10)}, 가장 적은 동네는 ${U(10)}예요.<br>② 동네마다 많았던 재해가 달라요. 땅 모양(바다·산·들)이나 사람들이 하는 일과 관련이 있을까요?</div>${LN(3)}
+      <div class="q">③ 피해 날 수가 적다고 안전한 동네일까요? (기사가 적게 나왔을 수도 있어요)</div>${LN(3)}
+      <div class="q">④ 우리 동네가 기후 재해에 더 잘 대비하려면 무엇이 필요할까요?</div>${LN(3)}
+      <div class="grow"></div>${foot}`; },
+    6: () => { const m2 = Math.max(1, ...mon); const e = chosen()[0];
+      const top = SIDO_ORDER.map(s => [s, nDays(every.filter(x => REG_BY[x.code].sidoShort === s))]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 3);
+      return `${head('재해 유형 탐구 카드', '재해 하나를 맡아 언제, 어디서 많은지 알아보고 카드로 정리해요')}
+      ${H2(1, `내가 맡은 재해: ${hz}`, '사이트가 채워 줘요')}
+      <div class="auto blk"><div class="two6"><div><b class="cap">언제 많을까? (${per}, 전국 달마다 피해 기록)</b><div class="mcs">${mon.map((v, i) => `<div class="mc">${v ? `<small>${v}</small>` : ''}<em style="height:${(v / m2 * 100).toFixed(0)}%"></em><span>${i + 1}</span></div>`).join('')}</div></div>
+        <div><b class="cap">어디서 많을까? (광역 상위 3곳, 피해 기록)</b><div class="rk">${top.map(([s, v]) => `<div><b>${s}</b>${v}건</div>`).join('') || '<div>기록 없음</div>'}</div>
+        ${e ? `<div class="ex"><b>실제 기사</b><br>${esc(e.articles[0].title)}<br><span>${esc(e.articles[0].press)} · ${fmtDate(e)} · ${wsRegName(REG_BY[e.code])}</span></div>` : ''}</div></div>
+        <div class="unit">피해 기록 = 피해가 난 시군구와 날짜의 수(한 날 두 동네면 2건)</div></div>
+      ${H2(2, '자료 읽기')}
+      <div class="q">① ${hz} 피해는 ${U(4)}월과 ${U(4)}월에 가장 많았어요. 그 까닭은 무엇일까요?</div>${LN(1)}
+      <div class="q">② 피해 기록이 많은 지역은 어떤 곳일까요? 왜 그곳에 많을까요?</div>${LN(1)}
+      ${H2(3, '탐구 카드 만들기', '반 친구들의 카드를 모으면 재해 도감이 돼요')}
+      <div class="card4"><div class="t"><div class="ic">그림<br>그리기</div><div style="flex:1"><div class="cap2">재해 이름</div><div class="ln"></div></div></div>
+        <div class="q">이럴 때 일어나요</div>${LN(1)}<div class="q">이런 피해가 생겨요</div>${LN(1)}<div class="q">이렇게 대비해요</div>${LN(2)}<div class="q">더 알고 싶은 점</div>${LN(1)}</div>
+      <div class="grow"></div>${foot}`; },
+  };
+  const drawSheet = () => { document.getElementById('wsSheet').innerHTML = sheets[type](); };
+  const regionRow = () => `<div class="ws-reg"><span class="lb">우리 동네</span><b>${wsRegName(r)}</b><div class="ws-rin" id="wsRin"></div></div>`;
+  const wireRegion = () => wsRegionInput('wsRin', '다른 동네로 바꾸기', c => go('/worksheet/' + c, { type: type === 1 ? '' : type }));
+  const artList = (list, kind) => list.map(e => { const k = keyOf(e), on = picks.includes(k), a = e.articles[0];
+    return `<label class="ws-ev ${on ? 'on' : ''}"><input type="${kind}" name="wsr" data-k="${k}" ${on ? 'checked' : ''}><span>${esc(a.title)}</span><span></span><span class="m">${fmtDate(e)} · ${isHz ? REG_BY[e.code].name + ' · ' : e.hz + ' · '}${esc(a.press)}${kind === 'radio' && type === 3 ? ` · 기사 ${e.articles.length}건` : ''}${artA(a, '', '원문 ↗')}</span></label>`; }).join('');
   const drawPick = () => {
-    const vis = all;
-    const hzs = HAZ.filter(h => vis.some(e => e.hz === h));
-    const list = vis.filter(e => !fHz || e.hz === fHz);
-    document.getElementById('wsPick').innerHTML = `<h2>기사 고르기 <span class="cnt">${picks.length}/${WS_MAX[type]}</span></h2>
-      <p class="note" style="margin:0">체크한 기사만 활동지에 들어가요(최대 ${WS_MAX[type]}개). 제목 옆 '원문'으로 기사를 먼저 읽어 볼 수 있어요.<br>학습지 자료에는 사망·실종 기사는 제외되었습니다.</p>
-      ${hzs.length > 1 ? `<div class="ws-chips"><button data-whz="" aria-pressed="${!fHz}">전체 ${vis.length}</button>${hzs.map(h => `<button data-whz="${h}" aria-pressed="${h === fHz}">${h} ${vis.filter(e => e.hz === h).length}</button>`).join('')}</div>` : ''}
-      ${list.length ? list.map(e => { const k = wsKey(e), on = picks.includes(k), a = e.articles[0];
-        return `<label class="ws-ev ${on ? 'on' : ''}"><input type="checkbox" data-k="${k}" ${on ? 'checked' : ''}><span>${esc(a.title)}</span><span></span><span class="m">${fmtDate(e)} · ${e.hz} · ${esc(a.press)}${artA(a, '', '원문 ↗')}</span></label>`; }).join('')
-        : `<div class="note" style="padding:10px 0">${all.length ? '보여 줄 기사가 없어요.' : `이 기간 ${esc(r.name)}에는 집계된 피해 기사가 없어요. <a href="${link('/province/' + r.sidoShort)}">${r.sidoShort} 다른 동네 보기</a>`}</div>`}`;
-    document.querySelectorAll('[data-whz]').forEach(b => b.onclick = () => { fHz = b.dataset.whz; save(); drawPick(); });
-    document.querySelectorAll('#wsPick input[data-k]').forEach(c => c.onchange = () => {
+    const P = document.getElementById('wsPick'); let h = '';
+    if (type === 1 || type === 2) {
+      const hzs = HAZ.filter(x => all.some(e => e.hz === x)), list = all.filter(e => !fHz || e.hz === fHz);
+      h = `${regionRow()}<h2>기사 고르기 <span class="cnt">${picks.length}/${WS_MAX[type]}</span></h2>
+        <p class="note" style="margin:0">체크한 기사만 활동지에 들어가요(최대 ${WS_MAX[type]}개). '원문'으로 기사를 먼저 읽어 볼 수 있어요.</p>
+        ${hzs.length > 1 ? `<div class="ws-chips"><button data-whz="" aria-pressed="${!fHz}">전체 ${all.length}</button>${hzs.map(x => `<button data-whz="${x}" aria-pressed="${x === fHz}">${x} ${all.filter(e => e.hz === x).length}</button>`).join('')}</div>` : ''}
+        ${list.length ? artList(list, 'checkbox') : `<div class="note" style="padding:10px 0">${all.length ? '보여 줄 기사가 없어요.' : `이 기간 ${esc(r.name)}에는 활동지에 쓸 기사가 없어요. 다른 동네를 골라 보세요.`}</div>`}`;
+    } else if (type === 3) {
+      const e = chosen()[0], ua = e ? uniqArts(e) : [];
+      h = `${regionRow()}<h2>사건 고르기</h2><p class="note" style="margin:0">기사가 2개 이상인 사건만 보여요.</p>
+        ${cmpEvs.length ? `<div class="ws-scrolll">${artList(cmpEvs, 'radio')}</div>` : `<div class="note" style="padding:10px 0">이 동네에는 기사가 2개 이상인 사건이 아직 없어요. 다른 동네를 골라 보세요.</div>`}
+        ${e ? `<h2 style="margin-top:12px">비교할 기사 <span class="cnt">${arts.length}/3</span></h2>${ua.map((a, i) => `<label class="ws-ev ${arts.includes(i) ? 'on' : ''}"><input type="checkbox" data-a="${i}" ${arts.includes(i) ? 'checked' : ''}><span>${esc(a.title)}</span><span></span><span class="m">${esc(a.press)}${artA(a, '', '원문 ↗')}</span></label>`).join('')}` : ''}`;
+    } else if (type === 4) {
+      h = `${regionRow()}<p class="note">달력은 ${wsRegName(r)}의 ${per} 기록으로 자동으로 채워져요. 고를 기사는 없어요.</p>`;
+    } else if (type === 5) {
+      const near = wsNear(code, 6);
+      h = `${regionRow()}<h2>비교 동네 <span class="cnt">${withs.length}/3</span></h2>
+        <div class="ws-chips">${withs.map(c => `<button type="button" aria-pressed="true" data-rm="${c}">${wsRegName(REG_BY[c])} ✕</button>`).join('')}</div>
+        ${withs.length < 3 ? '<div class="ws-rin" id="wsWin"></div>' : ''}
+        <p class="note" style="margin:8px 0 2px">이웃 추천</p><div class="ws-chips">${near.map(c => `<button type="button" data-add="${c}" ${withs.includes(c) ? 'disabled' : ''}>${REG_BY[c].name}</button>`).join('')}</div>`;
+    } else {
+      const has = new Set(EVENTS.map(e => e.hz));
+      h = `<h2>재해 유형</h2><div class="ws-chips">${HAZ.map(x => `<button type="button" data-gh="${x}" aria-pressed="${x === hz}" ${has.has(x) ? '' : 'disabled'}>${x}</button>`).join('')}</div>
+        <h2 style="margin-top:12px">실제 기사 고르기</h2><p class="note" style="margin:0">기사가 많이 난 사건부터 보여요.</p>${hzEvs.length ? artList(hzEvs, 'radio') : '<div class="note">기사가 없어요.</div>'}`;
+    }
+    P.innerHTML = h + '<p class="note ws-hard">활동지 자료에는 사망·실종 기사는 제외되었습니다.</p>';
+    if (r) wireRegion();
+    P.querySelectorAll('[data-whz]').forEach(b => b.onclick = () => { fHz = b.dataset.whz; save(); drawPick(); });
+    P.querySelectorAll('input[data-k]').forEach(c => c.onchange = () => {
       const k = c.dataset.k;
-      if (c.checked) { if (picks.length >= WS_MAX[type]) { c.checked = false; toast(`기사는 ${WS_MAX[type]}개까지 고를 수 있어요`); return; } picks.push(k); }
+      if (c.type === 'radio') { picks = [k]; if (type === 3) { const n = uniqArts(byKey.get(k)).length; arts = [0, 1, 2].filter(i => i < n); } }
+      else if (c.checked) { if (picks.length >= WS_MAX[type]) { c.checked = false; toast(`기사는 ${WS_MAX[type]}개까지 고를 수 있어요`); return; } picks.push(k); }
       else picks = picks.filter(x => x !== k);
       picks.sort((a, b) => all.indexOf(byKey.get(a)) - all.indexOf(byKey.get(b)));
       save(); drawPick(); drawSheet(); });
+    P.querySelectorAll('input[data-a]').forEach(c => c.onchange = () => { const i = +c.dataset.a;
+      if (c.checked) { if (arts.length >= 3) { c.checked = false; toast('기사는 3개까지 고를 수 있어요'); return; } arts.push(i); } else arts = arts.filter(x => x !== i);
+      arts.sort((a, b) => a - b); save(); drawPick(); drawSheet(); });
+    P.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { withs = withs.filter(x => x !== b.dataset.rm); save(); drawPick(); drawSheet(); });
+    P.querySelectorAll('[data-add]').forEach(b => b.onclick = () => { if (withs.length >= 3) { toast('비교 동네는 3곳까지 고를 수 있어요'); return; } withs.push(b.dataset.add); save(); drawPick(); drawSheet(); });
+    if (type === 5) wsRegionInput('wsWin', '다른 지역 더하기', c => { if (c !== code && !withs.includes(c) && withs.length < 3) { withs.push(c); save(); drawPick(); drawSheet(); } });
+    P.querySelectorAll('[data-gh]').forEach(b => b.onclick = () => go('/worksheet/' + b.dataset.gh, { type: 6 }));
   };
   app.innerHTML = `<div class="ws">
-    <div class="ws-tools"><a class="back" href="${link('/region/' + code)}">← ${esc(r.name)} 페이지로</a>
-      <span class="seg" role="group" aria-label="활동지 종류"><button data-type="1" aria-pressed="${type === 1}">읽고 정리하기</button><button data-type="2" aria-pressed="${type === 2}">기사 쓰기</button></span>
+    <div class="ws-tools"><a class="back" href="${link('/worksheets', { t: type })}">← 활동지 고르기</a>
+      ${r ? `<span class="seg" role="group" aria-label="활동지 종류">${WS_REGION_T.map(k => `<button data-type="${k}" aria-pressed="${type === k}">${WS_T[k].s}</button>`).join('')}</span>` : `<b class="ws-title">${w.n}</b>`}
       <button class="btn" id="wsPrint">저장·인쇄</button><button class="btn ghost" id="copy">링크 복사</button></div>
-    <p class="note ws-help">'저장·인쇄'를 누른 뒤 인쇄 창에서 대상을 <b>PDF로 저장</b>으로 고르면 파일로 저장돼요. 링크를 보내면 같은 기사가 골라진 활동지가 열려요.</p>
+    <p class="note ws-help">'저장·인쇄'를 누른 뒤 인쇄 창에서 대상을 <b>PDF로 저장</b>으로 고르면 파일로 저장돼요. 링크를 보내면 같은 내용이 골라진 활동지가 열려요.</p>
     <div class="ws-body"><div class="ws-pick" id="wsPick"></div><div class="ws-scroll"><div class="ws-sheet" id="wsSheet"></div></div></div></div>`;
   drawPick(); drawSheet();
   document.querySelectorAll('[data-type]').forEach(b => b.onclick = () => {
-    type = +b.dataset.type; picks = picks.slice(0, WS_MAX[type]); if (!picks.length) picks = auto(WS_DEF[type]);
-    document.querySelectorAll('[data-type]').forEach(x => x.setAttribute('aria-pressed', x === b)); save(); drawPick(); drawSheet(); });
+    const nt = +b.dataset.type; if (nt === type) return;
+    const keep = (nt === 1 || nt === 2) && (type === 1 || type === 2) ? { pick: picks.slice(0, WS_MAX[nt]).join(',') || '-' } : {};
+    go('/worksheet/' + code, { type: nt === 1 ? '' : nt, ...keep }); });
   document.getElementById('wsPrint').onclick = () => window.print();
   document.getElementById('copy').onclick = () => { try { navigator.clipboard.writeText(location.href).catch(() => {}); } catch (_) {} toast('링크를 복사했습니다'); };
 };
