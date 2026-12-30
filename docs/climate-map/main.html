@@ -765,11 +765,11 @@ const MONTHS = Array.from({ length: 12 }, (_, i) => `${i + 1}월`);
 const fmtDate = e => `${e.m}월 ${e.d}일`;
 // 오늘 우리동네 기후 재해 피해는?: 올해 화면에서만, 지도 데이터와 같은 시각에 만든 요약일 때만
 const TODAY = window.CLIMATE_TODAY && LIVE && !FINAL && window.CLIMATE_TODAY.updated === LIVE.updated ? window.CLIMATE_TODAY : null;
-// 지금 내려진 기상 경보: 올해 화면에서만. 7시간 넘게 갱신이 없으면 아이콘을 숨긴다
+// 지금 내려진 기상 경보: 올해 화면에서만. 12시간 넘게 갱신이 없으면 아이콘을 숨긴다
 const WARN = (() => {
   const w = window.CLIMATE_WARNINGS; if (FINAL || !w || !w.asof) return null;
   const t = new Date(w.asof.replace(' ', 'T') + ':00+09:00');
-  if (!(Date.now() - t < 7 * 3600e3)) return { stale: true, hm: w.asof.slice(11) };
+  if (!(Date.now() - t < 12 * 3600e3)) return { stale: true, hm: w.asof.slice(11) };
   return { ...w, hm: w.asof.slice(11), md: `${+w.asof.slice(5, 7)}/${+w.asof.slice(8, 10)}` };
 })();
 const WARN_W = 'stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"';

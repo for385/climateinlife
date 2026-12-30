@@ -4,7 +4,7 @@ name: 기상 경보 갱신
 
 on:
   schedule:
-    - cron: '17 * * * *'   # 매시 17분. GitHub 예약 실행이 가끔 건너뛰므로 3시간 대신 매시간(화면은 7시간 넘게 갱신이 없을 때만 '지연')
+    - cron: '17 * * * *'   # 매시 17분. GitHub 예약 실행이 가끔 건너뛰므로 3시간 대신 매시간(화면은 12시간 넘게 갱신이 없을 때만 '지연')
   workflow_dispatch:
 
 permissions:
@@ -37,7 +37,7 @@ jobs:
           git config user.name "climate-collector[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 특보 내용이 지난 커밋과 같으면(기준 시각 asof만 다르면) 커밋하지 않는다: 커밋마다 Vercel 배포가 하나씩 쓰인다.
-          # 단, 화면은 기준 시각이 7시간 넘게 지나면 '갱신 지연'으로 보므로, 마지막 커밋이 5시간 넘었으면 같아도 커밋한다.
+          # 단, 화면은 기준 시각이 12시간 넘게 지나면 '갱신 지연'으로 보므로, 마지막 커밋이 5시간 넘었으면 같아도 커밋한다.
           W=docs/climate-map/data/warnings.js
           if git cat-file -e HEAD:$W 2>/dev/null; then
             strip() { sed -E 's/"asof":"[^"]*"//'; }
