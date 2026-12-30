@@ -485,8 +485,8 @@
   .ws-sheet h2 b { display: inline-block; background: #17395E; color: #fff; border-radius: 50%; width: 22px; height: 22px; text-align: center; line-height: 22px; font-size: 13px; margin-right: 6px; }
   .ws-sheet h2 small { font-weight: 400; font-size: 12px; color: #7D8CA0; }
   .ws-sheet .auto { background: #F4F8FD; border: 1px solid #DCE6F4; border-radius: 12px; padding: 12px 14px; display: flex; gap: 14px; }
-  .ws-sheet .kp { flex: 1; } .ws-sheet .kv { background: #fff; border-radius: 10px; padding: 7px 12px; margin-bottom: 8px; } .ws-sheet .kv:last-child { margin: 0; }
-  .ws-sheet .kv small { font-size: 11.5px; color: #5A6B80; } .ws-sheet .kv div { font-size: 21px; font-weight: 800; } .ws-sheet .kv div i { font-style: normal; font-size: 13px; }
+  .ws-sheet .kp { flex: 1; } .ws-sheet .kv { background: #fff; border-radius: 10px; padding: 4px 12px; margin-bottom: 5px; } .ws-sheet .kv:last-child { margin: 0; }
+  .ws-sheet .kv small { font-size: 11.5px; color: #5A6B80; } .ws-sheet .kv div { font-size: 17px; font-weight: 800; } .ws-sheet .kv div i { font-style: normal; font-size: 13px; }
   .ws-sheet table { width: 100%; border-collapse: collapse; font-size: 12.5px; table-layout: fixed; }
   .ws-sheet td { padding: 6px 5px; border-bottom: 1px solid #E2E8F0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .ws-sheet .ck { font-size: 16px; width: 26px; } .ws-sheet .dt { width: 74px; color: #5A6B80; } .ws-sheet .hzc { width: 50px; } .ws-sheet .pr { color: #5A6B80; width: 92px; text-align: right; }
@@ -586,6 +586,16 @@
   .ws-sheet .mc em { display: block; width: 100%; background: #4C6EB8; border-radius: 2px 2px 0 0; } .ws-sheet .mc span { font-size: 10px; color: #5A6B80; } .ws-sheet .mc small { font-size: 8.5px; color: #33465C; }
   .ws-sheet .rk { display: flex; gap: 8px; margin-top: 6px; } .ws-sheet .rk div { flex: 1; background: #fff; border-radius: 8px; padding: 6px 8px; text-align: center; font-size: 12px; } .ws-sheet .rk b { display: block; font-size: 17px; }
   .ws-sheet .ex { font-size: 12.5px; margin-top: 10px; line-height: 1.5; } .ws-sheet .ex span { color: #5A6B80; } .ws-sheet .unit { font-size: 11px; color: #7D8CA0; margin-top: 8px; }
+  .ws-sheet .g4.sm .bx { height: 42px; }
+  .ws-sheet .tq { display: inline-block; font-size: 10.5px; font-weight: 800; border-radius: 5px; padding: 1px 5px; margin-left: 6px; vertical-align: 1px; line-height: 1.4; }
+  .ws-sheet .tq.t { background: #E8EEF7; color: #17395E; } .ws-sheet .tq.o { background: #17395E; color: #fff; }
+  .ws-sheet .lgd { font-size: 11.5px; color: #5A6B80; margin: -3px 0 7px; } .ws-sheet .lgd .tq { margin-left: 0; }
+  .ws-sheet .qrs { display: flex; gap: 14px; align-items: flex-end; margin-top: 6px; } .ws-sheet .qrs > div { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+  .ws-sheet .qrs b { font-size: 13px; } .ws-sheet .qrs p { margin: 0 0 18px; font-size: 11.5px; color: #5A6B80; line-height: 1.5; }
+  .ws-sheet td.no { width: 22px; font-weight: 800; overflow: visible; text-overflow: clip; } .ws-sheet .art .no { flex: none; }
+  .ws-sheet table.arts td.qrc { width: 76px; text-align: center; padding: 3px; }
+  .ws-sheet .ex { display: flex; gap: 10px; align-items: flex-start; } .ws-sheet .ex .qr { flex: none; } .ws-sheet .ex small { color: #5A6B80; }
+  .ws-sheet .more { display: flex; gap: 10px; align-items: center; font-size: 12px; color: #33465C; margin-top: 8px; line-height: 1.5; }
   .ws-sheet .card4 { border: 2px solid #17395E; border-radius: 14px; padding: 12px 14px; } .ws-sheet .card4 .ln { height: 32px; }
   .ws-sheet .card4 .t { display: flex; align-items: center; gap: 10px; } .ws-sheet .card4 .ic { width: 52px; height: 52px; border-radius: 12px; background: #E8EEF7; border: 1.5px dashed #9FB4DE; font-size: 10px; color: #7D8CA0; display: flex; align-items: center; justify-content: center; text-align: center; }
   .ws-sheet .cap2 { font-size: 12px; color: #5A6B80; }
@@ -1258,6 +1268,24 @@ function wsData(p) {
   const label = p === 'r12' ? `${y0}년 ${m0}월 ~ ${YEAR}년 ${NOW.m}월 ${NOW.d}일` : (+p === YEAR && !FINAL ? `${YEAR}년 ${NOW.m}월 ${NOW.d}일까지` : `${p}년`);
   return (WS_DC[p] = { list, months, label });
 }
+// ── 기사 원문 QR: 원문 링크를 그대로 QR 그림으로(브라우저 안에서 그림, 외부 서비스 없음). 같은 기사면 늘 같은 QR
+function wsLoadQR() {
+  if (window.qrcode || window.__qrFail) return false;
+  if (!window.__qrLoading) { window.__qrLoading = 1; const s = document.createElement('script'); s.src = 'js/qrcode.js';
+    s.onload = () => render(); s.onerror = () => { window.__qrFail = 1; render(); }; document.head.appendChild(s); }
+  app.innerHTML = '<div class="ws"><div class="empty"><p class="note">활동지를 준비하는 중이에요…</p></div></div>'; return true;
+}
+function wsQR(url, px = 76) {
+  if (!window.qrcode || !/^https?:\/\//i.test(url || '')) return '';
+  const u = /^[\x21-\x7e]+$/.test(url) ? url : encodeURI(url);
+  try { const q = qrcode(0, 'L'); q.addData(u); q.make(); const n = q.getModuleCount(); let d = '';
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) d += `M${c + 2} ${r + 2}h1v1h-1z`;
+    return `<svg class="qr" viewBox="0 0 ${n + 4} ${n + 4}" width="${px}" height="${px}" shape-rendering="crispEdges" role="img" aria-label="원문 QR"><rect width="${n + 4}" height="${n + 4}" fill="#fff"/><path d="${d}" fill="#000"/></svg>`;
+  } catch (_) { return ''; }
+}
+const TQ = { t: '<span class="tq t">제목</span>', o: '<span class="tq o">원문</span>' };
+const TQ_LGD = `<div class="lgd">${TQ.t} 종이만 보고 답해요 &nbsp; ${TQ.o} QR을 찍어 기사를 읽고 답해요</div>`;
+const NO5 = '①②③④⑤';
 const wDay = e => e.code + '|' + e.y + '|' + e.m + '|' + e.d;
 const wN = list => new Set(list.map(wDay)).size;
 const wMon = (list, months) => months.map(([y, m]) => wN(list.filter(e => e.y === y && e.m === m)));
@@ -1369,6 +1397,7 @@ V.worksheet = ([arg]) => {
   if (!isHz && !r) { app.innerHTML = `<div class="empty"><h2>찾을 수 없는 지역입니다</h2><p class="note">주소를 확인하거나 <a href="${link('/worksheets')}">활동지 고르기</a>에서 다시 골라 주세요.</p></div>`; return; }
   if (r) wsRemember(code);
   const w = WS_T[type];
+  if (wsLoadQR()) return;
   const perK = wsPer(); if (wsLoadPrev(perK)) return;
   const D = wsData(perK), per = D.label;
   const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
@@ -1403,6 +1432,8 @@ V.worksheet = ([arg]) => {
   const noArt = `<div class="empty1">고른 기사가 없어요. ${all.length ? '왼쪽 목록에서 기사를 골라 주세요.' : `이 기간 ${esc(isHz ? hz : r.name)} 기사가 없어요.`}</div>`;
   const days = wN(every), mon = wMon(every, D.months);
   const topHz = HAZ.map(h => [h, wN(every.filter(e => e.hz === h))]).sort((a, b) => b[1] - a[1])[0];
+  const qrStrip = list => { const qs = list.map((e, i) => [NO5[i], wsQR(e.articles[0].link, 62)]).filter(x => x[1]); return qs.length ? `<div class="qrs">${qs.map(([n, q]) => `<div>${q}<b>${n}</b></div>`).join('')}<p>스마트폰·태블릿 카메라로 찍으면<br>기사 원문이 열려요</p></div>` : ''; };
+  const moreQR = () => { const q = wsQR(location.origin + location.pathname + link('/region/' + code), 60); return q ? `<div class="more">${q}<div><b>${esc(r.name)} 자세한 기록</b><br>QR을 찍으면 사이트의 ${esc(r.name)} 페이지가 열려요</div></div>` : ''; };
   const sheets = {
     1: () => `${head('우리 동네 기후 피해 정리', '신문 기사로 우리 동네에 일어난 기후 재해를 정리해요')}
       ${H2(1, '우리 동네 살펴보기', '사이트가 채워 줘요')}
@@ -1411,22 +1442,22 @@ V.worksheet = ([arg]) => {
         <div class="kv"><small>가장 자주 일어난 재해</small><div>${topHz[1] ? `${topHz[0]} <i>${topHz[1]}번</i>` : '<i>없음</i>'}</div></div></div>
         <div><div style="font-size:12.5px;font-weight:700;margin-bottom:2px">달마다 피해가 난 날</div>${wsChart(mon, D.months)}
         <div class="q" style="font-size:12.5px">피해가 가장 많은 달은 ${U(5)}월이에요. 그 달에 무슨 일이 있었을까요?</div></div></div>
-      ${H2(2, '기사 고르기', '읽을 기사 하나에 ✓ 하세요')}
-      ${picks.length ? `<table>${chosen().map(e => `<tr><td class="ck">□</td><td class="dt">${fmtDate(e)}</td><td class="hzc"><span class="hz">${e.hz}</span></td><td>${esc(e.articles[0].title)}</td><td class="pr">${esc(e.articles[0].press)}</td></tr>`).join('')}</table>` : noArt}
-      ${H2(3, '기사 읽고 정리하기')}
-      <div class="g4"><div class="bx">언제?</div><div class="bx">어디서?</div><div class="bx">무슨 재해?</div><div class="bx">어떤 피해?</div></div>
+      ${H2(2, '기사 고르기', '읽을 기사 하나에 ✓ 하세요 · QR을 찍으면 원문이 열려요')}
+      ${picks.length ? `<table>${chosen().map((e, i) => `<tr><td class="ck">□</td><td class="no">${NO5[i]}</td><td class="dt">${fmtDate(e)}</td><td class="hzc"><span class="hz">${e.hz}</span></td><td>${esc(e.articles[0].title)}</td><td class="pr">${esc(e.articles[0].press)}</td></tr>`).join('')}</table>${qrStrip(chosen())}` : noArt}
+      ${H2(3, '기사 읽고 정리하기')}${TQ_LGD}
+      <div class="g4 sm"><div class="bx">언제?${TQ.t}</div><div class="bx">무슨 재해?${TQ.t}</div><div class="bx">어디서?${TQ.o}</div><div class="bx">어떤 피해?${TQ.o}</div></div>
       ${H2(4, '기사 따져 보기')}
       <div class="q">이 기사는 정말 <b>기후 재해</b> 때문에 생긴 피해일까요?&nbsp; □ 그렇다&nbsp; □ 아니다&nbsp; □ 잘 모르겠다<br>그렇게 생각한 까닭:</div>${LN(1)}
       ${H2(5, '나의 생각')}
-      <div class="q">같은 피해가 또 일어나지 않으려면 우리 동네에 무엇이 필요할까요?</div>${LN(2)}
+      <div class="q">같은 피해가 또 일어나지 않으려면 우리 동네에 무엇이 필요할까요?</div>${LN(1)}
       <div class="grow"></div>${foot}`,
-    2: () => { const six = [['누가', '피해를 입은 사람·곳'], ['언제', '날짜'], ['어디서', '동네·장소'], ['무엇을', '어떤 피해'], ['어떻게', '어떤 일이 벌어졌나'], ['왜', '어떤 날씨·재해 때문에']];
+    2: () => { const six = [['누가', '피해를 입은 사람·곳', 'o'], ['언제', '날짜', 't'], ['어디서', '동네·장소', 'o'], ['무엇을', '어떤 피해', 't'], ['어떻게', '어떤 일이 벌어졌나', 'o'], ['왜', '어떤 날씨·재해 때문에', 'o']];
       return `${head('우리 동네 기후 뉴스 기자', '육하원칙으로 취재하고 우리 동네 기후 기사를 직접 써요')}
       ${H2(1, '취재 자료', '사이트가 채워 줘요')}
       <div class="src"><div class="top"><div><small>우리 동네</small><b>${wsRegName(r)}</b></div><div><small>${per} 피해 난 날</small><b>${days}일</b></div>${topHz[1] ? `<div><small>가장 잦은 재해</small><b>${topHz[0]} ${topHz[1]}번</b></div>` : ''}</div>
-        ${picks.length ? chosen().map(e => `<div class="art"><span class="hz">${e.hz}</span><span class="t">${esc(e.articles[0].title)}</span><span class="mt">${esc(e.articles[0].press)} · ${fmtDate(e)}</span></div>`).join('') : noArt}</div>
-      ${H2(2, '취재 수첩', '기사를 읽고 육하원칙으로 정리해요')}
-      <div class="g6">${six.map(([a, b]) => `<div class="bx"><b>${a}</b><small>${b}</small></div>`).join('')}</div>
+        ${picks.length ? chosen().map((e, i) => `<div class="art"><b class="no">${NO5[i]}</b><span class="hz">${e.hz}</span><span class="t">${esc(e.articles[0].title)}</span><span class="mt">${esc(e.articles[0].press)} · ${fmtDate(e)}</span></div>`).join('') : noArt}${qrStrip(chosen())}</div>
+      ${H2(2, '취재 수첩', '기사를 읽고 육하원칙으로 정리해요')}${TQ_LGD}
+      <div class="g6">${six.map(([a, b, t]) => `<div class="bx"><b>${a}</b>${TQ[t]}<br><small>${b}</small></div>`).join('')}</div>
       ${H2(3, '기사 쓰기', '취재 수첩을 보고 내 말로 써요')}
       <div class="paper"><div class="tt">제목<span></span></div><div class="by">__________학교 ______ 기자</div><div class="rule">${'<i></i>'.repeat(13)}</div></div>
       <div class="chk"><b>다 썼나요?</b><span>□ 육하원칙 여섯 가지가 다 들어갔나요</span><span>□ 숫자·날짜를 정확히 옮겼나요</span><span>□ 사실과 내 생각을 나눠 썼나요</span></div>${foot}`; },
@@ -1435,13 +1466,13 @@ V.worksheet = ([arg]) => {
       ${H2(1, '어떤 사건일까요?', '사이트가 채워 줘요')}
       ${e ? `<div class="auto blk"><div><span class="hz">${e.hz}</span> <b>${e.y}년 ${fmtDate(e)} · ${wsRegName(r)}</b></div><div class="sm">${esc(e.summary)}. 이 사건을 다룬 기사는 모두 <b>${e.articles.length}건</b>이에요.</div></div>` : `<div class="empty1">${esc(r.name)}에는 기사가 2개 이상인 사건이 아직 없어요. 다른 동네를 골라 보세요.</div>`}
       ${H2(2, `${sel.length ? ['', '한', '두', '세'][sel.length] : ''} 기사의 제목`, '선생님이 고른 기사')}
-      ${sel.length ? `<table class="arts">${sel.map((a, i) => `<tr><td class="lt">${L3[i]}</td><td class="wrap"><b>${esc(a.title)}</b><div class="mt">${esc(a.press)}${a.m ? ` · ${a.m}월 ${a.d}일` : ''}</div></td></tr>`).join('')}</table>` : noArt}
-      ${H2(3, '나란히 비교하기')}
-      <table class="cmpt"><tr><th class="q1"></th>${sel.map((_, i) => `<th>${L3[i]}</th>`).join('') || '<th>가</th><th>나</th>'}</tr>${['숫자는 몇이라고 썼나요?', '어떤 낱말이 눈에 띄나요?', '무엇을 가장 강조했나요?', '읽고 든 느낌'].map(q => `<tr><td class="q1">${q}</td>${'<td></td>'.repeat(Math.max(2, sel.length))}</tr>`).join('')}</table>
+      ${sel.length ? `<table class="arts">${sel.map((a, i) => `<tr><td class="lt">${L3[i]}</td><td class="wrap"><b>${esc(a.title)}</b><div class="mt">${esc(a.press)}${a.m ? ` · ${a.m}월 ${a.d}일` : ''}</div></td><td class="qrc">${wsQR(a.link, 66)}</td></tr>`).join('')}</table>` : noArt}
+      ${H2(3, '나란히 비교하기')}${TQ_LGD}
+      <table class="cmpt"><tr><th class="q1"></th>${sel.map((_, i) => `<th>${L3[i]}</th>`).join('') || '<th>가</th><th>나</th>'}</tr>${[['제목 속 숫자는?', 't'], ['눈에 띄는 낱말은?', 't'], ['기사가 가장 강조한 것은?', 'o'], ['읽고 든 느낌', 'o']].map(([q, t]) => `<tr><td class="q1">${q}${TQ[t]}</td>${'<td></td>'.repeat(Math.max(2, sel.length))}</tr>`).join('')}</table>
       ${H2(4, '생각 나누기')}
       <div class="q">기사마다 숫자나 낱말이 조금씩 달라요. 왜 다를까요? 어떤 기사를 믿으면 좋을까요?</div>${LN(2)}
-      <div class="q">내가 기자라면 이 사건의 제목을 어떻게 붙일까요?</div>${LN(2)}
-      <div class="q">같은 사건을 다룬 기사를 하나 더 찾아 제목을 적어요.</div>${LN(2)}
+      <div class="q">내가 기자라면 이 사건의 제목을 어떻게 붙일까요?</div>${LN(1)}
+      <div class="q">같은 사건을 다룬 기사를 하나 더 찾아 제목을 적어요.</div>${LN(1)}
       <div class="grow"></div>${foot}`; },
     4: () => { const season = ['겨울', '겨울', '봄', '봄', '봄', '여름', '여름', '여름', '가을', '가을', '가을', '겨울'];
       const hzm = D.months.map(([y, m]) => HAZ.filter(h => every.some(e => e.y === y && e.m === m && e.hz === h)));
@@ -1453,8 +1484,8 @@ V.worksheet = ([arg]) => {
       ${H2(2, '달력 읽기')}
       <div class="q">① 피해가 가장 많았던 달은 ${U(4)}월, 그 달의 재해는 ${U(8)}이에요.<br>② 여름(6~8월)에 자주 일어난 재해: ${U(12)} &nbsp; 겨울(12~2월): ${U(12)}<br>③ 내가 생각했던 계절과 다른 때 일어난 재해가 있나요? 왜 그럴까요?</div>${LN(1)}
       ${H2(3, '우리 가족 재해 준비 달력')}
-      <div class="q">재해가 잦은 달에 우리 가족이 미리 할 일을 하나씩 정해요. (예: 8월 - 물 자주 마시기)</div>${LN(9)}
-      <div class="grow"></div>${foot}`; },
+      <div class="q">재해가 잦은 달에 우리 가족이 미리 할 일을 하나씩 정해요. (예: 8월 - 물 자주 마시기)</div>${LN(7)}
+      <div class="grow"></div>${moreQR()}${foot}`; },
     5: () => { const rows = [code, ...withs].map(c => { const l = D.list.filter(e => e.code === c); return [c, wN(l), HAZ.map(h => [h, wN(l.filter(e => e.hz === h))]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 3)]; });
       const mx = Math.max(1, ...rows.map(x => x[1]));
       return `${head('이웃 동네와 비교', '우리 동네와 이웃 동네의 기후 피해를 비교하고 까닭을 생각해요')}
@@ -1468,21 +1499,21 @@ V.worksheet = ([arg]) => {
       <div class="q">① 피해가 가장 많은 동네는 ${U(10)}, 가장 적은 동네는 ${U(10)}예요.<br>② 동네마다 많았던 재해가 달라요. 땅 모양(바다·산·들)이나 사람들이 하는 일과 관련이 있을까요?</div>${LN(3)}
       <div class="q">③ 피해 날 수가 적다고 안전한 동네일까요? (기사가 적게 나왔을 수도 있어요)</div>${LN(3)}
       <div class="q">④ 우리 동네가 기후 재해에 더 잘 대비하려면 무엇이 필요할까요?</div>${LN(3)}
-      <div class="grow"></div>${foot}`; },
+      <div class="grow"></div>${moreQR()}${foot}`; },
     6: () => { const m2 = Math.max(1, ...mon); const e = chosen()[0];
       const top = SIDO_ORDER.map(s => [s, wN(every.filter(x => REG_BY[x.code].sidoShort === s))]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 3);
       return `${head('재해 유형 탐구 카드', '재해 하나를 맡아 언제, 어디서 많은지 알아보고 카드로 정리해요')}
       ${H2(1, `내가 맡은 재해: ${hz}`, '사이트가 채워 줘요')}
       <div class="auto blk"><div class="two6"><div><b class="cap">언제 많을까? (${per}, 전국 달마다 피해 기록)</b><div class="mcs">${mon.map((v, i) => `<div class="mc">${v ? `<small>${v}</small>` : ''}<em style="height:${(v / m2 * 100).toFixed(0)}%"></em><span>${D.months[i][1]}</span></div>`).join('')}</div></div>
         <div><b class="cap">어디서 많을까? (광역 상위 3곳, 피해 기록)</b><div class="rk">${top.map(([s, v]) => `<div><b>${s}</b>${v}건</div>`).join('') || '<div>기록 없음</div>'}</div>
-        ${e ? `<div class="ex"><b>실제 기사</b><br>${esc(e.articles[0].title)}<br><span>${esc(e.articles[0].press)} · ${fmtDate(e)} · ${wsRegName(REG_BY[e.code])}</span></div>` : ''}</div></div>
+        ${e ? `<div class="ex">${wsQR(e.articles[0].link, 64)}<div><b>실제 기사</b> <small>· QR로 원문 읽기</small><br>${esc(e.articles[0].title)}<br><span>${esc(e.articles[0].press)} · ${fmtDate(e)} · ${wsRegName(REG_BY[e.code])}</span></div></div>` : ''}</div></div>
         <div class="unit">피해 기록 = 피해가 난 시군구와 날짜의 수(한 날 두 동네면 2건)</div></div>
       ${H2(2, '자료 읽기')}
       <div class="q">① ${hz} 피해는 ${U(4)}월과 ${U(4)}월에 가장 많았어요. 그 까닭은 무엇일까요?</div>${LN(1)}
       <div class="q">② 피해 기록이 많은 지역은 어떤 곳일까요? 왜 그곳에 많을까요?</div>${LN(1)}
       ${H2(3, '탐구 카드 만들기', '반 친구들의 카드를 모으면 재해 도감이 돼요')}
       <div class="card4"><div class="t"><div class="ic">그림<br>그리기</div><div style="flex:1"><div class="cap2">재해 이름</div><div class="ln"></div></div></div>
-        <div class="q">이럴 때 일어나요</div>${LN(1)}<div class="q">이런 피해가 생겨요</div>${LN(1)}<div class="q">이렇게 대비해요</div>${LN(2)}<div class="q">더 알고 싶은 점</div>${LN(1)}</div>
+        <div class="q">이럴 때 일어나요</div>${LN(1)}<div class="q">이런 피해가 생겨요${TQ.o}</div>${LN(1)}<div class="q">이렇게 대비해요</div>${LN(2)}<div class="q">더 알고 싶은 점</div>${LN(1)}</div>
       <div class="grow"></div>${foot}`; },
   };
   const drawSheet = () => { document.getElementById('wsSheet').innerHTML = sheets[type](); };
