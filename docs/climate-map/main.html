@@ -552,6 +552,14 @@
   .ws-reg .lb { font-size: 12.5px; color: #5A6B80; font-weight: 700; } .ws-reg b { font-size: 16px; } .ws-reg .ws-rin { flex: 1 1 100%; } .ws-reg .ws-in { padding: 7px 10px; font-size: 13.5px; }
   .ws-pick .ws-hard { margin: 12px 0 0; font-size: 12px; } .ws-chips button:disabled { opacity: .4; cursor: default; }
   .ws-title { font-size: 17px; color: var(--planetary); }
+  .sn { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--planetary); color: #fff; font-size: 16px; font-weight: 800; margin-right: 9px; vertical-align: middle; }
+  .ws-gh { display: flex; align-items: center; font-size: 21px !important; color: var(--galaxy) !important; } .ws-gh small { font-size: 13.5px; font-weight: 400; color: #5A6B80; margin-left: 10px; }
+  .ws-step h2 { display: flex; align-items: center; font-size: 21px !important; color: var(--galaxy) !important; } .ws-step h2 small { font-size: 15px; font-weight: 700; color: var(--planetary); margin-left: 6px; }
+  #wsMake { display: inline-flex; align-items: center; font-size: 16px; padding: 10px 18px 10px 10px; border-radius: 999px; } #wsMake .sn { background: #fff; color: var(--planetary); width: 28px; height: 28px; }
+  #wsMake:disabled { opacity: .45; cursor: default; }
+  .ws-hero .st { border: 2px solid transparent; } .ws-hero .st.on { background: #fff; border-color: #4C6EB8; } .ws-hero .st.on b { color: var(--galaxy); }
+  .ws-s3 { display: flex; align-items: center; gap: 0; padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid var(--meteor); }
+  .ws-s3 b { display: block; font-size: 17px; color: var(--galaxy); } .ws-s3 small { font-size: 12.5px; color: #5A6B80; }
   .ws-per { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid var(--meteor); }
   .ws-per .lb { font-size: 12.5px; color: #5A6B80; font-weight: 700; } .ws-per .ws-chips { margin: 0; } .ws-per .pl { flex: 1 1 100%; font-size: 12px; color: #5A6B80; }
   .ws-few { background: #FFF4E2; border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
@@ -1298,12 +1306,12 @@ V.worksheets = () => {
   let code = wsRemembered(), hz = '', withs = [];
   app.innerHTML = `<div class="ws">
     <div class="ws-hero"><section class="card"><h1>기후 활동지 만들기</h1><p class="sub">우리 동네의 실제 기후 재해 기사와 자료로 A4 활동지를 만들어요. 고른 지역·기사가 들어간 활동지를 인쇄하거나 PDF로 저장하고, 링크로 나눠 줄 수 있어요.</p>
-      <div class="steps"><div class="st"><b><i>1</i>활동지 고르기</b>학년·목표에 맞게</div><div class="st"><b><i>2</i>대상 고르기</b>지역 1곳·여러 곳·재해 유형</div><div class="st"><b><i>3</i>기사 고르고 인쇄</b>미리보기 · PDF · 링크</div></div></section>
+      <div class="steps"><div class="st" data-st="1"><b><i>1</i>활동지 고르기</b>학년·목표에 맞게</div><div class="st" data-st="2"><b><i>2</i>대상 고르기</b>지역 1곳·여러 곳·재해 유형</div><div class="st" data-st="3"><b><i>3</i>기사 고르고 인쇄</b>미리보기 · PDF · 링크</div></div></section>
       <section class="card who"><h2>이렇게 써요</h2>
         <div><b>학부모</b><span>아이와 우리 동네로 한 장 만들어 함께 읽고 써요.</span></div>
         <div><b>선생님</b><span>같은 동네·같은 기사로 반 전체 활동지를 만들고 링크를 학생 기기로 보내요.</span></div>
         <div><b>환경교육사</b><span>학교가 있는 지역을 골라 지역마다 다른 활동지를 몇 분 안에 뽑아요.</span></div></section></div>
-    <h2 class="ws-gh">1 활동지 고르기</h2>
+    <h2 class="ws-gh"><span class="sn">1</span>활동지 고르기 <small>카드를 눌러 골라요</small></h2>
     <div class="ws-grid">${WS_ORDER.map(k => { const w = WS_T[k]; return `<article class="wc" data-t="${k}">${wsThumb(k)}<div class="bd"><div class="tg"><span class="kd">${w.k}</span><span class="gr">${w.gr}</span><span class="tm">${w.tm}</span></div><h3>${w.n}</h3><p>${w.d}</p><div class="pk">고르는 것 · ${w.pk}</div><button type="button" class="go" data-t="${k}">만들기 →</button></div></article>`; }).join('')}</div>
     <section class="card ws-step" id="wsStep" hidden></section>
     <div class="ws-extra"><section class="card"><h3>링크로 나눠 주기</h3><p>활동지 화면의 '링크 복사'로 주소를 보내면 같은 지역·같은 기사가 골라진 활동지가 그대로 열려요. 학생 기기에서 보거나 각자 인쇄할 수 있어요.</p></section>
@@ -1316,24 +1324,25 @@ V.worksheets = () => {
   const drawStep = () => {
     const st = document.getElementById('wsStep');
     document.querySelectorAll('.wc').forEach(c => c.classList.toggle('sel', +c.dataset.t === t));
+    document.querySelectorAll('.ws-hero .st').forEach(s => s.classList.toggle('on', +s.dataset.st === (t ? 2 : 1)));
     if (!t) { st.hidden = true; return; }
     st.hidden = false; const w = WS_T[t];
     if (t === 6) {
       const has = new Set(EVENTS.map(e => e.hz));
-      st.innerHTML = `<h2>2 대상 고르기 · ${w.n}</h2><p class="d">탐구할 재해 유형을 하나 골라요. 반 친구들이 서로 다른 유형을 맡으면 재해 도감이 돼요.</p>
+      st.innerHTML = `<h2><span class="sn">2</span>대상 고르기 <small>· ${w.n}</small></h2><p class="d">탐구할 재해 유형을 하나 골라요. 반 친구들이 서로 다른 유형을 맡으면 재해 도감이 돼요.</p>
         <div class="hzb">${HAZ.map(h => `<button type="button" data-h="${h}" aria-pressed="${h === hz}" ${has.has(h) ? '' : 'disabled title="기록이 없어요"'}>${h}</button>`).join('')}</div>
-        <div class="ft"><span>재해 유형을 고른 뒤 만들기를 눌러요.</span><button type="button" class="btn" id="wsMake" ${hz ? '' : 'disabled'}>3 내용 고르고 미리보기 →</button></div>`;
+        <div class="ft"><span>재해 유형을 고른 뒤 만들기를 눌러요.</span><button type="button" class="btn" id="wsMake" ${hz ? '' : 'disabled'}><span class="sn">3</span>내용 고르고 미리보기 →</button></div>`;
       st.querySelectorAll('[data-h]').forEach(b => b.onclick = () => { hz = b.dataset.h; drawStep(); });
     } else {
       const r = REG_BY[code];
       if (t === 5 && code && !withs.length) withs = wsNear(code, 2);
       const near = code ? wsNear(code, 4) : [];
-      st.innerHTML = `<h2>2 대상 고르기 · ${w.n}</h2><p class="d">${t === 5 ? '우리 동네 1곳과 비교할 동네를 1~3곳 골라요. 같은 광역의 이웃을 먼저 추천하고, 멀리 떨어진 동네도 고를 수 있어요.' : '활동지에 쓸 우리 동네(시군구)를 골라요.'}</p>
+      st.innerHTML = `<h2><span class="sn">2</span>대상 고르기 <small>· ${w.n}</small></h2><p class="d">${t === 5 ? '우리 동네 1곳과 비교할 동네를 1~3곳 골라요. 같은 광역의 이웃을 먼저 추천하고, 멀리 떨어진 동네도 고를 수 있어요.' : '활동지에 쓸 우리 동네(시군구)를 골라요.'}</p>
         <div class="rg"><div class="fld"><span class="lb">우리 동네</span>${r ? `<span class="me">${wsRegName(r)}</span>` : ''}<div class="ws-rin" id="wsRin"></div></div>
         ${t === 5 && r ? `<div class="fld"><span class="lb">비교 동네 <small>${withs.length}/3</small></span><div class="chips">${withs.map(c => `<button type="button" class="on" data-rm="${c}">${wsRegName(REG_BY[c])} ✕</button>`).join('')}</div>${withs.length < 3 ? '<div class="ws-rin" id="wsWin"></div>' : ''}</div>` : ''}</div>
         ${t === 5 && r ? `<div class="sug">이웃 추천: ${near.map(c => `<button type="button" data-add="${c}" ${withs.includes(c) ? 'disabled' : ''}>${REG_BY[c].name}</button>`).join('')}</div>` : ''}
         ${r ? (() => { const l = D0.list.filter(e => e.code === code), n = l.filter(e => !wsHard(e)).length; return `<div class="kpl">${wsRegName(r)} · ${wsPerName(wsPers()[0])} 피해 난 날 ${wN(l)}일 · 활동지에 쓸 수 있는 기사 ${n}건</div>${n < 3 && t !== 4 && t !== 5 ? `<p class="note" style="margin:8px 0 0">기사가 적어요. 다음 화면에서 기간을 바꾸거나 이웃 동네로 바꿀 수 있어요.</p>` : ''}`; })() : ''}
-        <div class="ft"><span>기본은 최근 12개월 기사예요(다음 화면에서 연도별로 바꿀 수 있어요). 고른 지역은 이 기기에 기억해 둬요.</span><button type="button" class="btn" id="wsMake" ${code ? '' : 'disabled'}>3 내용 고르고 미리보기 →</button></div>`;
+        <div class="ft"><span>기본은 최근 12개월 기사예요(다음 화면에서 연도별로 바꿀 수 있어요). 고른 지역은 이 기기에 기억해 둬요.</span><button type="button" class="btn" id="wsMake" ${code ? '' : 'disabled'}><span class="sn">3</span>내용 고르고 미리보기 →</button></div>`;
       wsRegionInput('wsRin', r ? '다른 동네로 바꾸기' : '시군구 이름 (예: 포항, 해운대)', c => { code = c; withs = []; wsRemember(c); drawStep(); });
       wsRegionInput('wsWin', '다른 지역 더하기', c => { if (c !== code && !withs.includes(c) && withs.length < 3) withs.push(c); drawStep(); });
       st.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { withs = withs.filter(x => x !== b.dataset.rm); drawStep(); });
@@ -1519,7 +1528,7 @@ V.worksheet = ([arg]) => {
       h = `<h2>재해 유형</h2><div class="ws-chips">${HAZ.map(x => `<button type="button" data-gh="${x}" aria-pressed="${x === hz}" ${has.has(x) ? '' : 'disabled'}>${x}</button>`).join('')}</div>
         <h2 style="margin-top:12px">실제 기사 고르기</h2><p class="note" style="margin:0">기사가 많이 난 사건부터 보여요.</p>${hzEvs.length ? artList(hzEvs, 'radio') : '<div class="note">기사가 없어요.</div>'}`;
     }
-    P.innerHTML = (r ? regionRow() : '') + perRow() + fewNote() + h + '<p class="note ws-hard">활동지 자료에는 사망·실종 기사는 제외되었습니다.</p>';
+    P.innerHTML = `<div class="ws-s3"><span class="sn">3</span><div><b>내용 고르고 인쇄</b><small>${w.n} · 고르면 오른쪽 활동지가 바로 바뀌어요</small></div></div>` + (r ? regionRow() : '') + perRow() + fewNote() + h + '<p class="note ws-hard">활동지 자료에는 사망·실종 기사는 제외되었습니다.</p>';
     if (r) wireRegion();
     P.querySelectorAll('[data-per]').forEach(b => b.onclick = () => goPer(b.dataset.per));
     P.querySelectorAll('[data-goto]').forEach(b => b.onclick = () => go('/worksheet/' + b.dataset.goto, { type: type === 1 ? '' : type, per: perK === wsPers()[0] ? '' : perK }));
