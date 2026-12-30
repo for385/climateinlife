@@ -141487,5 +141487,63 @@
   "summary": "폭설로 농가 시설물 피해가 발생하여 복구 지원이 시작됨",
   "method": "llm",
   "query": "대설 피해"
+ },
+ {
+  "id": "97b2d526a899ba0c",
+  "title": "우박·겨울장마에 제주 감귤 피해 확산...판매용 줄고, 가공용 증가",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604616",
+  "press": "headlinejeju.co.kr",
+  "published": "2026-12-30",
+  "published_at": "2026-12-30T11:20:00+09:00",
+  "date": "2026-12-30",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박",
+   "호우"
+  ],
+  "summary": "우박과 겨울장마로 감귤 부패 피해가 늘어나 판매용 감귤이 줄어듦",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "5492701a8d89a6b6",
+  "title": "출근길 복도가 ‘물바다’…한파에 수도·계량기 동파 '비상'",
+  "link": "https://www.edaily.co.kr/News/Read?newsId=03476806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+  "press": "이데일리",
+  "published": "2026-12-30",
+  "published_at": "2026-12-30T12:47:00+09:00",
+  "date": "2026-12-26",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파 21건 발생, 출근길 복도 침수 피해",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "a6364be4cb5278f6",
+  "title": "12월 대목에 값 20% 뚝… 제주 노지감귤 도외 출하도 9% 줄어",
+  "link": "https://www.fnnews.com/news/202612301406438927",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-30",
+  "published_at": "2026-12-30T14:10:00+09:00",
+  "date": "2026-12-06",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "중산간 감귤밭에 우박이 쏟아져 수확 앞둔 감귤 피해 발생함",
+  "method": "llm",
+  "query": "우박 피해"
  }
 ]
