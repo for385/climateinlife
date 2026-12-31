@@ -20,10 +20,17 @@ LLM 키가 없거나 호출이 실패하면 규칙이 확신한(`likely`) 기사
 ## 실행
 
 ```bash
-pip install -r collector/requirements.txt
+pip install --require-hashes -r collector/requirements.txt
 python3 -m pytest collector/tests -q
 python3 -m collector.classify 응답.json --only-damage            # ANTHROPIC_API_KEY가 있으면 규칙+LLM
 python3 -m collector.classify 응답.json --rules-only --strict    # 소급 수집(엄격)
+```
+
+`requirements.txt`는 모든 패키지의 버전과 해시를 고정한 파일입니다. 해킹된 새 버전이 올라와도 자동으로 받지 않습니다. 버전을 올릴 때는 Dependabot PR을 보고 머지하거나 직접 다시 만듭니다.
+
+```bash
+printf 'anthropic==<버전>\npytest==<버전>\n' > /tmp/req.in
+uv pip compile --python-version 3.12 --python-platform linux --generate-hashes --no-header --no-annotate -o /tmp/req.lock /tmp/req.in
 ```
 
 입력은 네이버 뉴스 검색 API 응답 JSON 그대로(`items` 배열)이고, 출력은 기사마다 JSON 한 줄입니다.
