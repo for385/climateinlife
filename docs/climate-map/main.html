@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>우리동네 기후위험 지도</title>
 <meta name="description" content="기후위기는 우리 동네의 일입니다. 전국 229개 시군구마다 기후 재해 피해가 일어난 날을 뉴스로 기록한 지도입니다." />
 <meta name="theme-color" content="#0E2A47" />
@@ -348,9 +348,13 @@
   .brand { color: #fff; margin-right: 0; }
   .brand svg path { fill: #8FD0A6; } .brand svg circle { fill: var(--navy); }
   nav.tabsnav { display: flex; gap: 4px; margin-right: auto; }
-  nav.tabsnav a { color: #D6E0EC; text-decoration: none; font-size: 14.5px; font-weight: 700; padding: 7px 12px; border-radius: 8px; white-space: nowrap; }
-  nav.tabsnav a:hover { background: var(--navy2); color: #fff; }
-  nav.tabsnav a[aria-current="page"] { background: #fff; color: var(--navy); }
+  header.top { background: linear-gradient(90deg, #0B2340, #123A63); }
+  nav.tabsnav a { display: inline-flex; align-items: center; gap: 7px; color: #C9D6E6; text-decoration: none; font-size: 14.5px; font-weight: 700; padding: 8px 12px; border-radius: 10px; white-space: nowrap; transition: background .15s, color .15s, box-shadow .15s; }
+  nav.tabsnav svg { flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: .75; }
+  nav.tabsnav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+  nav.tabsnav a:focus-visible { outline: 2px solid #7FD4A8; outline-offset: 1px; }
+  nav.tabsnav a[aria-current="page"] { background: rgba(127,212,168,.16); color: #fff; box-shadow: inset 0 0 0 1.5px #7FD4A8; }
+  nav.tabsnav a[aria-current="page"] svg { opacity: 1; stroke: #7FD4A8; }
   header .search { margin: 0; width: 300px; }
   header .search input { border-color: transparent; padding: 7px 12px 7px 34px; font-size: 14px; }
   header .yrs { display: flex; gap: 6px; } header .yrs a { color: #D6E0EC; font-size: 13px; font-weight: 700; text-decoration: none; }
@@ -419,6 +423,9 @@
   .vbar.on .b { background: var(--navy); } .vbar.on .v, .vbar.on .l { color: var(--navy); font-weight: 800; }
   .vsec + .flow > .crumb { display: none; }
   @media (max-width: 1180px) { header .search { width: 220px; } nav.tabsnav a { padding: 7px 8px; } }
+  @media (min-width: 1024px) and (max-width: 1400px) { header .search { width: 230px; } }
+  @media (min-width: 1024px) and (max-width: 1150px) { nav.tabsnav a:not([aria-current]) svg { display: none; } }
+  @media (min-width: 1024px) and (max-width: 1240px) { nav.tabsnav { gap: 2px; } nav.tabsnav a { gap: 5px; padding: 7px 7px; } nav.tabsnav svg { width: 15px; height: 15px; } header .search { width: 190px; } .fbk { padding: 7px 10px; } }
   @media (max-width: 1023px) {
     .stage { grid-template-columns: 1fr; }
     .panel { position: static; max-height: none; }
@@ -458,7 +465,18 @@
     .sbtn { display: inline-flex; align-items: center; justify-content: center; margin-left: 6px; width: 38px; height: 38px; border: 0; border-radius: 10px; background: var(--navy2); cursor: pointer; }
     header .search { display: none; }
     header.top.sopen .search { display: block; }
-    nav.tabsnav a { padding: 6px 10px; font-size: 14px; }
+    /* 휴대폰: 탭은 화면 아래 고정 탭바(아이콘 + 짧은 이름) */
+    nav.tabsnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; width: auto; overflow: visible; margin: 0;
+      background: #fff; border-top: 1px solid #DCE3EC; box-shadow: 0 -4px 16px rgba(14,42,71,.08); padding: 4px 2px calc(6px + env(safe-area-inset-bottom)); }
+    nav.tabsnav a { flex-direction: column; gap: 3px; padding: 6px 0 2px; font-size: 11px; color: #6B7A8E; border-radius: 0; background: none; letter-spacing: -.2px; }
+    nav.tabsnav a svg { width: 22px; height: 22px; opacity: 1; stroke: #8A97A8; }
+    nav.tabsnav a:hover { background: none; color: #6B7A8E; }
+    nav.tabsnav a[aria-current="page"] { background: none; box-shadow: none; color: #0E2A47; }
+    nav.tabsnav a[aria-current="page"] svg { stroke: #0E2A47; }
+    nav.tabsnav a[aria-current="page"]::before { content: ""; position: absolute; top: 0; width: 26px; height: 3px; border-radius: 0 0 3px 3px; background: #7FD4A8; }
+    nav.tabsnav a { position: relative; }
+    body { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
+    .toast { bottom: calc(80px + env(safe-area-inset-bottom)); }
     .lead { font-size: 14px; margin-bottom: 6px; } .lead .note { display: none; }
     main { padding-top: 10px; }
   }
@@ -890,9 +908,18 @@ function toast(t) { const d = document.createElement('div'); d.className = 'toas
 
 // ════════════════ 상단 · 하단 ════════════════
 const TAB_OF = { main: 'main', provinces: 'provinces', province: 'provinces', hazards: 'hazards', hazard: 'hazards', trend: 'trend', about: 'about', worksheets: 'worksheets', worksheet: 'worksheets' };
+// 탭 아이콘(선 그림): 전국 지도·광역별·재해 유형별·추이·활동지·자료·방법
+const NAV_IC = {
+  main: '<path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>',
+  provinces: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+  hazards: '<path d="M7 16a4 4 0 0 1-.6-8 6 6 0 0 1 11.4 1.5A3.5 3.5 0 0 1 17 16z"/><path d="M11.5 12.5l-2 4h4l-2 4"/>',
+  trend: '<path d="M3 17l5-6 4 3 8-9"/><path d="M15 5h5v5"/>',
+  worksheets: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',
+  about: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
+};
 function renderTop(route) {
   const cur = TAB_OF[route] || '';
-  const tab = (k, p, t) => `<a href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''}>${t}</a>`;
+  const tab = (k, p, t) => `<a href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''}><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">${NAV_IC[k]}</svg><span>${t}</span></a>`;
   document.getElementById('top').innerHTML = `
     <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z"/><circle cx="12" cy="10" r="3.2"/></svg>우리동네 기후위험 지도</a>
     <nav class="tabsnav" aria-label="화면">${tab('main', '/', '전국 지도')}${tab('provinces', '/provinces', '광역별')}${tab('hazards', '/hazards', '재해 유형별')}${tab('trend', '/trend', '추이')}${tab('worksheets', '/worksheets', '활동지')}${tab('about', '/about', '자료·방법')}</nav>
