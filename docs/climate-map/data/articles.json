@@ -141545,5 +141545,407 @@
   "summary": "중산간 감귤밭에 우박이 쏟아져 수확 앞둔 감귤 피해 발생함",
   "method": "llm",
   "query": "우박 피해"
+ },
+ {
+  "id": "c49f873534401104",
+  "title": "강진원 군수, 겨울철 이상기후 피해 화훼 농가 살펴",
+  "link": "https://www.naeil.com/news/read/614292?ref=naver",
+  "press": "naeil.com",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T10:18:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "36590"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "호우로 화훼 농작물 피해 발생, 피해 조사 및 지원 절차 진행 중",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "85e442e9e8c7a884",
+  "title": "양양 야산서 산불…10여분 만에 주불 진화",
+  "link": "https://www.yna.co.kr/view/AKR20261231058700062?input=1195m",
+  "press": "연합뉴스",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T10:24:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 산림 일부가 불타 주불은 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "3c87fd587564c1ef",
+  "title": "양양 현북면 야산서 산불…헬기 동원해 15분 만에 주불 진화",
+  "link": "https://www.news1.kr/local/kangwon/6404152",
+  "press": "뉴스1",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T10:25:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불이 발생해 헬기 동원 끝에 주불이 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "32841829c72503cb",
+  "title": "강진군, 화훼농가 겨울 장마 피해 대응 나서",
+  "link": "https://www.seoul.co.kr/news/publicnews/2026/12/31/20261231500039?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T10:32:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "36590"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "11~12월 호우로 화훼 등 농작물 피해 발생, 피해 조사 진행 중",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "a8e941908c49a4a0",
+  "title": "양양 현북면 야산서 산불…15분 만에 주불 진화",
+  "link": "https://www.kado.net/news/articleView.html?idxno=2094951",
+  "press": "강원도민일보",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T10:47:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불 발생, 헬기와 장비 동원해 주불 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "18fa0b38c5e31a7b",
+  "title": "강원 양양군 산불 15분 만에 진화…원인·피해 조사 중",
+  "link": "https://news.tf.co.kr/read/national/2407552.htm",
+  "press": "tf.co.kr",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T10:50:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 발생 후 15분 만에 주불 진화됨, 피해 면적 조사 중",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "90ebdfd0d1960363",
+  "title": "조국혁신당, 영암 겨울장마 피해 현장 찾아 지원 촉구",
+  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000101618",
+  "press": "전남일보",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T13:26:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "36610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": null,
+  "method": "llm",
+  "query": "침수 피해"
+ },
+ {
+  "id": "47f01cd93fc179ab",
+  "title": "공공기관은 단 한 곳… 상급종합병원은 마침내 한 곳 [아듀 2026 제주 10...",
+  "link": "https://www.fnnews.com/news/202612311318476901",
+  "press": "파이낸셜뉴스",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T13:46:00+09:00",
+  "date": "2026-12-05",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우",
+   "우박",
+   "강풍"
+  ],
+  "summary": "호우·우박·강풍으로 서귀포시 월동무와 감귤 농작물 대규모 피해 발생",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "ed30c21f31de896e",
+  "title": "양양 야산서 산불…10여분 만에 주불 진화",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190149.html",
+  "press": "TV조선",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T13:58:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 산림이 불타 주불은 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "a6503ae560b84bba",
+  "title": "진도 유출 벙커C유 제주 북동부 해안 확산···기상 악화에 방제 차질 ...",
+  "link": "https://www.khan.co.kr/article/202612311650001",
+  "press": "경향신문",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T16:50:00+09:00",
+  "date": "2026-12-29",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "한파"
+  ],
+  "summary": "벙커C유 유출로 해안 마을어장과 바닷새 피해 확인됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "aa2088bdc0ba6f06",
+  "title": "강진군수, 겨울장마 피해 장미농가 찾아…1월 출하량 60~70% 감소 전망",
+  "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519776",
+  "press": "pinpointnews.co.kr",
+  "published": "2026-12-31",
+  "published_at": "2026-12-31T18:02:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "36590"
+  ],
+  "sidos": [],
+  "hazards": [
+   "호우"
+  ],
+  "summary": "11~12월 호우로 장미농가 피해 발생, 1월 출하량 감소 전망",
+  "method": "llm",
+  "query": "호우 피해"
+ },
+ {
+  "id": "270b95e0fb0f13ce",
+  "title": "전북농협, 고창 대설 피해농가 찾아 복구지원 논의",
+  "link": "https://www.nongmin.com/article/20261231500383",
+  "press": "농민신문",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T00:00:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "시설하우스와 축사 등 농업시설 파손됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "cd42d1bdfafe9816",
+  "title": "시설하우스 낙과 피해 잇따라...농가 망연자실",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701010131544539",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T01:31:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박 피해로 시설하우스 안 낙과 등 과실 피해가 이어짐",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "08ffd55e491db289",
+  "title": "양양 현남면 야산서 산불…진화 중",
+  "link": "https://www.yna.co.kr/view/AKR20270101004200062?input=1195m",
+  "press": "연합뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T02:48:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "양양 현남면 야산에서 산불이 나 진화 작업이 진행 중임",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "b2b150fef3700b6f",
+  "title": "[속보] 강원 양양군 현남면 인구리 산불 발생…인근 주민, 산불 확산 시...",
+  "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315598",
+  "press": "topstarnews.net",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T03:24:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "양양군 인구리 산불 발생, 인근 주민 대피 안내 이어짐",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "3e2ee158afb687c9",
+  "title": "새해 첫날 새벽 양양 사유림서 산불…1시간여 만에 진화",
+  "link": "https://www.news1.kr/local/kangwon/6405122",
+  "press": "뉴스1",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T04:13:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "새벽 사유림 산불 발생, 1시간여 만에 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "b43bef0f442b1a3d",
+  "title": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20270101004251062?input=1195m",
+  "press": "연합뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T04:14:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불 발생, 주불 진화 후 잔불 정리 중",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "831540461c654b63",
+  "title": "강원 양양 야산서 산불…1시간여 만에 주불 잡혀",
+  "link": "http://www.yonhapnewstv.co.kr/news/AKR20270101043722Ulw",
+  "press": "연합뉴스TV",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T04:38:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "양양 야산 산불 발생, 1시간여 만에 주불 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "aaf34c0b0e9274de",
+  "title": "새해 첫날부터 양양서 산불…인명피해 없어",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919066&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T05:00:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "새해 첫날 산불이 나 산림이 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "fd811d1a5a1e0145",
+  "title": "전북농협, 대설 피해 고창 농가 점검…'신속한 복구와 지원에 최선'",
+  "link": "https://www.pressian.com/pages/articles/2026123118200130739?utm_source=naver&utm_medium=search",
+  "press": "pressian.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T05:25:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설로 시설하우스와 축사가 파손돼 농가 영농 차질 생김",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c0e0f8af9d87b31d",
+  "title": "새해 첫날 양양 야산서 산불…인력 91명 투입해 주불 진화",
+  "link": "https://www.kado.net/news/articleView.html?idxno=2095007",
+  "press": "강원도민일보",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T05:58:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 산림이 탔으며 주불은 진화됨",
+  "method": "llm",
+  "query": "산불 피해"
  }
 ]
