@@ -19,12 +19,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25   # 기상청 응답이 없으면 1분씩 쉬며 5번까지(한 구간 최대 약 9분)
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
         with:
           python-version: '3.12'
       - name: 설치
-        run: pip install -r collector/requirements.txt
+        run: pip install --require-hashes -r collector/requirements.txt
       - name: 테스트
         run: python -m pytest collector/tests -q
       - name: 경보 받기

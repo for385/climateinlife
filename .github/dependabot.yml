@@ -1,0 +1,13 @@
+# 고정해 둔 버전(작업 도구 SHA, 수집기 패키지 해시)이 낡지 않도록 한 달에 한 번 갱신 PR을 받는다.
+# PR은 자동으로 합쳐지지 않는다: 내용을 보고 머지한다.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+  - package-ecosystem: pip
+    directory: /collector
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3

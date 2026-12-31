@@ -159,8 +159,8 @@
   .legend .sw { display: inline-block; width: 22px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
   .legend .sw.zero { box-shadow: inset 0 0 0 1px var(--line); }
   .warnline { font-size: 13px; margin-top: 6px; color: var(--muted); }
-  .warnline .dot { display: inline-block; vertical-align: -1px; margin-right: 4px; width: 12px; height: 12px; border-radius: 50%; background: #0E2A47; box-shadow: 0 0 0 1.5px #fff, 0 0 0 3.5px #B3261E; }
-  .warnline .dot.w { background: #0E2A47; box-shadow: 0 0 0 1.5px #fff, 0 0 0 3.5px #D96B0B; margin-left: 10px; }
+  .warnline .dot { display: inline-block; vertical-align: -1px; margin-right: 4px; width: 12px; height: 12px; border-radius: 50%; background: #D7261E; box-shadow: 0 0 0 2px #111; }
+  .warnline .dot.w { background: #F08300; box-shadow: 0 0 0 2px #111; margin-left: 10px; }
   .warnline .key { color: var(--galaxy); font-weight: 700; margin-right: 6px; }
   .warnline b { color: var(--galaxy); }
   .warnline a { color: inherit; }
@@ -795,10 +795,10 @@ const WARN_G = {
   '해일': `<g ${WARN_W}><path d="M-7.5 4C-5 4 -4.5 -1.5 -0.5 -4.5C2.5 -6.5 6 -5 6.5 -2.5C4 -3.5 2 -2 2.5 0.5"/><path d="M-7.5 6.5H7.5"/></g>`,
   '기타': `<g ${WARN_W}><path d="M0 -6V1.5"/></g><circle cx="0" cy="5" r="1.4" fill="#fff"/>`,
 };
-const WARN_C = lvl => lvl >= 3 ? '#B3261E' : '#D96B0B';   // 경보 빨강, 주의보 주황
+const WARN_C = lvl => lvl >= 3 ? '#D7261E' : '#F08300';   // 경보 빨강, 주의보 주황 (테두리는 검정)
 const warnName = (hz, lvl) => { const k = lvl >= 4 ? ' 중대경보' : lvl >= 3 ? '경보' : '주의보'; return hz === '기타' ? `기타 ${k.trim()}(건조·황사)` : hz + k; };
 const warnWhere = g => g.names.join('·') + (g.codes.length > g.names.length ? ` 외 ${g.codes.length - g.names.length}곳` : '');
-function warnIcon(hz, lvl) { return `<circle r="13.8" fill="#fff"/><circle class="bg" r="11.4" fill="#0E2A47" stroke="${WARN_C(lvl)}" stroke-width="3.2"/>${WARN_G[hz] || WARN_G['기타']}`; }
+function warnIcon(hz, lvl) { return `<circle r="13.8" fill="#111"/><circle class="bg" r="11.3" fill="${WARN_C(lvl)}"/>${WARN_G[hz] || WARN_G['기타']}`; }
 function warnLayer() {
   if (!WARN || WARN.stale) return '';
   const placed = [];
