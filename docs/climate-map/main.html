@@ -827,7 +827,7 @@ document.addEventListener('click', ev => {
   const b = ev.target.closest && ev.target.closest('.ych'), o = ev.target.closest && ev.target.closest('.ymenu [data-year]');
   if (o) { setYear(+o.dataset.year); return; }
   document.querySelectorAll('.ymenu').forEach(m => { if (!b || m.previousElementSibling !== b) { m.hidden = true; m.previousElementSibling.setAttribute('aria-expanded', 'false'); } });
-  if (b) { const m = b.nextElementSibling; m.hidden = !m.hidden; b.setAttribute('aria-expanded', String(!m.hidden)); }
+  if (b) { const m = b.nextElementSibling; m.hidden = !m.hidden; b.setAttribute('aria-expanded', String(!m.hidden)); m.style.left = m.style.right = ''; if (!m.hidden && m.getBoundingClientRect().right > innerWidth - 12) { m.style.left = 'auto'; m.style.right = '0'; } }
 });
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.querySelectorAll('.ymenu').forEach(m => { m.hidden = true; m.previousElementSibling.setAttribute('aria-expanded', 'false'); }); });
 const MONTHS = Array.from({ length: 12 }, (_, i) => `${i + 1}월`);
@@ -1267,7 +1267,7 @@ V.region = ([code]) => {
   };
   app.innerHTML = `
     <div class="crumb"><a href="${link('/')}">← 지도로</a><button class="btn ghost" id="copy">링크 복사</button></div>
-    <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}<span class="cap">${PERIOD}</span></h1>
+    <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}${yearChip()}<span class="cap">${PERIOD}</span></h1>
     ${warnBanner(code)}<div class="kpis two-col">
       <div class="kpi"><div class="k">피해 발생일</div><div class="n">${nDays(all)}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날(유형이 겹쳐도 하루)</div></div>
       <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">월별 피해 발생일 · ${r.sidoShort} 추이 보기 →</div>
