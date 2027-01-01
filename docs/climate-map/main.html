@@ -1210,10 +1210,18 @@ function wireMega() {
   const part = h => { const m = dec(h).replace(/^#/, '').match(/^([^?#]*)(?:\?[^#]*)?(?:#(.*))?$/) || []; return [m[1] || '', m[2] || '']; };
   const [here, anc] = part(location.hash);   // 지금 보고 있는 화면은 메뉴 안에서도 표시
   document.querySelectorAll('nav.tabsnav .mp a').forEach(x => { const h = x.getAttribute('href') || ''; if (!h.startsWith('#/')) return; const [hp, ha] = part(h); if (hp === here && ha === anc) x.classList.add('on'); });
+  // 손가락으로 누르는 화면(휴대폰에서 컴퓨터 화면 보기, 태블릿)에는 마우스 올림이 없으니, 큰 메뉴를 처음 누르면 펼치고 한 번 더 누르면 이동
+  let touch = false, ptr = false;
+  const nv = document.querySelector('nav.tabsnav');
+  nv.addEventListener('touchstart', () => { touch = true; ptr = true; }, { capture: true, passive: true });
+  nv.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') touch = false; else touch = true; ptr = true; }, true);
+  nv.addEventListener('mousedown', () => { ptr = true; }, true);
+  document.addEventListener('keydown', () => { ptr = false; }, true);
   gs.forEach(g => {
-    g.onmouseenter = () => { if (!desk()) return; clearTimeout(tm); tm = setTimeout(() => set(g), gs.some(x => x.classList.contains('open')) ? 0 : 120); };
-    g.onmouseleave = () => { clearTimeout(tm); tm = setTimeout(() => set(null), 180); };
-    g.addEventListener('focusin', () => desk() && set(g));
+    g.querySelector('.mt').addEventListener('click', e => { if (desk() && (touch || matchMedia('(hover: none)').matches) && !g.classList.contains('open')) { e.preventDefault(); clearTimeout(tm); set(g); } });
+    g.onmouseenter = () => { if (!desk() || touch) return; clearTimeout(tm); tm = setTimeout(() => set(g), gs.some(x => x.classList.contains('open')) ? 0 : 120); };
+    g.onmouseleave = () => { if (touch) return; clearTimeout(tm); tm = setTimeout(() => set(null), 180); };
+    g.addEventListener('focusin', () => { if (desk() && !ptr) set(g); });   // 키보드(Tab)로 들어올 때만 펼침. 누를 때 생기는 포커스는 클릭 처리에 맡긴다
     g.addEventListener('keydown', e => { if (e.key === 'Escape') { set(null); g.querySelector('.mt').focus(); } });
     g.querySelectorAll('.mp a').forEach(x => x.addEventListener('click', e => {
       set(null);
