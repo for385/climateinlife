@@ -672,6 +672,8 @@
   .bk { max-width: 1040px; margin: 0 auto; display: grid; gap: 16px; }
   .bk-book { display: flex; gap: 16px; align-items: center; background: var(--sky); border-radius: 12px; padding: 12px; }
   .bk-book .cv { flex: none; width: 74px; height: 100px; border-radius: 4px 8px 8px 4px; background: linear-gradient(160deg,#334EAC,#0E2A47); color: #fff; font-weight: 800; font-size: 11.5px; line-height: 1.35; display: flex; align-items: flex-end; padding: 8px; box-shadow: inset 5px 0 0 rgba(255,255,255,.18); }
+  .bk-book img.cv { width: 110px; height: auto; padding: 0; background: none; border-radius: 3px 6px 6px 3px; box-shadow: 0 4px 14px rgba(14,42,71,.28), inset 0 0 0 1px rgba(0,0,0,.05); }
+  @media (max-width: 760px) { .bk-book img.cv { width: 92px; } }
   .bk-book dl { display: grid; grid-template-columns: 56px 1fr; gap: 4px 10px; margin: 0; font-size: 13.5px; } .bk-book dt { color: var(--muted); } .bk-book dd { margin: 0; color: var(--galaxy); font-weight: 600; }
   .bk-mode, .bk-lv { display: inline-flex; gap: 4px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 4px; justify-self: start; align-items: center; }
   .bk-mode a, .bk-lv a { text-decoration: none; color: var(--muted); font-weight: 700; font-size: 14.5px; padding: 8px 16px; border-radius: 9px; }
@@ -2005,7 +2007,7 @@ V.book = ([id, sub]) => {
     <ol class="flow"><li><b>5분</b>퀴즈</li><li><b>10분</b>발문 토론</li><li><b>20분</b>활동</li><li><b>5분</b>학습지</li></ol></section>`).join('')}</div>`;
   app.innerHTML = `<div class="bk">
     <div class="ws-hero"><section class="card"><span class="bk-kick">절대 지켜 시리즈 · 2권</span><h1>절대 지켜, 사라지는 섬! 함께 읽기</h1><p class="sub">《절대 지켜, 사라지는 섬!》을 읽으며 쓰는 수업 자료예요. 아이들은 책을 미리 읽어 오거나 교재로 펴 놓고, 어른은 절마다 준비된 자료를 골라 써요.</p>
-      <div class="bk-book"><div class="cv" aria-hidden="true"><span>절대 지켜,<br>사라지는 섬!</span></div><dl><dt>지은이</dt><dd>기후 아저씨 이재형</dd><dt>펴낸 곳</dt><dd>멀리깊이, 2026</dd><dt>대상</dt><dd>초등 고학년 (저·중학년은 읽어 주기)</dd><dt>구성</dt><dd>4장 20절, 프롤로그·에필로그</dd></dl></div></section>
+      <div class="bk-book"><img class="cv" src="img/book2-cover.webp" width="110" height="154" alt="《절대 지켜, 사라지는 섬!》 표지"><dl><dt>지은이</dt><dd>기후 아저씨 이재형</dd><dt>펴낸 곳</dt><dd>멀리깊이, 2026</dd><dt>대상</dt><dd>초등 고학년 (저·중학년은 읽어 주기)</dd><dt>구성</dt><dd>4장 20절, 프롤로그·에필로그</dd></dl></div></section>
       <section class="card who bk-how"><h2>절마다 세 단계로 읽어요</h2>
         <div><b><span class="sn">1</span>읽기 전</b><span>읽기 길잡이(읽을 쪽, 질문, 찾아볼 것)와 교사용 가이드(핵심, 발문, 활동, 정답).</span></div>
         <div><b><span class="sn">2</span>읽는 중</b><span>저·중·고학년 학습지. 책을 펴야 풀 수 있어요.</span></div>
