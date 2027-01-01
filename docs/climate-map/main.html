@@ -796,6 +796,61 @@
   @media screen { body:has(.bkp) { background: #E9EEF4; } .bkp { padding: 24px 0; } .bkp-pg { width: 210mm; min-height: 297mm; box-sizing: border-box; padding: 14mm; margin: 0 auto 16px; background: #fff; box-shadow: 0 2px 12px rgba(14,42,71,.12); } }
   @media print { @page { size: A4; margin: 13mm 14mm 14mm; } .bkp-pg { min-height: 262mm; } .bkp-pg { box-shadow: none !important; border: 0 !important; background: none !important; border-radius: 0; } .bkp .sh-f { display: none; } .bkp-pg:not(.cover):not(.ws) { min-height: 0; } .bk-steps, .bk-next, .qall { display: none !important; } }
   @media (max-width: 1023px) { nav.tabsnav .tsep { display: none; } nav.tabsnav a.tbook { color: #B06A10 !important; background: #FFF8EC !important; } nav.tabsnav a.tbook svg { stroke: #D08A2A !important; } nav.tabsnav a.tbook[aria-current="page"] { color: #7A4A00 !important; box-shadow: none; } nav.tabsnav a.tbook[aria-current="page"]::before { background: #FFB547; } }
+  /* 메가 메뉴 */
+  nav.tabsnav .mg { display: flex; }
+  nav.tabsnav .mt .st { display: none; }
+  nav.tabsnav .mt .cv { width: 10px; height: 10px; margin-left: -2px; stroke: currentColor; stroke-width: 1.6; opacity: .6; transition: transform .15s; }
+  nav.tabsnav .mg.open .mt .cv { transform: rotate(180deg); }
+  nav.tabsnav .mg.open > .mt { background: rgba(255,255,255,.1); color: #fff; }
+  .mp { display: none; position: absolute; left: 0; right: 0; top: 100%; z-index: 50; background: #fff; border-top: 1px solid #DCE3EC; box-shadow: 0 18px 40px rgba(14,42,71,.18); }
+  nav.tabsnav .mg.open .mp { display: block; }
+  .mp-in { max-width: 1180px; margin: 0 auto; padding: 22px 28px 26px; display: flex; gap: 28px; }
+  .mp .mc { flex: 1 1 0; min-width: 0; } .mp .mc.wide { flex: 2.2 1 0; }
+  .mp .mc + .mc { border-left: 1px solid #EDF1F5; padding-left: 24px; }
+  .mp h4 { margin: 0 0 10px; font-size: 12.5px; font-weight: 800; color: #4C6EB8; letter-spacing: .2px; } .mp h4 small { color: #7A8799; font-weight: 600; margin-left: 4px; }
+  .mp ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; } .mp ul.g2 { grid-template-columns: 1fr 1fr; column-gap: 14px; }
+  nav.tabsnav .mp a { display: block; padding: 7px 10px; margin: 0 -10px; border-radius: 8px; color: #0E2A47; font-size: 14px; font-weight: 600; white-space: normal; box-shadow: none; background: none; }
+  nav.tabsnav .mp a:hover, nav.tabsnav .mp a:focus-visible { background: #EEF3FA; color: #0E2A47; }
+  .mp a b { display: block; font-weight: 800; } .mp a small { display: block; font-size: 12px; font-weight: 500; color: #7A8799; margin-top: 1px; }
+  .mp ul.bl a { font-size: 13.5px; padding: 5px 10px; line-height: 1.4; } .mp ul.bl a span { color: #4C6EB8; font-weight: 800; margin-right: 6px; font-size: 12.5px; }
+  .mp .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  nav.tabsnav .mp .chips a { display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 6px 12px; border: 1px solid #DCE3EC; border-radius: 999px; font-size: 13.5px; font-weight: 700; }
+  .mp .chips.hz a i { width: 9px; height: 9px; border-radius: 50%; }
+  nav.tabsnav .mg.bk .mp { border-top: 3px solid #FFC46B; }
+  @media (max-width: 1023px) {
+    nav.tabsnav { grid-template-columns: repeat(5, 1fr) !important; }
+    nav.tabsnav .mg { display: contents; } nav.tabsnav .mp, nav.tabsnav .tsep, nav.tabsnav .mt .cv { display: none !important; }
+    nav.tabsnav .mt .lt { display: none; } nav.tabsnav .mt .st { display: inline; }
+    nav.tabsnav a.tbook[aria-current="page"] { color: #0E2A47; }
+  }
+  @media (min-width: 1024px) and (max-width: 1240px) { nav.tabsnav .mt .cv { display: none; } }
+  /* 메가 메뉴 다듬기: 현재 메뉴는 밑줄, 패널은 살짝 내려오며 나타나고 뒤 화면은 흐리게 */
+  @media (min-width: 1024px) {
+    nav.tabsnav .mt { position: relative; }
+    nav.tabsnav a.mt[aria-current="page"] { background: none; box-shadow: none; color: #fff; }
+    nav.tabsnav a.mt[aria-current="page"]::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: -13px; height: 3px; border-radius: 3px 3px 0 0; background: #7FD4A8; }
+    nav.tabsnav a.mt.tbook[aria-current="page"] { color: #FFD591; } nav.tabsnav a.mt.tbook[aria-current="page"]::after { background: #FFC46B; }
+    nav.tabsnav .mg.open .mp { display: block; animation: mpIn .16s ease-out; }
+    .mscrim { position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; background: rgba(8,24,44,.28); opacity: 0; pointer-events: none; transition: opacity .16s; }
+    .mscrim.on { opacity: 1; pointer-events: auto; }
+  }
+  @keyframes mpIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { nav.tabsnav .mg.open .mp { animation: none; } .mscrim { transition: none; } }
+  .mp { border-radius: 0 0 18px 18px; }
+  .mp-in { padding: 20px 28px 24px; gap: 32px; }
+  .mp h4 { font-size: 11.5px; color: #8A97A8; text-transform: none; letter-spacing: .4px; padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid #EDF1F5; }
+  nav.tabsnav .mp ul a { position: relative; padding: 8px 28px 8px 12px; margin: 0 -12px; transition: background .12s; }
+  nav.tabsnav .mp ul a::after { content: "→"; position: absolute; right: 10px; top: 50%; transform: translate(-4px, -50%); opacity: 0; color: #4C6EB8; font-weight: 800; transition: opacity .12s, transform .12s; }
+  nav.tabsnav .mp ul a:hover::after, nav.tabsnav .mp ul a:focus-visible::after { opacity: 1; transform: translate(0, -50%); }
+  nav.tabsnav .mp ul a.on { background: #EAF7F0; } nav.tabsnav .mp ul a.on b { color: #1F7A52; }
+  nav.tabsnav .mp ul a.on::before { content: ""; position: absolute; left: 0; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: #7FD4A8; }
+  nav.tabsnav .mp .chips a { transition: background .12s, border-color .12s; } nav.tabsnav .mp .chips a:hover { background: #EEF3FA; border-color: #BFD0EA; }
+  nav.tabsnav .mp .chips a.on { background: #0E2A47; border-color: #0E2A47; color: #fff; }
+  nav.tabsnav .mg.bk .mp ul a:hover, nav.tabsnav .mg.bk .mp ul a:focus-visible { background: #FFF6E6; } nav.tabsnav .mg.bk .mp ul a::after { color: #C98A1B; }
+  nav.tabsnav .mg.bk .mp ul a.on { background: #FFF1D6; } nav.tabsnav .mg.bk .mp ul a.on b { color: #8A5A00; } nav.tabsnav .mg.bk .mp ul a.on::before { background: #FFC46B; }
+  nav.tabsnav .mg.bk .mp h4 { color: #C98A1B; }
+  @media (max-width: 1023px) { .mscrim { display: none; } }
+  @media (min-width: 1024px) and (max-width: 1180px) { nav.tabsnav .mt .lt { display: none; } nav.tabsnav .mt .st { display: inline; } }
 </style>
 </head>
 <body>
@@ -1075,7 +1130,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800); }
 
 // ════════════════ 상단 · 하단 ════════════════
-const TAB_OF = { main: 'main', provinces: 'provinces', province: 'provinces', hazards: 'hazards', hazard: 'hazards', trend: 'trend', about: 'about', worksheets: 'worksheets', worksheet: 'worksheets' };
+const TAB_OF = { main: 'main', provinces: 'main', province: 'main', region: 'main', trend: 'main', hazards: 'hazards', hazard: 'hazards', about: 'about', worksheets: 'worksheets', worksheet: 'worksheets', book: 'book' };   // 메가 메뉴 큰 메뉴 5개
 // 탭 아이콘(선 그림): 전국 지도·광역별·재해 유형별·추이·활동지·자료·방법
 const NAV_IC = {
   main: '<path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>',
@@ -1085,15 +1140,59 @@ const NAV_IC = {
   worksheets: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',
   about: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
 };
+// 메가 메뉴: 컴퓨터에서는 큰 메뉴에 마우스를 올리거나 키보드로 들어가면 하위 화면이 한 번에 펼쳐지고, 휴대폰에서는 아래 탭바에 큰 메뉴만 보인다
+function megaNav(cur) {
+  const a = (p, t, q) => `<a href="${link(p, q)}">${t}</a>`;
+  const ic = k => `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">${NAV_IC[k]}</svg>`;
+  const col = (h, body, cls = '') => `<div class="mc ${cls}"><h4>${h}</h4>${body}</div>`;
+  const P = {
+    main: [col('지도 보기', `<ul>${[['/', '전국 지도', '229개 시군구 피해 발생일'], ['/provinces', '시도별 현황', '17개 시도 한눈에'], ['/trend', '연도별 추이', '해마다 늘고 줄었는지']].map(([p, t, d]) => `<li><a href="${link(p)}"><b>${t}</b></a></li>`).join('')}<li><a href="#" data-act="search"><b>지역 검색</b></a></li></ul>`),
+      col('시도별 현황', `<div class="chips">${SIDO_ORDER.map(k => a('/province/' + k, k)).join('')}</div>`, 'wide')],
+    hazards: [col('재해 유형별 현황', `<ul><li><a href="${link('/hazards')}"><b>유형별 한눈에 보기</b></a></li></ul>`),
+      col('재해 유형', `<div class="chips hz">${HAZ.map(k => `<a href="${link('/hazard/' + k)}"><i style="background:${WS_HC[k] || '#8A97A8'}"></i>${k}</a>`).join('')}</div>`, 'wide')],
+    worksheets: [col('교육 활동지', `<ul><li><a href="${link('/worksheets')}"><b>활동지 만들기</b></a></li></ul>`),
+      col('활동지 종류', `<ul class="g2">${WS_ORDER.map(t => `<li><a href="${link('/worksheets', { t })}"><b>${WS_T[t].n}</b></a></li>`).join('')}</ul>`, 'wide')],
+    book: [col('《절대 지켜, 사라지는 섬!》', `<ul><li><a href="${link('/book')}"><b>연계 수업 소개</b></a></li><li><a href="${BOOK_TERMS_PDF}" download="절대지켜2_용어카드.pdf"><b>용어 카드 PDF</b></a></li></ul>`),
+      col('장별 목차', `<ul>${BOOK_TOC.map((c, n) => `<li><a href="${link('/book')}#ch${n}"><b>${c.ch}${c.t ? ' · ' + c.t : ''}</b></a></li>`).join('')}</ul>`, 'wide')],
+    about: [col('집계 기준', `<ul class="g2">${[['count', '집계 대상', '이 지도가 세는 것'], ['which', '기사 선별 기준', '세는 기사와 빼는 기사'], ['period', '수집 기간', ''], ['multi', '여러 시군구 기사', '세는 법'], ['province', '시도 단위 보도', '지도에 넣지 않는 이유'], ['reassign', '행정구역 변경', ''], ['limits', '한계와 오류 제보', ''], ['source', '데이터 출처', '이용 조건']].map(([h, t, d]) => `<li><a href="${link('/about')}#${h}"><b>${t}</b>${d ? `` : ''}</a></li>`).join('')}</ul>`, 'wide'),
+      col('문의', `<ul><li><a href="mailto:climateinlife@gmail.com?subject=${encodeURIComponent('[우리동네 기후위험 지도] 의견')}"><b>의견 보내기</b></a></li></ul>`)],
+  };
+  const M = [['main', '/', '기후위험 지도', '지도'], ['hazards', '/hazards', '재해 유형별 현황', '재해 현황'], ['worksheets', '/worksheets', '교육 활동지', '활동지'], ['book', '/book', '《절대 지켜》 연계 수업', '절대 지켜'], ['about', '/about', '집계 기준', '집계 기준']];
+  return M.map(([k, p, t, st]) => `${k === 'book' ? '<span class="tsep" aria-hidden="true"></span>' : ''}<div class="mg${k === 'book' ? ' bk' : ''}" data-g="${k}">
+    <a class="mt${k === 'book' ? ' tbook' : ''}" href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''} aria-haspopup="true" aria-expanded="false">${ic(k)}<span class="lt">${t}</span><span class="st">${st}</span><svg class="cv" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3"/></svg></a>
+    <div class="mp"><div class="mp-in">${P[k].join('')}</div></div></div>`).join('') + '<div class="mscrim" id="mScrim" aria-hidden="true"></div>';
+}
+function wireMega() {
+  const gs = [...document.querySelectorAll('nav.tabsnav .mg')]; let tm;
+  const desk = () => matchMedia('(min-width: 1024px)').matches;
+  const hd = document.querySelector('header.top'), sc = document.getElementById('mScrim');
+  const set = g => { gs.forEach(x => { const o = x === g; x.classList.toggle('open', o); x.querySelector('.mt').setAttribute('aria-expanded', o); }); sc.style.top = hd.getBoundingClientRect().bottom + 'px'; sc.classList.toggle('on', !!g); };
+  sc.onclick = () => set(null);
+  const dec = h => { try { return decodeURIComponent(h); } catch (e) { return h; } };
+  const part = h => { const m = dec(h).replace(/^#/, '').match(/^([^?#]*)(?:\?[^#]*)?(?:#(.*))?$/) || []; return [m[1] || '', m[2] || '']; };
+  const [here, anc] = part(location.hash);   // 지금 보고 있는 화면은 메뉴 안에서도 표시
+  document.querySelectorAll('nav.tabsnav .mp a').forEach(x => { const h = x.getAttribute('href') || ''; if (!h.startsWith('#/')) return; const [hp, ha] = part(h); if (hp === here && ha === anc) x.classList.add('on'); });
+  gs.forEach(g => {
+    g.onmouseenter = () => { if (!desk()) return; clearTimeout(tm); tm = setTimeout(() => set(g), gs.some(x => x.classList.contains('open')) ? 0 : 120); };
+    g.onmouseleave = () => { clearTimeout(tm); tm = setTimeout(() => set(null), 180); };
+    g.addEventListener('focusin', () => desk() && set(g));
+    g.addEventListener('keydown', e => { if (e.key === 'Escape') { set(null); g.querySelector('.mt').focus(); } });
+    g.querySelectorAll('.mp a').forEach(x => x.addEventListener('click', e => {
+      set(null);
+      if (x.dataset.act === 'search') { e.preventDefault(); const q = document.getElementById('q'); if (q) q.focus(); }
+    }));
+  });
+  document.querySelector('nav.tabsnav').addEventListener('focusout', e => { if (!e.currentTarget.contains(e.relatedTarget)) set(null); });
+}
 function renderTop(route) {
   const cur = TAB_OF[route] || '';
   const tab = (k, p, t) => `<a href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''}><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">${NAV_IC[k]}</svg><span>${t}</span></a>`;
   document.getElementById('top').innerHTML = `
     <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z"/><circle cx="12" cy="10" r="3.2"/></svg>우리동네 기후위험 지도</a>
-    <nav class="tabsnav" aria-label="화면">${tab('main', '/', '전국 지도')}${tab('provinces', '/provinces', '광역별')}${tab('hazards', '/hazards', '재해 유형별')}${tab('trend', '/trend', '추이')}${tab('worksheets', '/worksheets', '활동지')}${tab('about', '/about', '자료·방법')}<span class="tsep" aria-hidden="true"></span>${tab('book', '/book', '절대 지켜').replace('<a ', '<a class="tbook" ')}</nav>
+    <nav class="tabsnav" aria-label="화면">${megaNav(cur)}</nav>
     <a class="fbk" href="mailto:climateinlife@gmail.com?subject=${encodeURIComponent('[우리동네 기후위험 지도] 의견')}&body=${encodeURIComponent('보고 계신 화면: ' + location.href + '\n\n의견:\n')}" title="메일로 의견 보내기"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="lt">의견 보내기</span><span class="st">의견</span></a>
     <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>${searchHTML()}`;
-  wireSearch();
+  wireSearch(); wireMega();
   document.getElementById('sBtn').onclick = () => { const h = document.querySelector('header.top'); const o = h.classList.toggle('sopen'); document.getElementById('sBtn').setAttribute('aria-expanded', o); if (o) document.getElementById('q').focus(); };
 }
 function renderTopOld(route) {
@@ -2028,7 +2127,7 @@ V.book = ([id, sub]) => {
     return `<div class="bk-row"><a class="bk-rl" href="${U()}"><span class="no">${x[1]}</span><span class="tt">${x[2]}<small>책 ${x[3]}쪽</small></span></a>
     <span class="bk-st">${BOOK_STEPS.map((s, k) => `${k ? '<i aria-hidden="true">›</i>' : ''}<a href="${U({ tab: s[0] })}"><span class="sn">${k + 1}</span>${s[1]}</a>`).join('')}${bookPdfA(x[0], 'pdf', 'PDF')}</span>
     <a class="ar" href="${U()}" aria-label="${x[1]} 열기">→</a></div>`; };
-  const toc = BOOK_TOC.map(c => `<section class="card bk-ch"><h2><span class="cn">${c.ch}</span>${c.t}</h2>${c.u.map(row).join('')}</section>`).join('');
+  const toc = BOOK_TOC.map((c, n) => `<section class="card bk-ch" id="ch${n}"><h2><span class="cn">${c.ch}</span>${c.t}</h2>${c.u.map(row).join('')}</section>`).join('');
   const prog = `<div class="bk-prog">${BOOK_PROG.map(p => `<section class="card bk-ses"><div class="hd"><span class="n">${p.n}회</span><b>${p.k}</b></div>
     <div class="us">${p.u.map(u => `<a href="${link('/book/' + u, { from: 'prog' })}">${BT[u].no} ${BT[u].t}</a>`).join('')}</div>
     <div class="mt"><span>읽어 올 쪽 · ${p.u.length > 1 ? BT[p.u[0]].pg.split('~')[0] + '~' + BT[p.u[p.u.length - 1]].pg.split('~')[1] : BT[p.u[0]].pg}쪽</span><span>대표 활동 · ${p.act}</span></div>
