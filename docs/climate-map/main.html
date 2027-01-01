@@ -851,6 +851,44 @@
   nav.tabsnav .mg.bk .mp h4 { color: #C98A1B; }
   @media (max-width: 1023px) { .mscrim { display: none; } }
   @media (min-width: 1024px) and (max-width: 1180px) { nav.tabsnav .mt .lt { display: none; } nav.tabsnav .mt .st { display: inline; } }
+  /* ☰ 전체 메뉴 (1023px 이하) */
+  .hbtn { display: none; }
+  @media (max-width: 1023px) {
+    .hbtn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; margin-left: 6px; border: 0; border-radius: 10px; background: var(--navy2); cursor: pointer; }
+    .hbtn svg { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; }
+    .fbk { margin-left: auto; }
+    body.mdr-on { overflow: hidden; }
+    .mdr { position: fixed; inset: 0; z-index: 80; background: #fff; display: flex; flex-direction: column; animation: mdrIn .18s ease-out; }
+    .mdr[hidden] { display: none; }
+    .mdr-h { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: linear-gradient(90deg, #0B2340, #123A63); color: #fff; font-size: 16px; }
+    .mdr-x { width: 38px; height: 38px; border: 0; border-radius: 10px; background: rgba(255,255,255,.12); color: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+    .mdr-b { flex: 1; overflow-y: auto; padding: 6px 0 calc(24px + env(safe-area-inset-bottom)); }
+    .mdr-g { border-bottom: 1px solid #EDF1F5; }
+    .mdr-g summary { display: flex; align-items: center; gap: 10px; padding: 16px 20px; font-size: 16.5px; font-weight: 800; color: #0E2A47; cursor: pointer; list-style: none; }
+    .mdr-g summary::-webkit-details-marker { display: none; }
+    .mdr-g summary svg { fill: none; stroke: #4C6EB8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+    .mdr-g summary::after { content: ""; margin-left: auto; width: 8px; height: 8px; border-right: 2px solid #8A97A8; border-bottom: 2px solid #8A97A8; transform: rotate(45deg); transition: transform .15s; }
+    .mdr-g[open] summary::after { transform: rotate(-135deg); }
+    .mdr-g.bk summary { color: #8A5A00; } .mdr-g.bk summary svg { stroke: #E0A100; }
+    .mdr-c { padding: 0 20px 16px; }
+    .mdr-c .mc + .mc { margin-top: 14px; }
+    .mdr-c h4 { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: #8A97A8; } .mdr-c h4 small { display: none; }
+    .mdr-c ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; }
+    .mdr-c a { display: block; padding: 10px 12px; border-radius: 10px; background: #F4F7FB; color: #0E2A47; text-decoration: none; font-size: 14.5px; font-weight: 700; }
+    .mdr-c ul a b { font-weight: 700; }
+    .mdr-c a.on { background: #EAF7F0; color: #1F7A52; box-shadow: inset 3px 0 0 #7FD4A8; }
+    .mdr-g.bk .mdr-c ul { grid-template-columns: 1fr; } .mdr-g.bk .mdr-c a { background: #FFF8EB; } .mdr-g.bk .mdr-c a.on { background: #FFF1D6; color: #8A5A00; box-shadow: inset 3px 0 0 #FFC46B; }
+    .mdr-c .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .mdr-c .chips a { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid #DCE3EC; }
+    .mdr-c .chips a.on { background: #0E2A47; border-color: #0E2A47; color: #fff; box-shadow: none; }
+    .mdr-c .chips.hz a i { width: 9px; height: 9px; border-radius: 50%; }
+  }
+  @media (min-width: 600px) and (max-width: 1023px) { header .search { order: 1; margin-left: 8px; flex: 1 1 140px; max-width: 260px; min-width: 0; width: auto; } .hbtn { order: 2; } .fbk { margin-left: auto; } }
+  @media (min-width: 600px) and (max-width: 767px) { .fbk .lt { display: none; } .fbk .st { display: inline; } }
+  @media (max-width: 389px) { .fbk { display: none; } .hbtn { margin-left: auto; } }
+  @media (max-width: 599px) { .fbk { padding: 7px 9px; } .fbk .st { display: none !important; } .hbtn { margin-left: 6px; } }
+  @media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .mdr { animation: none; } }
+  @keyframes mdrIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 </style>
 </head>
 <body>
@@ -1184,6 +1222,23 @@ function wireMega() {
   });
   document.querySelector('nav.tabsnav').addEventListener('focusout', e => { if (!e.currentTarget.contains(e.relatedTarget)) set(null); });
 }
+// 휴대폰·태블릿: ☰ 버튼으로 여는 전체 메뉴. 메가 메뉴와 같은 내용을 큰 메뉴별 접고 펴는 목록으로 보여 준다
+function wireDrawer() {
+  const btn = document.getElementById('hBtn'), dr = document.getElementById('mDrawer');
+  const gs = [...document.querySelectorAll('nav.tabsnav .mg')];
+  dr.innerHTML = `<div class="mdr-h"><b>전체 메뉴</b><button class="mdr-x" aria-label="메뉴 닫기">×</button></div><div class="mdr-b">${gs.map(g => {
+    const mt = g.querySelector('.mt');
+    return `<details class="mdr-g${g.classList.contains('bk') ? ' bk' : ''}" ${mt.hasAttribute('aria-current') ? 'open' : ''}><summary>${mt.querySelector('svg').outerHTML}<span>${mt.querySelector('.lt').textContent}</span></summary><div class="mdr-c">${g.querySelector('.mp-in').innerHTML}</div></details>`;
+  }).join('')}</div>`;
+  const close = () => { dr.hidden = true; btn.setAttribute('aria-expanded', 'false'); document.body.classList.remove('mdr-on'); };
+  btn.onclick = () => { dr.hidden = false; btn.setAttribute('aria-expanded', 'true'); document.body.classList.add('mdr-on'); dr.querySelector('.mdr-x').focus(); };
+  dr.querySelector('.mdr-x').onclick = () => { close(); btn.focus(); };
+  dr.addEventListener('keydown', e => { if (e.key === 'Escape') { close(); btn.focus(); } });
+  dr.querySelectorAll('.mdr-c a').forEach(a => a.addEventListener('click', e => {
+    close();
+    if (a.dataset.act === 'search') { e.preventDefault(); const h = document.querySelector('header.top'); h.classList.add('sopen'); document.getElementById('sBtn').setAttribute('aria-expanded', true); const q = document.getElementById('q'); q && q.focus(); }
+  }));
+}
 function renderTop(route) {
   const cur = TAB_OF[route] || '';
   const tab = (k, p, t) => `<a href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''}><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">${NAV_IC[k]}</svg><span>${t}</span></a>`;
@@ -1191,8 +1246,8 @@ function renderTop(route) {
     <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z"/><circle cx="12" cy="10" r="3.2"/></svg>우리동네 기후위험 지도</a>
     <nav class="tabsnav" aria-label="화면">${megaNav(cur)}</nav>
     <a class="fbk" href="mailto:climateinlife@gmail.com?subject=${encodeURIComponent('[우리동네 기후위험 지도] 의견')}&body=${encodeURIComponent('보고 계신 화면: ' + location.href + '\n\n의견:\n')}" title="메일로 의견 보내기"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="lt">의견 보내기</span><span class="st">의견</span></a>
-    <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>${searchHTML()}`;
-  wireSearch(); wireMega();
+    <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button><button class="hbtn" id="hBtn" aria-label="전체 메뉴" aria-expanded="false" aria-controls="mDrawer"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="mdr" id="mDrawer" role="dialog" aria-modal="true" aria-label="전체 메뉴" hidden></div>${searchHTML()}`;
+  wireSearch(); wireMega(); wireDrawer();
   document.getElementById('sBtn').onclick = () => { const h = document.querySelector('header.top'); const o = h.classList.toggle('sopen'); document.getElementById('sBtn').setAttribute('aria-expanded', o); if (o) document.getElementById('q').focus(); };
 }
 function renderTopOld(route) {
