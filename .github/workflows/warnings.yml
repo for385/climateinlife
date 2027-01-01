@@ -51,7 +51,7 @@ jobs:
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           git commit -m "경보 갱신 $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
           for i in 1 2 3 4; do   # 뉴스 수집과 거의 같은 때 push하면 거절되니 다시 받아 재시도(파일은 서로 겹치지 않는다)
-            echo "[test] push skipped"; git log --oneline -1; exit 0
+            git push origin HEAD:claude/actions-bump-test && exit 0
             sleep $((i * 10))
           done
           exit 1
