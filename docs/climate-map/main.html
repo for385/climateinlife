@@ -1119,16 +1119,16 @@ function megaNav(cur) {
   const ic = k => `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">${NAV_IC[k]}</svg>`;
   const col = (h, body, cls = '') => `<div class="mc ${cls}"><h4>${h}</h4>${body}</div>`;
   const P = {
-    main: [col('지도 보기', `<ul>${[['/', '전국 지도', '229개 시군구 피해 발생일'], ['/provinces', '시도별 현황', '17개 시도 한눈에'], ['/trend', '연도별 추이', '해마다 늘고 줄었는지']].map(([p, t, d]) => `<li><a href="${link(p)}"><b>${t}</b><small>${d}</small></a></li>`).join('')}<li><a href="#" data-act="search"><b>지역 검색</b><small>시군구 이름으로 찾기</small></a></li></ul>`),
+    main: [col('지도 보기', `<ul>${[['/', '전국 지도', '229개 시군구 피해 발생일'], ['/provinces', '시도별 현황', '17개 시도 한눈에'], ['/trend', '연도별 추이', '해마다 늘고 줄었는지']].map(([p, t, d]) => `<li><a href="${link(p)}"><b>${t}</b></a></li>`).join('')}<li><a href="#" data-act="search"><b>지역 검색</b></a></li></ul>`),
       col('시도별 현황', `<div class="chips">${SIDO_ORDER.map(k => a('/province/' + k, k)).join('')}</div>`, 'wide')],
-    hazards: [col('재해 유형별 현황', `<ul><li><a href="${link('/hazards')}"><b>유형별 한눈에 보기</b><small>12개 유형을 지도로 비교</small></a></li></ul>`),
+    hazards: [col('재해 유형별 현황', `<ul><li><a href="${link('/hazards')}"><b>유형별 한눈에 보기</b></a></li></ul>`),
       col('재해 유형', `<div class="chips hz">${HAZ.map(k => `<a href="${link('/hazard/' + k)}"><i style="background:${WS_HC[k] || '#8A97A8'}"></i>${k}</a>`).join('')}</div>`, 'wide')],
-    worksheets: [col('교육 활동지', `<ul><li><a href="${link('/worksheets')}"><b>활동지 만들기</b><small>우리 동네 기사와 자료로 A4 활동지</small></a></li></ul>`),
-      col('활동지 종류', `<ul class="g2">${WS_ORDER.map(t => `<li><a href="${link('/worksheets', { t })}"><b>${WS_T[t].n}</b><small>${WS_T[t].k} · ${WS_T[t].gr} · ${WS_T[t].tm}</small></a></li>`).join('')}</ul>`, 'wide')],
-    book: [col('《절대 지켜, 사라지는 섬!》', `<ul><li><a href="${link('/book')}"><b>도서 연계 수업 소개</b><small>읽기 전 · 읽는 중 · 읽은 후</small></a></li>${BOOK_TOC.filter(c => c.u.length === 1).map(c => `<li><a href="${link('/book/' + c.u[0][0])}"><b>${c.ch}</b><small>${c.u[0][2]}</small></a></li>`).join('')}<li><a href="${BOOK_TERMS_PDF}" download="절대지켜2_용어카드.pdf"><b>용어 카드 PDF</b><small>22개 절 핵심 용어</small></a></li></ul>`),
-      ...BOOK_TOC.filter(c => c.u.length > 1).map(c => col(`${c.ch} <small>${c.t}</small>`, `<ul class="bl">${c.u.map(u => `<li><a href="${link('/book/' + u[0])}"><span>${u[1]}</span>${u[2]}</a></li>`).join('')}</ul>`))],
-    about: [col('집계 기준', `<ul class="g2">${[['count', '집계 대상', '이 지도가 세는 것'], ['which', '기사 선별 기준', '세는 기사와 빼는 기사'], ['period', '수집 기간', ''], ['multi', '여러 시군구 기사', '세는 법'], ['province', '시도 단위 보도', '지도에 넣지 않는 이유'], ['reassign', '행정구역 변경', ''], ['limits', '한계와 오류 제보', ''], ['source', '데이터 출처', '이용 조건']].map(([h, t, d]) => `<li><a href="${link('/about')}#${h}"><b>${t}</b>${d ? `<small>${d}</small>` : ''}</a></li>`).join('')}</ul>`, 'wide'),
-      col('문의', `<ul><li><a href="mailto:climateinlife@gmail.com?subject=${encodeURIComponent('[우리동네 기후위험 지도] 의견')}"><b>의견 보내기</b><small>오류 제보 · 제안</small></a></li></ul>`)],
+    worksheets: [col('교육 활동지', `<ul><li><a href="${link('/worksheets')}"><b>활동지 만들기</b></a></li></ul>`),
+      col('활동지 종류', `<ul class="g2">${WS_ORDER.map(t => `<li><a href="${link('/worksheets', { t })}"><b>${WS_T[t].n}</b></a></li>`).join('')}</ul>`, 'wide')],
+    book: [col('《절대 지켜, 사라지는 섬!》', `<ul><li><a href="${link('/book')}"><b>도서 연계 수업 소개</b></a></li><li><a href="${BOOK_TERMS_PDF}" download="절대지켜2_용어카드.pdf"><b>용어 카드 PDF</b></a></li></ul>`),
+      col('장별 목차', `<ul>${BOOK_TOC.map((c, n) => `<li><a href="${link('/book')}#ch${n}"><b>${c.ch}${c.t ? ' · ' + c.t : ''}</b></a></li>`).join('')}</ul>`, 'wide')],
+    about: [col('집계 기준', `<ul class="g2">${[['count', '집계 대상', '이 지도가 세는 것'], ['which', '기사 선별 기준', '세는 기사와 빼는 기사'], ['period', '수집 기간', ''], ['multi', '여러 시군구 기사', '세는 법'], ['province', '시도 단위 보도', '지도에 넣지 않는 이유'], ['reassign', '행정구역 변경', ''], ['limits', '한계와 오류 제보', ''], ['source', '데이터 출처', '이용 조건']].map(([h, t, d]) => `<li><a href="${link('/about')}#${h}"><b>${t}</b>${d ? `` : ''}</a></li>`).join('')}</ul>`, 'wide'),
+      col('문의', `<ul><li><a href="mailto:climateinlife@gmail.com?subject=${encodeURIComponent('[우리동네 기후위험 지도] 의견')}"><b>의견 보내기</b></a></li></ul>`)],
   };
   const M = [['main', '/', '기후위험 지도', '지도'], ['hazards', '/hazards', '재해 유형별 현황', '재해 현황'], ['worksheets', '/worksheets', '교육 활동지', '활동지'], ['book', '/book', '도서 연계 수업', '도서 수업'], ['about', '/about', '집계 기준', '집계 기준']];
   return M.map(([k, p, t, st]) => `${k === 'book' ? '<span class="tsep" aria-hidden="true"></span>' : ''}<div class="mg${k === 'book' ? ' bk' : ''}" data-g="${k}">
@@ -2094,7 +2094,7 @@ V.book = ([id, sub]) => {
     return `<div class="bk-row"><a class="bk-rl" href="${U()}"><span class="no">${x[1]}</span><span class="tt">${x[2]}<small>책 ${x[3]}쪽</small></span></a>
     <span class="bk-st">${BOOK_STEPS.map((s, k) => `${k ? '<i aria-hidden="true">›</i>' : ''}<a href="${U({ tab: s[0] })}"><span class="sn">${k + 1}</span>${s[1]}</a>`).join('')}${bookPdfA(x[0], 'pdf', 'PDF')}</span>
     <a class="ar" href="${U()}" aria-label="${x[1]} 열기">→</a></div>`; };
-  const toc = BOOK_TOC.map(c => `<section class="card bk-ch"><h2><span class="cn">${c.ch}</span>${c.t}</h2>${c.u.map(row).join('')}</section>`).join('');
+  const toc = BOOK_TOC.map((c, n) => `<section class="card bk-ch" id="ch${n}"><h2><span class="cn">${c.ch}</span>${c.t}</h2>${c.u.map(row).join('')}</section>`).join('');
   const prog = `<div class="bk-prog">${BOOK_PROG.map(p => `<section class="card bk-ses"><div class="hd"><span class="n">${p.n}회</span><b>${p.k}</b></div>
     <div class="us">${p.u.map(u => `<a href="${link('/book/' + u, { from: 'prog' })}">${BT[u].no} ${BT[u].t}</a>`).join('')}</div>
     <div class="mt"><span>읽어 올 쪽 · ${p.u.length > 1 ? BT[p.u[0]].pg.split('~')[0] + '~' + BT[p.u[p.u.length - 1]].pg.split('~')[1] : BT[p.u[0]].pg}쪽</span><span>대표 활동 · ${p.act}</span></div>
