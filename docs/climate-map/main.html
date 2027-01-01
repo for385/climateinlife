@@ -668,6 +668,59 @@
   .donut li a { color: inherit; text-decoration: none; font-weight: 700; } .donut li a:hover { text-decoration: underline; }
   .donut li i { width: 12px; height: 12px; border-radius: 3px; } .donut li .n { font-weight: 700; } .donut li .pc { color: #5A6B80; font-size: 12.5px; width: 42px; text-align: right; }
   .donut li.on { background: var(--sky); border-radius: 6px; }
+  /* ── 절대 지켜 탭 (책과 함께 읽는 자료) ── */
+  .bk { max-width: 1040px; margin: 0 auto; display: grid; gap: 16px; }
+  .bk-book { display: flex; gap: 16px; align-items: center; background: var(--sky); border-radius: 12px; padding: 12px; }
+  .bk-book .cv { flex: none; width: 74px; height: 100px; border-radius: 4px 8px 8px 4px; background: linear-gradient(160deg,#334EAC,#0E2A47); color: #fff; font-weight: 800; font-size: 11.5px; line-height: 1.35; display: flex; align-items: flex-end; padding: 8px; box-shadow: inset 5px 0 0 rgba(255,255,255,.18); }
+  .bk-book dl { display: grid; grid-template-columns: 56px 1fr; gap: 4px 10px; margin: 0; font-size: 13.5px; } .bk-book dt { color: var(--muted); } .bk-book dd { margin: 0; color: var(--galaxy); font-weight: 600; }
+  .bk-mode, .bk-lv { display: inline-flex; gap: 4px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 4px; justify-self: start; align-items: center; }
+  .bk-mode a, .bk-lv a { text-decoration: none; color: var(--muted); font-weight: 700; font-size: 14.5px; padding: 8px 16px; border-radius: 9px; }
+  .bk-mode a[aria-selected="true"], .bk-lv a[aria-selected="true"] { background: #0E2A47; color: #fff; }
+  .bk-ch h2 { font-size: 18px; margin: 0 0 8px; display: flex; gap: 10px; align-items: baseline; } .cn { color: #4C6EB8; font-weight: 800; font-size: 14px; }
+  .bk-row { display: grid; grid-template-columns: 64px 1fr auto 20px; gap: 12px; align-items: center; padding: 12px 6px; border-top: 1px solid var(--meteor); text-decoration: none; color: var(--galaxy); border-radius: 8px; }
+  a.bk-row:hover { background: var(--sky); } .bk-row .no { font-weight: 800; color: var(--planetary); } .bk-row .tt { font-weight: 700; } .bk-row small { display: block; font-weight: 500; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+  .bk-row .ar { color: #4C6EB8; font-weight: 800; } .bk-row.off { color: var(--muted); grid-template-columns: 64px 1fr auto; } .bk-row.off .no { color: var(--muted); }
+  .bk-chips { display: flex; gap: 4px; } .bk-chips i { font-style: normal; font-size: 11.5px; font-weight: 700; color: var(--planetary); background: var(--sky); border-radius: 999px; padding: 3px 8px; white-space: nowrap; }
+  .soon { font-size: 12px; font-weight: 700; color: var(--muted); background: var(--meteor); border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+  .bk-prog { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .bk-ses .hd { display: flex; align-items: center; gap: 10px; } .bk-ses .n { background: #0E2A47; color: #fff; font-weight: 800; border-radius: 10px; padding: 4px 10px; font-size: 14px; } .bk-ses .hd b { font-size: 16px; flex: 1; }
+  .bk-ses .us { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; } .bk-ses .us a, .bk-ses .us span { font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 8px; background: var(--sky); color: var(--planetary); text-decoration: none; } .bk-ses .us span { background: var(--meteor); color: var(--muted); }
+  .bk-ses .mt { display: grid; gap: 2px; font-size: 13px; color: var(--muted); }
+  .bk-ses .flow { list-style: none; padding: 0; margin: 10px 0 0; display: grid; grid-template-columns: repeat(4,1fr); gap: 6px; } .bk-ses .flow li { background: #F6F8FB; border-radius: 8px; padding: 6px 8px; font-size: 12px; color: #4A5D75; line-height: 1.35; } .bk-ses .flow b { display: block; color: var(--galaxy); font-size: 13px; }
+  .bk-ses.off { opacity: .78; }
+  .bk-top { display: flex; justify-content: space-between; align-items: center; } .bk-top .back { color: var(--planetary); font-weight: 700; text-decoration: none; } .bk-top .ses { font-size: 13px; font-weight: 700; color: var(--planetary); background: var(--sky); padding: 5px 10px; border-radius: 999px; }
+  .bk-head h1 { margin: 4px 0 2px; font-size: 26px; } .bk-head .pg { margin: 0 0 14px; color: var(--muted); }
+  .bk-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 0 -18px -16px; padding: 0 14px; overflow-x: auto; }
+  .bk-tabs a { padding: 11px 14px; text-decoration: none; color: var(--muted); font-weight: 700; white-space: nowrap; border-bottom: 3px solid transparent; } .bk-tabs a[aria-selected="true"] { color: var(--galaxy); border-bottom-color: #4C6EB8; }
+  .bk-doc { line-height: 1.7; font-size: 15.5px; } .bk-doc > ul { padding-left: 0; list-style: none; margin: 0; } .bk-doc > ul > li { padding: 10px 0; border-top: 1px solid var(--meteor); } .bk-doc > ul > li:first-child { border-top: 0; } .bk-doc ul ul { margin: 6px 0 0; padding-left: 20px; } .bk-doc b { color: var(--planetary); }
+  .bk-tag { display: inline-block; margin: 0 0 6px; font-size: 12.5px; font-weight: 700; color: #8A5A00; background: #FFF3D6; border-radius: 999px; padding: 3px 10px; }
+  .bk-lv { margin-bottom: 14px; } .bk-lv .btn { margin-left: 8px; }
+  .bk-sheet { border: 1px solid var(--line); border-radius: 10px; padding: 24px 28px; max-width: 720px; background: #fff; box-shadow: 0 2px 10px rgba(14,42,71,.06); }
+  .sh-h { display: flex; justify-content: space-between; gap: 16px; border-bottom: 2px solid #0E2A47; padding-bottom: 12px; } .sh-h h3 { margin: 2px 0; font-size: 20px; } .sh-k { font-size: 12.5px; font-weight: 800; color: #4C6EB8; } .sh-p { font-size: 13px; color: var(--muted); }
+  .sh-h .nm { font-size: 13px; color: var(--muted); white-space: nowrap; align-self: flex-end; } .sh-h .nm i { display: inline-block; width: 90px; border-bottom: 1px solid var(--galaxy); }
+  .bk-sheet ol { padding-left: 22px; margin: 16px 0 0; } .bk-sheet li { margin-bottom: 18px; } .bk-sheet li p { margin: 0 0 8px; font-weight: 600; }
+  .bk-sheet .ans { height: 56px; background: repeating-linear-gradient(transparent 0 27px, #C9D3E0 27px 28px); } .bk-sheet .ans.draw { height: 130px; border: 1.5px dashed #C9D3E0; border-radius: 8px; background: none; }
+  .sh-f { margin: 8px 0 0; font-size: 11.5px; color: var(--muted); text-align: right; }
+  .bk-quiz { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .qz { border: 1px solid var(--line); border-radius: 12px; padding: 14px; } .qz .qh { display: flex; justify-content: space-between; } .qz .qn { background: var(--planetary); color: #fff; font-weight: 800; border-radius: 50%; width: 26px; height: 26px; display: grid; place-items: center; font-size: 13px; }
+  .qz .st { color: #E0A100; letter-spacing: 1px; } .qz .st s { text-decoration: none; color: #DDE3EA; } .qz p { margin: 10px 0; font-weight: 600; line-height: 1.55; } .qz .qa { border: 1.5px solid #4C6EB8; color: var(--planetary); background: #fff; border-radius: 9px; padding: 6px 12px; font-weight: 700; cursor: pointer; font: inherit; font-size: 13.5px; } .qz .a { margin: 0; color: #1F7A4D; font-weight: 700; background: #EAF7F0; border-radius: 8px; padding: 8px 10px; }
+  .bk-pn { display: flex; justify-content: space-between; gap: 12px; } .bk-pn a { color: var(--planetary); font-weight: 700; text-decoration: none; font-size: 14px; }
+  .bk-note { font-size: 12.5px; color: var(--muted); margin: 4px 0 0; text-align: center; }
+  @media (max-width: 760px) { .bk-prog, .bk-quiz { grid-template-columns: 1fr; } .bk-row { grid-template-columns: 48px 1fr 16px; } .bk-row .bk-chips { display: none; } .bk-ses .flow { grid-template-columns: 1fr 1fr; } .bk-sheet { padding: 16px; } .sh-h { flex-direction: column; } .bk-head h1 { font-size: 21px; } }
+  @media print { header.top, .bk-top, .bk-head, .bk-lv, .bk-pn, .bk-note, footer { display: none !important; } .bk-body { box-shadow: none !important; border: 0 !important; padding: 0 !important; } .bk-sheet { border: 0; box-shadow: none; max-width: none; } }
+  .bk { grid-template-columns: minmax(0, 1fr); } .bk > * { min-width: 0; }
+  @media (min-width: 1101px) and (max-width: 1240px) { nav.tabsnav a { padding: 7px 6px; font-size: 14px; } }
+  @media (min-width: 1024px) and (max-width: 1440px) { nav.tabsnav { gap: 2px; } nav.tabsnav a { gap: 5px; } }
+  @media (min-width: 1241px) and (max-width: 1440px) { nav.tabsnav a { padding: 7px 8px; font-size: 14px; } }
+  @media (min-width: 1024px) and (max-width: 1440px) { header .search { width: 190px; } .fbk .lt { display: none; } .fbk .st { display: inline; } }
+  @media (max-width: 1023px) { nav.tabsnav { grid-template-columns: repeat(7, 1fr) !important; } nav.tabsnav a { font-size: 10.5px !important; letter-spacing: -.4px; white-space: nowrap; } }
+  @media (max-width: 760px) { .bk-lv { display: flex; flex-wrap: wrap; justify-self: stretch; } .bk-lv a { flex: 1; text-align: center; padding: 8px 6px; white-space: nowrap; } .bk-lv .btn { flex-basis: 100%; margin: 4px 0 0; } .bk-pn { flex-direction: column; } .bk-tabs a { flex: 1; text-align: center; padding: 11px 4px; font-size: 14px; } .bk-tabs { padding: 0 8px; } .bk-top .ses { font-size: 12px; } }
+  nav.tabsnav .tsep { width: 1px; align-self: stretch; margin: 6px 6px; background: rgba(255,255,255,.22); }
+  nav.tabsnav a.tbook { color: #FFD591; } nav.tabsnav a.tbook svg { stroke: #FFC46B; opacity: 1; }
+  nav.tabsnav a.tbook:hover { background: rgba(255,196,107,.12); color: #FFE2B0; }
+  nav.tabsnav a.tbook[aria-current="page"] { background: rgba(255,196,107,.18); box-shadow: inset 0 0 0 1.5px #FFC46B; color: #fff; } nav.tabsnav a.tbook[aria-current="page"] svg { stroke: #FFC46B; }
+  .bk-kick { display: inline-block; font-size: 12.5px; font-weight: 800; color: #8A5200; background: #FFF1D6; border-radius: 999px; padding: 3px 10px; margin-bottom: 6px; }
+  @media (min-width: 1024px) and (max-width: 1100px) { nav.tabsnav a { padding: 7px 5px; font-size: 13.5px; } nav.tabsnav .tsep { margin: 6px 2px; } header .search { width: 170px; } }
+  @media (max-width: 1023px) { nav.tabsnav .tsep { display: none; } nav.tabsnav a.tbook { color: #B06A10 !important; background: #FFF8EC !important; } nav.tabsnav a.tbook svg { stroke: #D08A2A !important; } nav.tabsnav a.tbook[aria-current="page"] { color: #7A4A00 !important; box-shadow: none; } nav.tabsnav a.tbook[aria-current="page"]::before { background: #FFB547; } }
 </style>
 </head>
 <body>
@@ -678,6 +731,7 @@
 <p class="bgcredit">배경 사진: AI로 생성한 이미지</p>
 
 <script src="korea-sigungu.js"></script>
+<script src="data/book2.js"></script><!-- 절대 지켜 2권 절별 자료 -->
 <script src="data/years.js"></script><!-- 수집기가 만드는 연도 목록 -->
 <script src="data/today.js"></script><!-- 매일 06시 지난 24시간 새 피해 요약(collector/today.py) -->
 <script src="data/warnings.js"></script><!-- 매시간 지금 내려진 기상 경보·주의보(collector/warnings.py) -->
@@ -961,7 +1015,7 @@ function renderTop(route) {
   const tab = (k, p, t) => `<a href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''}><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">${NAV_IC[k]}</svg><span>${t}</span></a>`;
   document.getElementById('top').innerHTML = `
     <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z"/><circle cx="12" cy="10" r="3.2"/></svg>우리동네 기후위험 지도</a>
-    <nav class="tabsnav" aria-label="화면">${tab('main', '/', '전국 지도')}${tab('provinces', '/provinces', '광역별')}${tab('hazards', '/hazards', '재해 유형별')}${tab('trend', '/trend', '추이')}${tab('worksheets', '/worksheets', '활동지')}${tab('about', '/about', '자료·방법')}</nav>
+    <nav class="tabsnav" aria-label="화면">${tab('main', '/', '전국 지도')}${tab('provinces', '/provinces', '광역별')}${tab('hazards', '/hazards', '재해 유형별')}${tab('trend', '/trend', '추이')}${tab('worksheets', '/worksheets', '활동지')}${tab('about', '/about', '자료·방법')}<span class="tsep" aria-hidden="true"></span>${tab('book', '/book', '절대 지켜').replace('<a ', '<a class="tbook" ')}</nav>
     <a class="fbk" href="mailto:climateinlife@gmail.com?subject=${encodeURIComponent('[우리동네 기후위험 지도] 의견')}&body=${encodeURIComponent('보고 계신 화면: ' + location.href + '\n\n의견:\n')}" title="메일로 의견 보내기"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="lt">의견 보내기</span><span class="st">의견</span></a>
     <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>${searchHTML()}`;
   wireSearch();
@@ -1850,6 +1904,79 @@ function boxify() {   // 하위 화면: 상자 밖에 떠 있는 제목·설명�
     box.appendChild(el);
   }
 }
+// ════════════════ 절대 지켜 (책과 함께 읽는 자료) ════════════════
+// #/book: 《절대 지켜, 사라지는 섬!》(절대 지켜 2권) 목차·8회 프로그램, #/book/<절 id>?tab=read|teach|ws|quiz&lv=저|중|고
+// 절별 자료는 data/book2.js(BOOK_UNITS). 책 본문은 싣지 않고 쪽수로만 안내한다.
+NAV_IC.book = '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/><path d="M9 7.5h7"/>';
+TAB_OF.book = 'book';
+const BOOK_TOC = [
+  { ch: '여는 글', t: '', u: [['p', '프롤로그', '우리가 바꾸지 않으면 아무도 바꿀 수 없어!', '4~7']] },
+  { ch: '1장', t: '섬들이 소리 없이 사라지고 있어!', u: [['1-1', '1-1', '46억 년에 걸친 지구의 이야기', '12~22'], ['1-2', '1-2', '우리가 살 수 없는 섬이 생긴다고?', '23~33'], ['1-3', '1-3', '녹는 빙하, 차오르는 바다', '34~44'], ['1-4', '1-4', '새로운 보금자리를 찾아 떠나야만 해!', '45~53'], ['1-5', '1-5', '섬을 사라지게 만든 범인은 누구인가?', '54~62']] },
+  { ch: '2장', t: '바다가 도시를 삼켜 버린다면?', u: [['2-1', '2-1', '더 나은 기후를 찾아 떠난 여행', '64~72'], ['2-2', '2-2', '도시가 물에 잠긴다고요?', '73~80'], ['2-3', '2-3', '바닷속으로 잠기는 소중한 유적들', '81~87'], ['2-4', '2-4', '전설 속 섬이 현실이 된다면?', '88~97']] },
+  { ch: '3장', t: '우리나라도 안전하지 않다고?', u: [['3-1', '3-1', '바닷물이 우리나라 땅을 집어 삼키고 있어', '100~110'], ['3-2', '3-2', '더 강한 태풍을 견뎌야만 해', '111~120'], ['3-3', '3-3', '우리 동네에서 벌어지는 기후위기', '121~131'], ['3-4', '3-4', '들리지 않는 바닷속의 아우성', '132~141']] },
+  { ch: '4장', t: '생물들아, 너희 집을 지켜 줄게!', u: [['4-1', '4-1', '다양한 생물이 더불어 사는 지구', '144~151'], ['4-2', '4-2', '아시아: 바다와 맞닿은 거대한 대륙', '152~161'], ['4-3', '4-3', '유럽: 차가운 바다와 온난한 해역의 생물들', '162~171'], ['4-4', '4-4', '오세아니아: 섬과 바다의 낙원', '172~179'], ['4-5', '4-5', '아프리카: 두 바다와 사막의 대륙', '180~188'], ['4-6', '4-6', '아메리카: 세로로 긴 두 대륙', '189~198'], ['4-7', '4-7', '극지방: 지구의 거대한 얼음 지대', '199~206']] },
+  { ch: '닫는 글', t: '', u: [['e', '에필로그', '미래는 우리가 바꿀 수 있어!', '207~211']] },
+];
+const BOOK_PROG = [
+  { n: 1, u: ['p', '1-1'], k: '끓는 물 속 개구리, 지구 46억 년', act: '24시간 지구 시계' },
+  { n: 2, u: ['1-2', '1-3'], k: '사라지는 섬, 바다가 높아지는 두 까닭', act: '벽에 바다 높이 표시, 두 컵 얼음 실험' },
+  { n: 3, u: ['1-4', '1-5'], k: '기후난민, 누가 배출했나', act: '이사 가방 싸기, 배출량 100칸 띠' },
+  { n: 4, u: ['2-1', '2-2', '2-3', '2-4'], k: '물에 잠기는 도시와 유적', act: '옛 그림과 지금 비교' },
+  { n: 5, u: ['3-1', '3-2'], k: '우리나라 바다, 더 강한 태풍', act: '모래 빼앗기 놀이, 우리 동네 태풍 기록' },
+  { n: 6, u: ['3-3', '3-4'], k: '우리 동네 기후위기', act: '지도에서 우리 동네 재해 찾기' },
+  { n: 7, u: ['4-1', '4-2', '4-3', '4-4', '4-5', '4-6', '4-7'], k: '생물다양성, 대륙별 생물', act: '학교 생물 찾기, 먹이사슬 끈 놀이' },
+  { n: 8, u: ['e'], k: '지구위험한계선과 실천', act: '실천 약속, 지구구조대 수료' },
+];
+const BU = Object.fromEntries(BOOK_UNITS.map(u => [u.id, u]));
+const BT = Object.fromEntries(BOOK_TOC.flatMap(c => c.u.map(x => [x[0], { no: x[1], t: x[2], pg: x[3], ch: c.ch }])));
+const BOOK_NOTE = '<p class="bk-note">이 자료는 《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이)을 읽으며 함께 쓰는 자료예요. 책 본문은 싣지 않았어요. 책을 펴 놓고 활용해 주세요.</p>';
+const BOOK_TABS = [['read', '읽기 길잡이'], ['teach', '교사용 가이드'], ['ws', '학습지'], ['quiz', '퀴즈']];
+V.book = ([id]) => {
+  if (id) return bookUnit(id);
+  const mode = S.q.get('view') === 'prog' ? 'prog' : 'toc';
+  const chips = `<span class="bk-chips">${BOOK_TABS.map(t => `<i>${t[1]}</i>`).join('')}</span>`;
+  const row = x => { const ok = BU[x[0]]; return ok ? `<a class="bk-row" href="${link('/book/' + x[0])}"><span class="no">${x[1]}</span><span class="tt">${x[2]}<small>책 ${x[3]}쪽</small></span>${chips}<span class="ar">→</span></a>` : `<div class="bk-row off"><span class="no">${x[1]}</span><span class="tt">${x[2]}<small>책 ${x[3]}쪽</small></span><span class="soon">준비 중</span></div>`; };
+  const toc = BOOK_TOC.map(c => `<section class="card bk-ch"><h2><span class="cn">${c.ch}</span>${c.t}</h2>${c.u.map(row).join('')}</section>`).join('');
+  const prog = `<div class="bk-prog">${BOOK_PROG.map(p => { const ok = p.u.every(u => BU[u]); return `<section class="card bk-ses ${ok ? '' : 'off'}"><div class="hd"><span class="n">${p.n}회</span><b>${p.k}</b>${ok ? '' : '<span class="soon">준비 중</span>'}</div>
+    <div class="us">${p.u.map(u => BU[u] ? `<a href="${link('/book/' + u, { from: 'prog' })}">${BT[u].no} ${BT[u].t}</a>` : `<span>${BT[u].no} ${BT[u].t}</span>`).join('')}</div>
+    <div class="mt"><span>읽어 올 쪽 · ${p.u.length > 1 ? BT[p.u[0]].pg.split('~')[0] + '~' + BT[p.u[p.u.length - 1]].pg.split('~')[1] : BT[p.u[0]].pg}쪽</span><span>대표 활동 · ${p.act}</span></div>
+    ${ok ? `<ol class="flow"><li><b>5분</b>퀴즈</li><li><b>10분</b>발문 토론</li><li><b>20분</b>활동</li><li><b>5분</b>학습지</li></ol>` : ''}</section>`; }).join('')}</div>`;
+  app.innerHTML = `<div class="bk">
+    <div class="ws-hero"><section class="card"><span class="bk-kick">절대 지켜 시리즈 · 2권</span><h1>절대 지켜, 사라지는 섬! 함께 읽기</h1><p class="sub">《절대 지켜, 사라지는 섬!》을 읽으며 쓰는 수업 자료예요. 아이들은 책을 미리 읽어 오거나 교재로 펴 놓고, 어른은 절마다 준비된 자료를 골라 써요.</p>
+      <div class="bk-book"><div class="cv" aria-hidden="true"><span>절대 지켜,<br>사라지는 섬!</span></div><dl><dt>지은이</dt><dd>기후 아저씨 이재형</dd><dt>펴낸 곳</dt><dd>멀리깊이, 2026</dd><dt>대상</dt><dd>초등 고학년 (저·중학년은 읽어 주기)</dd><dt>구성</dt><dd>4장 20절, 프롤로그·에필로그</dd></dl></div></section>
+      <section class="card who"><h2>절마다 네 가지 자료</h2>
+        <div><b>읽기 길잡이</b><span>읽을 쪽, 읽기 전 질문, 읽으며 찾아볼 것. 답은 책에서 찾아요.</span></div>
+        <div><b>교사용 가이드</b><span>핵심, 짚을 쪽, 학년별 발문, 활동, 정답.</span></div>
+        <div><b>학습지</b><span>저·중·고학년 3종. 책을 펴야 풀 수 있어요.</span></div>
+        <div><b>퀴즈</b><span>읽었는지 확인하는 3~5문항. 해설은 쪽수로.</span></div></section></div>
+    <div class="bk-mode" role="tablist"><a role="tab" href="${link('/book')}" aria-selected="${mode === 'toc'}">목차로 보기</a><a role="tab" href="${link('/book', { view: 'prog' })}" aria-selected="${mode === 'prog'}">8회 프로그램으로 보기</a></div>
+    ${mode === 'toc' ? toc : prog}${BOOK_NOTE}</div>`;
+};
+function bookUnit(id) {
+  const u = BU[id], m = BT[id]; if (!u) { go('/book'); return; }
+  const tab = BOOK_TABS.some(t => t[0] === S.q.get('tab')) ? S.q.get('tab') : 'read';
+  const lv = ['저', '중', '고'].includes(S.q.get('lv')) ? S.q.get('lv') : '중';
+  const fromP = S.q.get('from') === 'prog';
+  const ses = BOOK_PROG.find(p => p.u.includes(id));
+  const order = BOOK_UNITS.map(x => x.id), i = order.indexOf(id), prev = order[i - 1], next = order[i + 1];
+  const L = (t, extra = {}) => link('/book/' + id, { tab: t, from: fromP ? 'prog' : '', ...extra });
+  let body = '';
+  if (tab === 'read') body = `<div class="bk-doc">${u.guideR}</div>`;
+  if (tab === 'teach') body = `<div class="bk-doc teach"><p class="bk-tag">교육자용 · 정답이 들어 있어요</p>${u.teach}</div>`;
+  if (tab === 'ws') body = `<div class="bk-lv" role="tablist">${['저', '중', '고'].map(l => `<a role="tab" href="${L('ws', { lv: l })}" aria-selected="${l === lv}">${l}학년</a>`).join('')}<button type="button" class="btn" id="bkPrint">인쇄 · PDF</button></div>
+    <div class="bk-sheet"><div class="sh-h"><div><span class="sh-k">${m.ch === '여는 글' ? '프롤로그' : m.ch} · ${m.no}</span><h3>${m.t}</h3><span class="sh-p">책 ${m.pg}쪽을 펴 놓고 풀어요</span></div><div class="nm">${lv}학년 · 이름 <i></i></div></div>
+    <ol>${u.ws[lv].map(q => `<li><p>${q}</p><div class="ans ${/그려|그리고/.test(q) ? 'draw' : ''}"></div></li>`).join('')}</ol><p class="sh-f">《절대 지켜, 사라지는 섬!》 함께 읽기 · climateinlife.kr</p></div>`;
+  if (tab === 'quiz') body = `<div class="bk-quiz">${u.quiz.map((q, k) => `<div class="qz"><div class="qh"><span class="qn">${k + 1}</span><span class="st">${'★'.repeat(q.lv)}<s>${'★'.repeat(3 - q.lv)}</s></span></div><p>${q.q}</p><button type="button" class="qa">정답 보기</button><p class="a" hidden>${q.a}</p></div>`).join('')}</div>`;
+  app.innerHTML = `<div class="bk">
+    <div class="bk-top"><a class="back" href="${fromP ? link('/book', { view: 'prog' }) : link('/book')}">← ${fromP ? '8회 프로그램' : '목차'}</a>${ses ? `<span class="ses">${ses.n}회 · ${ses.u.map(x => BT[x].no).join(' + ')}</span>` : ''}</div>
+    <section class="card bk-head"><span class="cn">${m.ch}${m.ch.endsWith('장') ? ' · ' + m.no : ''}</span><h1>${m.t}</h1><p class="pg">책 ${m.pg}쪽</p>
+      <nav class="bk-tabs" role="tablist">${BOOK_TABS.map(t => `<a role="tab" href="${L(t[0])}" aria-selected="${t[0] === tab}">${t[1]}</a>`).join('')}</nav></section>
+    <section class="card bk-body">${body}</section>
+    <div class="bk-pn">${prev ? `<a href="${link('/book/' + prev, { tab, from: fromP ? 'prog' : '' })}">← ${BT[prev].no} ${BT[prev].t}</a>` : '<span></span>'}${next ? `<a href="${link('/book/' + next, { tab, from: fromP ? 'prog' : '' })}">${BT[next].no} ${BT[next].t} →</a>` : ''}</div>${BOOK_NOTE}</div>`;
+  const pb = document.getElementById('bkPrint'); if (pb) pb.onclick = () => window.print();
+  app.querySelectorAll('.qa').forEach(b => b.onclick = () => { b.nextElementSibling.hidden = false; b.remove(); });
+}
+
 function render() {
   const parts = parse(); const route = parts[0] || 'main'; const view = V[route] || V.main;
   renderTop(V[route] ? route : 'main');
