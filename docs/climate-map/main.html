@@ -2006,7 +2006,7 @@ const BU = Object.fromEntries(BOOK_UNITS.map(u => [u.id, u]));
 const BT = Object.fromEntries(BOOK_TOC.flatMap(c => c.u.map(x => [x[0], { no: x[1], t: x[2], pg: x[3], ch: c.ch }])));
 const BOOK_NOTE = '<p class="bk-note">이 자료는 《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이)을 읽으며 함께 쓰는 자료예요. 책 본문은 싣지 않았어요. 책을 펴 놓고 활용해 주세요.</p>';
 // 절마다 세 단계(읽기 전·읽는 중·읽은 후)와 PDF 한 파일. PDF는 tools/book2-pdf.js가 #/book/<id>/print 화면으로 만든다.
-const BOOK_STEPS = [['before', '읽기 전', '길잡이 · 교사용 가이드'], ['during', '읽는 중', '저·중·고학년 학습지'], ['after', '읽은 후', '개념 퀴즈 · 용어 퀴즈']];
+const BOOK_STEPS = [['before', '읽기 전', '길잡이 · 교사용 가이드'], ['during', '읽는 중', '저·중·고학년 학습지'], ['after', '읽은 후', '내용 퀴즈 · 용어 퀴즈']];
 const BOOK_OLD_TAB = { read: 'before', teach: 'before', ws: 'during', quiz: 'after' };
 const bookPdf = id => `pdf/book2/${id}.pdf`;
 const bookPdfName = id => `절대지켜2_${BT[id].no}_${BT[id].t.replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ')}.pdf`;
@@ -2039,7 +2039,7 @@ V.book = ([id, sub]) => {
       <section class="card who bk-how"><h2>절마다 세 단계로 읽어요</h2>
         <div><b><span class="sn">1</span>읽기 전</b><span>읽기 길잡이(읽을 쪽, 질문, 찾아볼 것)와 교사용 가이드(핵심, 발문, 활동, 정답).</span></div>
         <div><b><span class="sn">2</span>읽는 중</b><span>저·중·고학년 학습지. 책을 펴야 풀 수 있어요. 교육자용 예시 답안과 채점 기준도 있어요.</span></div>
-        <div><b><span class="sn">3</span>읽은 후</b><span>읽었는지 확인하는 개념 퀴즈 5문항과 용어 퀴즈. 해설은 쪽수로.</span></div>
+        <div><b><span class="sn">3</span>읽은 후</b><span>읽었는지 확인하는 내용 퀴즈 5문항과 용어 퀴즈. 해설은 쪽수로.</span></div>
         <div><b class="pdfk">${PDF_IC}PDF</b><span>세 단계 자료를 한 파일로 받아요. 학습지는 학년마다 한 쪽씩, 예시 답안은 따로 모았어요.</span></div>
         <a class="bk-tcard" href="${BOOK_TERMS_PDF}" download="절대지켜2_용어카드.pdf">${PDF_IC}<span><b>용어 카드 PDF</b><small>${BOOK_UNITS.length}개 절 핵심 용어 ${BOOK_UNITS.reduce((a, u) => a + u.terms.length, 0)}개 · 잘라 쓰는 카드</small></span></a></section></div>
     <div class="bk-mode" role="tablist"><a role="tab" href="${link('/book')}" aria-selected="${mode === 'toc'}">목차로 보기</a><a role="tab" href="${link('/book', { view: 'prog' })}" aria-selected="${mode === 'prog'}">8회 프로그램으로 보기</a></div>
@@ -2058,7 +2058,7 @@ function bookUnit(id) {
   if (tab === 'before') body = `<div class="bk-two"><section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>읽기 길잡이</h2><div class="bk-doc">${u.guideR}</div></section>
     <section class="card bk-body teach"><h2 class="bk-h"><span class="who t">교육자용</span>교사용 가이드</h2><p class="bk-tag">정답이 들어 있어요</p><div class="bk-doc">${u.teach}</div></section></div>`;
   if (tab === 'during') body = `<section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>학습지</h2><div class="bk-lv" role="tablist">${['저', '중', '고'].map(l => `<a role="tab" href="${L('during', { lv: l })}" aria-selected="${l === lv}">${l}학년</a>`).join('')}<button type="button" class="btn" id="bkPrint">이 학습지 인쇄</button></div>${bookSheet(m, u, lv)}<details class="bk-key"><summary><span class="who t">교육자용</span>${lv}학년 예시 답안과 채점 기준 보기</summary><p class="bk-tag">정해진 답이 없는 문항은 잘 쓴 답의 기준을 봐 주세요. 괄호 안은 책 쪽수예요.</p>${bookKey(u, lv)}</details></section>`;
-  if (tab === 'after') body = `<section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>개념 퀴즈<button type="button" class="qall">정답 모두 보기</button></h2><div class="bk-quiz">${u.quiz.map((q, n) => `<div class="qz"><div class="qh"><span class="qn">${n + 1}</span>${bookStars(q.lv)}</div><p>${q.q}</p><button type="button" class="qa">정답 보기</button><p class="a" hidden>${q.a}</p></div>`).join('')}</div></section>
+  if (tab === 'after') body = `<section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>내용 퀴즈<button type="button" class="qall">정답 모두 보기</button></h2><div class="bk-quiz">${u.quiz.map((q, n) => `<div class="qz"><div class="qh"><span class="qn">${n + 1}</span>${bookStars(q.lv)}</div><p>${q.q}</p><button type="button" class="qa">정답 보기</button><p class="a" hidden>${q.a}</p></div>`).join('')}</div></section>
     <section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>용어 퀴즈<button type="button" class="qall">정답 모두 보기</button></h2><p class="bk-tag">풀이를 읽고 네모 칸에 맞는 낱말을 써요. 칸 하나가 한 글자예요.</p><ol class="bk-tq">${u.terms.map(t => `<li>${bookBoxes(t.w)}<span class="td">: ${t.d} (${t.p}쪽)</span><button type="button" class="qa">정답 보기</button><b class="a" hidden>${t.w}</b></li>`).join('')}</ol></section>`;
   const nextStep = BOOK_STEPS[k + 1];
   app.innerHTML = pgS(`<div class="bk">
@@ -2085,11 +2085,11 @@ function bookPrint(id) {
       <ol class="bkp-toc">${BOOK_STEPS.map((s, n) => `<li><span class="sn">${n + 1}</span><b>${s[1]}</b>${s[2]}</li>`).join('')}</ol></div>
       ${band(1, '읽기 전', '읽기 길잡이 · 학생용')}<div class="bk-doc">${u.guideR}</div>`)}
     ${pg('', `${band(1, '읽기 전', '교사용 가이드 · 교육자용')}<div class="bk-doc">${u.teach}</div>
-      <h3 class="bkp-h">개념 퀴즈 정답</h3><ol class="bkp-ans">${u.quiz.map(q => `<li>${q.a}</li>`).join('')}</ol>
+      <h3 class="bkp-h">내용 퀴즈 정답</h3><ol class="bkp-ans">${u.quiz.map(q => `<li>${q.a}</li>`).join('')}</ol>
       <h3 class="bkp-h">용어 퀴즈 정답</h3><ol class="bkp-ans">${u.terms.map(t => `<li>${t.w} (${t.p}쪽)</li>`).join('')}</ol>`)}
     ${['저', '중', '고'].map(l => pg('ws', `${band(2, '읽는 중', `학습지 · ${l}학년`)}${bookSheet(m, u, l)}`)).join('')}
     ${pg('key', `${band(2, '읽는 중', '학습지 예시 답안 · 교육자용')}<p class="bkp-keyn">정해진 답이 없는 문항은 ‘기준’을 보고 칭찬해 주세요. 괄호 안은 책 쪽수예요.</p>${['저', '중', '고'].map(l => `<h3 class="bkp-h">${l}학년</h3>${bookKey(u, l)}`).join('')}`)}
-    ${pg('', `${band(3, '읽은 후', '개념 퀴즈 · 학생용')}<div class="sh-h bkp-name"><span>책 ${m.pg}쪽에서 답을 찾아요</span><div class="nm">이름 <i></i></div></div>
+    ${pg('', `${band(3, '읽은 후', '내용 퀴즈 · 학생용')}<div class="sh-h bkp-name"><span>책 ${m.pg}쪽에서 답을 찾아요</span><div class="nm">이름 <i></i></div></div>
       <ol class="bkp-quiz">${u.quiz.map(q => `<li><div>${bookStars(q.lv)}</div><p>${q.q}</p><div class="ln"></div></li>`).join('')}</ol>`)}
     ${pg('', `${band(3, '읽은 후', '용어 퀴즈 · 학생용')}<div class="sh-h bkp-name"><span>풀이를 읽고 네모 칸에 한 글자씩 써요</span><div class="nm">이름 <i></i></div></div>
       <ol class="bk-tq bkp-tq">${u.terms.map(t => `<li>${bookBoxes(t.w)}<span class="td">: ${t.d} (${t.p}쪽)</span></li>`).join('')}</ol>`)}
