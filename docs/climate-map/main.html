@@ -730,7 +730,7 @@
   .bk-st i { font-style: normal; color: #9AAAC0; font-weight: 800; font-size: 13px; }
   .bk-st a.pdf, .bk-steps a.pdf { display: inline-flex; align-items: center; gap: 4px; background: #FFF1D6; border-color: #FFC46B; color: #8A5200; }
   .bk-st a.pdf { margin-left: 8px; } .bk-st a.pdf:hover { background: #FFB547; border-color: #FFB547; color: #3D2400; }
-  .bk-how .sn, .bk-steps .sn, .bkp .sn { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #0E2A47; color: #fff; font-size: 12px; font-weight: 800; margin-right: 6px; vertical-align: 1px; }
+  .bk-how .sn, .bk-steps .sn, .bkp .sn, .bk-next .sn, .bk-st .sn { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #0E2A47; color: #fff; font-size: 12px; font-weight: 800; margin-right: 6px; vertical-align: 1px; }
   .bk-how .pdfk { display: inline-flex; align-items: center; gap: 5px; color: #8A5200; }
   .bk-steps { display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr auto; gap: 6px; align-items: stretch; margin-top: 6px; }
   .bk-steps a { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 2px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid #D5DEEA; background: #fff; text-decoration: none; color: var(--galaxy); }
@@ -746,6 +746,16 @@
   .bk-h { display: flex; align-items: center; gap: 8px; font-size: 19px; margin: 0 0 10px; }
   .bk-h .who { font-size: 11.5px; font-weight: 800; border-radius: 999px; padding: 3px 9px; } .bk-h .who.s { background: var(--sky); color: var(--planetary); } .bk-h .who.t { background: #FFF1D6; color: #8A5200; }
   .bk-body.teach { border-top: 4px solid #FFC46B; }
+  .bk-tcard { display: flex; align-items: center; gap: 10px; margin-top: 14px; padding: 12px 16px; border: 1.5px solid #FFC46B; background: #FFF1D6; color: #8A5200; border-radius: 12px; text-decoration: none; }
+  .bk-tcard svg { width: 22px; height: 22px; flex: none; } .bk-tcard b { display: block; font-size: 16px; } .bk-tcard small { color: #A36A14; font-size: 12.5px; font-weight: 600; }
+  .bk-tcard:hover { background: #FFB547; border-color: #FFB547; color: #3D2400; } .bk-tcard:hover small { color: #3D2400; }
+  .bk-body + .bk-body { margin-top: 16px; }
+  .bk-tq { margin: 0; padding: 0; list-style: none; counter-reset: tq; } .bk-tq li::before { counter-increment: tq; content: counter(tq); display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #0E2A47; color: #fff; font-size: 12px; font-weight: 800; flex: none; }
+  .bk-next span { white-space: nowrap; }
+  .bk-tq li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 10px 0; border-top: 1px dashed #DDE3EA; } .bk-tq li:first-child { border-top: 0; }
+  .bx { display: inline-flex; gap: 3px; flex: none; } .bx i { width: 24px; height: 26px; border: 1.5px solid #4C6EB8; border-radius: 4px; background: #fff; } .bx i.gap { width: 8px; border: 0; background: none; }
+  .bk-tq .td { flex: 1 1 260px; font-weight: 600; line-height: 1.55; } .bk-tq .td small { color: var(--muted); font-weight: 500; }
+  .bk-tq .qa { border: 1.5px solid #4C6EB8; color: var(--planetary); background: #fff; border-radius: 9px; padding: 5px 11px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; } .bk-tq .a { color: #0E7A4A; font-size: 15.5px; }
   .bk-key { margin-top: 16px; border: 1.5px solid #F4D9A8; border-top: 4px solid #FFC46B; border-radius: 12px; background: #FFFCF5; padding: 0 16px; }
   .bk-key summary { display: flex; align-items: center; gap: 8px; cursor: pointer; padding: 13px 0; font-weight: 800; color: #6B4200; list-style: none; } .bk-key summary::-webkit-details-marker { display: none; }
   .bk-key summary::after { content: '▾'; margin-left: auto; color: #B07A1F; } .bk-key[open] summary::after { content: '▴'; } .bk-key .who { font-size: 11.5px; font-weight: 800; border-radius: 999px; padding: 3px 9px; background: #FFF1D6; color: #8A5200; }
@@ -776,6 +786,10 @@
   .bkp-h { font-size: 15px; margin: 12px 0 4px; } .bkp-ans { margin: 0; padding-left: 22px; columns: 2; font-size: 12.5px; } .bkp-ans li { break-inside: avoid; margin-bottom: 3px; }
   .bkp .bk-sheet { border: 0; box-shadow: none; padding: 0; max-width: none; } .bkp .bk-sheet .ans.draw { height: 190px; } .bkp .bk-sheet .ans { height: 84px; } .bkp .bk-sheet li { margin-bottom: 22px; } .bkp .bk-sheet li p { font-size: 14.5px; }
   .bkp-keyn { margin: 0 0 4px; font-size: 12.5px; color: var(--muted); } .bkp .bk-keys { font-size: 12.5px; } .bkp .bk-keys li { padding: 6px 0; } .bkp .bk-keys .kq { font-size: 12px; } .bkp .bk-keys .kk { font-size: 12px; } .bkp-pg.key .bkp-h { margin-top: 10px; border-bottom: 2px solid #FFC46B; padding-bottom: 3px; }
+  .bkp-tq { margin-top: 10px; } .bkp-tq li { padding: 16px 0; } .bkp-tq .bx i { width: 34px; height: 36px; border-color: #0E2A47; } .bkp-tq .td { font-size: 14.5px; }
+  .bkp-pg.tc .tcg { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 58mm; border-top: 1px dashed #9AAAC0; border-left: 1px dashed #9AAAC0; }
+  .tcd { border-right: 1px dashed #9AAAC0; border-bottom: 1px dashed #9AAAC0; padding: 7mm 7mm 6mm; display: flex; flex-direction: column; gap: 6px; }
+  .tcd .tk { font-size: 10.5px; font-weight: 700; color: #4C6EB8; } .tcd b { font-size: 28px; color: #0E2A47; letter-spacing: .5px; } .tcd p { margin: 0; font-size: 15px; line-height: 1.6; } .tcd .tp { margin-top: auto; align-self: flex-end; font-size: 11px; font-weight: 700; color: #8A5200; background: #FFF1D6; border-radius: 999px; padding: 2px 9px; }
   .bkp-name { border-bottom: 0; padding-bottom: 0; align-items: center; color: var(--muted); }
   .bkp-quiz { padding-left: 24px; margin: 8px 0 0; } .bkp-quiz li { margin-bottom: 16px; break-inside: avoid; } .bkp-quiz .st { color: #E0A100; font-size: 11px; } .bkp-quiz .st s { text-decoration: none; color: #DDE3EA; } .bkp-quiz p { margin: 2px 0 6px; font-weight: 600; font-size: 14.5px; line-height: 1.5; } .bkp-quiz .ln { height: 30px; border-bottom: 1px solid #C9D3E0; }
   @media screen { body:has(.bkp) { background: #E9EEF4; } .bkp { padding: 24px 0; } .bkp-pg { width: 210mm; min-height: 297mm; box-sizing: border-box; padding: 14mm; margin: 0 auto 16px; background: #fff; box-shadow: 0 2px 12px rgba(14,42,71,.12); } }
@@ -1991,7 +2005,7 @@ const BU = Object.fromEntries(BOOK_UNITS.map(u => [u.id, u]));
 const BT = Object.fromEntries(BOOK_TOC.flatMap(c => c.u.map(x => [x[0], { no: x[1], t: x[2], pg: x[3], ch: c.ch }])));
 const BOOK_NOTE = '<p class="bk-note">이 자료는 《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이)을 읽으며 함께 쓰는 자료예요. 책 본문은 싣지 않았어요. 책을 펴 놓고 활용해 주세요.</p>';
 // 절마다 세 단계(읽기 전·읽는 중·읽은 후)와 PDF 한 파일. PDF는 tools/book2-pdf.js가 #/book/<id>/print 화면으로 만든다.
-const BOOK_STEPS = [['before', '읽기 전', '길잡이 · 교사용 가이드'], ['during', '읽는 중', '학습지 저 · 중 · 고'], ['after', '읽은 후', '퀴즈 5문항']];
+const BOOK_STEPS = [['before', '읽기 전', '길잡이 · 교사용 가이드'], ['during', '읽는 중', '저·중·고학년 학습지'], ['after', '읽은 후', '퀴즈 · 용어 퀴즈']];
 const BOOK_OLD_TAB = { read: 'before', teach: 'before', ws: 'during', quiz: 'after' };
 const bookPdf = id => `pdf/book2/${id}.pdf`;
 const bookPdfName = id => `절대지켜2_${BT[id].no}_${BT[id].t.replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ')}.pdf`;
@@ -2000,14 +2014,17 @@ const bookPdfA = (id, cls, inner) => `<a class="${cls}" href="${bookPdf(id)}" do
 const bookSheet = (m, u, lv) => `<div class="bk-sheet"><div class="sh-h"><div><span class="sh-k">${m.ch === '여는 글' ? '프롤로그' : m.ch === '닫는 글' ? '에필로그' : m.ch + ' · ' + m.no}</span><h3>${m.t}</h3><span class="sh-p">책 ${m.pg}쪽을 펴 놓고 풀어요</span></div><div class="nm">${lv}학년 · 이름 <i></i></div></div>
     <ol>${u.ws[lv].map(q => `<li><p>${q}</p><div class="ans ${/그려|그리고/.test(q) ? 'draw' : ''}"></div></li>`).join('')}</ol><p class="sh-f">《절대 지켜, 사라지는 섬!》 함께 읽기 · climateinlife.kr</p></div>`;
 const bookKey = (u, lv) => `<ol class="bk-keys">${u.ws[lv].map((q, n) => `<li><p class="kq">${q}</p><p class="ka"><b>예시</b>${u.ans[lv][n].a}</p><p class="kk"><b>기준</b>${u.ans[lv][n].k}</p></li>`).join('')}</ol>`;
+const bookBoxes = w => `<span class="bx" role="img" aria-label="${[...w].filter(c => c !== ' ').length}글자">${[...w].map(c => c === ' ' ? '<i class="gap"></i>' : '<i></i>').join('')}</span>`;
+const BOOK_TERMS_PDF = 'pdf/book2/terms.pdf';
 const bookStars = lv => `<span class="st" aria-label="난이도 ${lv}">${'★'.repeat(lv)}<s>${'★'.repeat(3 - lv)}</s></span>`;
 V.book = ([id, sub]) => {
+  if (id === 'terms' && sub === 'print') return bookTermsPrint();
   if (id && sub === 'print') return bookPrint(id);
   if (id) return bookUnit(id);
   const mode = S.q.get('view') === 'prog' ? 'prog' : 'toc';
   const row = x => { const U = p => link('/book/' + x[0], p);
     return `<div class="bk-row"><a class="bk-rl" href="${U()}"><span class="no">${x[1]}</span><span class="tt">${x[2]}<small>책 ${x[3]}쪽</small></span></a>
-    <span class="bk-st">${BOOK_STEPS.map((s, k) => `${k ? '<i aria-hidden="true">›</i>' : ''}<a href="${U({ tab: s[0] })}">${s[1]}</a>`).join('')}${bookPdfA(x[0], 'pdf', 'PDF')}</span>
+    <span class="bk-st">${BOOK_STEPS.map((s, k) => `${k ? '<i aria-hidden="true">›</i>' : ''}<a href="${U({ tab: s[0] })}"><span class="sn">${k + 1}</span>${s[1]}</a>`).join('')}${bookPdfA(x[0], 'pdf', 'PDF')}</span>
     <a class="ar" href="${U()}" aria-label="${x[1]} 열기">→</a></div>`; };
   const toc = BOOK_TOC.map(c => `<section class="card bk-ch"><h2><span class="cn">${c.ch}</span>${c.t}</h2>${c.u.map(row).join('')}</section>`).join('');
   const prog = `<div class="bk-prog">${BOOK_PROG.map(p => `<section class="card bk-ses"><div class="hd"><span class="n">${p.n}회</span><b>${p.k}</b></div>
@@ -2020,8 +2037,9 @@ V.book = ([id, sub]) => {
       <section class="card who bk-how"><h2>절마다 세 단계로 읽어요</h2>
         <div><b><span class="sn">1</span>읽기 전</b><span>읽기 길잡이(읽을 쪽, 질문, 찾아볼 것)와 교사용 가이드(핵심, 발문, 활동, 정답).</span></div>
         <div><b><span class="sn">2</span>읽는 중</b><span>저·중·고학년 학습지. 책을 펴야 풀 수 있어요. 교육자용 예시 답안과 채점 기준도 있어요.</span></div>
-        <div><b><span class="sn">3</span>읽은 후</b><span>읽었는지 확인하는 퀴즈 5문항. 해설은 쪽수로.</span></div>
-        <div><b class="pdfk">${PDF_IC}PDF</b><span>세 단계 자료를 한 파일로 받아요. 학습지는 학년마다 한 쪽씩, 예시 답안은 따로 모았어요.</span></div></section></div>
+        <div><b><span class="sn">3</span>읽은 후</b><span>읽었는지 확인하는 퀴즈 5문항과 용어 퀴즈. 해설은 쪽수로.</span></div>
+        <div><b class="pdfk">${PDF_IC}PDF</b><span>세 단계 자료를 한 파일로 받아요. 학습지는 학년마다 한 쪽씩, 예시 답안은 따로 모았어요.</span></div>
+        <a class="bk-tcard" href="${BOOK_TERMS_PDF}" download="절대지켜2_용어카드.pdf">${PDF_IC}<span><b>용어 카드 PDF</b><small>${BOOK_UNITS.length}개 절 핵심 용어 ${BOOK_UNITS.reduce((a, u) => a + u.terms.length, 0)}개 · 잘라 쓰는 카드</small></span></a></section></div>
     <div class="bk-mode" role="tablist"><a role="tab" href="${link('/book')}" aria-selected="${mode === 'toc'}">목차로 보기</a><a role="tab" href="${link('/book', { view: 'prog' })}" aria-selected="${mode === 'prog'}">8회 프로그램으로 보기</a></div>
     ${mode === 'toc' ? toc : prog}${BOOK_NOTE}</div>`;
 };
@@ -2038,7 +2056,8 @@ function bookUnit(id) {
   if (tab === 'before') body = `<div class="bk-two"><section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>읽기 길잡이</h2><div class="bk-doc">${u.guideR}</div></section>
     <section class="card bk-body teach"><h2 class="bk-h"><span class="who t">교육자용</span>교사용 가이드</h2><p class="bk-tag">정답이 들어 있어요</p><div class="bk-doc">${u.teach}</div></section></div>`;
   if (tab === 'during') body = `<section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>학습지</h2><div class="bk-lv" role="tablist">${['저', '중', '고'].map(l => `<a role="tab" href="${L('during', { lv: l })}" aria-selected="${l === lv}">${l}학년</a>`).join('')}<button type="button" class="btn" id="bkPrint">이 학습지 인쇄</button></div>${bookSheet(m, u, lv)}<details class="bk-key"><summary><span class="who t">교육자용</span>${lv}학년 예시 답안과 채점 기준 보기</summary><p class="bk-tag">정해진 답이 없는 문항은 잘 쓴 답의 기준을 봐 주세요. 괄호 안은 책 쪽수예요.</p>${bookKey(u, lv)}</details></section>`;
-  if (tab === 'after') body = `<section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>퀴즈<button type="button" class="qall" id="bkAll">정답 모두 보기</button></h2><div class="bk-quiz">${u.quiz.map((q, n) => `<div class="qz"><div class="qh"><span class="qn">${n + 1}</span>${bookStars(q.lv)}</div><p>${q.q}</p><button type="button" class="qa">정답 보기</button><p class="a" hidden>${q.a}</p></div>`).join('')}</div></section>`;
+  if (tab === 'after') body = `<section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>퀴즈<button type="button" class="qall">정답 모두 보기</button></h2><div class="bk-quiz">${u.quiz.map((q, n) => `<div class="qz"><div class="qh"><span class="qn">${n + 1}</span>${bookStars(q.lv)}</div><p>${q.q}</p><button type="button" class="qa">정답 보기</button><p class="a" hidden>${q.a}</p></div>`).join('')}</div></section>
+    <section class="card bk-body"><h2 class="bk-h"><span class="who s">학생용</span>용어 퀴즈<button type="button" class="qall">정답 모두 보기</button></h2><p class="bk-tag">풀이를 읽고 네모 칸에 맞는 낱말을 써요. 칸 하나가 한 글자예요.</p><ol class="bk-tq">${u.terms.map(t => `<li>${bookBoxes(t.w)}<span class="td">: ${t.d} <small>(${t.p}쪽)</small></span><button type="button" class="qa">정답 보기</button><b class="a" hidden>${t.w}</b></li>`).join('')}</ol></section>`;
   const nextStep = BOOK_STEPS[k + 1];
   app.innerHTML = `<div class="bk">
     <div class="bk-top"><a class="back" href="${fromP ? link('/book', { view: 'prog' }) : link('/book')}">← ${fromP ? '8회 프로그램' : '목차'}</a>${ses ? `<span class="ses">${ses.n}회 · ${ses.u.map(x => BT[x].no).join(' + ')}</span>` : ''}</div>
@@ -2046,14 +2065,14 @@ function bookUnit(id) {
       <nav class="bk-steps" aria-label="읽기 단계">${BOOK_STEPS.map((s, n) => `${n ? '<span class="sa" aria-hidden="true">→</span>' : ''}<a href="${L(s[0])}" aria-current="${s[0] === tab ? 'step' : 'false'}"><span class="sn">${n + 1}</span><b>${s[1]}</b><small>${s[2]}</small></a>`).join('')}
       ${bookPdfA(id, 'pdf', '<b>PDF 다운로드</b><small>세 단계 한 파일</small>')}</nav></section>
     ${body}
-    ${nextStep ? `<a class="bk-next" href="${L(nextStep[0])}"><span>다음 단계</span><b>${k + 2} ${nextStep[1]} →</b></a>` : next ? `<a class="bk-next" href="${link('/book/' + next, { from: fromP ? 'prog' : '' })}"><span>다음 절</span><b>${BT[next].no} ${BT[next].t} →</b></a>` : ''}
+    ${nextStep ? `<a class="bk-next" href="${L(nextStep[0])}"><span>다음 단계</span><b><span class="sn">${k + 2}</span>${nextStep[1]} →</b></a>` : next ? `<a class="bk-next" href="${link('/book/' + next, { from: fromP ? 'prog' : '' })}"><span>다음 절</span><b>${BT[next].no} ${BT[next].t} →</b></a>` : ''}
     <div class="bk-pn">${prev ? `<a href="${link('/book/' + prev, { tab, from: fromP ? 'prog' : '' })}">← ${BT[prev].no} ${BT[prev].t}</a>` : '<span></span>'}${next ? `<a href="${link('/book/' + next, { tab, from: fromP ? 'prog' : '' })}">${BT[next].no} ${BT[next].t} →</a>` : ''}</div>${BOOK_NOTE}</div>`;
   const pb = document.getElementById('bkPrint'); if (pb) pb.onclick = () => window.print();
   const show = b => { b.nextElementSibling.hidden = false; b.remove(); };
   app.querySelectorAll('.qa').forEach(b => b.onclick = () => show(b));
-  const all = document.getElementById('bkAll'); if (all) all.onclick = () => { app.querySelectorAll('.qa').forEach(show); all.remove(); };
+  app.querySelectorAll('.qall').forEach(all => all.onclick = () => { all.closest('section').querySelectorAll('.qa').forEach(show); all.remove(); });
 }
-// PDF용 화면: A4 쪽마다 한 단계. 1쪽 표지+읽기 길잡이, 교사용 가이드(+퀴즈 정답), 학습지 저·중·고 한 쪽씩, 학습지 예시 답안, 퀴즈.
+// PDF용 화면: A4 쪽마다 한 단계. 1쪽 표지+읽기 길잡이, 교사용 가이드(+퀴즈·용어 정답), 학습지 저·중·고 한 쪽씩, 학습지 예시 답안, 퀴즈, 용어 퀴즈.
 function bookPrint(id) {
   const u = BU[id], m = BT[id]; if (!u) { go('/book'); return; }
   const band = (n, s, t) => `<div class="bkp-band"><span class="sn">${n}</span><b>${s}</b><span>${t}</span><em>${m.no} ${m.t}</em></div>`;
@@ -2064,12 +2083,25 @@ function bookPrint(id) {
       <ol class="bkp-toc">${BOOK_STEPS.map((s, n) => `<li><span class="sn">${n + 1}</span><b>${s[1]}</b>${s[2]}</li>`).join('')}</ol></div>
       ${band(1, '읽기 전', '읽기 길잡이 · 학생용')}<div class="bk-doc">${u.guideR}</div>`)}
     ${pg('', `${band(1, '읽기 전', '교사용 가이드 · 교육자용')}<div class="bk-doc">${u.teach}</div>
-      <h3 class="bkp-h">퀴즈 정답</h3><ol class="bkp-ans">${u.quiz.map(q => `<li>${q.a}</li>`).join('')}</ol>`)}
+      <h3 class="bkp-h">퀴즈 정답</h3><ol class="bkp-ans">${u.quiz.map(q => `<li>${q.a}</li>`).join('')}</ol>
+      <h3 class="bkp-h">용어 퀴즈 정답</h3><ol class="bkp-ans">${u.terms.map(t => `<li>${t.w} (${t.p}쪽)</li>`).join('')}</ol>`)}
     ${['저', '중', '고'].map(l => pg('ws', `${band(2, '읽는 중', `학습지 · ${l}학년`)}${bookSheet(m, u, l)}`)).join('')}
     ${pg('key', `${band(2, '읽는 중', '학습지 예시 답안 · 교육자용')}<p class="bkp-keyn">정해진 답이 없는 문항은 ‘기준’을 보고 칭찬해 주세요. 괄호 안은 책 쪽수예요.</p>${['저', '중', '고'].map(l => `<h3 class="bkp-h">${l}학년</h3>${bookKey(u, l)}`).join('')}`)}
     ${pg('', `${band(3, '읽은 후', '퀴즈 · 학생용')}<div class="sh-h bkp-name"><span>책 ${m.pg}쪽에서 답을 찾아요</span><div class="nm">이름 <i></i></div></div>
       <ol class="bkp-quiz">${u.quiz.map(q => `<li><div>${bookStars(q.lv)}</div><p>${q.q}</p><div class="ln"></div></li>`).join('')}</ol>`)}
+    ${pg('', `${band(3, '읽은 후', '용어 퀴즈 · 학생용')}<div class="sh-h bkp-name"><span>풀이를 읽고 네모 칸에 한 글자씩 써요</span><div class="nm">이름 <i></i></div></div>
+      <ol class="bk-tq bkp-tq">${u.terms.map(t => `<li>${bookBoxes(t.w)}<span class="td">: ${t.d} <small>(${t.p}쪽)</small></span></li>`).join('')}</ol>`)}
   </div>`;
+}
+
+// 용어 카드 PDF(#/book/terms/print): 절마다 핵심 용어를 A4 한 쪽에 8장씩, 잘라 쓰는 카드로.
+function bookTermsPrint() {
+  const cards = BOOK_UNITS.flatMap(u => u.terms.map(t => ({ ...t, u })));
+  const pages = []; for (let i = 0; i < cards.length; i += 8) pages.push(cards.slice(i, i + 8));
+  const foot = '<p class="bkp-foot">《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이) 함께 읽기 자료 · 용어 카드 · 점선을 따라 잘라 써요 · climateinlife.kr</p>';
+  app.innerHTML = `<div class="bkp">${pages.map((pc, n) => `<section class="bkp-pg tc">
+    <div class="bkp-band"><b>용어 카드</b><span>${n ? '' : `${BOOK_UNITS.length}개 절 · ${cards.length}개 낱말 · `}${n + 1} / ${pages.length}</span><em>절대 지켜 시리즈 · 2권</em></div>
+    <div class="tcg">${pc.map(c => `<div class="tcd"><span class="tk">${c.u.no}${c.u.no.length > 4 ? '' : ' · ' + c.u.title}</span><b>${c.w}</b><p>${c.d}</p><span class="tp">책 ${c.p}쪽</span></div>`).join('')}</div>${foot}</section>`).join('')}</div>`;
 }
 
 function render() {
