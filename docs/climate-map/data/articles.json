@@ -141947,5 +141947,1354 @@
   "summary": "야산 산불로 산림이 탔으며 주불은 진화됨",
   "method": "llm",
   "query": "산불 피해"
+ },
+ {
+  "id": "91040c73e3379450",
+  "title": "양양서 산불 1시간 18분만에 진화 …0.9㏊ 소실",
+  "link": "https://www.newsis.com/view/NISX20270101_0003932087",
+  "press": "뉴시스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T07:48:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산림 0.9㏊가 불에 타 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "8cc899fdc77dcf50",
+  "title": "양양 현남면 야산서 산불···1시간 10여 분 만에 진화",
+  "link": "https://www.khan.co.kr/article/202701010901011",
+  "press": "경향신문",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T09:01:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산에 불이 나 1시간여 만에 진화됨, 인명 피해는 없음",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "9349281c5c5d8fba",
+  "title": "춘천 아파트 화재 4명 연기 흡입⋯새해 첫날 강원 곳곳 사고",
+  "link": "https://www.kwnews.co.kr/article/20270101500041",
+  "press": "강원일보",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T09:02:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 사유림 0.9㏊ 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "01cabddc319ce4ec",
+  "title": "밤사이 강원 곳곳 화재…전국 '큰 눈' 주의",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20270101092658hBS",
+  "press": "연합뉴스TV",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T09:27:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "32"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "밤사이 산불이 나 새벽에 모두 진화됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "764df193cff51f9f",
+  "title": "새해 첫날 전남광주 폭설·한파…교통 차질·해맞이 행사 취소",
+  "link": "https://www.yna.co.kr/view/AKR20270101025900054?input=1195m",
+  "press": "연합뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T09:29:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "24"
+  ],
+  "hazards": [
+   "대설",
+   "한파"
+  ],
+  "summary": "눈길 낙상 등 대설 관련 신고 9건 접수됨, 도로 교통 차질 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "438b7cca3d4beb02",
+  "title": "시설하우스 낙과 피해 잇따라...농가 망연자실",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701010929011679",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T09:29:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "우박"
+  ],
+  "summary": "우박으로 시설하우스 안 낙과 등 과실 피해가 이어짐, 복구 인력 지원은 부족함",
+  "method": "llm",
+  "query": "우박 피해"
+ },
+ {
+  "id": "0ccfb63fc27596d0",
+  "title": "경남 의령 궁류면 산불…헬기 투입 55분 만에 주불 진화",
+  "link": "https://www.news1.kr/local/busan-gyeongnam/6405211",
+  "press": "뉴스1",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T09:47:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "38510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "의령 궁류면 산림에 산불이 나 산림이 불에 탐",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "52635bcd10fe6b67",
+  "title": "정미년 첫날 제주도 강풍·대설...차량 미끄러짐, 시설물 피해 잇따라",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604768",
+  "press": "headlinejeju.co.kr",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T09:48:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 대설로 차량 미끄럼 사고와 시설물 피해 11건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "8cf195575477241f",
+  "title": "빙판길에 차량 뒤집히고 신호등까지 대롱대롱...초속 30m 넘는 강풍에 제...",
+  "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69371?feed=na",
+  "press": "jibs.co.kr",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T09:51:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍에 신호등 파손, 빙판길 교통사고 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "5a83034d26ea3759",
+  "title": "\"창고 지붕이 날아왔다\"…부안서 강풍 피해 신고",
+  "link": "https://www.yna.co.kr/view/AKR20270101032300055?input=1195m",
+  "press": "연합뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T10:30:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 축사 지붕이 날아와 주택 인근 피해 발생",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "158abe69eab9d642",
+  "title": "'강풍경보' 제주 한림항 어선 화재…소방 대응 1단계",
+  "link": "https://www.newsis.com/view/NISX20270101_0003932210",
+  "press": "뉴시스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T10:43:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍 속 한림항 어선에 불이 나 소방이 대응 중임",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "c41fe90d3ea882eb",
+  "title": "전남광주 새해 첫날 폭설·한파…항공기·여객선 묶이고 해맞이 취소",
+  "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102054",
+  "press": "전남일보",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T10:55:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "24"
+  ],
+  "hazards": [
+   "대설",
+   "한파"
+  ],
+  "summary": "눈길 차량 미끄럼 등 대설 신고 7건 접수됨, 항공·여객선 결항과 해맞이 행사 취소됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "0cbcfc86dfe9d942",
+  "title": "전남광주 첫날 14.1㎝ 적설…등산 중 하산 지원요청도",
+  "link": "https://www.newsis.com/view/NISX20270101_0003932224",
+  "press": "뉴시스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T10:58:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "폭설 속 등산객 하산 지원 요청이 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "e8f1bbc77f615a6e",
+  "title": "\"창고 지붕 날아와 대문 막아\"…전북 부안서 강풍 피해 신고",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919450&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T11:00:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 축사 지붕이 날아와 주택 대문이 막힘",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "30c7baa906198484",
+  "title": "새해 첫날 전남·광주 덮친 폭설·한파… 육·해·공 교통 차질에 해맞이...",
+  "link": "https://www.seoul.co.kr/news/society/2027/01/01/20270101500061?wlog_tag3=naver",
+  "press": "서울신문",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T11:02:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "대설",
+   "한파"
+  ],
+  "summary": "폭설과 한파로 빙판길 낙상 신고 9건 접수, 육해공 교통 차질 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "2ed18beb1e8da889",
+  "title": "\"축사 지붕이 바람에 날아와\"…전북 부안서 강풍 피해",
+  "link": "http://www.yonhapnewstv.co.kr/news/AKR20270101110852Aa4",
+  "press": "연합뉴스TV",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T11:09:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 축사 지붕이 날아가 주택 인근에 떨어짐",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "33f7a905702d0e23",
+  "title": "[영상] 새해 첫날 새벽 양양서 산불…1시간 18분 만에 주불 진화",
+  "link": "https://www.kwnews.co.kr/article/20270101500077",
+  "press": "강원일보",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T11:24:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "양양군 산림에서 산불이 나 산림이 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "c11496d213a7b731",
+  "title": "양양 동해고속도로 임시휴게소 인근서 산불",
+  "link": "https://www.newsis.com/view/NISX20270101_0003932247",
+  "press": "뉴시스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T11:30:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 사유림 약 0.9㏊ 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "8d374df7c246a1bf",
+  "title": "새해 첫날 강원·경남서 산불 잇따라···초기 진화로 확산 막아",
+  "link": "http://www.paxetv.com/news/articleView.html?idxno=290733",
+  "press": "paxetv.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T11:56:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "32",
+   "38"
+  ],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불 발생해 초기 진화로 확산 저지됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "27f288bb557c73a8",
+  "title": "강풍·눈에 제주공항 52편 결항…곳곳서 사고 잇따라",
+  "link": "https://www.newsjeju.net/news/articleView.html?idxno=430632",
+  "press": "newsjeju.net",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T12:24:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 눈으로 제주공항 결항 및 천막 파손, 도로 사고 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "e011695102b371e1",
+  "title": "제주 한림항 어선 2척에 불…초속 20m 강풍 타고 옮겨붙어",
+  "link": "https://www.donga.com/news/Society/article/all/20270101/135302099/1",
+  "press": "동아일보",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T12:56:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 불길이 번져 한림항 어선 2척이 불탐",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "155cc251082bfa3e",
+  "title": "제주, 새해 첫날 매서운 한파...강풍특보 속 항공기 결항.지연 속출",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604775",
+  "press": "headlinejeju.co.kr",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T12:58:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 시설물 파손과 사고가 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "45916ed9c088d1b0",
+  "title": "'강풍 경보' 제주 한림항서 어선 화재...대응 1단계",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701011301379359",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T13:01:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍 속 한림항 어선에 불이 나 대응 1단계가 발령됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "0236d13c3b2d062b",
+  "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20270101038451056?input=1195m",
+  "press": "연합뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T13:57:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 항공편 결항, 구조·안전조치 출동 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "0442020c8c68a64a",
+  "title": "깨지고 쓰러지고 미끄러지고…새해 첫날 제주서 눈보라 피해 속출",
+  "link": "https://www.news1.kr/local/jeju/6405322",
+  "press": "뉴스1",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T13:59:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍과 눈보라로 시설물 파손과 미끄럼 사고가 잇따라 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "f59881b290f94152",
+  "title": "서울 한파주의보 속 계량기 동파 11건…한랭질환자는 없어",
+  "link": "https://www.newsis.com/view/NISX20270101_0003932324",
+  "press": "뉴시스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T14:07:00+09:00",
+  "date": "2026-12-31",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도 계량기 동파 11건 발생 후 복구 완료됨",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "15ced4ec431bb565",
+  "title": "새해 첫날 서울 영하 11.5도 '꽁꽁'…전날 수도계량기 동파 11건",
+  "link": "https://www.news1.kr/local/moi/6405333",
+  "press": "뉴스1",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T14:25:00+09:00",
+  "date": "2026-12-31",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 수도계량기 11건 동파 피해 발생",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "155102617d02802c",
+  "title": "새해 첫날 제주에 강풍·폭설…항공편 52편 결항 外",
+  "link": "https://www.slist.kr/news/articleView.html?idxno=794181",
+  "press": "slist.kr",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T14:26:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 구조·안전조치가 잇따라 이뤄짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "95269bdf5a33cfc0",
+  "title": "교회 구조물 추락 등 강풍 피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701011451323104",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T14:51:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "교회 옥상 구조물이 강풍에 추락해 통제선이 설치됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "a255b8483af1ef17",
+  "title": "새해 첫날부터 강풍 덮친 제주...피해 잇따라",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701011507280304",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T15:07:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 간판 낙하와 신호등 흔들림 등 20여 건 피해 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "ac7ba2f47c0d6cbd",
+  "title": "차량 미끄러지고 간판 흔들리고…제주 강풍·대설 피해 속출",
+  "link": "https://www.nocutnews.co.kr/news/6630107?utm_source=naver&utm_medium=article&utm_campaign=20270101152553",
+  "press": "노컷뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T15:26:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39020",
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "빙판길 차량 미끄러짐·전복 3건 발생, 간판 흔들림과 항공기 운항 차질 이어짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "348cb892c2fcd4bb",
+  "title": "경북 칠곡군 북삼읍 일대 1시간 정전…강추위속 700여가구 불편",
+  "link": "https://www.imaeil.com/page/view/2027010115252185712",
+  "press": "매일신문",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T15:27:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "37590"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "전력설비 파손으로 북삼읍 일대 700여 가구 1시간 정전됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "be485629d4ac84f4",
+  "title": "전북농협, 폭설 피해 고창 농가 방문··· \"신속한 복구 지원 최선\"",
+  "link": "http://www.jeollailbo.com/news/articleView.html?idxno=821463",
+  "press": "jeollailbo.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T15:40:00+09:00",
+  "date": "2026-12-31",
+  "codes": [
+   "35570"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설"
+  ],
+  "summary": "고창 농가 비닐하우스 등 시설물이 폭설로 파손됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "a8098af9685ef464",
+  "title": "새해 첫날 제주 강풍·폭설에 항공편 52편 결항…차량 전복 등 사고 속출",
+  "link": "http://www.joseilbo.com/news/news_read.php?uid=582984&class=33&grp=",
+  "press": "joseilbo.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T15:42:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍에 신호등 파손, 차량 전복 등 시설물 피해 속출함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "c6aaa0194065dded",
+  "title": "새해 첫날 제주 덮친 눈보라…항공편 52편 결항",
+  "link": "https://www.jemin.com/news/articleView.html?idxno=856758",
+  "press": "jemin.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T15:48:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍으로 항공편 결항 및 소방 출동 잇따름",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "aea3c83b8b6bb860",
+  "title": "강풍에 교회 십자가 추락…새해 첫날부터 '날벼락'",
+  "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010040&t=NN",
+  "press": "wowtv.co.kr",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T15:49:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 교회 첨탑 십자가가 떨어져 나무 위로 추락함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "285809ba4a39adfe",
+  "title": "영광서 교회 첨탑 십자가 나무 위로 추락…\"강풍 주의\"",
+  "link": "http://www.yonhapnewstv.co.kr/news/AKR20270101160531Zy1",
+  "press": "연합뉴스TV",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T16:06:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍으로 교회 첨탑 십자가가 추락해 주변 통제 및 안전조치 진행",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "8db2ad5839ae711a",
+  "title": "강풍 휘몰아치자 '뚝'…영광에서 교회 '첨탑 십자가' 추락",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919622&plink=ORI&cooper=NAVER",
+  "press": "SBS",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T16:14:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 교회 첨탑 십자가가 떨어져 나무 위에 걸림",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "13f3aa9a40bd50a3",
+  "title": "강원 새해 첫날 산불·화재·산악사고 잇따라…주택 사고 7명 부상",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798675",
+  "press": "gukjenews.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T16:24:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 사유림 0.9㏊가 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "0802c3d3e4c06e4a",
+  "title": "새해 첫날 제주공항 사전결항 포함 110편 취소… 75편 지연",
+  "link": "https://www.fnnews.com/news/202701011639480151",
+  "press": "파이낸셜뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T16:45:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍과 눈보라로 제주공항 항공편 110편 결항됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "d2d939050e5c057c",
+  "title": "새해 첫날 몰아친 강풍·한파… 하늘길·바닷길 차질",
+  "link": "https://www.kmib.co.kr/article/20270101500264",
+  "press": "국민일보",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T16:45:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39020"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "한파"
+  ],
+  "summary": "강풍과 결빙으로 차량 사고와 하늘길·바닷길 차질이 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "20b043138e69463c",
+  "title": "양양 인구저수지 인근 야산 산불…사유림 0.9㏊ 소실",
+  "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798699",
+  "press": "gukjenews.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T16:50:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "야산 산불로 사유림 0.9㏊가 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "dc545d3c4c38b579",
+  "title": "새해 직전 한파주의보...서울 계량기 동파 11건 접수",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701011720238943",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T17:20:00+09:00",
+  "date": "2026-12-31",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 계량기 동파 11건이 발생해 모두 복구됨",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "bc41df55898c67e0",
+  "title": "새해 첫날 제주, 강풍·대설 피해 잇따라",
+  "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403897",
+  "press": "jejudomin.co.kr",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T17:32:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍·대설로 교통사고와 안전조치 신고 32건 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "3b380d32a52545ca",
+  "title": "\"쓰러지고 날리고\"...새해 첫날 덮친 강풍에 피해 속출",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701011757092003",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T17:57:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 시설물 파손과 항공기 결항 등 피해 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "0677c88e788f4a2e",
+  "title": "제주 새해 첫날 강풍·폭설…차량 전복·어선 화재 잇따라(종합2보)",
+  "link": "https://www.yna.co.kr/view/AKR20270101038452056?input=1195m",
+  "press": "연합뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T18:23:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 폭설로 차량 전복과 어선 화재가 잇따라 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "91fc24b047355c69",
+  "title": "경기 눈·한파…고드름 제거·낙상 구급 등 소방활동 51건",
+  "link": "https://www.yna.co.kr/view/AKR20270101061200061?input=1195m",
+  "press": "연합뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T18:37:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 낙상 구급, 고드름 제거, 수도관 동파 등 소방 출동 51건 발생",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "26bb6c121a698cdd",
+  "title": "영광군 영송교회 첨탑 십자가 강풍에 추락, 인명피해 없어",
+  "link": "http://www.paxetv.com/news/articleView.html?idxno=290741",
+  "press": "paxetv.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T18:46:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 교회 첨탑 십자가가 떨어져 나무 위로 추락함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "569dafd0bd7eca90",
+  "title": "새해 첫날 전남광주 폭설·강풍 피해 잇따라…소방 출동 24건",
+  "link": "https://www.nocutnews.co.kr/news/6630148?utm_source=naver&utm_medium=article&utm_campaign=20270101184654",
+  "press": "노컷뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T18:47:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "24",
+   "36"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍·대설로 전남광주 곳곳 소방 출동 24건 발생함",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "eabfc12ddd556f4b",
+  "title": "제주 새해 첫날 강풍·폭설…차량 전복·어선 화재 잇따라",
+  "link": "https://www.ajunews.com/view/20270101190122316",
+  "press": "ajunews.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T19:10:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 건물 지붕 파손과 나무 쓰러짐 발생",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "4e5eb99dc44fa0b4",
+  "title": "새해 첫날부터 몰아친 강풍·한파… 부산서 신고 속출",
+  "link": "https://www.busan.com/view/busan/view.php?code=2027010119095862737",
+  "press": "부산일보",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T19:12:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "21"
+  ],
+  "hazards": [
+   "강풍",
+   "한파"
+  ],
+  "summary": "강풍과 한파로 부산 곳곳에서 신고가 잇따라 접수됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "3468604caa325c8b",
+  "title": "새해 첫날 강추위‥경기도 곳곳서 '고드름 제거' 등 소방 활동 51건",
+  "link": "https://imnews.imbc.com/news/2027/society/article/10004714_36918.html",
+  "press": "MBC",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T19:20:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "한파로 고드름 제거, 도로 장애, 수도관 동파 등 소방 출동 51건 발생",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "dc17c437bd76fd67",
+  "title": "제주, 강풍.폭설 피해 속출...'유리창 깨지고, 눈길에 차량 미끄러지고...",
+  "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604782",
+  "press": "headlinejeju.co.kr",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T19:22:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 대설로 피해 신고 32건 접수됨, 유리창 파손 등 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "2add74407d7216be",
+  "title": "'다중추돌에 산불도'…새해 첫날 강원서 화재·안전사고 속출(종합)",
+  "link": "https://www.news1.kr/local/kangwon/6405446",
+  "press": "뉴스1",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T19:33:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "양양군 산불로 사유림 약 0.9㏊ 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "343b4fc986f2c69f",
+  "title": "호남·제주 폭설에 강풍…사고·결항 잇따라",
+  "link": "http://www.yonhapnewstv.co.kr/news/MYH20270101195544IZ4",
+  "press": "연합뉴스TV",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T19:56:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "35",
+   "36",
+   "24",
+   "39"
+  ],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "폭설과 강풍에 빙판길 교통사고와 항공편 결항이 잇따라 발생함",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "5346fa957ba36262",
+  "title": "한파 속 산에서 자던 9세 아이 구조…새해 첫날 강원서 사고 속출",
+  "link": "https://www.mt.co.kr/society/2027/01/01/2027010119592179963",
+  "press": "mt.co.kr",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T20:07:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "32610"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "산불로 사유림 0.9㏊ 소실, 인명피해는 없었음",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "62782a391376414d",
+  "title": "강설 뒤 제설·동파...경기 소방 활동 51건",
+  "link": "https://www.ytn.co.kr/_ln/0103_202701012039133886",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T20:39:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "강설과 한파로 소방 출동 51건 발생, 고드름 제거·수도관 동파 등 처리됨",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "9d9ad4b313ad1476",
+  "title": "강풍과 폭설에 사고 속출‥항공기 50여 편 결항",
+  "link": "https://jejumbc.com/NewsArticle/882228",
+  "press": "jejumbc.com",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T20:56:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍",
+   "대설"
+  ],
+  "summary": "강풍과 대설로 신호등 파손 등 30여 건의 피해 신고 접수됨",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "29ae5c1b959acf44",
+  "title": "제주 한림항 어선 2척 불…초속 20m 강풍에 하늘길·뱃길 차질",
+  "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190177.html",
+  "press": "TV조선",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T21:27:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍 속 한림항 어선 화재와 항공·뱃길 결항 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "5c67f8ec5526370b",
+  "title": "전남광주 눈·바람에 피해·통제 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754152&ref=A",
+  "press": "KBS",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T21:41:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "36640"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 교회 첨탑이 부러져 파손됨",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "408d41ca93452e5a",
+  "title": "\"쓰러지고 날리고\"...새해 첫날 덮친 강풍에 피해 속출",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701012158421846",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T21:58:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 시설물이 파손되고 항공기 이착륙이 차질을 빚음",
+  "method": "llm",
+  "query": "강풍 피해"
+ },
+ {
+  "id": "7f860f2b02ea67ed",
+  "title": "2027년 새해 찾아와…한파와 대설에도 소원 빌며 새출발",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754191&ref=A",
+  "press": "KBS",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T22:06:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "35580"
+  ],
+  "sidos": [],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "강풍에 창고 지붕이 주택 인근을 덮쳐 안전조치가 이뤄짐",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "e3dc81ef8eb26309",
+  "title": "새해 첫날 전국 꽁꽁…한파에 동파·정전, 폭설에 하늘·뱃길 막혀(종합...",
+  "link": "https://www.news1.kr/society/incident-accident/6405469",
+  "press": "뉴스1",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T22:11:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "37630"
+  ],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "한파",
+   "대설",
+   "강풍"
+  ],
+  "summary": "한파로 수도계량기 동파와 난방 중단, 정전이 잇따름",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "a0dd043a4f34ec7d",
+  "title": "서울 강추위에 계량기 동파 4건…모레까지 아침 최저 영하 12도",
+  "link": "https://news.jtbc.co.kr/article/NB12335914?influxDiv=NAVER",
+  "press": "JTBC",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T22:17:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "11"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "수도계량기 동파 사고 4건 발생함",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "02fe0fcacb88c851",
+  "title": "새해 첫날 한림항 어선 화재…강풍, 폭설에 사고 잇따라",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754243&ref=A",
+  "press": "KBS",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T22:36:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "39010"
+  ],
+  "sidos": [],
+  "hazards": [
+   "대설",
+   "강풍"
+  ],
+  "summary": "대설·강풍으로 차량 전복, 신호등 파손 등 피해 30여 건 발생",
+  "method": "llm",
+  "query": "대설 피해"
+ },
+ {
+  "id": "9a14e81ca4c2ff3e",
+  "title": "의령 궁류면 야산 불…55분 만에 큰불 잡혀",
+  "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754252&ref=A",
+  "press": "KBS",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T22:45:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "38510"
+  ],
+  "sidos": [],
+  "hazards": [
+   "산불"
+  ],
+  "summary": "궁류면 야산에서 산불이 나 산림이 소실됨",
+  "method": "llm",
+  "query": "산불 피해"
+ },
+ {
+  "id": "543100aef7ad5cf8",
+  "title": "강설 뒤 제설·동파...경기 소방 활동 51건",
+  "link": "https://www.ytn.co.kr/_ln/0103_202701012304425326",
+  "press": "YTN",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T23:04:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "31"
+  ],
+  "hazards": [
+   "한파"
+  ],
+  "summary": "강설·한파로 고드름 제거, 도로 장애, 수도관 동파 등 소방 출동 51건 발생함",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "7b5d706f5ab3c5f9",
+  "title": "새해 첫날 전국 '꽁꽁'…한파에 대구·경북 연쇄 정전·고양 난방 중단...",
+  "link": "https://www.fnnews.com/news/202701012314297821",
+  "press": "파이낸셜뉴스",
+  "published": "2027-01-01",
+  "published_at": "2027-01-01T23:17:00+09:00",
+  "date": "2027-01-01",
+  "codes": [
+   "31100",
+   "37630"
+  ],
+  "sidos": [
+   "22",
+   "39"
+  ],
+  "hazards": [
+   "한파",
+   "대설",
+   "강풍"
+  ],
+  "summary": "한파로 정전과 난방 중단, 수도계량기 동파 피해 발생함",
+  "method": "llm",
+  "query": "한파 동파"
+ },
+ {
+  "id": "5d4f841cb6751deb",
+  "title": "\"쓰러지고 날리고\"...새해 첫날 덮친 강풍에 피해 속출",
+  "link": "https://www.ytn.co.kr/_ln/0115_202701020455158482",
+  "press": "YTN",
+  "published": "2027-01-02",
+  "published_at": "2027-01-02T04:55:00+09:00",
+  "date": "2027-01-01",
+  "codes": [],
+  "sidos": [
+   "39"
+  ],
+  "hazards": [
+   "강풍"
+  ],
+  "summary": "새해 첫날 강풍으로 시설물 파손과 항공기 결항이 잇따라 발생함",
+  "method": "llm",
+  "query": "강풍 피해"
  }
 ]
