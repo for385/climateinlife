@@ -960,6 +960,16 @@
   .rc-se th { font-size: 12.5px; font-weight: 700; color: #7A8799; } .rc-se thead th { padding-bottom: 2px; }
   .rc-se tbody th { text-align: left; width: 64px; } .rc-se tbody th a { color: #0E2A47; font-size: 14.5px; font-weight: 800; text-decoration: none; } .rc-se tbody th a:hover { text-decoration: underline; }
   .rc-se td { height: 26px; background: #F3F6FA; border-radius: 4px; padding: 0; position: relative; } .rc-se td i { position: absolute; inset: 0; border-radius: 4px; background: #2F5BA3; }
+  .rc-se td button { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: none; border-radius: 4px; cursor: pointer; }
+  .rc-se td button:hover { outline: 2px solid #0E2A47; outline-offset: 1px; } .rc-se td button.on { outline: 3px solid #FFB547; outline-offset: 1px; z-index: 1; }
+  .rc-se td button:focus-visible, .rc-hm button:focus-visible { outline: 3px solid #7FD4A8; outline-offset: 2px; }
+  .rc-hm { margin-top: 18px; padding-top: 16px; border-top: 1px dashed #DCE3EC; }
+  .rc-hm h3 { margin: 0 0 10px; font-size: 19px; color: #0E2A47; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; } .rc-hm h3 span { font-size: 14px; font-weight: 600; color: #5A6B80; }
+  .rc-hm .lb { margin: 12px 0 6px; font-size: 13px; font-weight: 800; color: #5A6B80; }
+  .rc-days, .rc-regs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+  .rc-days button { font: inherit; font-size: 14px; font-weight: 700; color: #0E2A47; background: #EEF3FA; border: 0; border-radius: 8px; padding: 6px 10px; cursor: pointer; } .rc-days button:hover { background: #DCE6F4; } .rc-days b { color: #2F5BA3; margin-left: 2px; }
+  .rc-regs a { font-size: 14px; font-weight: 700; color: #0E2A47; text-decoration: none; border: 1px solid #DCE3EC; border-radius: 8px; padding: 5px 9px; } .rc-regs a:hover { border-color: #0E2A47; } .rc-regs b { color: #4C6EB8; font-size: 12.5px; } .rc-regs span { font-size: 13px; color: #7A8799; align-self: center; }
+  .rc-more a { color: #2C4F8F; font-weight: 800; }
   .rc-se .t { width: 52px; background: none; text-align: right; font-size: 13.5px; font-weight: 700; color: #33475E; }
   .rc-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
   .rc-rk { margin: 0; padding: 0; list-style: none; counter-reset: rk; }
@@ -2235,7 +2245,7 @@ V.recap = () => {
   const peak = r => { let s = 0, w = 0; r.forEach((v, i) => { const a = (i + 0.5) / 12 * 2 * Math.PI; s += v * Math.sin(a); w += v * Math.cos(a); }); let t = Math.atan2(s, w) / (2 * Math.PI) * 12; if (t < 0) t += 12; return (t + 11) % 12; };
   hzM.sort((a, b) => peak(a[1]) - peak(b[1]));
   const season = `<table class="rc-se"><thead><tr><th></th>${MONTHS.map((m, i) => `<th>${i + 1}</th>`).join('')}<th class="t">합계</th></tr></thead><tbody>${hzM.map(([h, r, t]) => { const mx = Math.max(...r);
-    return `<tr><th><a href="${link('/hazard/' + h)}">${h}</a></th>${r.map((v, i) => `<td title="${h} ${i + 1}월: ${v}건"><i style="opacity:${v ? (0.12 + 0.88 * v / mx).toFixed(2) : 0}"></i></td>`).join('')}<td class="t">${t}</td></tr>`; }).join('')}</tbody></table>`;
+    return `<tr><th><a href="${link('/hazard/' + h)}">${h}</a></th>${r.map((v, i) => `<td>${v ? `<button type="button" data-h="${h}" data-m="${i + 1}" aria-label="${h} ${i + 1}월 ${v}건, 눌러서 자세히" title="${h} ${i + 1}월: ${v}건"><i style="opacity:${(0.12 + 0.88 * v / mx).toFixed(2)}"></i></button>` : ''}</td>`).join('')}<td class="t">${t}</td></tr>`; }).join('')}</tbody></table>`;
   const dCnt = byRegion(EVENTS), kinds = {}; EVENTS.forEach(e => (kinds[e.code] = kinds[e.code] || new Set()).add(e.hz));
   const rank = (rows, unit) => `<ol class="rc-rk">${rows.slice(0, 5).map(([c, v]) => `<li><a href="${link('/region/' + c)}">${REG_BY[c].sidoShort} ${REG_BY[c].name}</a><b>${v}${unit}</b></li>`).join('')}</ol>`;
   const mostD = Object.entries(dCnt).sort((a, b) => b[1] - a[1]), mostK = Object.entries(kinds).map(([c, s]) => [c, s.size]).sort((a, b) => b[1] - a[1] || dCnt[b[0]] - dCnt[a[0]]);
@@ -2247,13 +2257,26 @@ V.recap = () => {
       <p class="rc-sub">${total}일 가운데 ${hit}일, 전국 어딘가에서 뉴스로 확인된 피해가 났어요.${best[0] > 1 ? ` 가장 길게 이어진 때는 ${fmt(best[1])}부터 ${fmt(best[2])}까지 ${best[0]}일이에요.` : ''}</p></header>
     <section class="rc-sec">${cal}<div class="rc-day" id="rcDay" aria-live="polite"></div></section>
     <section class="rc-sec"><h2>피해가 가장 넓게 난 날</h2><ol class="rc-big">${top.map((k, i) => `<li><button type="button" data-k="${k}"><span class="d">${fmt(k)}</span><span class="h">${hzTxt(k)}</span><b>${n(k)}<small>곳</small></b></button></li>`).join('')}</ol></section>
-    <section class="rc-sec"><h2>재해마다 계절이 있어요</h2><p class="rc-note">칸이 진할수록 그 재해가 그달에 많았어요. 줄마다 가장 많은 달이 가장 진해요. 재해 이름을 누르면 그 재해 화면으로 가요.</p>${season}</section>
+    <section class="rc-sec"><h2>재해마다 계절이 있어요</h2><p class="rc-note">칸이 진할수록 그 재해가 그달에 많았어요. 줄마다 가장 많은 달이 가장 진해요. 칸을 누르면 그달 피해 난 곳이 나와요.</p>${season}<div class="rc-hm" id="rcHm" aria-live="polite"></div></section>
     <section class="rc-sec rc-two"><div><h2>피해 난 날이 가장 많은 곳</h2>${rank(mostD, '일')}</div><div><h2>가장 여러 재해를 겪은 곳</h2>${rank(mostK, '가지')}</div></section>
   </div>`;
   const box = document.getElementById('rcDay');
   const pickDay = k => { box.innerHTML = dayBox(k); app.querySelectorAll('.rc-cal button').forEach(b => b.classList.toggle('on', +b.dataset.k === k)); };
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { pickDay(+b.dataset.k); if (b.closest('.rc-big')) box.closest('.rc-sec').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
   if (top[0]) pickDay(top[0]);
+  // 계절표 칸: 그 재해가 그달 어디서, 어느 날 났는지
+  const hm = document.getElementById('rcHm');
+  const pickHM = (h, m) => { const ev = EVENTS.filter(e => e.hz === h && e.m === m), rc = {}, dc = {};
+    ev.forEach(e => { rc[e.code] = (rc[e.code] || 0) + 1; dc[e.d] = (dc[e.d] || 0) + 1; });
+    const regs = Object.entries(rc).filter(([c]) => REG_BY[c]).sort((a, b) => b[1] - a[1]), days = Object.entries(dc).sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, 5);
+    hm.innerHTML = `<h3>${m}월 ${h}<span>시군구 ${regs.length}곳, 피해 ${ev.length}건</span></h3>
+      <p class="lb">가장 넓게 난 날</p><p class="rc-days">${days.map(([d, v]) => `<button type="button" data-k="${m * 100 + +d}">${m}월 ${d}일 <b>${v}곳</b></button>`).join('')}</p>
+      <p class="lb">피해 난 곳</p><p class="rc-regs">${regs.slice(0, 16).map(([c, v]) => `<a href="${link('/region/' + c)}">${REG_BY[c].sidoShort} ${REG_BY[c].name}${v > 1 ? ` <b>${v}일</b>` : ''}</a>`).join('')}${regs.length > 16 ? `<span>외 ${regs.length - 16}곳</span>` : ''}</p>
+      <p class="rc-more"><a href="${link('/hazard/' + h)}">${h} 화면에서 1년 전체 보기</a></p>`;
+    app.querySelectorAll('.rc-se button').forEach(b => b.classList.toggle('on', b.dataset.h === h && +b.dataset.m === m));
+    hm.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { pickDay(+b.dataset.k); box.closest('.rc-sec').scrollIntoView({ block: 'start' }); }); };
+  app.querySelectorAll('.rc-se button').forEach(b => b.onclick = () => pickHM(b.dataset.h, +b.dataset.m));
+  const hz0 = hzM.find(x => x[0] === '폭염') || hzM[0]; if (hz0) pickHM(hz0[0], hz0[1].indexOf(Math.max(...hz0[1])) + 1);
 };
 
 V.book = ([id, sub]) => {
