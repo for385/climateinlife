@@ -563,19 +563,19 @@
   .ws-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .wc { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 1px 3px rgba(21,38,58,.08); display: flex; border: 2px solid transparent; cursor: pointer; }
   .wc:hover { border-color: #C4D2EA; } .wc.sel { border-color: #4C6EB8; }
-  .wc .tb { width: 118px; flex: none; background: #DCE6F4; padding: 12px; display: flex; flex-direction: column; gap: 5px; } .wc .tb > * { flex: none; }
-  .wc .tb .h { display: block; height: 8px; width: 70%; background: var(--planetary); border-radius: 2px; margin-bottom: 3px; } .wc .tb .l { display: block; height: 3px; background: #B5C1D1; border-radius: 2px; }
-  .wc .tb .l.d { background: repeating-linear-gradient(90deg, #9AA8BC 0 3px, transparent 3px 5px); }
-  .wc .row { display: flex; gap: 5px; height: 34px; } .wc .bx2 { flex: 1; background: #fff; border-radius: 4px; display: block; height: 34px; }
-  .wc .mini { flex: 1; background: #fff; border-radius: 4px; display: flex; align-items: flex-end; gap: 3px; padding: 4px; } .wc .mini em { flex: 1; background: #4C6EB8; border-radius: 1px; }
-  .wc .g2, .wc .g3, .wc .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; } .wc .g3, .wc .cmp { grid-template-columns: 1fr 1fr 1fr; }
-  .wc .g2 span, .wc .g3 span { height: 13px; border: 1px solid #9FB4DE; border-radius: 3px; background: #fff; }
-  .wc .cmp span { background: #fff; border-radius: 3px; padding: 3px; display: flex; flex-direction: column; gap: 3px; height: 34px; }
-  .wc .cal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; } .wc .cal span { height: 13px; background: #fff; border-radius: 2px; }
-  .wc .cal .a { background: #9FB4DE; } .wc .cal .b { background: #E8B65C; } .wc .cal .c { background: #73B58A; } .wc .cal .d { background: #4C6EB8; }
-  .wc .hb { display: flex; flex-direction: column; gap: 4px; background: #fff; border-radius: 4px; padding: 5px; } .wc .hb em { height: 7px; background: #4C6EB8; border-radius: 2px; } .wc .hb em:first-child { background: var(--navy); }
-  .wc .dn { flex: none; border-radius: 50%; background: conic-gradient(#0E2A47 0 30%, #4C6EB8 0 55%, #9FB4DE 0 75%, #D5D9DF 0); height: 34px; width: 34px; -webkit-mask: radial-gradient(circle, transparent 8px, #000 9px); mask: radial-gradient(circle, transparent 8px, #000 9px); }
-  .wc .bd { padding: 14px 16px; display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 0; }
+  :is(.wc, .rg-ws) .tb { width: 118px; flex: none; background: #DCE6F4; padding: 12px; display: flex; flex-direction: column; gap: 5px; } :is(.wc, .rg-ws) .tb > * { flex: none; }
+  :is(.wc, .rg-ws) .tb .h { display: block; height: 8px; width: 70%; background: var(--planetary); border-radius: 2px; margin-bottom: 3px; } :is(.wc, .rg-ws) .tb .l { display: block; height: 3px; background: #B5C1D1; border-radius: 2px; }
+  :is(.wc, .rg-ws) .tb .l.d { background: repeating-linear-gradient(90deg, #9AA8BC 0 3px, transparent 3px 5px); }
+  :is(.wc, .rg-ws) .row { display: flex; gap: 5px; height: 34px; } :is(.wc, .rg-ws) .bx2 { flex: 1; background: #fff; border-radius: 4px; display: block; height: 34px; }
+  :is(.wc, .rg-ws) .mini { flex: 1; background: #fff; border-radius: 4px; display: flex; align-items: flex-end; gap: 3px; padding: 4px; } :is(.wc, .rg-ws) .mini em { flex: 1; background: #4C6EB8; border-radius: 1px; }
+  :is(.wc, .rg-ws) .g2, :is(.wc, .rg-ws) .g3, :is(.wc, .rg-ws) .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; } :is(.wc, .rg-ws) .g3, :is(.wc, .rg-ws) .cmp { grid-template-columns: 1fr 1fr 1fr; }
+  :is(.wc, .rg-ws) .g2 span, :is(.wc, .rg-ws) .g3 span { height: 13px; border: 1px solid #9FB4DE; border-radius: 3px; background: #fff; }
+  :is(.wc, .rg-ws) .cmp span { background: #fff; border-radius: 3px; padding: 3px; display: flex; flex-direction: column; gap: 3px; height: 34px; }
+  :is(.wc, .rg-ws) .cal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; } :is(.wc, .rg-ws) .cal span { height: 13px; background: #fff; border-radius: 2px; }
+  :is(.wc, .rg-ws) .cal .a { background: #9FB4DE; } :is(.wc, .rg-ws) .cal .b { background: #E8B65C; } :is(.wc, .rg-ws) .cal .c { background: #73B58A; } :is(.wc, .rg-ws) .cal .d { background: #4C6EB8; }
+  :is(.wc, .rg-ws) .hb { display: flex; flex-direction: column; gap: 4px; background: #fff; border-radius: 4px; padding: 5px; } :is(.wc, .rg-ws) .hb em { height: 7px; background: #4C6EB8; border-radius: 2px; } :is(.wc, .rg-ws) .hb em:first-child { background: var(--navy); }
+  :is(.wc, .rg-ws) .dn { flex: none; border-radius: 50%; background: conic-gradient(#0E2A47 0 30%, #4C6EB8 0 55%, #9FB4DE 0 75%, #D5D9DF 0); height: 34px; width: 34px; -webkit-mask: radial-gradient(circle, transparent 8px, #000 9px); mask: radial-gradient(circle, transparent 8px, #000 9px); }
+  :is(.wc, .rg-ws) .bd { padding: 14px 16px; display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 0; }
   .wc .tg { display: flex; gap: 6px; flex-wrap: wrap; } .wc .tg span { font-size: 12px; font-weight: 700; border-radius: 6px; padding: 2px 7px; }
   .wc .kd { background: var(--planetary); color: #fff; } .wc .gr { background: #E8EEF7; color: var(--planetary); } .wc .tm { background: #F1F3F6; color: #4A5D75; }
   .wc h3 { margin: 2px 0 0; font-size: 18px; font-weight: 800; } .wc p { margin: 0; font-size: 13.5px; color: #4A5D75; line-height: 1.5; } .wc .pk { font-size: 12.5px; color: #7D8CA0; margin-top: auto; }
@@ -1016,6 +1016,21 @@
     --s-page1: #DBEFF5; --s-page2: #E9F6F9; --s-page3: #F3FAFC; --s-wash1: rgba(243,250,252,.50); --s-wash2: rgba(243,250,252,.70); --s-photo: linear-gradient(180deg, var(--s-page1), var(--s-page3)); }
   :root[data-season="가을"] { --s-h1: #382015; --s-h2: #5C3822; --s-chip: #5C3822; --s-ring: #F2B766; --s-ringbg: rgba(242,183,102,.16); --s-mark: #D98A2B; --s-pin: #F2B766;
     --s-page1: #F3E8DA; --s-page2: #F8F0E6; --s-page3: #FBF8F3; --s-wash1: rgba(251,248,243,.55); --s-wash2: rgba(251,248,243,.72); --s-photo: linear-gradient(180deg, var(--s-page1), var(--s-page3)); }
+  /* 우리 동네: 이 동네로 활동지 만들기 */
+  .rg-act { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+  #rgWs { background: #0E2A47; } #rgWs::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-3px) rotate(45deg); transition: transform .15s; }
+  #rgWs.on::after { transform: translateY(1px) rotate(-135deg); }
+  .rg-ws { margin: 14px 0 4px; padding: 18px 0 6px; border-top: 2px solid #0E2A47; }
+  .rg-ws .h { margin: 0 0 12px; font-size: 15px; color: #33475E; } .rg-ws .h b { color: #0E2A47; }
+  .rg-ws ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .rg-ws li a { display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: #0E2A47; border: 1px solid #DCE3EC; border-radius: 12px; padding: 10px; height: 100%; box-sizing: border-box; }
+  .rg-ws li a:hover { border-color: #0E2A47; } .rg-ws li a:focus-visible { outline: 3px solid #7FD4A8; outline-offset: 2px; }
+  .rg-ws li a > :first-child { width: 100%; height: 86px; border-radius: 8px; overflow: hidden; }
+  .rg-ws .t b { display: block; font-size: 15px; } .rg-ws .t span { font-size: 12.5px; color: #5A6B80; }
+  .rg-ws .more { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin: 12px 0 0; font-size: 13px; color: #7A8799; } .rg-ws .more a { color: #2C4F8F; font-weight: 800; }
+  @media (max-width: 900px) { .rg-ws ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 480px) { .rg-act .btn { font-size: 13.5px; padding: 8px 10px; } .rg-ws li a > :first-child { height: 70px; } }
+  @media print { .rg-act, .rg-ws { display: none !important; } }
 </style>
 </head>
 <body>
@@ -1627,8 +1642,11 @@ V.region = ([code]) => {
     document.getElementById('cnt').textContent = `${list.length}건`; wireTable(document.getElementById('tbl'), draw);
   };
   app.innerHTML = `
-    <div class="crumb"><a href="${link('/')}">← 지도로</a><button class="btn ghost" id="copy">링크 복사</button></div>
+    <div class="crumb"><a href="${link('/')}">← 지도로</a><span class="rg-act"><button class="btn" id="rgWs" aria-expanded="false" aria-controls="rgWsBox">이 동네로 활동지 만들기</button><button class="btn ghost" id="copy">링크 복사</button></span></div>
     <h1 class="title"><a href="${link('/province/' + r.sidoShort)}">${r.sido}</a> ${r.name}${yearChip()}<span class="cap">${PERIOD}</span></h1>
+    <div class="rg-ws" id="rgWsBox" hidden><p class="h"><b>${r.name}</b> 기사와 자료가 채워진 활동지를 골라요. 고르면 바로 미리보기와 인쇄 화면으로 가요.</p>
+      <ul>${WS_REGION_T.map(t => { const w = WS_T[t]; return `<li><a href="${link('/worksheet/' + code, { type: t })}" data-ws="${t}">${wsThumb(t)}<span class="t"><b>${w.n}</b><span>${w.gr}, ${w.tm}</span></span></a></li>`; }).join('')}</ul>
+      <p class="more"><a href="${link('/worksheets')}">활동지 전체 보기</a><span>재해 유형 탐구 카드는 동네가 아니라 재해를 골라 만들어요.</span></p></div>
     ${warnBanner(code)}<div class="kpis two-col">
       <div class="kpi"><div class="k">피해 발생일</div><div class="n">${nDays(all)}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날(유형이 겹쳐도 하루)</div></div>
       <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">월별 피해 발생일 · ${r.sidoShort} 추이 보기 →</div>
@@ -1652,6 +1670,9 @@ V.region = ([code]) => {
   document.getElementById('fHz').onchange = e => go('/region/' + code, { hz: e.target.value });
   document.querySelectorAll('[data-rhz]').forEach(b => b.onclick = () => go('/region/' + code, { hz: b.dataset.rhz === fHz ? '' : b.dataset.rhz }));
   document.getElementById('copy').onclick = () => { try { navigator.clipboard.writeText(location.href).catch(() => {}); } catch (_) {} toast('링크를 복사했습니다'); };
+  const rgB = document.getElementById('rgWs'), rgBox = document.getElementById('rgWsBox');   // 이 동네로 활동지 만들기: 단추 아래로 활동지 5가지가 펼쳐진다
+  rgB.onclick = () => { const open = rgBox.hidden; rgBox.hidden = !open; rgB.setAttribute('aria-expanded', open); rgB.classList.toggle('on', open); if (open) rgBox.querySelector('a').focus({ preventScroll: true }); };
+  rgBox.querySelectorAll('[data-ws]').forEach(a => a.addEventListener('click', () => wsRemember(code)));
 };
 
 // ════════════════ 활동지(NIE) ════════════════
