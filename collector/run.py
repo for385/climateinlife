@@ -185,7 +185,9 @@ def write_site(sites: dict[int, dict]) -> None:
         cnt = Counter((e['code'], e['hz'], e['m']) for e in site['events'])
         # 유형 ''행은 유형 구분 없이 센 날짜 수('전체' 선 그래프용: 같은 날 대설·강풍이 겹쳐도 하루)
         cnt.update(Counter((c, '', m) for c, m, _ in {(e['code'], e['m'], e['d']) for e in site['events']}))
-        monthly = {'through': site['through'], 'rows': [[c, h, m, n] for (c, h, m), n in sorted(cnt.items())]}
+        monthly = {'through': site['through'], 'rows': [[c, h, m, n] for (c, h, m), n in sorted(cnt.items())],
+                   # 날짜별(시군구, 유형, 월*100+일): 이듬해 화면의 '작년 같은 기간' 숫자용. 기사 내용은 넣지 않는다
+                   'days': [[c, h, md] for c, h, md in sorted({(e['code'], e['hz'], e['m'] * 100 + e['d']) for e in site['events']})]}
         (DATA / f'monthly-{y}.js').write_text(
             head + 'window.CLIMATE_MONTHLY = window.CLIMATE_MONTHLY || {};\n'
             + f'window.CLIMATE_MONTHLY[{y}] = ' + json.dumps(monthly, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
