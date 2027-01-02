@@ -1062,6 +1062,59 @@
   .trendkpi .tk-l { display: block; margin-top: 4px; color: var(--link); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
   .rc-go { gap: 6px 20px; } .rc-go a:hover { color: var(--ink); }
   @media (max-width: 760px) { .bk-lv a { flex: 1; justify-content: center; padding: 0 8px; } .rc-go a { padding: 4px 0; font-size: var(--fs-sub); } .rc-go { gap: 4px 14px; flex-wrap: wrap; } .seg button { min-height: 34px; padding: 0 12px; } }
+  /* ═══ 종이 규칙(.claude/skills/climate-site-design, 인쇄물) — 활동지, 절별 PDF, 용어 카드를 같은 틀로 ═══
+     A4 794px 기준 글자: 표시 28(표지·카드 낱말), 제목 24, 구역 16, 문항 14, 본문 13, 보조 11, 바닥글 10 */
+  .ws-sheet { padding: 13mm 14mm 12mm; }
+  /* 머리: 시리즈 이름(보조) → 제목 24 → 설명 13, 오른쪽 학년 반/이름, 아래 남색 2px 선 */
+  .ws-sheet .hd, .bkp .sh-h { border-bottom: 2px solid var(--ink); padding-bottom: 10px; align-items: flex-end; }
+  .ws-sheet .hd .kk, .bkp .sh-k, .bkp-cover .bkn { display: block; font-size: 11px; font-weight: 700; color: var(--pencil); margin: 0 0 4px; }
+  .ws-sheet .hd h1, .bkp .sh-h h3 { font-size: 24px; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; margin: 0; color: var(--ink); }
+  .ws-sheet .hd .s, .bkp .sh-p, .bkp-name > span { font-size: 13px; color: var(--pencil); margin-top: 4px; }
+  .ws-sheet .nm, .bkp .sh-h .nm { font-size: 13px; line-height: 2.1; color: var(--ink); text-align: right; white-space: nowrap; }
+  .ws-sheet .nm span, .bkp .sh-h .nm i { display: inline-block; width: 110px; border-bottom: 1px solid var(--ink); margin-left: 6px; }
+  .bkp-name { border-bottom: 0 !important; padding-bottom: 0; margin-bottom: 4px; align-items: center !important; }
+  /* 쪽머리(절별 PDF, 용어 카드): 단계, 무엇, 딱지, 절 이름 */
+  .bkp-hd { border-bottom: 2px solid var(--ink); padding: 0 0 8px; margin: 0 0 14px; gap: 10px; }
+  .bkp-hd b { font-size: 13px; font-weight: 800; color: var(--link); } .bkp-hd span { font-size: 16px; font-weight: 800; color: var(--ink); }
+  .bkp-hd em { font-size: 11px; color: var(--pencil); }
+  .bkp-pg.ws .bkp-hd { border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin-bottom: 12px; }
+  /* 딱지: 모서리 6, 11/700. 학생용·재해는 하늘, 교육자용은 모래 */
+  .ws-sheet .hz, .bkp-hd i { display: inline-block; font-style: normal; font-size: 11px; font-weight: 700; line-height: 1.5; padding: 1px 7px; border-radius: 6px; border: 0; background: #E8EEF7; color: var(--ink); align-self: center; }
+  .bkp-hd.t i { background: #FFF1D6; color: #6B4A10; border: 0; }
+  /* 구역 제목: 16/800, 번호는 남색 동그라미 22 */
+  .ws-sheet h2, .bkp-h { font-size: 16px; font-weight: 800; color: var(--ink); margin: 16px 0 8px; }
+  .ws-sheet h2 b, .bkp .sn { width: 22px; height: 22px; line-height: 22px; font-size: 13px; }
+  .ws-sheet h2 small { font-size: 11px; font-weight: 400; color: var(--pencil); margin-left: 6px; }
+  .bkp-pg.key .bkp-h { border-bottom: 2px solid var(--sand); }
+  /* 글: 문항 14/700, 본문 13, 보조 11 */
+  .bkp .bk-sheet li p, .bkp-quiz p, .bkp-tq .td { font-size: 14px; }
+  .bkp, .bkp .bk-doc, .ws-sheet .q, .ws-sheet .bx, .ws-sheet .src, .ws-sheet .tt, .bkp-ans, .bkp .bk-keys, .bkp-keyn { font-size: 13px; }
+  .ws-sheet .g6 .bx { font-size: 13px; } .ws-sheet table { font-size: 12px; }
+  .ws-sheet .kv small, .ws-sheet .g6 .bx small, .ws-sheet .by, .ws-sheet .art .mt, .ws-sheet .cap, .ws-sheet .cap2, .ws-sheet .lg, .ws-sheet .lgd, .ws-sheet .ex, .ws-sheet .qrn, .ws-sheet .dd, .bkp .bk-keys .kq, .bkp .bk-keys .kk, .bkp-quiz .st, .bkp-cover .bkp-toc li, .bkp-cover .bkp-toc small, .tcd .tk, .tcd .tp { font-size: 11px; }
+  .ws-sheet .g6 .bx small { color: var(--pencil); }
+  /* 선과 상자: 쓰는 줄은 #B9C6D8 1px, 칸은 1.5px 모서리 8, 자료 상자는 모서리 12 */
+  .ws-sheet .ln, .bkp-quiz .ln { border-bottom: 1px solid var(--pill-line); }
+  .ws-sheet .paper .rule i { border-bottom-color: var(--pill-line); }
+  .bk-sheet .ans { background: repeating-linear-gradient(transparent 0 27px, var(--pill-line) 27px 28px); }
+  .bk-sheet .ans.draw, .ws-sheet .bx { border: 1.5px solid var(--pill-line); border-radius: 8px; }
+  .bk-sheet .ans.draw { border-style: dashed; background: none; }
+  .ws-sheet .paper { border: 1.5px solid var(--pill-line); border-radius: 12px; }
+  .ws-sheet .auto, .ws-sheet .src { background: #F4F8FD; border: 1px solid var(--rule); border-radius: 12px; }
+  .ws-sheet .kv { border-radius: 8px; }
+  /* 바닥글: 왼쪽 출처 한 줄, 오른쪽 주소·날짜, 위 1px 선, 10/연필 */
+  .ws-sheet .ft, .bkp-foot { display: flex; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--rule); font-size: 10px; color: var(--pencil); text-align: left; }
+  .bkp-foot { margin: auto 0 0; padding-top: 8px; }
+  /* 표지 */
+  .bkp-cover { border-top: 3px solid var(--ink); }
+  .bkp-cover h1 { font-size: 28px; }
+  .bkp-cover .cn { font-size: 13px; color: var(--link); }
+  /* 용어 카드 */
+  .tcd .tk { font-weight: 700; color: var(--link); } .tcd p { font-size: 14px; } .tcd .tp { color: var(--pencil); }
+  /* 활동지는 종이 크기 그대로(여백은 종이 안쪽 14mm), 책 PDF는 @page 여백 13·14mm. 이름 붙인 쪽으로 나눠 서로 섞이지 않게 */
+  @media print { .ws-sheet { page: wsheet; } @page wsheet { size: A4; margin: 0; } }
+  .card:has(> .bkp), #app .card:has(> .bkp) { border: 0 !important; padding: 0 !important; margin: 0 !important; background: none !important; box-shadow: none !important; border-radius: 0 !important; max-width: none !important; }
+  /* 화면에서 A4 종이가 좁은 폭을 넘지 않게: 종이는 그대로 두고 그 칸 안에서 옆으로 밀어 봐요 */
+  @media screen and (max-width: 860px) { body:has(.bkp) { overflow-x: hidden; } .bkp { overflow-x: auto; padding: 12px; -webkit-overflow-scrolling: touch; } .bkp-pg { margin: 0 0 16px; } }
 </style>
 </head>
 <body>
@@ -1898,9 +1951,9 @@ V.worksheet = ([arg]) => {
   const perK = wsPer(); if (wsLoadPrev(perK)) return;
   const D = wsData(perK), per = D.label;
   const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
-  const head = (t, sub) => `<div class="hd"><div><h1>${t}</h1><div class="s">${sub}</div></div><div class="nm">학년 반 <span></span><br>이름 <span></span></div></div>`;
-  const foot = `<div class="ft"><span>자료: 우리동네 기후위험 지도 (climateinlife.kr) · 기사는 자동으로 모아 틀릴 수 있어요</span><span>${today} 출력</span></div>`;
-  const H2 = (n, t, s) => `<h2><b>${n}</b>${t}${s ? ` <small>· ${s}</small>` : ''}</h2>`;
+  const head = (t, sub) => `<div class="hd"><div><span class="kk">우리동네 기후위험 지도 활동지</span><h1>${t}</h1><div class="s">${sub}</div></div><div class="nm">학년 반 <span></span><br>이름 <span></span></div></div>`;
+  const foot = `<div class="ft"><span>자료: 우리동네 기후위험 지도. 기사는 자동으로 모아 틀릴 수 있어요.</span><span>climateinlife.kr, ${today} 출력</span></div>`;
+  const H2 = (n, t, s) => `<h2><b>${n}</b>${t}${s ? `<small>${s}</small>` : ''}</h2>`;
   const LN = n => '<div class="ln"></div>'.repeat(n);
   const U = n => `<u>${'&nbsp;'.repeat(n)}</u>`;
   const evOrder = (a, b) => (b.y * 10000 + b.m * 100 + b.d) - (a.y * 10000 + a.m * 100 + a.d) || HAZ.indexOf(a.hz) - HAZ.indexOf(b.hz);
@@ -2328,7 +2381,7 @@ const bookPdf = id => `pdf/book2/${id}.pdf`;
 const bookPdfName = id => `절대지켜2_${BT[id].no}_${BT[id].t.replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ')}.pdf`;
 const PDF_IC = '<svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>';
 const bookPdfA = (id, cls, inner) => `<a class="${cls}" href="${bookPdf(id)}" download="${bookPdfName(id)}" title="읽기 전·읽는 중·읽은 후 자료를 한 파일로 받아요">${PDF_IC}${inner}</a>`;
-const bookSheet = (m, u, lv) => `<div class="bk-sheet"><div class="sh-h"><div><span class="sh-k">${m.ch === '여는 글' ? '프롤로그' : m.ch === '닫는 글' ? '에필로그' : m.ch + ' · ' + m.no}</span><h3>${m.t}</h3><span class="sh-p">책 ${m.pg}쪽을 펴 놓고 풀어요</span></div><div class="nm">학년 반 <i></i><br>이름 <i></i></div></div>
+const bookSheet = (m, u, lv) => `<div class="bk-sheet"><div class="sh-h"><div><span class="sh-k">${m.ch === '여는 글' ? '프롤로그' : m.ch === '닫는 글' ? '에필로그' : m.ch + ', ' + m.no}</span><h3>${m.t}</h3><span class="sh-p">책 ${m.pg}쪽을 펴 놓고 풀어요</span></div><div class="nm">학년 반 <i></i><br>이름 <i></i></div></div>
     <ol>${u.ws[lv].map(q => `<li><p>${q}</p><div class="ans ${/그려|그리고/.test(q) ? 'draw' : ''}"></div></li>`).join('')}</ol><p class="sh-f">《절대 지켜, 사라지는 섬!》 함께 읽기 · climateinlife.kr</p></div>`;
 const bookKey = (u, lv) => `<ol class="bk-keys">${u.ws[lv].map((q, n) => `<li><p class="kq">${q}</p><p class="ka"><b>예시</b>${u.ans[lv][n].a}</p><p class="kk"><b>기준</b>${u.ans[lv][n].k}</p></li>`).join('')}</ol>`;
 const bookBoxes = w => `<span class="bx" role="img" aria-label="${[...w].filter(c => c !== ' ').length}글자">${[...w].map(c => c === ' ' ? '<i class="gap"></i>' : '<i></i>').join('')}</span>`;
@@ -2475,7 +2528,7 @@ function bookPrint(id) {
   const u = BU[id], m = BT[id]; if (!u) { go('/book'); return; }
   // 쪽 머리: 단계, 무엇, 누구용, 절. 꽉 찬 색 띠 대신 남색 선 한 줄이라 흑백 프린터에서도 또렷하다
   const hd = (st, what, who, title = true) => `<header class="bkp-hd${who === '교육자용' ? ' t' : ''}"><b>${st}</b><span>${what}</span><i>${who}</i>${title ? `<em>${m.no} ${m.t}</em>` : ''}</header>`;
-  const foot = '<p class="bkp-foot">《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이)을 읽으며 쓰는 자료예요. 책 본문은 싣지 않았어요. climateinlife.kr</p>';
+  const foot = '<p class="bkp-foot"><span>《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이)을 읽으며 쓰는 자료예요. 책 본문은 싣지 않았어요.</span><span>climateinlife.kr</span></p>';
   const pg = (cls, html) => `<section class="bkp-pg ${cls}">${html}${foot}</section>`;
   const ch = BOOK_TOC.find(c => c.u.some(x => x[0] === id));
   app.innerHTML = pgS(`<div class="bkp">
@@ -2498,17 +2551,17 @@ function bookPrint(id) {
 function bookTermsPrint() {
   const cards = BOOK_UNITS.flatMap(u => u.terms.map(t => ({ ...t, u })));
   const pages = []; for (let i = 0; i < cards.length; i += 8) pages.push(cards.slice(i, i + 8));
-  const foot = '<p class="bkp-foot">《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이)을 읽으며 쓰는 용어 카드예요. 점선을 따라 잘라 써요. climateinlife.kr</p>';
+  const foot = '<p class="bkp-foot"><span>《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이)을 읽으며 쓰는 용어 카드예요. 점선을 따라 잘라 써요.</span><span>climateinlife.kr</span></p>';
   app.innerHTML = `<div class="bkp">${pages.map((pc, n) => `<section class="bkp-pg tc">
     <header class="bkp-hd"><b>용어 카드</b><span>${n ? '' : `${BOOK_UNITS.length}개 절, 낱말 ${cards.length}개`}</span><em>《절대 지켜, 사라지는 섬!》 함께 읽기</em></header>
-    <div class="tcg">${pc.map(c => `<div class="tcd"><span class="tk">${c.u.no}${c.u.no.length > 4 ? '' : ' · ' + c.u.title}</span><b>${c.w}</b><p>${c.d}</p><small class="pgs tp">(${c.p}쪽)</small></div>`).join('')}</div>${foot}</section>`).join('')}</div>`;
+    <div class="tcg">${pc.map(c => `<div class="tcd"><span class="tk">${c.u.no}${c.u.no.length > 4 ? '' : ' ' + c.u.title}</span><b>${c.w}</b><p>${c.d}</p><small class="pgs tp">(${c.p}쪽)</small></div>`).join('')}</div>${foot}</section>`).join('')}</div>`;
 }
 
 function render() {
   const parts = parse(); const route = parts[0] || 'main'; const view = V[route] || V.main;
   renderTop(V[route] ? route : 'main');
   view(parts.slice(1));
-  const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home); document.getElementById('note').hidden = !home; if (!home) { boxify(); wireVbars(); } app.classList.toggle('sheet', !home && route !== 'worksheet');
+  const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home); document.getElementById('note').hidden = !home; if (!home) { boxify(); wireVbars(); } app.classList.toggle('sheet', !home && route !== 'worksheet' && !app.querySelector('.bkp'));
   try { if (sessionStorage.getItem('yr-in')) { sessionStorage.removeItem('yr-in'); document.body.classList.add('yr-in'); setTimeout(() => document.body.classList.remove('yr-in'), 1400); } } catch (_) {}
   document.querySelectorAll('.ylines [data-yy]').forEach(b => b.onclick = () => { const on = !b.classList.contains('on'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); app.classList.toggle('no-' + b.dataset.yy, !on); });
   app.classList.remove('no-bar', 'no-line');
