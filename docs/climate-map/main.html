@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="fonts/pretendard.css" rel="stylesheet" /><!-- Pretendard(OFL-1.1) 400·700·800, 글자 조각별로 필요한 것만 받는다 -->
+<link href="fonts/pretendard.css?v=20270102" rel="stylesheet" /><!-- Pretendard(OFL-1.1) 400·700·800, 글자 조각별로 필요한 것만 받는다 -->
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&text=%20%21%2C.15%EA%B0%80%EA%B8%B0%EB%84%98%EB%8A%94%EB%8C%80%EB%8F%84%EB%9D%BC%EB%A1%9C%EB%A3%A8%EB%A5%BC%EB%AF%B8%EB%B0%9C%EC%82%AC%EC%84%AC%EC%84%B8%EC%96%B4%EC%9D%98%EC%A0%88%EC%A0%B8%EC%A7%80%EC%BC%9C%ED%88%AC%ED%94%BC%ED%95%B4%ED%9A%8C%ED%9B%84&display=swap" rel="stylesheet" /><!-- 책 제목 전용(제목 글자만 받음) -->
 <style>
   /* ── 팔레트: '절대지켜 카드뉴스' 디자인 시스템(설계서 10.0). 이 밖의 색은 쓰지 않는다. ── */
@@ -1048,7 +1048,7 @@
 <p class="bgcredit">배경 사진: AI로 생성한 이미지</p>
 
 <script src="korea-sigungu.js"></script>
-<script src="data/book2.js"></script><!-- 절대 지켜 2권 절별 자료 -->
+<!-- 절대 지켜 2권 절별 자료(data/book2.js)는 책 화면에 들어갈 때만 읽는다(bookData) -->
 <script src="data/years.js"></script><!-- 수집기가 만드는 연도 목록 -->
 <script src="data/today.js"></script><!-- 매일 06시 지난 24시간 새 피해 요약(collector/today.py) -->
 <script src="data/warnings.js"></script><!-- 매시간 지금 내려진 기상 경보·주의보(collector/warnings.py) -->
@@ -2285,7 +2285,15 @@ const BOOK_PROG = [
   { n: 7, u: ['4-1', '4-2', '4-3', '4-4', '4-5', '4-6', '4-7'], k: '생물다양성, 대륙별 생물', act: '학교 생물 찾기, 먹이사슬 끈 놀이' },
   { n: 8, u: ['e'], k: '지구위험한계선과 실천', act: '실천 약속, 지구구조대 수료' },
 ];
-const BU = Object.fromEntries(BOOK_UNITS.map(u => [u.id, u]));
+let BU = null, bookLoading = false;
+function bookData() {   // 책 절별 자료를 처음 필요할 때 한 번 읽고, 다 읽으면 화면을 다시 그린다
+  if (BU) return true;
+  if (typeof BOOK_UNITS !== 'undefined') { BU = Object.fromEntries(BOOK_UNITS.map(u => [u.id, u])); return true; }
+  if (!bookLoading) { bookLoading = true; const sc = document.createElement('script'); sc.src = 'data/book2.js';
+    sc.onload = () => render(); sc.onerror = () => { bookLoading = false; app.innerHTML = '<div class="empty"><h2>책 자료를 불러오지 못했어요</h2><p class="note">새로고침해 주세요.</p></div>'; };
+    document.head.appendChild(sc); }
+  return false;
+}
 const bookSpan = c => [+c.u[0][3].split('~')[0], +c.u[c.u.length - 1][3].split('~').pop()];
 const BT = Object.fromEntries(BOOK_TOC.flatMap(c => c.u.map(x => [x[0], { no: x[1], t: x[2], pg: x[3], ch: c.ch }])));
 const BOOK_NOTE = '<p class="bk-note">이 자료는 《절대 지켜, 사라지는 섬!》(기후 아저씨 이재형 글, 멀리깊이)을 읽으며 함께 쓰는 자료예요. 책 본문은 싣지 않았어요. 책을 펴 놓고 활용해 주세요.</p>';
@@ -2368,6 +2376,7 @@ V.recap = () => {
 };
 
 V.book = ([id, sub]) => {
+  if (id && !bookData()) { app.innerHTML = '<p class="note" style="padding:40px 0;text-align:center">책 자료를 불러오는 중이에요.</p>'; return; }
   if (id === 'terms' && sub === 'print') return bookTermsPrint();
   if (id && sub === 'print') return bookPrint(id);
   if (id) return bookUnit(id);
