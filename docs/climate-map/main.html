@@ -1149,7 +1149,7 @@
   .rg-act { justify-content: flex-start; margin: 4px 0 16px; }
   .vsec ~ .flow .subtabs, .vsec ~ * > .subtabs { display: none; }
   #app .card.flow:has(> .subtabs:only-child) { padding-bottom: 0; margin-bottom: 0; }
-  .subtabs + .rc { padding-top: 0; }
+  .subtabs + .rc { padding: 0; max-width: none; }
   svg.map .wi:focus-visible circle:first-child { fill: #7FD4A8; }
   svg.map .wi:focus-visible circle.bg { stroke: #0E2A47; stroke-width: 2; }
   @media (max-width: 760px) {
@@ -1158,6 +1158,20 @@
     .hzbtns.end { -webkit-mask-image: none; mask-image: none; }
   }
   @media (max-width: 1023px) { nav.tabsnav a.tbook { background: transparent !important; } nav.tabsnav a.tbook[aria-current="page"] { background: #FFF8EC !important; } }
+  /* 세부 목차 탭 2차: 탭 아래 시작 높이, 휴대폰 한 줄, 한눈에 제목, 월별 추이 연도 */
+  #app .subtabs + * > h1:first-child, #app .subtabs + .rc .rc-head > h1, #app .subtabs + h1, #app .subtabs + .card.vsec > h2:first-child { margin-top: 0; }
+  #app .subtabs ~ article.doc { padding-top: 0; margin-top: 0; }
+  .rc-head h1.title { margin: 0 0 12px; font-size: var(--fs-h1); letter-spacing: 0; max-width: none; }
+  .rc-head .rc-lede { margin: 0 0 6px; font-size: var(--fs-h2); font-weight: 800; line-height: 1.35; color: var(--ink); word-break: keep-all; }
+  .ylines button { font-size: 16px; min-height: 32px; padding: 0 12px; }
+  @media (max-width: 760px) {
+    .rc-head h1.title { font-size: var(--fs-h1-m, 24px); } .rc-head .rc-lede { font-size: 18px; }
+    .subtabs { gap: 2px; } .subtabs a { flex: 1 1 auto; padding: 0 6px; font-size: var(--fs-sub); letter-spacing: -.02em; }
+    #app .card.flow:has(> .subtabs:only-child) + .card.vsec { margin-top: -4px; }
+  }
+  @media (min-width: 761px) { #app .card.flow:has(> .subtabs:only-child) + .card.vsec { margin-top: -6px; } }
+  .subtabs .ts { display: none; }
+  @media (max-width: 380px) { .subtabs .tl { display: none; } .subtabs .ts { display: inline; } }
 </style>
 </head>
 <body>
@@ -1785,8 +1799,8 @@ addEventListener('resize', () => wireVbars && document.querySelectorAll('.vwrap'
 const provRows = () => SIDO_ORDER.map(s => [s, nDays(evs({ sido: s })), s]).sort((a, b) => b[1] - a[1]);
 const hazRows = () => HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
 // 세부 목차 탭: 한 해 돌아보기와 그 자세한 화면들(같은 묶음 안에서 옮겨 다님)
-const RC_TABS = [['recap', '한눈에', '/recap'], ['prov', '광역지자체별', '/provinces'], ['haz', '재해 유형별', '/hazards'], ['trend', '월별 추이', '/trend'], ['about', '어떻게 셌나요', '/about']];
-const subTabs = cur => `<nav class="subtabs" aria-label="한 해 돌아보기 세부 목차">${RC_TABS.map(([k, t, h]) => `<a href="${link(h)}"${k === cur ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
+const RC_TABS = [['recap', '한눈에', '/recap'], ['prov', '광역지자체별', '/provinces', '광역별'], ['haz', '재해 유형별', '/hazards', '유형별'], ['trend', '월별 추이', '/trend'], ['about', '집계 기준', '/about']];
+const subTabs = cur => `<nav class="subtabs" aria-label="한 해 돌아보기 세부 목차">${RC_TABS.map(([k, t, h, sh]) => `<a href="${link(h)}"${k === cur ? ' aria-current="page"' : ''}>${sh ? `<span class="tl">${t}</span><span class="ts" aria-hidden="true">${sh}</span>` : t}</a>`).join('')}</nav>`;
 V.provinces = () => V.province([provRows()[0][0]]);
 V.hazards = () => V.hazard([hazRows()[0][0]]);
 
@@ -2484,8 +2498,8 @@ V.recap = () => {
   const mostD = Object.entries(dCnt).sort((a, b) => b[1] - a[1]), mostK = Object.entries(kinds).map(([c, s]) => [c, s.size]).sort((a, b) => b[1] - a[1] || dCnt[b[0]] - dCnt[a[0]]);
   const free = total - hit;
   app.innerHTML = `${subTabs('recap')}<div class="rc">
-    <header class="rc-head"><p class="rc-k">${YEAR}년 돌아보기${yearChip()}</p>
-      <h1>${FINAL ? `${YEAR}년, 기후 재해 피해가 없던 날은 ${free}일뿐이었어요` : `올해 ${total}일 가운데 ${hit}일, 어딘가에서 기후 재해 피해가 났어요`}</h1>
+    <header class="rc-head"><h1 class="title">한눈에 돌아보기${yearChip()}</h1>
+      <p class="rc-lede">${FINAL ? `${YEAR}년, 기후 재해 피해가 없던 날은 ${free}일뿐이었어요` : `올해 ${total}일 가운데 ${hit}일, 어딘가에서 기후 재해 피해가 났어요`}</p>
       <p class="rc-sub">${total}일 가운데 ${hit}일, 전국 어딘가에서 뉴스로 확인된 피해가 났어요.${best[0] > 1 ? ` 가장 길게 이어진 때는 ${fmt(best[1])}부터 ${fmt(best[2])}까지 ${best[0]}일이에요.` : ''}</p></header>
     <section class="rc-sec">${cal}<div class="rc-day" id="rcDay" aria-live="polite"></div></section>
     <section class="rc-sec"><h2>피해가 가장 넓게 난 날</h2><ol class="rc-big">${top.map((k, i) => `<li><button type="button" data-k="${k}"><span class="d">${fmt(k)}</span><span class="h">${hzTxt(k)}</span><b>${n(k)}<small>곳</small></b></button></li>`).join('')}</ol></section>
