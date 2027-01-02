@@ -991,6 +991,20 @@
   }
   @media (max-width: 360px) { .rc-go { flex-wrap: wrap; } }
   @media (max-width: 1023px) { nav.tabsnav { grid-template-columns: repeat(4, 1fr) !important; } nav.tabsnav a { font-size: 12px !important; letter-spacing: -.2px; } }
+  /* 하위 화면: 상자 여러 장 대신 흰 종이 한 장. 안의 구획은 가는 선으로만 나눈다(활동지 한 장 화면은 작업대라 제외) */
+  #app.sheet { background: #fff; border: 1px solid #DCE3EC; border-radius: 20px; padding: 8px 40px 28px; max-width: 1240px; margin: 6px auto 0; }
+  #app.sheet .card { background: transparent; border: 0; border-radius: 0; box-shadow: none; padding: 26px 0; }
+  #app.sheet > * + * { border-top: 1px solid #DCE3EC; }
+  #app.sheet .hzcol > .card + .card { border-top: 1px solid #DCE3EC; }
+  #app.sheet .card .card { padding: 14px 0; }
+  #app.sheet .kpis { gap: 0; margin: 0; padding: 22px 0; }
+  #app.sheet .kpi { background: none; border: 0; border-radius: 0; padding: 0 24px; } #app.sheet .kpi:first-child { padding-left: 0; } #app.sheet .kpi + .kpi { border-left: 1px solid #DCE3EC; }
+  #app.sheet .sm { background: none; border: 0; border-top: 2px solid #DCE3EC; border-radius: 0; padding: 8px 2px 4px; }
+  #app.sheet .sm:hover { border-top-color: #4C6EB8; background: #F6F8FB; } #app.sheet .sm.on { border-top-color: #0E2A47; background: #F2F6FB; }
+  #app.sheet .wc { box-shadow: none; border: 1px solid #DCE3EC; border-radius: 12px; } #app.sheet .wc:hover { border-color: #0E2A47; }
+  body:not(.home) #app:not(.sheet) .card { box-shadow: none; border: 1px solid #DCE3EC; }
+  @media (max-width: 760px) { #app.sheet { padding: 0 18px 18px; border-radius: 14px; } #app.sheet .card { padding: 20px 0; }
+    #app.sheet .kpi { padding: 14px 0; } #app.sheet .kpi + .kpi { border-left: 0; border-top: 1px solid #DCE3EC; } }
 </style>
 </head>
 <body>
@@ -1734,7 +1748,7 @@ V.worksheets = () => {
         <div><b>선생님</b><span>같은 동네·같은 기사로 반 전체 활동지를 만들고 링크를 학생 기기로 보내요.</span></div>
         <div><b>환경교육사</b><span>학교가 있는 지역을 골라 지역마다 다른 활동지를 몇 분 안에 뽑아요.</span></div></section></div>
     <h2 class="ws-gh"><span class="sn">1</span>활동지 고르기 <small>카드를 눌러 골라요</small></h2>
-    <div class="ws-grid">${WS_ORDER.map(k => { const w = WS_T[k]; return `<article class="wc" data-t="${k}">${wsThumb(k)}<div class="bd"><div class="tg"><span class="kd">${w.k}</span><span class="gr">${w.gr}</span><span class="tm">${w.tm}</span></div><h3>${w.n}</h3><p>${w.d}</p><div class="pk">고르는 것 · ${w.pk}</div><button type="button" class="go" data-t="${k}">만들기 →</button></div></article>`; }).join('')}</div>
+    <div class="ws-grid">${WS_ORDER.map(k => { const w = WS_T[k]; return `<article class="wc" data-t="${k}">${wsThumb(k)}<div class="bd"><div class="tg"><span class="kd">${w.k}</span><span class="gr">${w.gr}</span><span class="tm">${w.tm}</span></div><h3>${w.n}</h3><p>${w.d}</p><div class="pk">고르는 것 · ${w.pk}</div><button type="button" class="go" data-t="${k}">만들기</button></div></article>`; }).join('')}</div>
     <section class="card ws-step" id="wsStep" hidden></section>
     <div class="ws-extra"><section class="card"><h3>링크로 나눠 주기</h3><p>활동지 화면의 '링크 복사'로 주소를 보내면 같은 지역·같은 기사가 골라진 활동지가 그대로 열려요. 학생 기기에서 보거나 각자 인쇄할 수 있어요.</p></section>
       <section class="card"><h3>활동지에 넣지 않는 것</h3><p>사망·실종 기사는 모든 활동지에서 빠져요. 기사는 자동으로 모았기 때문에 틀릴 수 있어요. 인쇄 전에 미리보기로 한 번 확인해 주세요.</p></section></div></div>`;
@@ -2393,7 +2407,7 @@ function render() {
   const parts = parse(); const route = parts[0] || 'main'; const view = V[route] || V.main;
   renderTop(V[route] ? route : 'main');
   view(parts.slice(1));
-  const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home); document.getElementById('note').hidden = !home; if (!home) { boxify(); wireVbars(); }
+  const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home); document.getElementById('note').hidden = !home; if (!home) { boxify(); wireVbars(); } app.classList.toggle('sheet', !home && route !== 'worksheet');
   try { if (sessionStorage.getItem('yr-in')) { sessionStorage.removeItem('yr-in'); document.body.classList.add('yr-in'); setTimeout(() => document.body.classList.remove('yr-in'), 1400); } } catch (_) {}
   document.querySelectorAll('.ylines [data-yy]').forEach(b => b.onclick = () => { const on = !b.classList.contains('on'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); app.classList.toggle('no-' + b.dataset.yy, !on); });
   app.classList.remove('no-bar', 'no-line');
