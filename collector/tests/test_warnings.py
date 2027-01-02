@@ -322,3 +322,34 @@ def test_fetch_gives_up_after_five(monkeypatch):
     with pytest.raises(TimeoutError):
         W._fetch('https://x')
     assert len(n) == 5
+
+
+def test_fetch_retries_server_error(monkeypatch):
+    """기상청이 504를 내면 1분 쉬고 다시 받는다. 4xx는 바로 실패."""
+    import urllib.error
+    from collector import warnings as W
+    calls = []
+
+    class R:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def read(self): return b'ok'
+
+    def fake(url, timeout=60):
+        calls.append(url)
+        if len(calls) < 3:
+            raise urllib.error.HTTPError(url, 504, 'Gateway Timeout', {}, None)
+        return R()
+    monkeypatch.setattr(W.urllib.request, 'urlopen', fake)
+    monkeypatch.setattr(W.time, 'sleep', lambda s: None)
+    assert W._fetch('https://x') == b'ok' and len(calls) == 3
+
+    calls.clear()
+    def bad(url, timeout=60):
+        calls.append(url)
+        raise urllib.error.HTTPError(url, 403, 'Forbidden', {}, None)
+    monkeypatch.setattr(W.urllib.request, 'urlopen', bad)
+    try:
+        W._fetch('https://x'); assert False
+    except urllib.error.HTTPError as e:
+        assert e.code == 403 and len(calls) == 1
