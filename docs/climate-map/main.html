@@ -209,6 +209,14 @@
   .kpi .n { font-size: 34px; font-weight: 800; line-height: 1.2; }
   .kpi .n small { font-size: 16px; font-weight: 700; }
   .kpi .d { font-size: 12px; color: var(--muted); }
+  /* 동네 화면 순위: 전국 시군구 229곳을 눈금으로, 이 동네는 남색 막대 */
+  .rk { margin-top: 14px; padding-top: 12px; border-top: 1px solid #EDF1F5; }
+  .rk-h { margin: 0 0 10px; font-size: 15px; color: #33475E; } .rk-h b { color: #0E2A47; font-weight: 800; }
+  .rk-s { position: relative; height: 22px; margin: 0 4px; border-bottom: 1px solid #DCE3EC; }
+  .rk-s i { position: absolute; bottom: 0; width: 2px; height: 10px; margin-left: -1px; background: #9FB4DE; opacity: .55; }
+  .rk-s em { position: absolute; bottom: -3px; width: 4px; height: 25px; margin-left: -2px; background: #0E2A47; border-radius: 2px; }
+  .rk-a { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; font-size: 12px; color: #7A8799; } .rk-a span:nth-child(2) { text-align: center; } .rk-a span:first-child, .rk-a span:last-child { white-space: nowrap; }
+  @media (max-width: 760px) { .kpis .rkpi { grid-column: 1 / -1; } }
   .kpi.off .n { font-size: 16px; font-weight: 700; color: var(--muted); padding: 10px 0 4px; }
   a.kpi { text-decoration: none; color: var(--galaxy); display: block; }
   a.kpi:hover { background: var(--sky); }
@@ -1164,6 +1172,23 @@ const byMonth = list => Array.from({ length: 12 }, (_, i) => nDays(list.filter(e
 // 지난해(선 그래프): 지난해 월별 요약이 있을 때만. 올해는 막대, 지난해는 선으로 겹쳐 그린다.
 const PY = YEAR - 1;
 const PREVM = LIVE && window.CLIMATE_MONTHLY && window.CLIMATE_MONTHLY[PY] || null;
+// 동네 화면: 이 동네가 전국·같은 광역 안에서 몇 번째인지와 평균. 같은 일수는 같은 순위(공동)
+let RANK_CACHE = null;
+function rankBox(code, n) {
+  if (!RANK_CACHE) { const m = {}; EVENTS.forEach(e => { (m[e.code] = m[e.code] || new Set()).add(e.m * 100 + e.d); }); RANK_CACHE = Object.fromEntries(REG.map(r => [r.code, m[r.code] ? m[r.code].size : 0])); }
+  const r = REG_BY[code], sib = REG.filter(x => x.sidoShort === r.sidoShort);
+  const all = REG.map(x => RANK_CACHE[x.code]), mine = sib.map(x => RANK_CACHE[x.code]);
+  const rk = a => 1 + a.filter(v => v > n).length, tie = a => a.filter(v => v === n).length > 1 ? '공동 ' : '';
+  const avg = a => (a.reduce((x, y) => x + y, 0) / a.length).toFixed(1).replace(/\.0$/, '');
+  const mx = Math.max(...all, 1), W = 100;
+  const ticks = all.map(v => `<i style="left:${(v / mx * W).toFixed(2)}%"></i>`).join('');
+  const zero = all.filter(v => !v).length;
+  const head = n ? `<p class="rk-h">전국 ${REG.length}곳 중 <b>${tie(all)}${rk(all)}위</b>${sib.length > 1 ? `, ${r.sidoShort} ${sib.length}곳 중 <b>${tie(mine)}${rk(mine)}위</b>` : ''}</p>`
+    : `<p class="rk-h">피해 보도가 없었어요. 전국 ${zero}곳이 그래요.</p>`;
+  return `<div class="rk">${head}
+    <div class="rk-s" role="img" aria-label="전국 시군구 피해 발생일 분포에서 ${r.name} 위치">${ticks}<em style="left:${(n / mx * W).toFixed(2)}%"></em></div>
+    <div class="rk-a"><span>0일</span><span>전국 평균 ${avg(all)}일${sib.length > 1 ? `, ${r.sidoShort} 평균 ${avg(mine)}일` : ''}</span><span>${mx}일</span></div></div>`;
+}
 function prevMon({ code, sido, hz } = {}) {
   if (!PREVM) return null;
   const a = Array(12).fill(0);
@@ -1646,7 +1671,7 @@ V.region = ([code]) => {
       <ul>${WS_REGION_T.map(t => { const w = WS_T[t]; return `<li><a href="${link('/worksheet/' + code, { type: t })}" data-ws="${t}">${wsThumb(t)}<span class="t"><b>${w.n}</b><span>${w.gr}, ${w.tm}</span></span></a></li>`; }).join('')}</ul>
       <p class="more"><a href="${link('/worksheets')}">활동지 전체 보기</a><span>재해 유형 탐구 카드는 동네가 아니라 재해를 골라 만들어요.</span></p></div>
     ${warnBanner(code)}<div class="kpis two-col">
-      <div class="kpi"><div class="k">피해 발생일</div><div class="n">${nDays(all)}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날(유형이 겹쳐도 하루)</div></div>
+      <div class="kpi rkpi"><div class="k">피해 발생일</div><div class="n">${nDays(all)}<small>일</small></div><div class="d">관련 기사 ${nArt}건 · 뉴스로 확인된 피해가 일어난 날(유형이 겹쳐도 하루)</div>${rankBox(code, nDays(all))}</div>
       <a class="kpi trendkpi" href="${link('/trend', { province: r.sidoShort })}"><div class="k">월별 피해 발생일 · ${r.sidoShort} 추이 보기 →</div>
         <div class="chart">${colChart({ cats: MONTHS.map((m, i) => [0, 5, 11].includes(i) ? m : ''), vals: mon, partialIdx: FINAL ? -1 : NOW.m - 1, w: 360, h: 96, small: true, tipFn: i => `${i + 1}월: ${mon[i]}일`, line: prevMon({ code }) })}</div>
         <div class="d">${FINAL ? `${YEAR}년 전체` : `${NOW.m}월은 ${NOW.d}일까지`}${PREVM ? ` · <span style="color:${LINE}">●─</span> ${PY}년` : ''}</div></a>
