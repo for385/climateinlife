@@ -271,6 +271,7 @@
   details.prov summary::after { content: "펼치기"; font-size: 13px; font-weight: 700; color: var(--planetary); }
   details.prov[open] summary::after { content: "접기"; }
   details.prov ul { list-style: none; margin-top: 10px; }
+  details.prov .more-btn { display: block; width: 100%; margin-top: 10px; } details.prov li[hidden] { display: none; }
   details.prov li { display: flex; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; align-items: baseline; }
   details.prov li .date { color: var(--muted); font-variant-numeric: tabular-nums; }
 
@@ -2113,7 +2114,7 @@ V.province = ([sido]) => {
       <div class="bub" id="bub"><div class="sc"></div><div class="more">옆으로 밀어 더 보기 →</div></div>${bubbleLegend(bub.mx)}</section>`}
     <details class="prov card" open><summary>시도 단위 보도 ${reps.length}건</summary>
       <p class="note">특정 시군구를 지목하지 않은 피해 보도입니다. 엉뚱한 동네에 찍히지 않도록 지도와 시군구 집계에는 넣지 않았습니다. <a href="${link('/about')}#province">자세히</a></p>
-      ${reps.length ? `<ul>${reps.map(p => `<li><span class="date">${p.m}월 ${p.d}일</span><b>${p.hz}</b><span style="flex:1">${esc(p.title)} <span class="rel">${esc(p.press)}</span></span>${artA(p, 'chip news', '기사 ↗')}</li>`).join('')}</ul>` : '<p class="note">올해 시도 단위 보도가 없습니다.</p>'}</details>
+      ${reps.length ? `<ul class="prov-l">${reps.map((p, i) => `<li${i >= 5 ? ' hidden' : ''}><span class="date">${p.m}월 ${p.d}일</span><b>${p.hz}</b><span style="flex:1">${esc(p.title)} <span class="rel">${esc(p.press)}</span></span>${artA(p, 'chip news', '기사 ↗')}</li>`).join('')}</ul>${reps.length > 5 ? `<button class="btn ghost more-btn" id="provMore">${reps.length - 5}건 더 보기</button>` : ''}` : '<p class="note">올해 시도 단위 보도가 없습니다.</p>'}</details>>
     <h2 style="font-size:18px;margin:6px 0 4px">사건 목록</h2>
     <div class="filters">
       <label>유형 <select class="ctl" id="fHz"><option value="">전체</option>${hzRows.map(([h]) => `<option ${h === fHz ? 'selected' : ''}>${h}</option>`).join('')}</select></label>
@@ -2122,6 +2123,8 @@ V.province = ([sido]) => {
     <div id="tbl"></div>`;
   draw();
   document.getElementById('pSel').onchange = e => go('/province/' + e.target.value);
+  const pm = document.getElementById('provMore');   // 시도 단위 보도: 처음엔 최근 5건만, 누르면 전부
+  if (pm) pm.onclick = () => { app.querySelectorAll('.prov-l li[hidden]').forEach(li => li.hidden = false); pm.remove(); };
   const upd = () => go('/province/' + sido, { hz: document.getElementById('fHz').value, r: (document.getElementById('fReg') || {}).value || '' });
   document.getElementById('fHz').onchange = upd; const fr = document.getElementById('fReg'); if (fr) fr.onchange = upd;
   const bx = document.getElementById('bub');
