@@ -73,11 +73,6 @@
     .hzbtns { flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
     .hzbtns button { flex: none; min-height: 40px; }
   }
-  .seg { display: inline-flex; border: 1.5px solid var(--planetary); border-radius: 8px; overflow: hidden; }
-  .seg button { border: 0; background: var(--white); padding: 6px 11px; font-size: 14px; cursor: pointer; color: var(--planetary); }
-  .seg button + button { border-left: 1.5px solid var(--planetary); }
-  .seg button[aria-pressed="true"] { background: var(--planetary); color: var(--white); font-weight: 700; }
-  .seg button:disabled { color: var(--muted); background: var(--meteor); cursor: not-allowed; }
   nav.links { display: flex; gap: 14px; font-size: 14px; }
   nav.links a { font-weight: 700; text-decoration: none; }
   nav.links a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
@@ -311,7 +306,6 @@
     nav.links { display: none; width: 100%; flex-direction: column; gap: 6px; padding: 6px 0 2px; }
     nav.links.open { display: flex; }
     .controls { width: 100%; }
-    .seg button { padding: 6px 8px; font-size: 13px; }
     select.ctl { font-size: 13px; }
     main { padding: 14px 14px 30px; }
     .stack.side { grid-template-columns: 1fr; }
@@ -508,10 +502,15 @@
   /* ── 활동지(NIE): 화면에서 기사를 고르고, 인쇄·PDF에는 A4 한 장만 ── */
   .ws-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
   .ws-tools .back { margin-right: auto; color: var(--planetary); font-weight: 700; }
-  .seg { display: inline-flex; gap: 2px; padding: 3px; background: #DCE6F4; border-radius: 999px; }   /* 스위치: 저장·인쇄(진한 남색 단추)와 구별 */
-  .seg button { border: 0; background: transparent; color: #4A5D75; font: inherit; font-weight: 700; padding: 6px 16px; border-radius: 999px; cursor: pointer; transition: background .15s, color .15s, box-shadow .15s; }
-  .seg button[aria-pressed="true"] { background: #fff; color: var(--planetary); box-shadow: 0 1px 3px rgba(21,38,58,.25); }
-  @media (prefers-reduced-motion: reduce) { .seg button { transition: none; } }
+  /* 활동지 종류 바꾸기: 도구줄 아래 따로 한 줄. 고른 것은 남색으로 채워 한눈에 보이게 */
+  .seg { display: flex; align-items: center; gap: 6px; margin: 2px 0 14px; padding: 10px 0; border-top: 1px solid #C9D3E0; border-bottom: 1px solid #C9D3E0; overflow-x: auto; scrollbar-width: none; }
+  .seg::-webkit-scrollbar { display: none; }
+  .seg .lb { flex: none; font-size: 14px; font-weight: 800; color: #0E2A47; margin-right: 8px; }
+  .seg button { flex: none; border: 1.5px solid #B9C6D8; background: #fff; font: inherit; font-size: 15px; font-weight: 700; color: #33475E; padding: 7px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  .seg button:hover { border-color: #0E2A47; color: #0E2A47; }
+  .seg button[aria-pressed="true"] { border-color: #0E2A47; background: #0E2A47; color: #fff; font-weight: 800; }
+  .seg button:focus-visible { outline: 3px solid #7FD4A8; outline-offset: 2px; }
+  @media (max-width: 760px) { .seg { gap: 5px; } .seg .lb { display: none; } .seg button { font-size: 14px; padding: 6px 11px; } }
   .ws-body { display: grid; grid-template-columns: minmax(300px, 400px) 1fr; gap: 18px; align-items: start; margin-top: 10px; }
   .ws-pick { background: #fff; border-radius: 16px; padding: 16px; box-shadow: 0 1px 3px rgba(21,38,58,.08); position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto; }
   .ws-pick h2 { font-size: 17px; margin: 0 0 4px; } .ws-pick .cnt { font-weight: 800; color: var(--planetary); }
@@ -610,7 +609,6 @@
   .ws-few { background: #FFF4E2; border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
   .ws-few b { flex: 1 1 100%; } .ws-few button { border: 1px solid #E8B65C; background: #fff; border-radius: 999px; padding: 3px 10px; font: inherit; font-size: 13px; cursor: pointer; color: var(--galaxy); }
   .ws-sheet .mh small { font-size: 10px; color: #5A6B80; font-weight: 700; }
-  .seg { flex-wrap: wrap; }
   /* 활동지 종이: 새 종류 */
   .ws-sheet .auto.blk { display: block; } .ws-sheet .sm { margin-top: 6px; color: #33465C; font-size: 13.5px; line-height: 1.55; }
   .ws-sheet table.arts td { white-space: normal; border: 1px solid #C9D3E0; padding: 6px 8px; font-size: 13px; } .ws-sheet table.arts .lt { width: 34px; text-align: center; font-weight: 800; }
@@ -652,7 +650,7 @@
     @page { size: A4; margin: 0; }
     html, body { background: #fff !important; }
     body::before, body::after { display: none !important; }
-    .demo-note, header.top, #foot, .bgcredit, .ws-tools, .ws-pick, .ws-help, .toast { display: none !important; }
+    .demo-note, header.top, #foot, .bgcredit, .ws-tools, .seg, .ws-pick, .ws-help, .toast { display: none !important; }
     main { padding: 0 !important; margin: 0 !important; max-width: none !important; }
     .ws-body { display: block !important; margin: 0 !important; }
     .ws-scroll { overflow: visible !important; padding: 0 !important; background: none !important; border-radius: 0 !important; }
@@ -2028,8 +2026,9 @@ V.worksheet = ([arg]) => {
   };
   app.innerHTML = `<div class="ws">
     <div class="ws-tools"><a class="back" href="${link('/worksheets', { t: type })}">← 활동지 고르기</a>
-      ${r ? `<span class="seg" role="group" aria-label="활동지 종류">${WS_REGION_T.map(k => `<button data-type="${k}" aria-pressed="${type === k}">${WS_T[k].s}</button>`).join('')}</span>` : `<b class="ws-title">${w.n}</b>`}
+      ${r ? '' : `<b class="ws-title">${w.n}</b>`}
       <button class="btn" id="wsPrint">저장·인쇄</button><button class="btn ghost" id="copy">링크 복사</button></div>
+    ${r ? `<div class="seg" role="group" aria-label="활동지 종류 바꾸기"><span class="lb">활동지 종류</span>${WS_REGION_T.map(k => `<button data-type="${k}" aria-pressed="${type === k}">${WS_T[k].s}</button>`).join('')}</div>` : ''}
     <p class="note ws-help">'저장·인쇄'를 누른 뒤 인쇄 창에서 대상을 <b>PDF로 저장</b>으로 고르면 파일로 저장돼요. 링크를 보내면 같은 내용이 골라진 활동지가 열려요.</p>
     <div class="ws-body"><div class="ws-pick" id="wsPick"></div><div class="ws-scroll"><div class="ws-sheet" id="wsSheet"></div></div></div></div>`;
   drawPick(); drawSheet();
