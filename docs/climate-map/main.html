@@ -921,6 +921,61 @@
   .bkp .sh-h { border-bottom: 2px solid #0E2A47; } .bkp .sh-h h3 { font-size: 22px; letter-spacing: -.02em; } .sh-h .nm { line-height: 2.1; text-align: right; }
   .bkp-pg.ws .bkp-hd { border-bottom: 0; margin-bottom: 6px; padding-bottom: 0; }
   @media (max-width: 360px) { .brand { font-size: 15.5px; gap: 6px; } .fbk { padding: 6px 9px; font-size: 13px; } .sbtn { width: 34px; height: 34px; margin-left: 4px; } }
+  /* 한 해 돌아보기 */
+  .rc { max-width: 1040px; margin: 0 auto; padding: 24px 8px 8px; }
+  .rc-k { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; font-size: 14px; font-weight: 800; color: #4C6EB8; }
+  .rc-head h1 { margin: 0; font-size: 34px; line-height: 1.3; letter-spacing: -.025em; color: #0E2A47; word-break: keep-all; max-width: 22em; }
+  .rc-sub { margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #33475E; max-width: 40em; word-break: keep-all; }
+  .rc-sec { border-top: 1px solid #DCE3EC; margin-top: 32px; padding-top: 28px; }
+  .rc-sec h2 { margin: 0 0 14px; font-size: 21px; letter-spacing: -.015em; color: #0E2A47; }
+  .rc-note { margin: -6px 0 14px; font-size: 14px; color: #5A6B80; line-height: 1.6; }
+  .rc-cal { display: grid; gap: 3px; }
+  .rc-row { display: grid; grid-template-columns: 38px repeat(31, minmax(0, 1fr)); gap: 3px; align-items: center; }
+  .rc-row .mo { font-size: 13px; font-weight: 700; color: #4A5D75; }
+  .rc-row i, .rc-row button { display: block; aspect-ratio: 1; border-radius: 3px; border: 0; padding: 0; }
+  .rc-hd i { aspect-ratio: auto; font-style: normal; font-size: 11px; color: #7A8799; text-align: center; }
+  .rc-row i.x { visibility: hidden; } .rc-row i.f { background: repeating-linear-gradient(45deg, #F1F4F8 0 2px, #fff 2px 4px); }
+  .rc-row button { cursor: pointer; }
+  .l0 { background: #EEF2F7; } .l1 { background: #C9D8EE; } .l2 { background: #94B2DE; } .l3 { background: #5D86C8; } .l4 { background: #2F5BA3; } .l5 { background: #0E2A47; }
+  .rc-row button.st { box-shadow: inset 0 -3px 0 #FFC46B; }
+  .rc-row button:hover { outline: 2px solid #0E2A47; outline-offset: 1px; } .rc-row button.on { outline: 3px solid #FFB547; outline-offset: 1px; position: relative; z-index: 1; }
+  .rc-row button:focus-visible, .rc-big button:focus-visible, .rc a:focus-visible { outline: 3px solid #7FD4A8; outline-offset: 2px; }
+  .rc-lg { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 6px; margin: 12px 0 0 41px; font-size: 12.5px; color: #5A6B80; }
+  .rc-lg > span:first-child { margin-right: 4px; font-weight: 700; } .rc-lg i { width: 13px; height: 13px; border-radius: 3px; display: inline-block; margin-left: 6px; }
+  .rc-lg .stk { margin-left: 14px; display: inline-flex; align-items: center; gap: 6px; } .rc-lg i.st { box-shadow: inset 0 -3px 0 #FFC46B; margin: 0; }
+  .rc-day { margin-top: 22px; padding: 18px 0 0; border-top: 1px dashed #DCE3EC; min-height: 80px; }
+  .rc-day h3 { margin: 0 0 10px; font-size: 19px; color: #0E2A47; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; } .rc-day h3 span { font-size: 14px; font-weight: 600; color: #5A6B80; }
+  .rc-dl { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 32px; }
+  .rc-dl li { break-inside: avoid; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; padding: 7px 0; border-bottom: 1px solid #F0F3F7; font-size: 14px; }
+  .rc-dl a { font-weight: 800; color: #0E2A47; text-decoration: none; } .rc-dl a:hover { text-decoration: underline; } .rc-dl b { color: #4C6EB8; font-size: 13px; }
+  .rc-dl span { flex-basis: 100%; color: #4A5D75; line-height: 1.5; }
+  .rc-more, .rc-none { margin: 8px 0 0; font-size: 13.5px; color: #7A8799; }
+  .rc-big { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+  .rc-big li + li { border-left: 1px solid #DCE3EC; }
+  .rc-big button { width: 100%; text-align: left; font: inherit; background: none; border: 0; cursor: pointer; padding: 6px 20px 8px; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; color: #0E2A47; border-radius: 10px; }
+  .rc-big li:first-child button { padding-left: 0; } .rc-big button:hover { background: #F2F6FB; }
+  .rc-big .d { font-size: 18px; font-weight: 800; } .rc-big .h { grid-column: 1; font-size: 14px; color: #5A6B80; }
+  .rc-big b { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-size: 40px; line-height: 1; font-weight: 800; letter-spacing: -.03em; } .rc-big b small { font-size: 16px; margin-left: 2px; }
+  .rc-se { width: 100%; border-collapse: separate; border-spacing: 3px; table-layout: fixed; }
+  .rc-se th { font-size: 12.5px; font-weight: 700; color: #7A8799; } .rc-se thead th { padding-bottom: 2px; }
+  .rc-se tbody th { text-align: left; width: 64px; } .rc-se tbody th a { color: #0E2A47; font-size: 14.5px; font-weight: 800; text-decoration: none; } .rc-se tbody th a:hover { text-decoration: underline; }
+  .rc-se td { height: 26px; background: #F3F6FA; border-radius: 4px; padding: 0; position: relative; } .rc-se td i { position: absolute; inset: 0; border-radius: 4px; background: #2F5BA3; }
+  .rc-se .t { width: 52px; background: none; text-align: right; font-size: 13.5px; font-weight: 700; color: #33475E; }
+  .rc-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+  .rc-rk { margin: 0; padding: 0; list-style: none; counter-reset: rk; }
+  .rc-rk li { counter-increment: rk; display: grid; grid-template-columns: 1.6em 1fr auto; padding: 9px 0; border-bottom: 1px solid #F0F3F7; font-size: 15px; }
+  .rc-rk li::before { content: counter(rk); color: #4C6EB8; font-weight: 800; } .rc-rk a { color: #0E2A47; font-weight: 700; text-decoration: none; } .rc-rk a:hover { text-decoration: underline; } .rc-rk b { color: #0E2A47; }
+  .rc-go { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+  .rc-go a { font-size: 14px; font-weight: 800; color: #0E2A47; text-decoration: none; border: 1.5px solid #C9D3E0; border-radius: 9px; padding: 8px 14px; } .rc-go a:hover { border-color: #0E2A47; }
+  @media (max-width: 760px) {
+    .rc { padding: 8px 0 0; } .rc-head h1 { font-size: 24px; } .rc-sub { font-size: 15px; }
+    .rc-cal, .rc-row { gap: 2px; } .rc-row { grid-template-columns: 30px repeat(31, minmax(0, 1fr)); } .rc-row .mo { font-size: 11.5px; } .rc-hd i { font-size: 9px; } .rc-row i, .rc-row button { border-radius: 2px; }
+    .rc-lg { margin-left: 0; } .rc-dl { columns: 1; }
+    .rc-big { grid-template-columns: 1fr; } .rc-big li + li { border-left: 0; border-top: 1px solid #DCE3EC; } .rc-big button, .rc-big li:first-child button { padding: 12px 0; }
+    .rc-se { border-spacing: 2px; } .rc-se tbody th { width: 44px; } .rc-se tbody th a { font-size: 13px; } .rc-se thead th { font-size: 10px; } .rc-se td { height: 22px; } .rc-se .t { width: 34px; font-size: 12px; }
+    .rc-two { grid-template-columns: 1fr; gap: 24px; }
+  }
+  @media (max-width: 1023px) { nav.tabsnav { grid-template-columns: repeat(4, 1fr) !important; } nav.tabsnav a { font-size: 12px !important; letter-spacing: -.2px; } }
 </style>
 </head>
 <body>
@@ -1200,9 +1255,10 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800); }
 
 // ════════════════ 상단 · 하단 ════════════════
-const TAB_OF = { main: 'main', provinces: 'provinces', province: 'provinces', hazards: 'hazards', hazard: 'hazards', trend: 'trend', about: 'about', worksheets: 'worksheets', worksheet: 'worksheets' };
+const TAB_OF = { main: 'main', region: 'main', recap: 'recap', provinces: 'recap', province: 'recap', hazards: 'recap', hazard: 'recap', trend: 'recap', worksheets: 'worksheets', worksheet: 'worksheets' };
 // 탭 아이콘(선 그림): 전국 지도·광역별·재해 유형별·추이·활동지·자료·방법
 const NAV_IC = {
+  recap: '<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M7 13h2M11 13h2M15 13h2M7 17h2M11 17h2"/>',
   main: '<path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>',
   provinces: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   hazards: '<path d="M7 16a4 4 0 0 1-.6-8 6 6 0 0 1 11.4 1.5A3.5 3.5 0 0 1 17 16z"/><path d="M11.5 12.5l-2 4h4l-2 4"/>',
@@ -1215,7 +1271,7 @@ function renderTop(route) {
   const tab = (k, p, t) => `<a href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''}><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">${NAV_IC[k]}</svg><span>${t}</span></a>`;
   document.getElementById('top').innerHTML = `
     <a class="brand" href="${link('/')}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9 4 15.5 12 22 12 22s8-6.5 8-12.1C20 5.5 16.4 2 12 2z"/><circle cx="12" cy="10" r="3.2"/></svg>우리동네 기후위험 지도</a>
-    <nav class="tabsnav" aria-label="화면">${tab('main', '/', '전국 지도')}${tab('provinces', '/provinces', '광역별')}${tab('hazards', '/hazards', '재해 유형별')}${tab('trend', '/trend', '월별 추이')}${tab('worksheets', '/worksheets', '활동지')}${tab('about', '/about', '집계 기준')}<span class="tsep" aria-hidden="true"></span>${tab('book', '/book', '절대 지켜').replace('<a ', '<a class="tbook" ')}</nav>
+    <nav class="tabsnav" aria-label="화면">${tab('main', '/', '우리 동네')}${tab('recap', '/recap', '한 해 돌아보기')}${tab('worksheets', '/worksheets', '활동지')}<span class="tsep" aria-hidden="true"></span>${tab('book', '/book', '절대 지켜 수업').replace('<a ', '<a class="tbook" ')}</nav>
     <a class="fbk" href="mailto:climateinlife@gmail.com?subject=${encodeURIComponent('[우리동네 기후위험 지도] 의견')}&body=${encodeURIComponent('보고 계신 화면: ' + location.href + '\n\n의견:\n')}" title="메일로 의견 보내기"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="lt">의견 보내기</span><span class="st">의견</span></a>
     <button class="sbtn" id="sBtn" aria-label="지역 찾기" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>${searchHTML()}`;
   wireSearch();
@@ -2146,6 +2202,56 @@ const bookBoxes = w => `<span class="bx" role="img" aria-label="${[...w].filter(
 const BOOK_TERMS_PDF = 'pdf/book2/terms.pdf';
 const pgS = h => h.replace(/\(([^()<>]{0,14}?\d+(?:~\d+)?쪽[^()<>]{0,10})\)/g, '<small class="pgs">($1)</small>');   // 책 쪽수 (x쪽)은 회색 작은 글씨로 통일
 const bookStars = lv => `<span class="st" aria-label="난이도 ${lv}">${'★'.repeat(lv)}<s>${'★'.repeat(3 - lv)}</s></span>`;
+// ── 한 해 돌아보기(#/recap): 날마다 달력, 가장 큰 날, 재해의 계절, 가장 잦은 곳 ──
+V.recap = () => {
+  const dim = m => new Date(YEAR, m, 0).getDate();
+  const lastM = FINAL ? 12 : NOW.m, lastD = FINAL ? 31 : NOW.d;
+  const inRange = (m, d) => m < lastM || (m === lastM && d <= lastD);
+  const day = {}; EVENTS.forEach(e => { const k = e.m * 100 + e.d; (day[k] = day[k] || { codes: new Set(), hz: {}, ev: [] }); day[k].codes.add(e.code); day[k].hz[e.hz] = (day[k].hz[e.hz] || 0) + 1; day[k].ev.push(e); });
+  const n = k => day[k] ? day[k].codes.size : 0;
+  let total = 0, hit = 0, run = 0, best = [0, 0, 0], start = 0;
+  for (let m = 1; m <= 12; m++) for (let d = 1; d <= dim(m); d++) { if (!inRange(m, d)) continue; total++; const k = m * 100 + d;
+    if (n(k)) { hit++; if (!run) start = k; run++; if (run > best[0]) best = [run, start, k]; } else run = 0; }
+  const fmt = k => `${Math.floor(k / 100)}월 ${k % 100}일`;
+  const lvl = v => v === 0 ? 0 : v <= 2 ? 1 : v <= 5 ? 2 : v <= 10 ? 3 : v <= 20 ? 4 : 5;
+  const top = Object.keys(day).map(Number).sort((a, b) => n(b) - n(a) || a - b).slice(0, 3);
+  const hzTxt = k => Object.entries(day[k].hz).sort((a, b) => b[1] - a[1]).slice(0, 3).map(x => x[0]).join(', ');
+  const cal = `<div class="rc-cal" role="grid" aria-label="${YEAR}년 날마다 피해 난 시군구 수">
+    <div class="rc-row rc-hd" aria-hidden="true"><span></span>${Array.from({ length: 31 }, (_, i) => `<i>${[1, 5, 10, 15, 20, 25, 31].includes(i + 1) ? i + 1 : ''}</i>`).join('')}</div>
+    ${Array.from({ length: 12 }, (_, i) => { const m = i + 1; return `<div class="rc-row" role="row"><span class="mo">${m}월</span>${Array.from({ length: 31 }, (_, j) => { const d = j + 1, k = m * 100 + d;
+      if (d > dim(m)) return '<i class="x"></i>'; if (!inRange(m, d)) return '<i class="f"></i>';
+      const v = n(k); return `<button type="button" class="l${lvl(v)}${best[0] && k >= best[1] && k <= best[2] ? ' st' : ''}" data-k="${k}" aria-label="${fmt(k)} ${v ? v + '곳' : '피해 없음'}" title="${fmt(k)}: ${v ? v + '곳' : '피해 없음'}"></button>`; }).join('')}</div>`; }).join('')}</div>
+    <div class="rc-lg" aria-hidden="true"><span>피해 난 시군구</span><i class="l0"></i>없음<i class="l1"></i>1~2<i class="l2"></i>3~5<i class="l3"></i>6~10<i class="l4"></i>11~20<i class="l5"></i>21곳 이상<span class="stk"><i class="st l3"></i>가장 길게 이어진 때</span></div>`;
+  const dayBox = k => { const x = day[k]; if (!x) return `<h3>${fmt(k)}</h3><p class="rc-none">이날은 뉴스로 확인된 피해가 없어요.</p>`;
+    const rows = [...x.codes].map(c => ({ c, r: REG_BY[c], e: x.ev.filter(e => e.code === c) })).filter(o => o.r).sort((a, b) => a.r.sidoShort.localeCompare(b.r.sidoShort));
+    return `<h3>${fmt(k)}<span>${x.codes.size}곳, ${Object.entries(x.hz).sort((a, b) => b[1] - a[1]).map(([h, v]) => `${h} ${v}`).join(', ')}</span></h3>
+      <ul class="rc-dl">${rows.slice(0, 12).map(o => `<li><a href="${link('/region/' + o.c)}">${o.r.sidoShort} ${o.r.name}</a><b>${o.e.map(e => e.hz).join(', ')}</b><span>${esc(o.e[0].summary)}</span></li>`).join('')}</ul>${rows.length > 12 ? `<p class="rc-more">외 ${rows.length - 12}곳</p>` : ''}`; };
+  // 재해 × 달: 줄마다 그 재해의 가장 많은 달을 가장 진하게(계절이 보이게), 가장 많은 달 순서로
+  const hzM = HAZ.map(h => { const r = Array(12).fill(0); EVENTS.forEach(e => { if (e.hz === h) r[e.m - 1]++; }); return [h, r, r.reduce((a, b) => a + b, 0)]; }).filter(x => x[2] >= 5);
+  const peak = r => { let s = 0, w = 0; r.forEach((v, i) => { const a = (i + 0.5) / 12 * 2 * Math.PI; s += v * Math.sin(a); w += v * Math.cos(a); }); let t = Math.atan2(s, w) / (2 * Math.PI) * 12; if (t < 0) t += 12; return (t + 11) % 12; };
+  hzM.sort((a, b) => peak(a[1]) - peak(b[1]));
+  const season = `<table class="rc-se"><thead><tr><th></th>${MONTHS.map((m, i) => `<th>${i + 1}</th>`).join('')}<th class="t">합계</th></tr></thead><tbody>${hzM.map(([h, r, t]) => { const mx = Math.max(...r);
+    return `<tr><th><a href="${link('/hazard/' + h)}">${h}</a></th>${r.map((v, i) => `<td title="${h} ${i + 1}월: ${v}건"><i style="opacity:${v ? (0.12 + 0.88 * v / mx).toFixed(2) : 0}"></i></td>`).join('')}<td class="t">${t}</td></tr>`; }).join('')}</tbody></table>`;
+  const dCnt = byRegion(EVENTS), kinds = {}; EVENTS.forEach(e => (kinds[e.code] = kinds[e.code] || new Set()).add(e.hz));
+  const rank = (rows, unit) => `<ol class="rc-rk">${rows.slice(0, 5).map(([c, v]) => `<li><a href="${link('/region/' + c)}">${REG_BY[c].sidoShort} ${REG_BY[c].name}</a><b>${v}${unit}</b></li>`).join('')}</ol>`;
+  const mostD = Object.entries(dCnt).sort((a, b) => b[1] - a[1]), mostK = Object.entries(kinds).map(([c, s]) => [c, s.size]).sort((a, b) => b[1] - a[1] || dCnt[b[0]] - dCnt[a[0]]);
+  const free = total - hit;
+  app.innerHTML = `<div class="rc">
+    <header class="rc-head"><p class="rc-k">${YEAR}년 돌아보기${yearChip()}</p>
+      <h1>${FINAL ? `${YEAR}년, 기후 재해 피해가 없던 날은 ${free}일뿐이었어요` : `올해 ${total}일 가운데 ${hit}일, 어딘가에서 기후 재해 피해가 났어요`}</h1>
+      <p class="rc-sub">${total}일 가운데 ${hit}일, 전국 어딘가에서 뉴스로 확인된 피해가 났어요.${best[0] > 1 ? ` 가장 길게 이어진 때는 ${fmt(best[1])}부터 ${fmt(best[2])}까지 ${best[0]}일이에요.` : ''}</p></header>
+    <section class="rc-sec">${cal}<div class="rc-day" id="rcDay" aria-live="polite"></div></section>
+    <section class="rc-sec"><h2>피해가 가장 넓게 난 날</h2><ol class="rc-big">${top.map((k, i) => `<li><button type="button" data-k="${k}"><span class="d">${fmt(k)}</span><span class="h">${hzTxt(k)}</span><b>${n(k)}<small>곳</small></b></button></li>`).join('')}</ol></section>
+    <section class="rc-sec"><h2>재해마다 계절이 있어요</h2><p class="rc-note">칸이 진할수록 그 재해가 그달에 많았어요. 줄마다 가장 많은 달이 가장 진해요. 재해 이름을 누르면 그 재해 화면으로 가요.</p>${season}</section>
+    <section class="rc-sec rc-two"><div><h2>피해 난 날이 가장 많은 곳</h2>${rank(mostD, '일')}</div><div><h2>가장 여러 재해를 겪은 곳</h2>${rank(mostK, '가지')}</div>
+      <p class="rc-go"><a href="${link('/provinces')}">광역별로 보기</a><a href="${link('/trend')}">월별 그래프 보기</a><a href="${link('/about')}">어떻게 셌나요</a></p></section>
+  </div>`;
+  const box = document.getElementById('rcDay');
+  const pickDay = k => { box.innerHTML = dayBox(k); app.querySelectorAll('.rc-cal button').forEach(b => b.classList.toggle('on', +b.dataset.k === k)); };
+  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { pickDay(+b.dataset.k); if (b.closest('.rc-big')) box.closest('.rc-sec').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
+  if (top[0]) pickDay(top[0]);
+};
+
 V.book = ([id, sub]) => {
   if (id === 'terms' && sub === 'print') return bookTermsPrint();
   if (id && sub === 'print') return bookPrint(id);
