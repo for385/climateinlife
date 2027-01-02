@@ -965,7 +965,7 @@
   .rc-rk { margin: 0; padding: 0; list-style: none; counter-reset: rk; }
   .rc-rk li { counter-increment: rk; display: grid; grid-template-columns: 1.6em 1fr auto; padding: 9px 0; border-bottom: 1px solid #F0F3F7; font-size: 15px; }
   .rc-rk li::before { content: counter(rk); color: #4C6EB8; font-weight: 800; } .rc-rk a { color: #0E2A47; font-weight: 700; text-decoration: none; } .rc-rk a:hover { text-decoration: underline; } .rc-rk b { color: #0E2A47; }
-  .rc-go { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+  .rc-go { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
   .rc-go a { font-size: 14px; font-weight: 800; color: #0E2A47; text-decoration: none; border: 1.5px solid #C9D3E0; border-radius: 9px; padding: 8px 14px; } .rc-go a:hover { border-color: #0E2A47; }
   @media (max-width: 760px) {
     .rc { padding: 8px 0 0; } .rc-head h1 { font-size: 24px; } .rc-sub { font-size: 15px; }
@@ -974,7 +974,9 @@
     .rc-big { grid-template-columns: 1fr; } .rc-big li + li { border-left: 0; border-top: 1px solid #DCE3EC; } .rc-big button, .rc-big li:first-child button { padding: 12px 0; }
     .rc-se { border-spacing: 2px; } .rc-se tbody th { width: 44px; } .rc-se tbody th a { font-size: 13px; } .rc-se thead th { font-size: 10px; } .rc-se td { height: 22px; } .rc-se .t { width: 34px; font-size: 12px; }
     .rc-two { grid-template-columns: 1fr; gap: 24px; }
+    .rc-go { gap: 5px; margin-bottom: 22px; flex-wrap: nowrap; } .rc-go a { font-size: 12.5px; padding: 7px 8px; border-radius: 8px; white-space: nowrap; letter-spacing: -.02em; }
   }
+  @media (max-width: 360px) { .rc-go { flex-wrap: wrap; } }
   @media (max-width: 1023px) { nav.tabsnav { grid-template-columns: repeat(4, 1fr) !important; } nav.tabsnav a { font-size: 12px !important; letter-spacing: -.2px; } }
 </style>
 </head>
@@ -1142,7 +1144,9 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
 const MONTHS = Array.from({ length: 12 }, (_, i) => `${i + 1}월`);
 const fmtDate = e => `${e.m}월 ${e.d}일`;
 // 오늘 우리동네 기후 재해 피해는?: 올해 화면에서만, 지도 데이터와 같은 시각에 만든 요약일 때만
-const TODAY = window.CLIMATE_TODAY && LIVE && !FINAL && window.CLIMATE_TODAY.updated === LIVE.updated ? window.CLIMATE_TODAY : null;
+// 지난해를 볼 때도 보여 준다(그때 시군구 단추는 올해 화면으로). 올해는 지도 데이터와 같은 시각에 만든 요약일 때만
+const TODAY_Y = YEARS[YEARS.length - 1];
+const TODAY = window.CLIMATE_TODAY && LIVE && (FINAL ? YEAR !== TODAY_Y : window.CLIMATE_TODAY.updated === LIVE.updated) ? window.CLIMATE_TODAY : null;
 // 지금 내려진 기상 경보: 올해 화면에서만. 12시간 넘게 갱신이 없으면 아이콘을 숨긴다
 const WARN = (() => {
   const w = window.CLIMATE_WARNINGS; if (FINAL || !w || !w.asof) return null;
@@ -1185,10 +1189,10 @@ function warnBanner(code) {
   const top = Math.max(...ws.map(w => w.lvl));
   return `<div class="warnban ${top >= 3 ? '' : 'w'}" role="status">⚠ 지금 ${ws.slice().sort((a, b) => b.lvl - a.lvl).map(w => warnName(w.hz, w.lvl) + (w.partial ? ' (일부 지역)' : '')).join(' · ')}<small>${WARN.md} ${WARN.hm} 기준, 기상청</small></div>`;
 }
-function regLinks(codes) {   // 근거 시군구로 가는 단추(그 화면에 기사 원문 링크가 있다). 많으면 5곳까지
+function regLinks(codes, year) {   // 근거 시군구로 가는 단추(그 화면에 기사 원문 링크가 있다). 많으면 5곳까지
   const rs = (codes || []).map(c => REG_BY[c]).filter(Boolean); if (!rs.length) return '';
   const multi = new Set(rs.map(r => r.sidoShort)).size > 1;
-  return `<div class="rg">${rs.slice(0, 5).map(r => `<a href="${link('/region/' + r.code)}">${multi ? r.sidoShort + ' ' : ''}${r.name} →</a>`).join('')}${rs.length > 5 ? `<span class="note">외 ${rs.length - 5}곳</span>` : ''}</div>`;
+  return `<div class="rg">${rs.slice(0, 5).map(r => `<a href="${link('/region/' + r.code, year ? { year } : {})}">${multi ? r.sidoShort + ' ' : ''}${r.name} →</a>`).join('')}${rs.length > 5 ? `<span class="note">외 ${rs.length - 5}곳</span>` : ''}</div>`;
 }
 // 책 소개(4권, 5초마다 다음 책, 첫 책은 무작위). 표지는 img/books, 문구·링크는 저자 제공
 const BOOKS = [
@@ -1227,7 +1231,7 @@ function todayHTML() {
   const [d, hm] = TODAY.updated.split(' '); const [, mo, dd] = d.split('-');
   const when = `${+mo}월 ${+dd}일 ${+hm.slice(0, 2)}시 기준`;
   const body = TODAY.items.length
-    ? `<ol>${TODAY.items.map(i => `<li><div class="hd">${i.hz ? `<span class="tag">${esc(i.hz)}</span>` : ''}<span>${esc(i.title)}</span></div><p class="bd">${esc(i.body)}</p>${regLinks(i.codes)}</li>`).join('')}</ol>`
+    ? `<ol>${TODAY.items.map(i => `<li><div class="hd">${i.hz ? `<span class="tag">${esc(i.hz)}</span>` : ''}<span>${esc(i.title)}</span></div><p class="bd">${esc(i.body)}</p>${regLinks(i.codes, FINAL ? TODAY_Y : 0)}</li>`).join('')}</ol>`
     : `<p class="empty1">지난 24시간 동안 새로 확인된 기후 재해 피해 보도는 없습니다.</p>`;
   const foot = TODAY.method === 'data' ? '오늘은 요약문을 만들지 못해 지역과 유형만 정리했습니다.' : '';
   return `<section class="card today" id="today" aria-label="오늘의 피해 요약"><h2>오늘 우리동네 <span class="hl">기후 재해 피해</span>는?</h2>
@@ -2237,14 +2241,14 @@ V.recap = () => {
   const mostD = Object.entries(dCnt).sort((a, b) => b[1] - a[1]), mostK = Object.entries(kinds).map(([c, s]) => [c, s.size]).sort((a, b) => b[1] - a[1] || dCnt[b[0]] - dCnt[a[0]]);
   const free = total - hit;
   app.innerHTML = `<div class="rc">
+    <nav class="rc-go" aria-label="자세한 그래프"><a href="${link('/provinces')}">광역지자체별</a><a href="${link('/hazards')}">재해 유형별</a><a href="${link('/trend')}">월별 추이</a><a href="${link('/about')}">어떻게 셌나요</a></nav>
     <header class="rc-head"><p class="rc-k">${YEAR}년 돌아보기${yearChip()}</p>
       <h1>${FINAL ? `${YEAR}년, 기후 재해 피해가 없던 날은 ${free}일뿐이었어요` : `올해 ${total}일 가운데 ${hit}일, 어딘가에서 기후 재해 피해가 났어요`}</h1>
       <p class="rc-sub">${total}일 가운데 ${hit}일, 전국 어딘가에서 뉴스로 확인된 피해가 났어요.${best[0] > 1 ? ` 가장 길게 이어진 때는 ${fmt(best[1])}부터 ${fmt(best[2])}까지 ${best[0]}일이에요.` : ''}</p></header>
     <section class="rc-sec">${cal}<div class="rc-day" id="rcDay" aria-live="polite"></div></section>
     <section class="rc-sec"><h2>피해가 가장 넓게 난 날</h2><ol class="rc-big">${top.map((k, i) => `<li><button type="button" data-k="${k}"><span class="d">${fmt(k)}</span><span class="h">${hzTxt(k)}</span><b>${n(k)}<small>곳</small></b></button></li>`).join('')}</ol></section>
     <section class="rc-sec"><h2>재해마다 계절이 있어요</h2><p class="rc-note">칸이 진할수록 그 재해가 그달에 많았어요. 줄마다 가장 많은 달이 가장 진해요. 재해 이름을 누르면 그 재해 화면으로 가요.</p>${season}</section>
-    <section class="rc-sec rc-two"><div><h2>피해 난 날이 가장 많은 곳</h2>${rank(mostD, '일')}</div><div><h2>가장 여러 재해를 겪은 곳</h2>${rank(mostK, '가지')}</div>
-      <p class="rc-go"><a href="${link('/provinces')}">광역별로 보기</a><a href="${link('/trend')}">월별 그래프 보기</a><a href="${link('/about')}">어떻게 셌나요</a></p></section>
+    <section class="rc-sec rc-two"><div><h2>피해 난 날이 가장 많은 곳</h2>${rank(mostD, '일')}</div><div><h2>가장 여러 재해를 겪은 곳</h2>${rank(mostK, '가지')}</div></section>
   </div>`;
   const box = document.getElementById('rcDay');
   const pickDay = k => { box.innerHTML = dayBox(k); app.querySelectorAll('.rc-cal button').forEach(b => b.classList.toggle('on', +b.dataset.k === k)); };
