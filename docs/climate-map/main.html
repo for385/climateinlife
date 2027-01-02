@@ -921,24 +921,24 @@
   .bkp .sh-h { border-bottom: 2px solid #0E2A47; } .bkp .sh-h h3 { font-size: 22px; letter-spacing: -.02em; } .sh-h .nm { line-height: 2.1; text-align: right; }
   .bkp-pg.ws .bkp-hd { border-bottom: 0; margin-bottom: 6px; padding-bottom: 0; }
   @media (max-width: 360px) { .brand { font-size: 15.5px; gap: 6px; } .fbk { padding: 6px 9px; font-size: 13px; } .sbtn { width: 34px; height: 34px; margin-left: 4px; } }
-  /* 메뉴 2단계 시안: 맨 위 4칸, 지도와 통계 안의 작은 탭 */
-  nav.subnav { max-width: 1440px; margin: 0 auto; padding: 16px 24px 0; display: flex; }
+  /* 메뉴 B안: 맨 위 4칸, 세부 화면에는 지나온 길 한 줄 */
+  nav.subnav { max-width: 1440px; margin: 0 auto; padding: 14px 24px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 14.5px; color: #4A5D75; }
   nav.subnav[hidden] { display: none; }
-  nav.subnav a { text-decoration: none; color: #4A5D75; font-weight: 700; font-size: 15px; padding: 8px 18px; border: 1px solid #D5DEE9; background: #fff; margin-left: -1px; }
-  nav.subnav a:first-child { border-radius: 10px 0 0 10px; margin-left: 0; } nav.subnav a:last-child { border-radius: 0 10px 10px 0; }
-  nav.subnav a:hover { color: #0E2A47; background: #F2F6FB; }
-  nav.subnav a[aria-current="page"] { background: #0E2A47; border-color: #0E2A47; color: #fff; position: relative; }
-  nav.subnav a:focus-visible { outline: 3px solid #7FD4A8; outline-offset: 2px; position: relative; }
-  nav.subnav + main { padding-top: 14px; }
+  nav.subnav a { color: #2C4F8F; font-weight: 700; text-decoration: none; } nav.subnav a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  nav.subnav .sep { color: #9AAAC0; } nav.subnav [aria-current] { color: #0E2A47; font-weight: 800; }
+  nav.subnav a:focus-visible { outline: 3px solid #7FD4A8; outline-offset: 2px; border-radius: 3px; }
+  nav.subnav + main { padding-top: 10px; }
+  nav.subnav:not([hidden]) + main .crumb > a:first-child { visibility: hidden; }
+  .phd .plink { flex: none; align-self: center; font-size: 13px; font-weight: 800; color: #0E2A47; text-decoration: none; border: 1.5px solid #C9D3E0; border-radius: 8px; padding: 5px 10px; background: #fff; } .phd .plink:hover { border-color: #0E2A47; }
   @media (max-width: 1023px) { nav.tabsnav { grid-template-columns: repeat(4, 1fr) !important; } nav.tabsnav a { font-size: 12px !important; letter-spacing: -.2px; } }
-  @media (max-width: 760px) { nav.subnav { padding: 10px 14px 0; } nav.subnav a { flex: 1; text-align: center; padding: 8px 4px; font-size: 13.5px; white-space: nowrap; } nav.subnav + main { padding-top: 10px; } }
+  @media (max-width: 760px) { nav.subnav { padding: 10px 14px 0; font-size: 14px; } }
   @media print { nav.subnav { display: none !important; } }
 </style>
 </head>
 <body>
 <div class="demo-note" id="note">동네마다 기후 재해 피해가 난 날을 뉴스로 세어요. <a href="#/about">자동 판정이라 틀릴 수 있어요</a></div><!-- 자료를 읽는 동안 이 문구가 먼저 보이므로 실제 사이트 문구를 기본으로 둔다 -->
 <header class="top"><div class="top-in" id="top"></div></header>
-<nav class="subnav" id="subnav" aria-label="지도와 통계" hidden></nav>
+<nav class="subnav" id="subnav" aria-label="지금 보는 곳" hidden></nav>
 <main id="app" tabindex="-1"></main>
 <footer id="foot"></footer>
 <p class="bgcredit">배경 사진: AI로 생성한 이미지</p>
@@ -1215,13 +1215,16 @@ function toast(t) { const d = document.createElement('div'); d.className = 'toas
 // ════════════════ 상단 · 하단 ════════════════
 // 맨 위 메뉴는 하는 일 네 가지. 지도와 통계 네 화면은 그 안의 작은 탭(SUB)으로 오간다
 const TAB_OF = { main: 'map', provinces: 'map', province: 'map', hazards: 'map', hazard: 'map', trend: 'map', region: 'map', about: 'about', worksheets: 'worksheets', worksheet: 'worksheets' };
-const SUB = [['main', '/', '전국 지도'], ['provinces', '/provinces', '광역별'], ['hazards', '/hazards', '재해 유형별'], ['trend', '/trend', '월별 추이']];
-const SUB_OF = { main: 'main', provinces: 'provinces', province: 'provinces', hazards: 'hazards', hazard: 'hazards', trend: 'trend' };
-function renderSub(route) {
-  const el = document.getElementById('subnav'), on = TAB_OF[route] === 'map' || !V[route];
-  el.hidden = !on; if (!on) return;
-  const cur = SUB_OF[V[route] ? route : 'main'] || '';
-  el.innerHTML = SUB.map(([k, p, t]) => `<a href="${link(p)}" ${cur === k ? 'aria-current="page"' : ''}>${t}</a>`).join('');
+// B안: 지도와 통계 화면 안의 작은 탭 대신, 지도에서 들어온 길을 한 줄로 보여 준다(전국 지도 › 경기도)
+function renderSub(route, parts) {
+  const el = document.getElementById('subnav'), on = TAB_OF[route] === 'map' && route !== 'main' && !!V[route];
+  el.hidden = !on; if (!on) { el.innerHTML = ''; return; }
+  const a = parts[0] ? decodeURIComponent(parts[0]) : '';
+  const trail = route === 'trend' ? ['월별 추이']
+    : route === 'province' || route === 'provinces' ? [SIDO_FULL[a] || SIDO_FULL[provRows()[0][0]]]
+    : route === 'hazard' || route === 'hazards' ? [a || hazRows()[0][0]]
+    : route === 'region' && REG_BY[a] ? [`<a href="${link('/province/' + REG_BY[a].sidoShort)}">${SIDO_FULL[REG_BY[a].sidoShort]}</a>`, REG_BY[a].name] : [];
+  el.innerHTML = `<a href="${link('/')}">전국 지도</a>${trail.map((t, i) => `<span class="sep" aria-hidden="true">›</span>${i === trail.length - 1 ? `<span aria-current="page">${t}</span>` : t}`).join('')}`;
 }
 // 탭 아이콘(선 그림): 전국 지도·광역별·재해 유형별·추이·활동지·자료·방법
 const NAV_IC = {
@@ -1461,7 +1464,7 @@ V.main = () => {
       const l = evs({ hz: selHz }); const v = selHz ? byRegion(l) : vals;
       const prov = SIDO_ORDER.map(s => [s, nDays(l.filter(e => REG_BY[e.code].sidoShort === s)), s]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
       pane.classList.remove('sheet');
-      pane.innerHTML = `<div class="phd"><div><h2>전국 ${selHz ? esc(selHz) + ' ' : ''}요약</h2><small>${PERIOD}</small></div></div><div class="pbd">
+      pane.innerHTML = `<div class="phd"><div><h2>전국 ${selHz ? esc(selHz) + ' ' : ''}요약</h2><small>${PERIOD}</small></div><a class="plink" href="${link('/trend', { hazard: selHz })}">월별로 보기</a></div><div class="pbd">
         <div class="k2"><div><div class="k">피해 발생일 합계</div><div class="n">${Object.values(v).reduce((a, b) => a + b, 0)}<small>일</small></div></div>
           <div><div class="k">피해가 난 시군구</div><div class="n">${Object.values(v).filter(x => x > 0).length}<small>곳 / 229</small></div></div></div>
         <h3>광역지자체별<small>시군구 합계 · 누르면 광역 화면</small></h3><div class="pprov">${hbars(prov, k => link('/province/' + k, { hz: selHz }), { isNew: k => l.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</div>
@@ -2275,7 +2278,7 @@ function bookTermsPrint() {
 
 function render() {
   const parts = parse(); const route = parts[0] || 'main'; const view = V[route] || V.main;
-  renderTop(V[route] ? route : 'main'); renderSub(route);
+  renderTop(V[route] ? route : 'main'); renderSub(route, parts.slice(1));
   view(parts.slice(1));
   const home = !V[route] || route === 'main'; document.body.classList.toggle('home', home); document.getElementById('note').hidden = !home; if (!home) { boxify(); wireVbars(); }
   try { if (sessionStorage.getItem('yr-in')) { sessionStorage.removeItem('yr-in'); document.body.classList.add('yr-in'); setTimeout(() => document.body.classList.remove('yr-in'), 1400); } } catch (_) {}
