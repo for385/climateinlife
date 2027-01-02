@@ -1174,6 +1174,12 @@
   @media (min-width: 761px) { #app .card.flow:has(> .subtabs:only-child) + .card.vsec { margin-top: -6px; } }
   .subtabs .ts { display: none; }
   @media (max-width: 380px) { .subtabs .tl { display: none; } .subtabs .ts { display: inline; } }
+  /* 연초 안내와 작년 같은 기간 */
+  .ey { margin: 0 0 12px; padding: 10px 14px; background: #fff; border: 1px solid var(--rule); border-radius: var(--r-l); font-size: var(--fs-base); line-height: 1.5; color: var(--ink); }
+  .ey b { font-weight: 800; } .ey a { color: var(--link); font-weight: 700; text-decoration: underline; white-space: nowrap; }
+  .ey .ts { display: none; }
+  .k2 .vs { margin-top: 4px; font-size: var(--fs-sub); color: var(--pencil); line-height: 1.4; }
+  @media (max-width: 760px) { .ey { margin: 0 0 8px; padding: 8px 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ey .tl { display: none; } .ey .ts { display: inline; } }
 </style>
 </head>
 <body>
@@ -1309,6 +1315,20 @@ const byMonth = list => Array.from({ length: 12 }, (_, i) => nDays(list.filter(e
 // 지난해(선 그래프): 지난해 월별 요약이 있을 때만. 올해는 막대, 지난해는 선으로 겹쳐 그린다.
 const PY = YEAR - 1;
 const PREVM = LIVE && window.CLIMATE_MONTHLY && window.CLIMATE_MONTHLY[PY] || null;
+// 작년 같은 기간(올해 화면에서만): 지난해 요약에 날짜별 줄(days)이 있을 때만. 1월 1일부터 오늘 집계일까지
+const PREVD = !FINAL && PREVM && Array.isArray(PREVM.days) ? PREVM.days : null;
+function prevSame({ hz, code } = {}) {
+  if (!PREVD) return null;
+  const lim = NOW.m * 100 + NOW.d, d = new Set(), r = new Set();
+  PREVD.forEach(([c, h, md]) => { if (md > lim || (hz && h !== hz) || (code && c !== code)) return; d.add(c + '|' + md); r.add(c); });
+  return { days: d.size, regs: r.size };
+}
+// 연초 안내(1~2월, 올해 화면): 기록이 적은 이유와 지난해 한 해로 가는 길
+const earlyNote = () => {
+  if (FINAL || NOW.m > 2 || !YEARS.includes(PY)) return '';
+  const doy = NOW.m === 1 ? NOW.d : 31 + NOW.d;
+  return `<p class="ey"><span class="tl"><b>연초라 올해 기록이 아직 적어요.</b> ${YEAR}년 기록은 1월 1일부터 쌓이고 있어요(지금 ${doy}일째). </span><span class="ts"><b>연초라 기록이 적어요.</b> </span><a href="${link('/', { year: PY })}">${PY}년 한 해 보기</a></p>`;
+};
 // 동네 화면: 이 동네가 전국·같은 광역 안에서 몇 번째인지와 평균. 같은 일수는 같은 순위(공동)
 let RANK_CACHE = null;
 function rankBox(code, n) {
@@ -1705,6 +1725,7 @@ V.main = () => {
   app.innerHTML = `
     <h1 class="sr">우리동네 기후위험 지도</h1>
     <p class="lead">${yearChip()}<b>${YEARS.length > 1 ? PERIOD.replace(`${YEAR}년 `, '') : PERIOD}</b>, <span id="leadHz">${selHz ? `<b>${selHz}</b> ` : '기후 재해 '}</span>피해가 일어난 날을 시군구별로 세었어요. <span class="note">뉴스로 확인된 피해만 세요.</span></p>
+    ${earlyNote()}
     <div class="stage">
       <section class="card mapcard" aria-label="지도">
         <div class="mapflex">
@@ -1731,10 +1752,10 @@ V.main = () => {
     if (!selR) {
       const l = evs({ hz: selHz }); const v = selHz ? byRegion(l) : vals;
       const prov = SIDO_ORDER.map(s => [s, nDays(l.filter(e => REG_BY[e.code].sidoShort === s)), s]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
-      pane.classList.remove('sheet');
+      pane.classList.remove('sheet'); const ps = prevSame({ hz: selHz });
       pane.innerHTML = `<div class="phd"><div><h2>전국 ${selHz ? esc(selHz) + ' ' : ''}요약</h2><small>${PERIOD}</small></div></div><div class="pbd">
-        <div class="k2"><div><div class="k">피해 발생일 합계</div><div class="n">${Object.values(v).reduce((a, b) => a + b, 0)}<small>일</small></div></div>
-          <div><div class="k">피해가 난 시군구</div><div class="n">${Object.values(v).filter(x => x > 0).length}<small>곳 / 229</small></div></div></div>
+        <div class="k2"><div><div class="k">피해 발생일 합계</div><div class="n">${Object.values(v).reduce((a, b) => a + b, 0)}<small>일</small></div>${ps ? `<div class="vs">작년 같은 기간 ${ps.days}일</div>` : ''}</div>
+          <div><div class="k">피해가 난 시군구</div><div class="n">${Object.values(v).filter(x => x > 0).length}<small>곳 / 229</small></div>${ps ? `<div class="vs">작년 같은 기간 ${ps.regs}곳</div>` : ''}</div></div>
         <h3>광역지자체별<small>시군구 합계, 누르면 광역 화면</small></h3><div class="pprov">${hbars(prov, k => link('/province/' + k, { hz: selHz }), { isNew: k => l.some(e => e.new && REG_BY[e.code].sidoShort === k) })}</div>
         ${selHz ? '' : `<h3>재해 유형별<small>시군구 합계, 누르면 유형 화면</small></h3><div class="pprov">${hbars(HAZ.map(h => [h, Object.values(byRegion(evs({ hz: h }))).reduce((a, b) => a + b, 0), h]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]), k => link('/hazard/' + k), { isNew: k => list.some(e => e.new && e.hz === k) })}</div>`}
       </div>`;
