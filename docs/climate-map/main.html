@@ -965,11 +965,13 @@
   .rc-se td button:focus-visible, .rc-hm button:focus-visible { outline: 3px solid #7FD4A8; outline-offset: 2px; }
   .rc-hm { margin-top: 18px; padding-top: 16px; border-top: 1px dashed #DCE3EC; }
   .rc-hm h3 { margin: 0 0 10px; font-size: 19px; color: #0E2A47; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; } .rc-hm h3 span { font-size: 14px; font-weight: 600; color: #5A6B80; }
-  .rc-hm .lb { margin: 12px 0 6px; font-size: 13px; font-weight: 800; color: #5A6B80; }
-  .rc-days, .rc-regs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
-  .rc-days button { font: inherit; font-size: 14px; font-weight: 700; color: #0E2A47; background: #EEF3FA; border: 0; border-radius: 8px; padding: 6px 10px; cursor: pointer; } .rc-days button:hover { background: #DCE6F4; } .rc-days b { color: #2F5BA3; margin-left: 2px; }
-  .rc-regs a { font-size: 14px; font-weight: 700; color: #0E2A47; text-decoration: none; border: 1px solid #DCE3EC; border-radius: 8px; padding: 5px 9px; } .rc-regs a:hover { border-color: #0E2A47; } .rc-regs b { color: #4C6EB8; font-size: 12.5px; } .rc-regs span { font-size: 13px; color: #7A8799; align-self: center; }
-  .rc-more a { color: #2C4F8F; font-weight: 800; }
+  .rc-hm .lb { margin: 4px 0 10px; font-size: 15px; font-weight: 800; color: #0E2A47; } .rc-hm .lb span { margin-left: 6px; font-size: 12.5px; font-weight: 600; color: #7A8799; }
+  .rc-hm2 { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 0 40px; } .rc-hm2 > div + div { border-left: 1px solid #EDF1F5; padding-left: 40px; }
+  .rc-hm .donut svg a path:hover { opacity: .8; } .rc-hm .donut svg a:focus-visible { outline: 3px solid #7FD4A8; }
+  .rc-wd { list-style: none; margin: 0; padding: 0; } .rc-wd li { display: grid; grid-template-columns: 7.5em 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid #F0F3F7; align-items: baseline; }
+  .rc-wd .d { font: inherit; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; font-size: 15px; font-weight: 800; color: #0E2A47; } .rc-wd .d:hover { text-decoration: underline; } .rc-wd .d b { display: block; font-size: 12.5px; color: #4C6EB8; }
+  .rc-wd p { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 14px; } .rc-wd p a { color: #0E2A47; font-weight: 700; text-decoration: none; } .rc-wd p a:hover { text-decoration: underline; } .rc-wd p span { color: #7A8799; font-size: 13px; }
+    .rc-more a { color: #2C4F8F; font-weight: 800; }
   .rc-se .t { width: 52px; background: none; text-align: right; font-size: 13.5px; font-weight: 700; color: #33475E; }
   .rc-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
   .rc-rk { margin: 0; padding: 0; list-style: none; counter-reset: rk; }
@@ -984,6 +986,7 @@
     .rc-big { grid-template-columns: 1fr; } .rc-big li + li { border-left: 0; border-top: 1px solid #DCE3EC; } .rc-big button, .rc-big li:first-child button { padding: 12px 0; }
     .rc-se { border-spacing: 2px; } .rc-se tbody th { width: 44px; } .rc-se tbody th a { font-size: 13px; } .rc-se thead th { font-size: 10px; } .rc-se td { height: 22px; } .rc-se .t { width: 34px; font-size: 12px; }
     .rc-two { grid-template-columns: 1fr; gap: 24px; }
+    .rc-hm2 { grid-template-columns: 1fr; gap: 20px; } .rc-hm2 > div + div { border-left: 0; padding-left: 0; } .rc-wd li { grid-template-columns: 6.4em 1fr; }
     .rc-go { gap: 5px; margin-bottom: 22px; flex-wrap: nowrap; } .rc-go a { font-size: 12.5px; padding: 7px 8px; border-radius: 8px; white-space: nowrap; letter-spacing: -.02em; }
   }
   @media (max-width: 360px) { .rc-go { flex-wrap: wrap; } }
@@ -1987,7 +1990,7 @@ V.worksheet = ([arg]) => {
 const BUB_C = ['#A9BCE2', '#7D9AD3', '#4C6EB8', '#0E2A47'];
 // 광역지자체별 도넛: 피해 발생일 시군구 합계. 상위 5~7곳(기타가 35% 이하가 되는 가장 적은 수) + 기타
 const DONUT_C = ['#0E2A47', '#1F4170', '#2F5597', '#4C6EB8', '#6F8FCC', '#97AFDD', '#BFCDEA'], DONUT_ETC = '#D5D9DF';
-function sidoDonut(list, hz, fS) {
+function sidoDonut(list, hz, fS, opt = {}) {   // opt.href(광역), opt.head: 한 해 돌아보기에서 광역 화면으로 보낼 때
   const rows = SIDO_ORDER.map(s => [s, nDays(list.filter(e => REG_BY[e.code].sidoShort === s))]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
   if (!rows.length) return '';
   const tot = rows.reduce((a, x) => a + x[1], 0), rest = k => rows.slice(k).reduce((a, x) => a + x[1], 0);
@@ -1998,10 +2001,12 @@ function sidoDonut(list, hz, fS) {
   const pt = (a, rr) => `${(c + rr * Math.cos(a)).toFixed(2)} ${(c + rr * Math.sin(a)).toFixed(2)}`;
   top.forEach(([s, n], i) => { const a1 = a0 + n / tot * Math.PI * 2, big = a1 - a0 > Math.PI ? 1 : 0;
     svg += top.length === 1 ? `<circle cx="${c}" cy="${c}" r="${(R + r) / 2}" fill="none" stroke="${DONUT_C[0]}" stroke-width="${R - r}"/>`
-      : `<path d="M${pt(a0, R)}A${R} ${R} 0 ${big} 1 ${pt(a1, R)}L${pt(a1, r)}A${r} ${r} 0 ${big} 0 ${pt(a0, r)}Z" fill="${s === '기타' ? DONUT_ETC : DONUT_C[i]}" stroke="#fff" stroke-width="1.5"><title>${s} ${n}일 (${Math.round(n / tot * 100)}%)</title></path>`;
+      : (() => { const path = `<path d="M${pt(a0, R)}A${R} ${R} 0 ${big} 1 ${pt(a1, R)}L${pt(a1, r)}A${r} ${r} 0 ${big} 0 ${pt(a0, r)}Z" fill="${s === '기타' ? DONUT_ETC : DONUT_C[i]}" stroke="#fff" stroke-width="1.5"><title>${s} ${n}일 (${Math.round(n / tot * 100)}%)</title></path>`;
+          return opt.href && s !== '기타' ? `<a href="${opt.href(s)}" aria-label="${SIDO_FULL[s]} ${n}일">${path}</a>` : path; })();
     a0 = a1; });
   svg += `<text x="${c}" y="${c - 2}" text-anchor="middle" font-size="22" font-weight="800" fill="#15263A">${tot}</text><text x="${c}" y="${c + 16}" text-anchor="middle" font-size="12" fill="#5A6B80">일</text></svg>`;
-  const lg = top.map(([s, n], i) => `<li class="${s === fS ? 'on' : ''}"><i style="background:${s === '기타' ? DONUT_ETC : DONUT_C[i]}"></i>${s === '기타' ? `<span>기타 ${nEtc}곳</span>` : `<a href="${link('/hazard/' + hz, { sido: s === fS ? '' : s })}#tbl">${s}</a>`}<span class="n">${n}일</span><span class="pc">${Math.round(n / tot * 100)}%</span></li>`).join('');
+  const lg = top.map(([s, n], i) => `<li class="${s === fS ? 'on' : ''}"><i style="background:${s === '기타' ? DONUT_ETC : DONUT_C[i]}"></i>${s === '기타' ? `<span>기타 ${nEtc}곳</span>` : `<a href="${opt.href ? opt.href(s) : link('/hazard/' + hz, { sido: s === fS ? '' : s }) + '#tbl'}">${s}</a>`}<span class="n">${n}일</span><span class="pc">${Math.round(n / tot * 100)}%</span></li>`).join('');
+  if (opt.head) return `${opt.head}<div class="donut">${svg}<ul>${lg}</ul></div>`;
   return `<h2>광역지자체별 분포</h2><p class="sub">${top.length < rows.length ? `많은 순 ${N}곳. ` : ''}이름을 누르면 아래 목록이 그 광역으로 좁혀져요.</p><div class="donut">${svg}<ul>${lg}</ul></div>`;
 }
 const bubR = (n, mx) => Math.max(2.5, 15 * Math.sqrt(n / mx));
@@ -2266,12 +2271,13 @@ V.recap = () => {
   if (top[0]) pickDay(top[0]);
   // 계절표 칸: 그 재해가 그달 어디서, 어느 날 났는지
   const hm = document.getElementById('rcHm');
-  const pickHM = (h, m) => { const ev = EVENTS.filter(e => e.hz === h && e.m === m), rc = {}, dc = {};
-    ev.forEach(e => { rc[e.code] = (rc[e.code] || 0) + 1; dc[e.d] = (dc[e.d] || 0) + 1; });
-    const regs = Object.entries(rc).filter(([c]) => REG_BY[c]).sort((a, b) => b[1] - a[1]), days = Object.entries(dc).sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, 5);
-    hm.innerHTML = `<h3>${m}월 ${h}<span>시군구 ${regs.length}곳, 피해 ${ev.length}건</span></h3>
-      <p class="lb">가장 넓게 난 날</p><p class="rc-days">${days.map(([d, v]) => `<button type="button" data-k="${m * 100 + +d}">${m}월 ${d}일 <b>${v}곳</b></button>`).join('')}</p>
-      <p class="lb">피해 난 곳</p><p class="rc-regs">${regs.slice(0, 16).map(([c, v]) => `<a href="${link('/region/' + c)}">${REG_BY[c].sidoShort} ${REG_BY[c].name}${v > 1 ? ` <b>${v}일</b>` : ''}</a>`).join('')}${regs.length > 16 ? `<span>외 ${regs.length - 16}곳</span>` : ''}</p>
+  const pickHM = (h, m) => { const ev = EVENTS.filter(e => e.hz === h && e.m === m && REG_BY[e.code]), byD = {};
+    ev.forEach(e => (byD[e.d] = byD[e.d] || new Set()).add(e.code));
+    const days = Object.entries(byD).sort((a, b) => b[1].size - a[1].size || a[0] - b[0]).slice(0, 6), nReg = new Set(ev.map(e => e.code)).size;
+    hm.innerHTML = `<h3>${m}월 ${h}<span>시군구 ${nReg}곳, 피해 ${ev.length}건</span></h3>
+      <div class="rc-hm2"><div>${sidoDonut(ev, h, '', { href: s => link('/province/' + s), head: '<p class="lb">광역지자체별 분포 <span>누르면 광역 화면으로 가요</span></p>' })}</div>
+      <div><p class="lb">가장 넓게 난 날 <span>누르면 그 동네 화면으로 가요</span></p><ol class="rc-wd">${days.map(([d, set]) => { const rs = [...set].map(c => REG_BY[c]).sort((a, b) => a.sidoShort.localeCompare(b.sidoShort));
+        return `<li><button type="button" class="d" data-k="${m * 100 + +d}" title="위 달력에서 보기">${m}월 ${d}일<b>${set.size}곳</b></button><p>${rs.slice(0, 8).map(r => `<a href="${link('/region/' + r.code)}">${r.sidoShort} ${r.name}</a>`).join('')}${rs.length > 8 ? `<span>외 ${rs.length - 8}곳</span>` : ''}</p></li>`; }).join('')}</ol></div></div>
       <p class="rc-more"><a href="${link('/hazard/' + h)}">${h} 화면에서 1년 전체 보기</a></p>`;
     app.querySelectorAll('.rc-se button').forEach(b => b.classList.toggle('on', b.dataset.h === h && +b.dataset.m === m));
     hm.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { pickDay(+b.dataset.k); box.closest('.rc-sec').scrollIntoView({ block: 'start' }); }); };
