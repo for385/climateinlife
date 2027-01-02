@@ -1016,17 +1016,16 @@
   body:not(.home) #app:not(.sheet) .card { box-shadow: none; border: 1px solid #DCE3EC; }
   @media (max-width: 760px) { #app.sheet { padding: 0 18px 18px; border-radius: 14px; } #app.sheet .card { padding: 20px 0; }
     #app.sheet .kpi { padding: 14px 0; } #app.sheet .kpi + .kpi { border-left: 0; border-top: 1px solid #DCE3EC; } }
-  /* 봄·여름·가을 사진이 들어오면 --s-photo를 url(img/spring-bg.webp)처럼 바꾸고 .bgcredit 문구도 계절별로 */
-  :root:not([data-season="겨울"]) .bgcredit { display: none; }
+  /* 계절 배경 사진: 같은 구도의 봄·여름·가을·겨울 네 장(img/<계절>-bg.webp). 위에 --s-wash로 옅은 막을 씌워 흐리게 보인다 */
   /* 계절 색감: 접속한 달(한국 시간)로 정한다. 지도·그래프 색과 글자색은 바꾸지 않는다. 미리보기는 주소에 ?season=봄|여름|가을|겨울 */
   :root, :root[data-season="겨울"] { --s-h1: #0B2340; --s-h2: #123A63; --s-chip: #0E2A47; --s-ring: #7FD4A8; --s-ringbg: rgba(127,212,168,.16); --s-mark: #7FD4A8; --s-pin: #8FD0A6;
     --s-page1: #DCEBF8; --s-page2: #EAF3FB; --s-page3: #F4F8FD; --s-wash1: rgba(244,248,252,.55); --s-wash2: rgba(244,248,252,.72); --s-photo: url(img/winter-bg.webp); }
   :root[data-season="봄"] { --s-h1: #1C3829; --s-h2: #2C5640; --s-chip: #2C5640; --s-ring: #F4B6C6; --s-ringbg: rgba(244,182,198,.16); --s-mark: #D9778F; --s-pin: #F4B6C6;
-    --s-page1: #E6F1E2; --s-page2: #F0F6EC; --s-page3: #F7FAF4; --s-wash1: rgba(247,250,244,.55); --s-wash2: rgba(247,250,244,.72); --s-photo: linear-gradient(180deg, var(--s-page1), var(--s-page3)); }
+    --s-page1: #E6F1E2; --s-page2: #F0F6EC; --s-page3: #F7FAF4; --s-wash1: rgba(247,250,244,.55); --s-wash2: rgba(247,250,244,.72); --s-photo: url(img/spring-bg.webp); }
   :root[data-season="여름"] { --s-h1: #07304A; --s-h2: #0E5470; --s-chip: #0E5470; --s-ring: #7FD6E8; --s-ringbg: rgba(127,214,232,.16); --s-mark: #1F9CC0; --s-pin: #7FD6E8;
-    --s-page1: #DBEFF5; --s-page2: #E9F6F9; --s-page3: #F3FAFC; --s-wash1: rgba(243,250,252,.50); --s-wash2: rgba(243,250,252,.70); --s-photo: linear-gradient(180deg, var(--s-page1), var(--s-page3)); }
+    --s-page1: #DBEFF5; --s-page2: #E9F6F9; --s-page3: #F3FAFC; --s-wash1: rgba(243,250,252,.50); --s-wash2: rgba(243,250,252,.70); --s-photo: url(img/summer-bg.webp); }
   :root[data-season="가을"] { --s-h1: #382015; --s-h2: #5C3822; --s-chip: #5C3822; --s-ring: #F2B766; --s-ringbg: rgba(242,183,102,.16); --s-mark: #D98A2B; --s-pin: #F2B766;
-    --s-page1: #F3E8DA; --s-page2: #F8F0E6; --s-page3: #FBF8F3; --s-wash1: rgba(251,248,243,.55); --s-wash2: rgba(251,248,243,.72); --s-photo: linear-gradient(180deg, var(--s-page1), var(--s-page3)); }
+    --s-page1: #F3E8DA; --s-page2: #F8F0E6; --s-page3: #FBF8F3; --s-wash1: rgba(251,248,243,.55); --s-wash2: rgba(251,248,243,.72); --s-photo: url(img/autumn-bg.webp); }
   /* 우리 동네: 이 동네로 활동지 만들기 */
   .rg-act { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
   #rgWs { background: #0E2A47; } #rgWs::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-3px) rotate(45deg); transition: transform .15s; }
