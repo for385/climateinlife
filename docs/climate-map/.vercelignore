@@ -1,0 +1,2 @@
+# Vercel에 올리지 않는 파일. 수집기(collector)가 쓰는 기사 저장소라 사이트에는 필요 없다.
+data/articles.json
