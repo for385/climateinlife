@@ -188,13 +188,16 @@ OVERLAP = timedelta(days=1)   # 지난 실행과 겹쳐 받는 폭: 미리 발�
 
 
 def _fetch(url: str) -> bytes:
-    # 기상청 서버가 가끔 한동안 답하지 않는다(2026-12-29 하루에 두 번 시간 초과): 1분 쉬고 다시, 최대 5번
+    # 기상청 서버가 가끔 한동안 답하지 않거나(2026-12-29 시간 초과) 서버 오류 5xx를 낸다(2027-01-01 HTTP 504): 1분 쉬고 다시, 최대 5번
     for i in range(TRIES):
         try:
             with urllib.request.urlopen(url, timeout=60) as r:
                 return r.read()
-        except urllib.error.HTTPError:
-            raise
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or i == TRIES - 1:   # 4xx는 키·활용신청 문제라 다시 해도 같다
+                raise
+            log.info('기상청 서버 오류 HTTP %s, %d초 뒤 다시 시도(%d/%d)', e.code, WAIT, i + 2, TRIES)
+            time.sleep(WAIT)
         except (urllib.error.URLError, TimeoutError):
             if i == TRIES - 1:
                 raise
@@ -221,7 +224,10 @@ def main(argv=None, fetch=None) -> int:
         try:
             text = fetch(url).decode('euc-kr', errors='replace')
         except urllib.error.HTTPError as e:
-            log.error('기상청 API 오류 HTTP %s: 키와 활용신청을 확인하세요.', e.code)   # URL(키 포함)은 찍지 않는다
+            if e.code >= 500:
+                log.error('기상청 서버 오류 HTTP %s가 %d번 이어졌습니다. 다음 실행에서 다시 받습니다.', e.code, TRIES)
+            else:
+                log.error('기상청 API 오류 HTTP %s: 키와 활용신청을 확인하세요.', e.code)   # URL(키 포함)은 찍지 않는다
             return 1
         except (urllib.error.URLError, TimeoutError) as e:
             reason = getattr(e, 'reason', e)
