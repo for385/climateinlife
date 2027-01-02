@@ -1149,6 +1149,7 @@
   .rg-act { justify-content: flex-start; margin: 4px 0 16px; }
   .vsec ~ .flow .subtabs, .vsec ~ * > .subtabs { display: none; }
   #app .card.flow:has(> .subtabs:only-child) { padding-bottom: 0; margin-bottom: 0; }
+  .subtabs + .rc { padding-top: 0; }
   svg.map .wi:focus-visible circle:first-child { fill: #7FD4A8; }
   svg.map .wi:focus-visible circle.bg { stroke: #0E2A47; stroke-width: 2; }
   @media (max-width: 760px) {
@@ -2482,8 +2483,7 @@ V.recap = () => {
   const rank = (rows, unit) => `<ol class="rc-rk">${rows.slice(0, 5).map(([c, v]) => `<li><a href="${link('/region/' + c)}">${REG_BY[c].sidoShort} ${REG_BY[c].name}</a><b>${v}${unit}</b></li>`).join('')}</ol>`;
   const mostD = Object.entries(dCnt).sort((a, b) => b[1] - a[1]), mostK = Object.entries(kinds).map(([c, s]) => [c, s.size]).sort((a, b) => b[1] - a[1] || dCnt[b[0]] - dCnt[a[0]]);
   const free = total - hit;
-  app.innerHTML = `<div class="rc">
-    ${subTabs('recap')}
+  app.innerHTML = `${subTabs('recap')}<div class="rc">
     <header class="rc-head"><p class="rc-k">${YEAR}년 돌아보기${yearChip()}</p>
       <h1>${FINAL ? `${YEAR}년, 기후 재해 피해가 없던 날은 ${free}일뿐이었어요` : `올해 ${total}일 가운데 ${hit}일, 어딘가에서 기후 재해 피해가 났어요`}</h1>
       <p class="rc-sub">${total}일 가운데 ${hit}일, 전국 어딘가에서 뉴스로 확인된 피해가 났어요.${best[0] > 1 ? ` 가장 길게 이어진 때는 ${fmt(best[1])}부터 ${fmt(best[2])}까지 ${best[0]}일이에요.` : ''}</p></header>
