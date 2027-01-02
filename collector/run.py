@@ -192,6 +192,12 @@ def write_site(sites: dict[int, dict]) -> None:
     cur = max(sites)
     (DATA / 'news.js').write_text((DATA / f'news-{cur}.js').read_text(encoding='utf-8'), encoding='utf-8')
     (DATA / 'years.js').write_text(head + f'window.CLIMATE_YEARS = {json.dumps(sorted(sites))};\n', encoding='utf-8')
+    try:   # 동네별 소개 페이지와 sitemap(검색·공유용). 실패해도 수집은 그대로 간다
+        from collector import region_pages
+        if (DATA.parent / 'korea-sigungu.js').exists():
+            region_pages.build(DATA.parent)
+    except Exception as ex:  # noqa: BLE001
+        logging.warning('동네 페이지를 만들지 못함: %s', ex)
 
 
 # ── 실행 ──

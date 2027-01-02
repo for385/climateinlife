@@ -55,6 +55,25 @@
           "value": "public, max-age=86400"
         }
       ]
+    },
+    {
+      "source": "/r/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/r/:code(\\d{5})",
+      "destination": "/data/r/:code.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/data/sitemap.xml"
     }
   ]
 }
